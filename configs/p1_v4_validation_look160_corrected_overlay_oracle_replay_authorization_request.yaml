@@ -1,0 +1,38 @@
+schema_version: fourgraph.p1_v4_validation_look160_corrected_overlay_oracle_replay_authorization_request.v1
+task: P1_V4_VALIDATION_LOOK160_CORRECTED_OVERLAY_ORACLE_REPLAY_AUTHORIZATION_REQUEST
+status: PENDING_EXPLICIT_USER_AUTHORIZATION
+oracle_replay_authorized: false
+purpose: Correct scorer implementation-contract mismatch on the same frozen validation look160.
+exact_scope:
+  scene_count: 160
+  scene_id_prefix: P1V4SV
+  scene_ids_source: data/manifests/p1_v4_validation_look160_oracle_scoring_authorization_checkpoint.json
+  scene_ids_source_sha256: 8DEEDA2F1AF00D4A74162EC502AD340E7864107EA3E7E365D12C5F5AFCEDE9EC
+  ordered_scene_ids_sha256: 5F06C457D985FDFA77F4B71E99FCC886D3621696E7C5AA1CC280D81437BE4C2E
+  parent_graph_count: 320
+  effective_responses: 2640
+  six_vote_groups: 3042
+  pair_records: 18252
+  expected_overlay_outputs: 880
+  expected_edge_metric_records: 5998
+pinned_correction:
+  config_path: configs/p1_v4_validation_look160_overlay_scorer_correction.yaml
+  config_sha256: F293DDB058AC9864C481F8B2B7D49F3FE3B2E6829478CC1E9449E1CC7E58C8A7
+  scorer_path: scripts/score_p1_v4_validation_look160_overlay_corrected.py
+  scorer_sha256: 736496565C453FEE00D700F6C608B9473E6282C19650D8B64BD1AA43CAA606F9
+  offline_audit_path: data/manifests/p1_v4_validation_look160_overlay_scorer_correction_audit.json
+  offline_audit_sha256: 7AC7C9FAB21D7E7B1DF1FC9CFA09C7FB4352BFF7C963BDCE2184D251BEA9F8F7
+  prior_gap_audit_sha256: D874ED5B94E2C33BDE5D2F0EDD5033F91D779B723CEF39A79043D298C3CC3722
+required_separate_authorization:
+  status: AUTHORIZED_P1_V4_VALIDATION_LOOK160_CORRECTED_OVERLAY_ORACLE_REPLAY
+  explicit_user_authorization: true
+  must_pin: [corrected_config_hash, corrected_scorer_hash, ordered_160_scene_ids, output_paths, authorization_request_hash, authorization_audit_hash]
+  reuse_old_oracle_authorization: forbidden
+execution_boundaries:
+  new_scenes: 0
+  semantic_api_calls: 0
+  statistical_fits: 0
+  meek_closure: 0
+  holdout_access: 0
+  old_metric_artifact_overwrites: 0
+next_allowed_action_before_authorization: await_user_decision_only

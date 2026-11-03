@@ -1,0 +1,58 @@
+schema_version: fourgraph.p1_v4_validation_look160_overlay_scorer_correction.v1
+task: P1_V4_VALIDATION_LOOK160_OVERLAY_SCORER_INCIDENT_AMENDMENT
+status: FROZEN_OFFLINE_AWAITING_NEW_ORACLE_AUTHORIZATION
+incident_classification: implementation_contract_mismatch
+historical_result_disposition: preserved_as_incident_evidence_not_contract_comparable
+cohort:
+  exact_scene_count: 160
+  exact_parent_graphs: 320
+  exact_six_vote_groups: 3042
+  exact_pair_records: 18252
+  exact_metric_edge_records: 5998
+  certification_variants: [full, partial]
+  ambiguous_role: abstention_diagnostic_only
+method:
+  statistical_parent: [Constrained-BOSS, Constrained-FGES]
+  automatic_agreements: [VERY_HIGH, HIGH]
+  review_only: [MEDIUM]
+  abstain: [UNCERTAIN, CONFLICT]
+  parent_cpdag: immutable
+  publication_output: evidence_annotated_overlay
+  semantic_directions: parent_undirected_only
+  incompatible_semantic_set: suppress_semantic_set_only_keep_parent_immutable
+  compelled_unconfirmed: display_unresolved_without_changing_parent
+  meek_closure: forbidden
+  formulas_and_gates: identical_to_historical_frozen_execution_config
+  new_scenes: forbidden
+  api_calls: forbidden
+  discovery_reruns: forbidden
+  holdout_access: forbidden
+scorer_sha256: 736496565C453FEE00D700F6C608B9473E6282C19650D8B64BD1AA43CAA606F9
+pinned_artifacts:
+  historical_execution_config:
+    path: configs/p1_v4_validation_look160_oracle_scoring_execution_v4.yaml
+    sha256: F546F974681948BF0DA6AC4C4245463BA3962342D285E80E1700D7E2A2BC1D4B
+  oracle_free_gap_audit:
+    path: data/manifests/p1_v4_validation_look160_partial_gap_offline_audit.json
+    sha256: D874ED5B94E2C33BDE5D2F0EDD5033F91D779B723CEF39A79043D298C3CC3722
+  registered_overlay_function:
+    path: scripts/replay_p1_v4_independent_calibration_look120_overlay_oracle.py
+    sha256: 69F06B256C62A0361EDAB386D8BA76C79D63590C8BEDD2E39635EF464170B9CE
+  historical_validation_results:
+    path: data/manifests/p1_v4_validation_look160_overlay_oracle_metric_results_v2.json
+    sha256: 9244D3DB27D0F5A49FE428C393AAE08DC1D8CA24B80EB7039F05F8A14B4606CD
+new_authorization:
+  required_status: AUTHORIZED_P1_V4_VALIDATION_LOOK160_CORRECTED_OVERLAY_ORACLE_REPLAY
+  explicit_user_authorization: required
+  authorization_audit_hash: required
+  authorization_request_hash: required
+  scope: exactly_existing_160_validation_scenes
+  historical_oracle_authorization_reuse: forbidden
+  before_new_authorization: preflight_only_oracle_access_0
+outputs:
+  metric_dataset: data/manifests/p1_v4_validation_look160_corrected_overlay_metric_dataset_v1.jsonl
+  overlay_outputs: data/manifests/p1_v4_validation_look160_corrected_overlay_outputs_v1.jsonl
+  results: data/manifests/p1_v4_validation_look160_corrected_overlay_results_v1.json
+  risk_coverage: data/manifests/p1_v4_validation_look160_corrected_overlay_risk_coverage_v1.json
+  audit: data/manifests/p1_v4_validation_look160_corrected_overlay_audit_v1.json
+  report: reports/p1_v4_validation_look160_corrected_overlay_results_v1.md
