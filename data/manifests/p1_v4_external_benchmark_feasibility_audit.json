@@ -1,0 +1,31 @@
+{
+  "blocking_reasons": [
+    "11_nodes_55_pairs_exceed_7_nodes_21_pairs_contract",
+    "real_text_validator_requires_registered_amendment",
+    "independent_literature_corpus_not_yet_frozen",
+    "naive_hybrid_rule_and_statistical_adapter_fixture_pending"
+  ],
+  "checkpoint": "P1_V4_EXTERNAL_BENCHMARK_PROTOCOL_AND_FEASIBILITY_FREEZE",
+  "checks": {
+    "anchor_hashes": true,
+    "boundary_zero": true,
+    "exact_renderer_55_pairs_structural": true,
+    "old_preflight_only_21_pairs": true,
+    "real_prose_validator_blocker_reproduced": true,
+    "scale_exceeds_frozen_contract": true,
+    "source_metadata": true
+  },
+  "config_sha256": "F6688C97BA950FE67DE51CB432FA3BB0DFDA2DD051D92DBD92EC79F4D4058179",
+  "holdout_access": 0,
+  "oracle_access": 0,
+  "provider_token_preflight": "NOT_RUN",
+  "semantic_api_calls": 0,
+  "source_content_hashes": {
+    "observational_gzip": "3B65A3C4FE642D8F9F9562FE798EDBAFD5AAEFE80CAECD7F9EC5DEA2FBE86D03",
+    "reference_bif_gzip": "ED1830FBDE101ED50CCE3C7A3C8CBF1D2F5225531CF35FF09FB3CEC0AF101BCE"
+  },
+  "status": "PROTOCOL_REGISTERED_EXECUTION_BLOCKED",
+  "study_statistical_fits": 0,
+  "synthetic_55_pair_render_characters": 3351,
+  "synthetic_55_pair_render_sha256": "52EEBDE5685143A03365C9DC6CC7DCE2FA09872CDF5EC9C35065359327F76EC5"
+}
