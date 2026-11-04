@@ -1,0 +1,56 @@
+{
+  "boundaries": {
+    "benchmark_reference_scoring": 0,
+    "new_causalds_scenes_generated": 0,
+    "no_automatic_scope_reduction": true,
+    "no_story_construction_from_reference_graph": true,
+    "p1v4_holdout_access": 0,
+    "p1v4_validation_look160_change": 0,
+    "semantic_api_calls": 0,
+    "statistical_fits": 0
+  },
+  "checkpoint": "P1_V4_BENCHMARK_SOURCE_AND_EXACT_IDENTITY_PREFLIGHT",
+  "checks": {
+    "all_execution_gates_closed": true,
+    "arena_bytes_and_scope": true,
+    "arena_exact_50": true,
+    "arena_metadata_hashes": true,
+    "chamber_file_hashes": true,
+    "chamber_published_md5": true,
+    "chamber_reference_identity": true,
+    "exact_identity_manifest_hash": true,
+    "no_live_execution": true,
+    "old_causalds_all_compatible_exposed": true,
+    "old_causalds_inventory_hash": true,
+    "old_causalds_manifest_hash": true,
+    "old_generator_file_hash": true,
+    "old_story_fixture_hash_and_contract_blocker": true,
+    "predecessor_hash": true
+  },
+  "config_sha256": "B1258E08C0D36BE943664B4B4AE0BDEF37942550B1C915F3A9EFB01F7EFAE909",
+  "counts": {
+    "arena_candidate_identities": 50,
+    "arena_downloaded_bytes": 4527038,
+    "arena_node_table_rows": 1145,
+    "arena_node_table_scenarios": 50,
+    "arena_observed_nodes_max": 25,
+    "arena_observed_nodes_min": 10,
+    "arena_within_7_nodes": 0,
+    "causalds_fresh_identities": 0,
+    "chamber_candidate_identities": 1,
+    "chamber_numeric_nonconstant_columns": 24,
+    "chamber_reference_columns": 46,
+    "chamber_reference_rows": 10000,
+    "chamber_zip_csv_members": 59
+  },
+  "execution_gate": {
+    "causal_chambers_full_pipeline": "BLOCKED",
+    "causal_chambers_statistical_only": "BLOCKED_SCOPE",
+    "causalarena_full_pipeline": "BLOCKED",
+    "causalarena_statistical_only": "BLOCKED_SCOPE",
+    "causalds_full_pipeline": "BLOCKED",
+    "no_benchmark_execution_authorized": true
+  },
+  "identity_manifest_sha256": "8E93D44157BF084B41F733F1A9FDAA4D0BB0CD350D2128D4DF9BE616B4C49E26",
+  "status": "PASS_SOURCE_IDENTITY_PREFLIGHT_EXECUTION_BLOCKED"
+}

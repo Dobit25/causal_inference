@@ -1,0 +1,97 @@
+schema_version: fourgraph.p1_v4_benchmark_source_identity_preflight.v1
+checkpoint: P1_V4_BENCHMARK_SOURCE_AND_EXACT_IDENTITY_PREFLIGHT
+status: SOURCE_IDENTITIES_FROZEN_EXECUTION_BLOCKED
+authorization_scope: source_download_hashing_and_input_metadata_only
+predecessor:
+  path: configs/p1_v4_benchmark_portfolio_feasibility.yaml
+  sha256: ABF088156F4C08E2F07493A734D4F39A3C6CD3A41C991CD2192ABC6328B6B735
+boundaries:
+  new_causalds_scenes_generated: 0
+  statistical_fits: 0
+  semantic_api_calls: 0
+  benchmark_reference_scoring: 0
+  p1v4_validation_look160_change: 0
+  p1v4_holdout_access: 0
+  no_automatic_scope_reduction: true
+  no_story_construction_from_reference_graph: true
+
+causalds:
+  source_commit: c74671d0a0924efc5bb021fc8966f856d5b80a4f
+  source_archive_sha256: C0D9DC32671C46A989AEE2A0903CE46127372F5C9485AA0B9D9250C69F3E804F
+  extracted_root: data/raw/causalds/source-c74671d0/causalds-c74671d0a0924efc5bb021fc8966f856d5b80a4f
+  release_manifest: data/manifests/causalds.json
+  release_manifest_sha256: 5081F928EAB4EEE34F0182C6AE13E01276ABC181A1BF714B0E14BF65E3A4A88D
+  scene_inventory: data/manifests/causalds_scene_inventory.jsonl
+  scene_inventory_sha256: 24B27919AAA0E8828C2F635627856D35FA3D3785A1C1933B59E1A18C8D739562
+  released_compatible_and_previously_exposed: 33
+  released_fresh_compatible: 0
+  actual_scene_generation_entrypoint: exp/generate_questions.py
+  actual_scene_generation_entrypoint_sha256: AFE894E68D8BAE65C31A75039009E8BDF367897D40F7B13D2D9CDC496453841A
+  generator_uses_llm_for_mapping_and_story: true
+  released_story_fixture:
+    path: data/raw/causalds/source-c74671d0/causalds-c74671d0a0924efc5bb021fc8966f856d5b80a4f/data/benchmark/main/scenes/scene_000098/story.md
+    sha256: 429B4BDA2F41126956CB109B544462F4AC647EFD5D37E18BE2EA819099480808
+    direct_pair: [Rotor Diameter, Low Frequency Noise Emission]
+    evidence_sentence_id: S002
+    p1v4_validator_result: INVALID_DIRECTION_EVIDENCE
+  fresh_scene_ids_and_seeds: NOT_FROZEN
+  full_partial_ambiguous_p1v4_story_equivalence: NOT_ESTABLISHED
+  next_gate: separate_fresh_generator_protocol_and_identity_amendment
+
+causalarena:
+  dataset_revision: 130d89da6eaac2b0763fff7495721c4b399b776d
+  source: https://huggingface.co/datasets/LAMDA-Tabular/CausalArena
+  local_root: data/raw/benchmark_portfolio/causalarena
+  pinned_files:
+    README.md: 296471A6A93E034D898600539D6FBB69EAFA4F95595E8E84E88F3AE8BB38290F
+    MANIFEST.json: AB94863497DF31A58447C3D3D712CB85A167893DF204904B6DAD8C340F7E6797
+    release_split_manifest.json: 8E8B66F178F1D35E60277056AC32D36A7BA90F2DAA45228E1B16AD39EAD24C08
+    semantic_node_table.csv: F95F085C2D94D51593C610230CCE4BD59B5B4A3DA478BBF2BB89468043F915F8
+  exact_identity_rule: all_50_public_semantic_scenarios_each_obs_only_rep000
+  downloaded_exact_input_files: 50
+  downloaded_input_bytes: 4527038
+  observed_node_range: [10, 25]
+  p1v4_max_tested_nodes: 7
+  all_50_exceed_p1v4_scope: true
+  npz_contains_reference_graph_g_alongside_x: true
+  semantic_node_table_contains_mechanism_descriptions: true
+  public_story_independent_of_reference: NOT_ESTABLISHED
+  next_gate: separate_node_scope_and_input_reference_separation_amendment
+
+causal_chambers:
+  repository_commit: 0c8a77ea14bd4437b1fdd79adc1aa91ac2342569
+  dataset_version: lt_interventions_standard_v1
+  source: https://github.com/juangamella/causal-chamber
+  local_root: data/raw/benchmark_portfolio/causal_chambers
+  pinned_files:
+    README.md: B2440EAD68C2C9D49CF3D690C1EF607E729616650439B0E6F38E92F6B183D3B3
+    variables.csv: 49DD226BC7318D390F2E76283D70F2D08FDE58B1A831864080D3F5BC7376622D
+    lt_interventions_standard_v1.zip: 8781960B5FFF5D752F57566393D4B0F8706CAC9B2CD2A3D3226442F17C7BAB60
+  published_zip_md5: 476664D024F88E8B7640998BB5E9EE33
+  exact_candidate_experiment: uniform_reference
+  exact_csv_member: lt_interventions_standard_v1/uniform_reference.csv
+  exact_csv_member_sha256: DABFABF99E7919941A761335C813063B243F35E0302EB53CFDF69D7C9368719F
+  reference_rows: 10000
+  raw_columns: 46
+  numeric_nonconstant_columns: 24
+  p1v4_max_tested_nodes: 7
+  source_description: randomized_actuator_reference_regime_not_passively_observed_population
+  interventional_experiment_files_excluded_from_candidate_input: true
+  independent_public_story: NOT_PRESENT
+  next_gate: separate_prespecified_node_scope_and_statistical_adapter_amendment
+
+identity_manifest:
+  path: data/manifests/p1_v4_benchmark_source_candidate_identities.jsonl
+  sha256: 8E93D44157BF084B41F733F1A9FDAA4D0BB0CD350D2128D4DF9BE616B4C49E26
+  causalds_fresh_entries: 0
+  causalarena_entries: 50
+  causal_chambers_entries: 1
+  interpretation: candidate_source_identities_not_execution_ready_scenes
+
+execution_gate:
+  causalds_full_pipeline: BLOCKED
+  causalarena_full_pipeline: BLOCKED
+  causalarena_statistical_only: BLOCKED_SCOPE
+  causal_chambers_full_pipeline: BLOCKED
+  causal_chambers_statistical_only: BLOCKED_SCOPE
+  no_benchmark_execution_authorized: true
