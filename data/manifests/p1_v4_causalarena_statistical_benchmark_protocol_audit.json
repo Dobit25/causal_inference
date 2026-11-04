@@ -1,0 +1,44 @@
+{
+  "adapter_sha256": "89C9CC9BA9C63F94BE41D5B24B64F70A7A3260FAF451AA4340D41B4B4218B65D",
+  "checkpoint": "P1_V4_CAUSALARENA_BENCHMARK_PROTOCOL_AND_SCOPE_CONFORMANCE_FREEZE",
+  "checks": {
+    "exact_250": true,
+    "fifty_scenarios": true,
+    "five_repeats_each": true,
+    "missing_200_explicit": true,
+    "no_execution_authorized": true,
+    "node_table_hash": true,
+    "parent_hash": true,
+    "rep000_all_conform": true,
+    "rep000_manifest_hash": true,
+    "scope_10_to_25": true,
+    "split_hash": true
+  },
+  "config_sha256": "3294C41F44D1A331AFB9FC8E0DDEF6BC37EE8221FABC113319368F1D484C7791",
+  "counts": {
+    "identities": 250,
+    "max_candidate_pairs": 300,
+    "max_observed_nodes": 25,
+    "min_candidate_pairs": 45,
+    "min_observed_nodes": 10,
+    "pending_reps": 200,
+    "scenarios": 50,
+    "verified_rep000": 50
+  },
+  "execution_gate": {
+    "all_250_file_hashes_verified": false,
+    "larger_graph_runtime_and_memory_preflight": false,
+    "official_cpdag_conversion_conformance": false,
+    "p1v4_holdout_access": 0,
+    "reference_target_and_node_projection_equivalence_to_official_wrapper": false,
+    "semantic_api_calls": 0,
+    "statistical_fits": 0,
+    "statistical_smoke_authorized": false
+  },
+  "identity_manifest_sha256": "8449D1727EEA4776A0C25403D126A516B90C4356C6BF36DBB69BA7E6B417CB1D",
+  "p1v4_holdout_access": 0,
+  "reference_graphs_read": 0,
+  "semantic_api_calls": 0,
+  "statistical_fits": 0,
+  "status": "PASS_PROTOCOL_FREEZE_EXECUTION_BLOCKED"
+}

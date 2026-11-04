@@ -1,0 +1,85 @@
+schema_version: fourgraph.p1_v4_causalarena_statistical_benchmark_protocol.v1
+checkpoint: P1_V4_CAUSALARENA_BENCHMARK_PROTOCOL_AND_SCOPE_CONFORMANCE_FREEZE
+status: PROTOCOL_FROZEN_EXECUTION_BLOCKED
+scope: offline_protocol_identity_and_adapter_conformance_only
+parent_checkpoint:
+  path: configs/p1_v4_benchmark_source_identity_preflight.yaml
+  sha256: B1258E08C0D36BE943664B4B4AE0BDEF37942550B1C915F3A9EFB01F7EFAE909
+source:
+  dataset: LAMDA-Tabular/CausalArena
+  revision: 130d89da6eaac2b0763fff7495721c4b399b776d
+  family: semantic
+  regime: semantic_obs_only
+  scenarios: all_50_public_release_scenarios
+  repeats: [0, 1, 2, 3, 4]
+  expected_identities: 250
+  observations_per_identity: 1000
+  split_manifest: data/raw/benchmark_portfolio/causalarena/release_split_manifest.json
+  split_manifest_sha256: 8E8B66F178F1D35E60277056AC32D36A7BA90F2DAA45228E1B16AD39EAD24C08
+  node_table: data/raw/benchmark_portfolio/causalarena/semantic_node_table.csv
+  node_table_sha256: F95F085C2D94D51593C610230CCE4BD59B5B4A3DA478BBF2BB89468043F915F8
+  existing_rep000_manifest: data/manifests/p1_v4_benchmark_source_candidate_identities.jsonl
+  existing_rep000_manifest_sha256: 8E93D44157BF084B41F733F1A9FDAA4D0BB0CD350D2128D4DF9BE616B4C49E26
+  remaining_200_bytes: NOT_ACQUIRED
+  remaining_200_sha256: PENDING_SOURCE_ACQUISITION
+identity_manifest: data/manifests/p1_v4_causalarena_semantic_obs_only_250_identities.jsonl
+input_adapter: src/fourgraph/causalarena_observational_adapter.py
+input_contract:
+  allowlisted_npz_members: [x.npy, node_ids.npy, n_obs.npy, n_int.npy, mask.npy]
+  prohibited_npz_members: [g.npy, metadata_json.npy]
+  allowlisted_node_table_fields: [scm_id, node_id, observed]
+  measurements: x_observed_columns_channel_0_only
+  intervention_channel: must_be_zero
+  intervention_rows: forbidden
+  unobserved_columns: excluded_by_frozen_node_table
+  no_posthoc_node_selection: true
+  observed_node_range: [10, 25]
+  candidate_pairs_range: [45, 300]
+  no_story_or_mechanism_text: true
+  reference_graph_access: scoring_only_after_predictions_frozen
+comparison:
+  unit: scenario_with_five_repeats_nested
+  primary_scope: semantic_family_obs_only_50_scenarios
+  no_claim_of_full_600_public_scm_leaderboard: true
+  internal_conditions:
+    - single_boss_parent
+    - bootstrap_boss_parent
+    - ensemble_3_of_5_skeleton
+    - constrained_boss_primary
+    - constrained_fges_robustness
+  external_baselines_primary: [PC, DAGMA, FoundCause, TabCausal]
+  external_baselines_secondary: [LiNGAM, AVICI]
+  published_wrapper_settings:
+    PC: stable_PC_FisherZ_alpha_0.05_and_fixed_seed_orientation_for_DAG_score
+    DAGMA: automatic_linear_nonlinear_default_optimization_weight_threshold_0.3
+    FoundCause: released_checkpoint_pt_and_probability_threshold_0.5
+    TabCausal: released_tabcausal_v2_pt_and_probability_threshold_0.5
+    LiNGAM: standard_DirectLiNGAM_wrapper
+    AVICI: released_scm_v0_checkpoint_0300000_pkl_and_threshold_0.5
+  exact_wrapper_code_and_checkpoint_hashes: PENDING_SEPARATE_BASELINE_READINESS
+  baseline_rule: same_exact_50_scenarios_5_repeats_and_input_projection_or_rerun_required
+  no_cross_slice_or_cross_regime_score_comparison: true
+  native_metrics: [skeleton_precision, skeleton_recall, skeleton_f1, graph_validity, runtime, failures]
+  official_metrics_pending_conversion_audit: [directed_precision, directed_recall, directed_f1, shd]
+  cpdag_rule: preserve_native_cpdag_and_undirected_edges_in_primary_artifact
+  directed_score_rule: official_conversion_must_be_reproduced_and_frozen_before_scoring
+  no_oracle_orientation: true
+  no_direction_claim_from_random_conversion: true
+  aggregation: average_five_repeats_within_scenario_then_average_50_scenarios
+  uncertainty: paired_scenario_cluster_bootstrap_not_250_independent_scenes
+  output_failures: include_failed_timeout_invalid_in_denominator_and_report_separately
+semantic_extension:
+  status: NOT_AUTHORIZED
+  reason: no_independent_text_and_10_to_25_nodes_exceed_validated_semantic_contract
+  no_graph_derived_mechanism_text_as_story: true
+  mini_only_and_naive_hybrid_rules: require_separate_amendment
+  p1v4_validation_claim_unchanged: true
+execution_gates:
+  all_250_file_hashes_verified: false
+  reference_target_and_node_projection_equivalence_to_official_wrapper: false
+  official_cpdag_conversion_conformance: false
+  larger_graph_runtime_and_memory_preflight: false
+  statistical_smoke_authorized: false
+  statistical_fits: 0
+  semantic_api_calls: 0
+  p1v4_holdout_access: 0
