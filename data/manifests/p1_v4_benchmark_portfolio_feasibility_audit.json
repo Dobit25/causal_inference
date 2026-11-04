@@ -1,0 +1,39 @@
+{
+  "benchmark_verdicts": {
+    "CausalArena": "BLOCKED_SOURCE_AND_SCOPE_AUDIT",
+    "CausalDS_fresh": "BLOCKED_FRESH_IDENTITY_AND_SEMANTIC_CONFORMANCE",
+    "Causal_Chambers_light_tunnel": "BLOCKED_SOURCE_AND_ADAPTER_AUDIT"
+  },
+  "boundary": {
+    "benchmark_semantic_api_calls": 0,
+    "benchmark_statistical_fits": 0,
+    "dataset_downloads": 0,
+    "new_scene_generation": 0,
+    "p1v4_holdout_access": 0,
+    "p1v4_validation_changes": 0
+  },
+  "causalds_release": {
+    "already_used_compatible_scene_count": 33,
+    "compatible_released_scene_count": 33,
+    "fresh_compatible_released_scene_count": 0,
+    "fresh_generator_scene_ids_registered": 0,
+    "inventory_scene_count": 100
+  },
+  "checkpoint": "P1_V4_BENCHMARK_PORTFOLIO_FEASIBILITY_FREEZE",
+  "checks": {
+    "all_execution_blocked": true,
+    "causalarena_not_pretend_pinned": true,
+    "causalds_new_ids_not_registered": true,
+    "chambers_not_pretend_pinned": true,
+    "holdout_and_validation_unchanged": true,
+    "old_archive_hash": true,
+    "old_compatible_all_exposed": true,
+    "old_compatible_count": true,
+    "old_inventory_hash": true,
+    "old_inventory_unique_100": true,
+    "old_source_manifest_hash": true,
+    "p1v4_anchor_hashes": true
+  },
+  "config_sha256": "ABF088156F4C08E2F07493A734D4F39A3C6CD3A41C991CD2192ABC6328B6B735",
+  "status": "PASS_FEASIBILITY_CLASSIFICATION_EXECUTION_BLOCKED"
+}

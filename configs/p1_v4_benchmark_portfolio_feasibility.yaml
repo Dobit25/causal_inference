@@ -1,0 +1,95 @@
+schema_version: fourgraph.p1_v4_benchmark_portfolio_feasibility.v1
+checkpoint: P1_V4_BENCHMARK_PORTFOLIO_FEASIBILITY_FREEZE
+mode: offline_read_only_no_benchmark_execution
+decision: FEASIBILITY_CLASSIFIED_EXECUTION_BLOCKED
+scope:
+  benchmark_candidates: [CausalDS_fresh, CausalArena, Causal_Chambers_light_tunnel]
+  prohibited: [new_scene_generation, data_download, statistical_fit, semantic_api_call, oracle_scoring, validation_look_change, holdout_access]
+  existing_p1v4_validation: descriptive_look160_unchanged
+  existing_p1v4_holdout: sealed_unchanged
+
+p1v4_contract:
+  policy: configs/p1_v4_post_supplemental_policy_validation_freeze.yaml
+  policy_sha256: 281B9A81A07CFEB9E26A94577C6554D470A26A78D3DA438538FF3A50E5704381
+  prompt: prompts/p1_semantic_sentence_ids_v1.md
+  prompt_sha256: 26D2B4EB42F316F9DFB2CCB38D93A7E506E83FA0A43CBEF371B6B12ECA82A276
+  schema: schemas/semantic_sentence_id_response_v1.schema.json
+  schema_sha256: 9B448071DCAB8D81CF727B6FE481E98CD73BF810ED5FA16DC7830C24565EC591
+  validator: src/fourgraph/semantic_sentence_id_contract.py
+  validator_sha256: 6F2B3F84EBD5CBD95FAFFD11E9C78253BC39F0C3BD26BB4E9C52B679602F8BD9
+  max_tested_nodes: 7
+  max_tested_candidate_pairs: 21
+  semantic_model: gpt-5.4-mini-2026-03-17
+  reasoning_effort: medium
+  agreement: [VERY_HIGH, HIGH, MEDIUM, UNCERTAIN, CONFLICT]
+  automatic: [VERY_HIGH, HIGH]
+  primary_parent: Constrained-BOSS
+  robustness_parent: Constrained-FGES
+  primary_closure: forbidden
+  expected_input: observational_table_plus_public_story_with_sentence_ids
+
+baseline_registration:
+  full_pipeline_candidates: [statistical_parent_only, mini_only_same_public_text, naive_hybrid, p1v4_selective]
+  statistical_only_candidates: [Single-BOSS, Bootstrap-BOSS, PC, MMPC, FGES, Ensemble_3_of_5, Constrained-BOSS, Constrained-FGES]
+  same_input_and_candidate_universe: required_within_each_benchmark
+  same_scoring_reference_and_denominator: required_within_each_benchmark
+  naive_hybrid_exact_rule: PENDING_AMENDMENT
+  no_cross_benchmark_leaderboard_score_comparison: true
+  metrics: [skeleton_precision, skeleton_recall, skeleton_f1, published_direction_precision, published_direction_coverage, abstention, false_adjacency_oriented, parent_validity, pair_validity, cost, latency]
+
+benchmarks:
+  CausalDS_fresh:
+    intended_role: controlled_full_pipeline_replication
+    source: https://github.com/andleb/causalds
+    local_source_manifest: data/manifests/causalds.json
+    local_source_manifest_sha256: 5081F928EAB4EEE34F0182C6AE13E01276ABC181A1BF714B0E14BF65E3A4A88D
+    archived_source_commit: c74671d0a0924efc5bb021fc8966f856d5b80a4f
+    archived_source_zip: data/raw/causalds/causalds-c74671d0.zip
+    archived_source_zip_sha256: C0D9DC32671C46A989AEE2A0903CE46127372F5C9485AA0B9D9250C69F3E804F
+    old_inventory: data/manifests/causalds_scene_inventory.jsonl
+    old_inventory_sha256: 24B27919AAA0E8828C2F635627856D35FA3D3785A1C1933B59E1A18C8D739562
+    released_scene_universe: all_100_ids_in_old_inventory
+    released_compatible_selection_rule: clean_and_no_latent_and_observed_nodes_at_most_7
+    released_compatible_count: 33
+    previously_used_p0_graph_count: 33
+    fresh_compatible_released_count: 0
+    new_scene_ids_and_seeds: NOT_REGISTERED
+    generator_entrypoint: causalds/exam_builder.py
+    generator_replay_on_fresh_seeds: NOT_AUDITED
+    source_text: generator_audited_story_not_independent_real_world_document
+    exact_story_sentence_contract: NOT_TESTED
+    verdict: BLOCKED_FRESH_IDENTITY_AND_SEMANTIC_CONFORMANCE
+  CausalArena:
+    intended_role: cross_generator_statistical_replication
+    source: https://huggingface.co/datasets/LAMDA-Tabular/CausalArena
+    paper: https://arxiv.org/abs/2609.11897
+    candidate_slice: public_semantic_operational_observation_only
+    remote_revision: NOT_PINNED
+    exact_scene_ids: NOT_REGISTERED
+    local_data_and_hashes: NOT_PRESENT
+    node_pair_inventory: NOT_AUDITED
+    observation_only_input_mapping: NOT_AUDITED
+    reference_graph_separation: NOT_AUDITED
+    independent_public_story: NOT_ESTABLISHED
+    semantic_status: NOT_ADMITTED_AS_FULL_PIPELINE_INPUT
+    verdict: BLOCKED_SOURCE_AND_SCOPE_AUDIT
+  Causal_Chambers_light_tunnel:
+    intended_role: real_physical_statistical_replication
+    source: https://github.com/juangamella/causal-chamber
+    paper: https://www.nature.com/articles/s42256-024-00964-x
+    candidate_dataset: lt_interventions_standard_v1
+    candidate_subset: observational_rows_only
+    remote_revision: NOT_PINNED
+    exact_experiment_ids: NOT_REGISTERED
+    local_data_and_hashes: NOT_PRESENT
+    node_pair_inventory: NOT_AUDITED
+    reference_graph_separation: NOT_AUDITED
+    independent_public_story: NOT_PRESENT
+    semantic_status: STATISTICAL_ONLY_UNTIL_SEPARATE_TEXT_AMENDMENT
+    verdict: BLOCKED_SOURCE_AND_ADAPTER_AUDIT
+
+execution_gate:
+  checkpoint_replay_pass_does_not_authorize_execution: true
+  full_pipeline_ready_count: 0
+  statistical_only_ready_count: 0
+  next_step: separate_source_acquisition_and_exact_identity_preflight_no_execution
