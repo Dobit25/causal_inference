@@ -1,0 +1,39 @@
+{
+  "25_node_conversion_fixture_seed": "2D0710A591136CBA7DBCFBF45064BEC7389D742CEC1AFA6870F03A22B3836D8C",
+  "25_node_current_validator_result": "Exact CPDAG conversion limited to 8 nodes",
+  "checkpoint": "P1_V4_CAUSALARENA_PRE_SMOKE_SOURCE_TARGET_AND_CONVERSION_REVIEW",
+  "checks": {
+    "all_250_exported_table_projections_pass": true,
+    "all_250_source_hashes_verified": true,
+    "conversion_fixture_25_nodes_pass": true,
+    "current_cpdag_validator_25_nodes_blocked": true,
+    "five_repeats_share_node_order": true,
+    "new_tetrad_cpdag_validator_25_nodes_pass": true,
+    "no_fits_or_api_or_holdout": true,
+    "official_wrapper_target_unverified": true,
+    "smoke_still_locked": true
+  },
+  "config_sha256": "2AD792CCCC182D5A5BBC350CB5711E6866B631314C7CA97660707768C19ED5FE",
+  "conversion_implementation_sha256": "3D5B6B5F915CB9F9072AF4FF1D25FA962CF745DC7914305F4555EB0D406D817D",
+  "counts": {
+    "expected_full_statistical_fits": 51500,
+    "max_exported_nodes": 25,
+    "max_pairs": 300,
+    "min_exported_nodes": 17,
+    "newly_acquired_files": 200,
+    "scenarios": 50,
+    "source_files": 250,
+    "total_source_bytes": 22634361
+  },
+  "input_adapter_sha256": "3E6B540072CB08C12FB4CF38384EDB12C71BA433775284D4D2D14EF0579DE104",
+  "large_validator_sha256": "D19A84EAF7D90C51B8F5C5AC37F768FE4B382D8713C36914FC968E6A73788972",
+  "official_score_equivalence": "NOT_VERIFIED",
+  "p1v4_holdout_access": 0,
+  "reference_graphs_decoded": 0,
+  "remaining_200_manifest_sha256": "E9C29933303A44D688EC934590E8DAF9451B114AF1188E28468E51DEE1069ED1",
+  "semantic_api_calls": 0,
+  "smoke_authorized": false,
+  "statistical_fits": 0,
+  "status": "PASS_SOURCE_AND_CONVERSION_FREEZE_SMOKE_BLOCKED",
+  "verified_250_manifest_sha256": "5D0001B305A8CDB1C36E0710C9D3B59819E537F8445D1388809E2026BBA9B7EB"
+}

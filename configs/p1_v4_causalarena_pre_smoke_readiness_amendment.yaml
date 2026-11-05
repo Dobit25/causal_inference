@@ -1,0 +1,58 @@
+schema_version: fourgraph.p1_v4_causalarena_pre_smoke_readiness.v1
+checkpoint: P1_V4_CAUSALARENA_PRE_SMOKE_SOURCE_TARGET_AND_CONVERSION_REVIEW
+status: SOURCE_COMPLETE_MATCHED_EXPORT_PROTOCOL_FREEZE
+parent_protocol:
+  path: configs/p1_v4_causalarena_statistical_benchmark_protocol.yaml
+  sha256: 3294C41F44D1A331AFB9FC8E0DDEF6BC37EE8221FABC113319368F1D484C7791
+parent_identity_manifest:
+  path: data/manifests/p1_v4_causalarena_semantic_obs_only_250_identities.jsonl
+  sha256: 8449D1727EEA4776A0C25403D126A516B90C4356C6BF36DBB69BA7E6B417CB1D
+remaining_source_hashes:
+  path: data/manifests/p1_v4_causalarena_remaining_200_source_hashes.jsonl
+  sha256: E9C29933303A44D688EC934590E8DAF9451B114AF1188E28468E51DEE1069ED1
+verified_250_manifest: data/manifests/p1_v4_causalarena_verified_250_inputs.jsonl
+input_policy:
+  adapter: src/fourgraph/causalarena_exported_table_adapter.py
+  supersedes_parent_projection: observed_flag_column_filter
+  primary_projection: all_columns_in_released_x_channel_0
+  observation_only_means: unperturbed_rows_not_observed_metadata_flag
+  official_wrapper_projection: NOT_PUBLICLY_VERIFIED
+  reference_target: released_full_node_graph_to_be_opened_only_after_predictions_freeze
+  primary_study_label_until_verified: MATCHED_EXPORTED_TABLE_NOT_OFFICIAL_LEADERBOARD
+  baseline_rule: rerun_PC_DAGMA_FoundCause_TabCausal_on_exact_same_projection_or_fail_closed
+  no_published_leaderboard_score_as_head_to_head: true
+  g_and_mechanism_text_excluded: true
+output_conversion:
+  implementation: src/fourgraph/causalarena_cpdag_conversion.py
+  rule: per_file_seeded_consistent_DAG_extension
+  seed_inputs: [fixed_rule_version, dataset_revision, source_relative_path]
+  same_rule_for_all_partial_graph_methods: true
+  added_directions_label: arbitrary_scoring_only
+  native_cpdag_and_skeleton_retained: true
+  official_paper_rule: random_orientation_with_fixed_per_file_seed
+  exact_official_wrapper_equivalence: NOT_VERIFIED
+  no_claim_of_official_leaderboard_equivalence: true
+resource_scope:
+  exported_nodes: [17, 25]
+  candidate_pairs: [136, 300]
+  rows_per_input: 1000
+  conditions_per_input: 206
+  expected_fits_for_250_inputs: 51500
+  note: 200_bootstrap_boss_plus_single_boss_PC_MMPC_FGES_constrained_BOSS_constrained_FGES
+  current_exact_cpdag_validator_max_nodes: 8
+  new_large_cpdag_validator: src/fourgraph/causalarena_cpdag_validator.py
+  tetrad_jar_sha256: 5A3BA56ADECE35DA8A209B39DB8B8BF29D4037FB79ED56C4B63F8D3B4C1A7051
+  java_version: 21.0.10
+  required_larger_graph_validator_amendment: false
+  actual_25_node_BOSS_runtime: NOT_MEASURED
+  no_fits_in_preflight: true
+execution_gate:
+  all_250_hashes_and_adapter_replay: expected_pass
+  official_input_target_equivalence: not_claimed
+  matched_exported_table_input_target_policy: frozen
+  matched_baseline_runner: pending
+  25_node_cpdag_validator: expected_pass
+  statistical_smoke_authorized: false
+  statistical_fits: 0
+  semantic_api_calls: 0
+  p1v4_holdout_access: 0
