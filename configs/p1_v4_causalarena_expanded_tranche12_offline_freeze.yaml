@@ -1,0 +1,79 @@
+schema_version: fourgraph.p1_v4_causalarena_expanded_tranche12_offline_freeze.v1
+checkpoint: P1_V4_CAUSALARENA_EXPANDED_TRANCHE12_OFFLINE_FREEZE
+status: DESIGN_ONLY_NO_LIVE_AUTHORIZATION
+source_manifest:
+  path: data/manifests/p1_v4_causalarena_verified_250_inputs.jsonl
+  sha256: 5D0001B305A8CDB1C36E0710C9D3B59819E537F8445D1388809E2026BBA9B7EB
+predecessor_smoke_audit:
+  path: data/manifests/p1_v4_causalarena_statistical_smoke_dispatch_final_audit.json
+  sha256: 9D3B733ADB8BBF617D4C5986452AED8460C505ED3D381F39E54EEE80B324D95D
+matched_baseline_parent:
+  path: configs/p1_v4_causalarena_matched_baseline_plan.yaml
+  sha256: D97621C0E25BF95C983CC964A0114D1F402E43450BFA7B13997A7CEBCE32F643
+input_adapter:
+  path: src/fourgraph/causalarena_exported_table_adapter.py
+  sha256: 3E6B540072CB08C12FB4CF38384EDB12C71BA433775284D4D2D14EF0579DE104
+selection:
+  salt: P1V4_CAUSALARENA_TRANCHE12_V1
+  exclude_predecessor_smoke_scenarios: true
+  distinct_scenarios: 12
+  per_node_bin: 3
+  node_bins:
+    - {label: '18_21', minimum: 18, maximum: 21}
+    - {label: '22_23', minimum: 22, maximum: 23}
+    - {label: '24', minimum: 24, maximum: 24}
+    - {label: '25', minimum: 25, maximum: 25}
+  scenario_rank: SHA256_salt_pipe_scm_id_then_lexical
+  domain_priority: prefer_unseen_domain_within_each_bin
+  repeat_assignment_in_selection_order: [1, 2, 3, 4, 1, 2, 3, 4, 1, 2, 3, 4]
+  source_projection: all_columns_in_released_x_channel_0
+  no_reference_graph_or_mechanism_text: true
+statistical_scope:
+  method_contract: identical_to_successor_three_file_smoke
+  bootstrap_repetitions_per_file: 200
+  fits_per_file: 206
+  planned_files: 12
+  planned_fits: 2472
+  concurrency: 1
+  no_parameter_or_threshold_tuning: true
+  no_automatic_retry: true
+  invalid_graph: retain_raw_INVALID_NO_VOTE_and_continue_with_registered_ensemble_rule
+  two_invalid_method_votes: fail_closed_scene_and_stop_tranche_after_scene
+resource_stop_policy:
+  worker_timeout_seconds: 600
+  worker_job_memory_mib: 6144
+  minimum_free_physical_memory_mib_before_fit: 2048
+  minimum_free_disk_mib_before_fit: 2048
+  tranche_wall_ceiling_seconds: 10800
+  on_worker_error_timeout_memory_or_low_disk: stop_and_record_incident_no_retry
+  on_tranche_wall_ceiling: stop_before_next_fit_and_record_incomplete
+  successful_resume: only_missing_or_incomplete_jobs_after_separate_disposition
+baseline_parity_contract:
+  exact_file_set: same_12_source_identities_and_source_hashes_as_tranche
+  data_projection: same_frozen_X_channel_0_all_columns_and_order
+  preprocessing: same_per_method_registered_input_preprocessing_no_extra_columns
+  target_graph: separate_reference_artifact_not_available_to_fit_or_prompt
+  target_projection: full_released_node_order
+  required_methods: [PC, DAGMA, FoundCause, TabCausal]
+  internal_PC_alpha_0_01_is_not_external_PC_alpha_0_05: true
+  baseline_versions_checkpoints_and_runtimes: PENDING_SEPARATE_BASELINE_READINESS
+  prediction_freeze_before_reference_access: required
+  native_metrics: [skeleton_precision, skeleton_recall, skeleton_f1, graph_validity, runtime, failure_rate]
+  converted_directed_metrics: [directed_precision, directed_recall, directed_f1, shd]
+  converted_rule: same_per_file_seeded_consistent_DAG_extension_for_all_partial_graph_methods
+  score_aggregation_for_full_250: mean_five_repeats_within_scenario_then_mean_50_scenarios
+  tranche12_scores: descriptive_only_no_full_benchmark_claim
+  official_leaderboard_equivalence: NOT_ESTABLISHED
+  baseline_fits_authorized: false
+outputs:
+  selected_manifest: data/manifests/p1_v4_causalarena_expanded_tranche12_exact_inputs.jsonl
+  audit: data/manifests/p1_v4_causalarena_expanded_tranche12_offline_audit.json
+  report: reports/p1_v4_causalarena_expanded_tranche12_offline_freeze.md
+  future_runtime_root: results/raw/p1_v4_causalarena_expanded_tranche12
+boundary:
+  statistical_fits_authorized: false
+  baseline_fits_authorized: false
+  semantic_api_calls_authorized: false
+  reference_graph_reads_authorized: false
+  p1v4_validation_oracle_access_authorized: false
+  p1v4_holdout_access_authorized: false
