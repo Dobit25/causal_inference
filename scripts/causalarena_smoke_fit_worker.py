@@ -58,6 +58,15 @@ def method_parameters(manifest: dict, name: str) -> dict:
     raise ValueError(f"Unregistered method {name}")
 
 
+def backend_algorithm(name: str) -> str:
+    """Translate only the registered Single-BOSS label to Tetrad's BOSS name."""
+    if name == "Single-BOSS":
+        return "BOSS"
+    if name in {"Bootstrap-BOSS", "Constrained-BOSS", "Constrained-FGES", "PC", "MMPC", "FGES"}:
+        return name
+    raise ValueError(f"Unregistered statistical method {name}")
+
+
 def run_one(job: dict, cfg: dict, manifest: dict, allowed_edges: set[tuple[str, str]] | None) -> dict:
     source = ROOT / "data/raw/benchmark_portfolio/causalarena/obs_only_rep000" / Path(job["source_relative_path"]).name
     if not source.is_file() or file_sha(source) != job["source_sha256"]:
@@ -97,7 +106,7 @@ def run_one(job: dict, cfg: dict, manifest: dict, allowed_edges: set[tuple[str, 
             graph, adapter_seconds = tetrad.run_constrained(
                 scene, "BOSS" if method == "Constrained-BOSS" else "FGES", params, allowed_edges)
         else:
-            graph, adapter_seconds = tetrad.run(scene, method, params)
+            graph, adapter_seconds = tetrad.run(scene, backend_algorithm(method), params)
     if graph["nodes"] != list(nodes):
         raise ValueError("Fit changed canonical node universe")
     expected_type = "skeleton" if method == "MMPC" else "cpdag"
@@ -132,7 +141,8 @@ def main() -> None:
     parser.add_argument("--authorization", type=Path, required=True)
     parser.add_argument("--allowed-mask", type=Path)
     args = parser.parse_args()
-    cfg = yaml.safe_load(args.config.read_text(encoding="utf-8"))
+    from run_p1_v4_causalarena_statistical_smoke import load_config  # noqa: PLC0415
+    cfg = load_config(args.config)
     plan = json.loads(args.plan.read_text(encoding="utf-8"))
     if plan["config_sha256"] != file_sha(args.config):
         raise ValueError("Smoke config drift")

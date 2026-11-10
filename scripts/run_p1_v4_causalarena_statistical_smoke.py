@@ -27,7 +27,7 @@ from fourgraph.causalarena_exported_table_adapter import exported_observation_vi
 from fourgraph.p1_v4_adaptive_ensemble import decide_valid_method_ensemble  # noqa: E402
 
 
-CONFIG = ROOT / "configs/p1_v4_causalarena_statistical_smoke.yaml"
+CONFIG = ROOT / "configs/p1_v4_causalarena_statistical_smoke_dispatch_amendment.yaml"
 METHODS = ("Single-BOSS", "Bootstrap-BOSS", "PC", "MMPC", "FGES",
            "Constrained-BOSS", "Constrained-FGES")
 
@@ -56,6 +56,57 @@ def write_once(path: Path, data: bytes) -> None:
 
 def source_path(row: dict) -> Path:
     return ROOT / "data/raw/benchmark_portfolio/causalarena/obs_only_rep000" / Path(row["source_relative_path"]).name
+
+
+def load_config(path: Path) -> dict:
+    amendment = yaml.safe_load(path.read_text(encoding="utf-8"))
+    if amendment.get("schema_version") != "fourgraph.p1_v4_causalarena_statistical_smoke_dispatch_amendment.v1":
+        raise ValueError("Unknown statistical smoke amendment")
+    base = amendment["base_config"]
+    if file_sha(ROOT / base["path"]) != base["sha256"]:
+        raise ValueError("Frozen predecessor smoke config changed")
+    cfg = yaml.safe_load((ROOT / base["path"]).read_text(encoding="utf-8"))
+    cfg["checkpoint"] = amendment["checkpoint"]
+    cfg["status"] = amendment["status"]
+    cfg["outputs"] = amendment["outputs"]
+    cfg["dispatch_amendment"] = amendment
+    return cfg
+
+
+def verify_predecessor(cfg: dict) -> dict:
+    amendment = cfg["dispatch_amendment"]
+    for pin in ("predecessor_plan", "predecessor_incident_audit"):
+        if file_sha(ROOT / amendment[pin]["path"]) != amendment[pin]["sha256"]:
+            raise ValueError(f"Frozen {pin} changed")
+    previous = json.loads((ROOT / amendment["predecessor_plan"]["path"]).read_text(encoding="utf-8"))
+    incident = json.loads((ROOT / amendment["predecessor_incident_audit"]["path"]).read_text(encoding="utf-8"))
+    replacement = amendment["exact_replacement"]
+    if (previous["planned_jobs"] != 618 or incident["failed_run_id"] != replacement["predecessor_run_id"]
+            or incident["actual_attempts"] != replacement["predecessor_attempts"]
+            or incident["actual_successful_fits"] != replacement["predecessor_successful_fits"]
+            or incident["remaining_unattempted_fits"] != replacement["remaining_unattempted"]
+            or incident["classification"] != "DETERMINISTIC_IMPLEMENTATION_DEFECT"
+            or amendment["dispatch_change"] != {"registered_method": "Single-BOSS",
+                                              "backend_method": "BOSS",
+                                              "no_other_method_or_parameter_changes": True}):
+        raise ValueError("Predecessor incident or dispatch amendment differs from frozen scope")
+    prior_jobs = [job for job in previous["jobs"] if job["run_id"] == replacement["predecessor_run_id"]]
+    if len(prior_jobs) != 1 or prior_jobs[0]["algorithm"] != replacement["algorithm"]:
+        raise ValueError("Replacement does not identify exactly one failed Single-BOSS job")
+    old_root = ROOT / amendment["predecessor_runtime_root"]
+    actual_attempts = sorted((old_root / "attempts").glob("*.json"))
+    if len(actual_attempts) != 1 or actual_attempts[0].stem != replacement["predecessor_run_id"]:
+        raise ValueError("Predecessor attempt cardinality changed")
+    for kind, expected_hash in (("resources", incident["resource_artifact_sha256"]),
+                                ("errors", incident["error_artifact_sha256"])):
+        artifact = old_root / kind / f"{replacement['predecessor_run_id']}.json"
+        if file_sha(artifact) != expected_hash:
+            raise ValueError(f"Predecessor {kind} incident artifact changed")
+    for kind in ("worker", "raw", "normalized"):
+        if (old_root / kind).exists() and any((old_root / kind).glob("*.json")):
+            raise ValueError("Predecessor now contains successful graph output")
+    return {"failed_predecessor_run_id": replacement["predecessor_run_id"],
+            "old_attempts": 1, "old_successful_fits": 0, "unattempted": 617}
 
 
 def check_environment(cfg: dict) -> dict:
@@ -95,6 +146,7 @@ def check_environment(cfg: dict) -> dict:
 
 
 def build_plan(cfg: dict) -> tuple[dict, dict]:
+    predecessor = verify_predecessor(cfg)
     pins = ("parent_pre_smoke_config", "parent_pre_smoke_audit", "exact_250_input_manifest",
             "algorithm_manifest")
     for name in pins:
@@ -167,8 +219,22 @@ def build_plan(cfg: dict) -> tuple[dict, dict]:
                 jobs.append(job)
     if len(jobs) != 618 or len({job["run_id"] for job in jobs}) != 618:
         raise ValueError("Planned execution identities are not exactly 618 unique jobs")
+    prior_plan = json.loads((ROOT / cfg["dispatch_amendment"]["predecessor_plan"]["path"]).read_text(encoding="utf-8"))
+    identity_fields = ("source_identity", "scm_id", "repeat", "algorithm", "repetition",
+                       "source_relative_path", "source_sha256", "projected_data_sha256",
+                       "node_order_sha256", "canonical_nodes")
+    def logical_identity(job: dict) -> str:
+        return json.dumps({key: job[key] for key in identity_fields}, sort_keys=True)
+    if sorted(map(logical_identity, jobs)) != sorted(map(logical_identity, prior_plan["jobs"])):
+        raise ValueError("Successor jobs differ from the 618 frozen predecessor logical fits")
+    prior_failed = next(job for job in prior_plan["jobs"] if job["run_id"] == predecessor["failed_predecessor_run_id"])
+    replacement_jobs = [job for job in jobs if logical_identity(job) == logical_identity(prior_failed)]
+    if len(replacement_jobs) != 1:
+        raise ValueError("Successor does not contain exactly one replacement of failed logical fit")
+    predecessor["replacement_new_run_id"] = replacement_jobs[0]["run_id"]
     plan = {"schema_version": "fourgraph.p1_v4_causalarena_statistical_smoke_plan.v1",
             "status": "FROZEN_DRY_RUN_LIVE_LOCKED", "config_sha256": config_hash,
+            "predecessor": predecessor,
             "dependency_hashes": dependency_hashes, "source_revision": cfg["source_revision"],
             "selected_scenarios": 3, "planned_jobs": 618,
             "jobs_by_algorithm": {name: sum(job["algorithm"] == name for job in jobs) for name in METHODS},
@@ -176,6 +242,8 @@ def build_plan(cfg: dict) -> tuple[dict, dict]:
     audit = {"schema_version": "fourgraph.p1_v4_causalarena_statistical_smoke_readiness.v1",
              "checkpoint": cfg["checkpoint"], "status": "PASS_DRY_RUN_READY_LIVE_LOCKED",
              "config_sha256": config_hash, "plan_sha256": sha(canonical(plan)),
+             "predecessor_incident_audit_sha256": cfg["dispatch_amendment"]["predecessor_incident_audit"]["sha256"],
+             "replacement_attempts_authorizable": 1, "unattempted_jobs_authorizable": 617,
              "baseline_plan_sha256": dependency_hashes[cfg["matched_baseline_plan"]],
              "environment": env_check, "planned_jobs": 618, "actual_statistical_fits": 0,
              "selected": [{"source_identity": r["scm_id"] + f"__rep{r['repeat']:03d}",
@@ -224,6 +292,8 @@ def _authorized(cfg: dict, plan: dict, audit: dict) -> None:
     expected = {"status": "AUTHORIZED_P1V4_CAUSALARENA_STATISTICAL_ONLY_SMOKE",
                 "explicit_user_authorization": True, "plan_sha256": sha(canonical(plan)),
                 "readiness_audit_sha256": sha(canonical(audit)), "maximum_planned_identities": 618,
+                "predecessor_incident_audit_sha256": audit["predecessor_incident_audit_sha256"],
+                "replacement_attempts_authorized": 1, "unattempted_jobs_authorized": 617,
                 "semantic_api_calls_authorized": False, "reference_graph_access_authorized": False,
                 "p1v4_holdout_access_authorized": False}
     if any(grant.get(key) != value for key, value in expected.items()):
@@ -352,7 +422,7 @@ def main() -> None:
     modes.add_argument("--check", action="store_true")
     modes.add_argument("--execute", action="store_true")
     args = parser.parse_args()
-    cfg = yaml.safe_load(CONFIG.read_text(encoding="utf-8"))
+    cfg = load_config(CONFIG)
     plan, audit = build_plan(cfg)
     plan_path = ROOT / cfg["outputs"]["plan"]
     audit_path = ROOT / cfg["outputs"]["readiness_audit"]

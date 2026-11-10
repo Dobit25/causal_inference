@@ -1,0 +1,30 @@
+schema_version: fourgraph.p1_v4_causalarena_statistical_smoke_dispatch_amendment.v1
+checkpoint: P1_V4_CAUSALARENA_STATISTICAL_SMOKE_DISPATCH_AMENDMENT_FREEZE
+status: OFFLINE_REFREEZE_LIVE_LOCKED
+base_config:
+  path: configs/p1_v4_causalarena_statistical_smoke.yaml
+  sha256: 2005D0A896F93CF364841F8A2F6EBF28B0CD9CA38DFEFAF06B5D26A516760E6E
+predecessor_plan:
+  path: data/manifests/p1_v4_causalarena_statistical_smoke_plan.json
+  sha256: 9E00262DAC1865DB4824CE8B4162ACF9F2A88060A4996BF9E9678C3B2BDCF522
+predecessor_incident_audit:
+  path: data/manifests/p1_v4_causalarena_statistical_smoke_incident_audit.json
+  sha256: 937F4B98FBD230529B3441C0083FF42309EE945A849B5BD473EFA0A2D21447F8
+predecessor_runtime_root: results/raw/p1_v4_causalarena_statistical_smoke
+exact_replacement:
+  predecessor_run_id: 1065C1186423C10E5DDA2903B2267FCD1147304B339846CD77F68EDDC8EBD5D2
+  algorithm: Single-BOSS
+  predecessor_attempts: 1
+  predecessor_successful_fits: 0
+  remaining_unattempted: 617
+  replacement_attempts_allowed: 1
+  new_jobs_allowed: 617
+dispatch_change:
+  registered_method: Single-BOSS
+  backend_method: BOSS
+  no_other_method_or_parameter_changes: true
+outputs:
+  plan: data/manifests/p1_v4_causalarena_statistical_smoke_dispatch_plan.json
+  readiness_audit: data/manifests/p1_v4_causalarena_statistical_smoke_dispatch_readiness_audit.json
+  runtime_root: results/raw/p1_v4_causalarena_statistical_smoke_dispatch
+  live_authorization: data/manifests/p1_v4_causalarena_statistical_smoke_dispatch_live_authorization.json

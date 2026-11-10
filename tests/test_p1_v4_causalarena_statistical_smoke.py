@@ -17,12 +17,24 @@ sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "src")]
 
 import run_p1_v4_causalarena_statistical_smoke as smoke  # noqa: E402
 from causalarena_smoke_resources import run_guarded  # noqa: E402
-from causalarena_smoke_fit_worker import method_parameters  # noqa: E402
+from causalarena_smoke_fit_worker import backend_algorithm, method_parameters  # noqa: E402
 from adapters.tetrad_adapter import TetradAdapter, TetradAdapterError  # noqa: E402
 
 
 def config() -> dict:
-    return yaml.safe_load(smoke.CONFIG.read_text(encoding="utf-8"))
+    return smoke.load_config(smoke.CONFIG)
+
+
+def test_exact_single_boss_backend_dispatch_and_predecessor_incident() -> None:
+    assert backend_algorithm("Single-BOSS") == "BOSS"
+    for name in ("Bootstrap-BOSS", "Constrained-BOSS", "Constrained-FGES", "PC", "MMPC", "FGES"):
+        assert backend_algorithm(name) == name
+    with pytest.raises(ValueError, match="Unregistered statistical method"):
+        backend_algorithm("single_boss")
+    predecessor = smoke.verify_predecessor(config())
+    assert predecessor["old_attempts"] == 1
+    assert predecessor["old_successful_fits"] == 0
+    assert predecessor["unattempted"] == 617
 
 
 def test_frozen_three_input_618_job_dry_run_replay() -> None:
