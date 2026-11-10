@@ -1,0 +1,77 @@
+schema_version: fourgraph.p1_v4_causalarena_baseline_environment_freeze.v1
+checkpoint: P1_V4_CAUSALARENA_BASELINE_VERSION_ENVIRONMENT_FREEZE
+status: VERSION_TARGETS_PINNED_ARTIFACTS_AND_ENVIRONMENTS_NOT_READY
+same_input_contract:
+  exact_manifest: data/manifests/p1_v4_causalarena_expanded_tranche12_exact_inputs.jsonl
+  exact_manifest_sha256: 4317C2AC567638DE5AB0A65EAB56BB9EE76428C4575AE8D543B6AC684BB404E2
+  input_projection: full_released_X_channel_0_all_columns_original_order
+  files: 12
+  reference_graph_unavailable_during_fit: true
+  predictions_frozen_before_reference_access: true
+sources:
+  TabCausal:
+    repository: https://github.com/LAMDA-Tabular/TabCausal.git
+    commit: 6ca71944c8d2f9ff55f2c4c25e3210949c8049c1
+    package_version: 0.1.0
+    checkpoint_path_at_commit: checkpoints/tabcausal-base.pt
+    checkpoint_sha256: PENDING_ARTIFACT_ACQUISITION
+    threshold: 0.5
+  PC:
+    wrapper_repository: https://github.com/LAMDA-Tabular/TabCausal.git
+    wrapper_commit: 6ca71944c8d2f9ff55f2c4c25e3210949c8049c1
+    method: stable_PC_FisherZ
+    alpha: 0.05
+    partial_edge_scoring_orientation: smaller_node_index_to_larger_node_index
+  DAGMA:
+    wrapper_repository: https://github.com/LAMDA-Tabular/TabCausal.git
+    wrapper_commit: 6ca71944c8d2f9ff55f2c4c25e3210949c8049c1
+    upstream_repository: https://github.com/kevinsbello/dagma.git
+    upstream_commit_observed_2026_11_10: 088616885d71b56c0573cd4902c1fcbac02e649f
+    mode: automatic_linear_nonlinear
+    weight_threshold: 0.3
+  FoundCause:
+    repository: https://github.com/amazon-science/foundcause.git
+    commit: d937cbfcb1db7af64251dbc20424836a457e6f46
+    checkpoint_asset: checkpoint.pt
+    checkpoint_sha256: PENDING_ARTIFACT_ACQUISITION
+    n_runs: 10
+    temperature: 1.0
+    max_samples: 5000
+    threshold: 0.5
+    min_agreement: 0.5
+    enforce_dag: false
+runtime_targets:
+  isolation: one_separate_locked_environment_per_baseline_family
+  Python: '3.10.x_exact_patch_to_be_frozen_at_environment_creation'
+  PC_and_DAGMA:
+    environment_name: causalarena_classical_baselines
+    source_commit: 6ca71944c8d2f9ff55f2c4c25e3210949c8049c1
+    dependency_lock_sha256: PENDING_ENVIRONMENT_CREATION
+  FoundCause:
+    environment_name: causalarena_foundcause
+    source_commit: d937cbfcb1db7af64251dbc20424836a457e6f46
+    dependency_lock_sha256: PENDING_ENVIRONMENT_CREATION
+    checkpoint_sha256: PENDING_ARTIFACT_ACQUISITION
+  TabCausal:
+    environment_name: causalarena_tabcausal
+    source_commit: 6ca71944c8d2f9ff55f2c4c25e3210949c8049c1
+    dependency_lock_sha256: PENDING_ENVIRONMENT_CREATION
+    checkpoint_sha256: PENDING_ARTIFACT_ACQUISITION
+preprocessing_and_output:
+  classical_z_score_values_per_graph: true
+  intervention_flags_standardized: false
+  input_is_observation_only: true
+  graph_threshold_for_probability_outputs: 0.5
+  node_order_must_equal_exact_input_manifest: true
+  raw_scores_and_thresholded_adjacency_both_retained: true
+  failure_timeout_invalid_in_denominator: true
+  no_graph_repair_unless_method_native_and_registered: true
+execution:
+  source_archives_acquired_and_hashed: false
+  dependency_locks_created_and_hashed: false
+  checkpoints_acquired_and_hashed: false
+  per_method_fixture_smokes_passed: false
+  baseline_fits_authorized: false
+  reference_graph_reads_authorized: false
+  semantic_api_calls_authorized: false
+decision: FAIL_CLOSED_BASELINE_EXECUTION_NOT_READY

@@ -1,0 +1,58 @@
+schema_version: fourgraph.p1_v4_causalarena_tranche12_runner_readiness.v1
+checkpoint: P1_V4_CAUSALARENA_TRANCHE12_RUNNER_DRY_RUN_AND_RESOURCE_READINESS
+status: DRY_RUN_TARGET_NO_LIVE_AUTHORIZATION
+parent_design:
+  path: configs/p1_v4_causalarena_expanded_tranche12_offline_freeze.yaml
+  sha256: 6A2B6C0A124D612BCCCE3DBFA58A31C0B9B9936D72B1D13A6802977BFABECAEB
+exact_inputs:
+  path: data/manifests/p1_v4_causalarena_expanded_tranche12_exact_inputs.jsonl
+  sha256: 4317C2AC567638DE5AB0A65EAB56BB9EE76428C4575AE8D543B6AC684BB404E2
+parent_audit:
+  path: data/manifests/p1_v4_causalarena_expanded_tranche12_offline_audit.json
+  sha256: 64793A398F1DCB683858F441E4C05D258AA7389C3B60E39CF5AB856EF31395D6
+algorithm_manifest:
+  path: configs/p1v3_algorithm_manifest.yaml
+  sha256: 4444709F243050BF14D3B48E20D253286EEBF70958BD851533F6C28AA98A7B28
+baseline_environment_freeze: configs/p1_v4_causalarena_baseline_environment_freeze.yaml
+environment:
+  python_executable: D:/Coding/Anaconda/envs/cau/python.exe
+  python_version: 3.10.21
+  java_version: 21.0.10
+  java_home: D:/Coding/Anaconda/envs/cau/Library/lib/jvm
+  tetrad_jar: data/raw/t05/py-tetrad/pytetrad/resources/tetrad-current.jar
+  tetrad_jar_sha256: 5A3BA56ADECE35DA8A209B39DB8B8BF29D4037FB79ED56C4B63F8D3B4C1A7051
+  rscript: D:/Coding/R44/R-4.4.3/bin/Rscript.exe
+  r_version: 4.4.3
+  r_library: D:/Coding/R44/library
+  bnlearn_version: 5.3-20260901
+statistical_contract:
+  methods: [Single-BOSS, Bootstrap-BOSS, PC, MMPC, FGES, Constrained-BOSS, Constrained-FGES]
+  bootstrap_boss_repetitions: 200
+  bootstrap_resample_rows: 2000
+  bootstrap_source_row_count: 1000
+  method_level_bootstrap_adjacency_stability: 0.80
+  ensemble: 3_of_5_or_3_of_4_if_exactly_one_INVALID_NO_VOTE
+  two_invalid_methods: fail_closed_scene_and_stop_after_record
+  invalid_graph: retain_raw_and_record_INVALID_NO_VOTE
+  no_reference_graph_or_mechanism_text: true
+resources:
+  platform: windows_job_object_required
+  concurrency: 1
+  worker_job_memory_mib: 6144
+  minimum_free_physical_memory_mib_before_each_fit: 2048
+  minimum_free_disk_mib_before_each_fit: 2048
+  worker_timeout_seconds: 600
+  total_tranche_wall_seconds: 10800
+  no_automatic_retry: true
+outputs:
+  plan: data/manifests/p1_v4_causalarena_tranche12_execution_plan.json
+  readiness_audit: data/manifests/p1_v4_causalarena_tranche12_runner_readiness_audit.json
+  runtime_root: results/raw/p1_v4_causalarena_tranche12
+  live_authorization: data/manifests/p1_v4_causalarena_tranche12_live_authorization.json
+boundary:
+  statistical_fits_authorized: false
+  baseline_fits_authorized: false
+  semantic_api_calls_authorized: false
+  reference_graph_reads_authorized: false
+  p1v4_validation_oracle_access_authorized: false
+  p1v4_holdout_access_authorized: false
