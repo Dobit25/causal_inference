@@ -1,0 +1,77 @@
+schema_version: fourgraph.p1_v4_causalarena_baseline_source_environment_fixture_freeze.v1
+checkpoint: P1_V4_CAUSALARENA_BASELINE_SOURCE_ENVIRONMENT_AND_INPUT_ONLY_FIXTURE_FREEZE
+status: PASS
+parent:
+  artifact: configs/p1_v4_causalarena_baseline_environment_freeze.yaml
+  sha256: 6084A2193F35B091DECBE881467A64EBD3165087CE901164179BA66495697915
+scope:
+  source_and_checkpoint_acquisition: true
+  independent_environment_creation: true
+  input_only_fixture_execution: true
+  tranche12_statistical_execution: false
+  reference_graph_access: false
+  semantic_api_calls: 0
+runtime:
+  platform: win-64
+  python: 3.10.21
+  environments:
+    classical:
+      name: causalarena_classical_baselines
+      methods: [PC, DAGMA]
+      pip_lock_sha256: 0427FDFD4C2EDA0FAE34286B97CCD8687F1B9D4C6E53F422E1DF7B70311F972E
+    foundcause:
+      name: causalarena_foundcause
+      methods: [FoundCause]
+      pip_lock_sha256: FF31592562F58080DA1634A882B92828BDB3149ED9CC10D545406A7A18F2EEA5
+    tabcausal:
+      name: causalarena_tabcausal
+      methods: [TabCausal]
+      pip_lock_sha256: 65E36C45F74151BC43CAC2313617A37342E81DA92DDD1A15991B8A486337F15D
+sources:
+  tabcausal:
+    repository: https://github.com/LAMDA-Tabular/TabCausal.git
+    commit: 6ca71944c8d2f9ff55f2c4c25e3210949c8049c1
+    checkpoint_sha256: A835DB7E2A47BC973F683FD49881F813189C69E8CB4766BA391988659D02C23A
+  foundcause:
+    repository: https://github.com/amazon-science/foundcause.git
+    commit: d937cbfcb1db7af64251dbc20424836a457e6f46
+    release_tag: checkpoint-2026-11
+    checkpoint_sha256: 703DEFA18043514873FE2A487F6B4498C0492A978C77BBA1376F4E02F31EDC04
+  dagma:
+    repository: https://github.com/kevinsbello/dagma.git
+    commit: 088616885d71b56c0573cd4902c1fcbac02e649f
+fixture:
+  source_identity: semantic_finance_and_credit_small_business_cash_buffer_inventory_ordering__rep001
+  input_schema: exactly_x_and_node_ids
+  input_sha256: 60F272126FD700B0D064165F1830936ABFB03E050E49E3CAA3D2101A09D93528
+  rows: 1000
+  nodes: 20
+  reference_graph_keys_forbidden: [g, G, graph, dag, adjacency, A, target]
+  results:
+    PC:
+      status: PASS
+      edges: 23
+      output_sha256: 16F3E9BC745B3ABF4765B34EC2DF95C0DA871838353218398756869E62C63A5B
+    DAGMA:
+      status: PASS
+      edges: 0
+      fixture_note: shortened_optimization_for_io_conformance_only
+      output_sha256: E57CAF003C08346EF919A2148AD367CC8B89EF60128072DE0F85019C8726A0B7
+    TabCausal:
+      status: PASS
+      edges: 8
+      output_sha256: 139F07F3C1C2F785F56DA791643B54C1AEF1FC71F347D669FC9927B059880169
+    FoundCause:
+      status: PASS
+      edges: 21
+      fixture_n_runs: 1
+      production_n_runs_remains: 10
+      output_sha256: 4DA7809C013CE63D2272DCEBB13ECD4390A7D2CCEBB0129A76BBE55244879B7B
+gates:
+  exact_source_commits_verified: true
+  checkpoints_hash_verified: true
+  three_independent_environments_locked: true
+  all_four_input_only_fixtures_pass: true
+  reference_graph_access: 0
+  tranche12_fits: 0
+decision: READY_TO_CREATE_SEPARATE_TRANCHE12_LIVE_AUTHORIZATION
