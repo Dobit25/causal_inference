@@ -39,6 +39,7 @@ class TetradAdapter:
         self.SemBicScore = JClass("edu.cmu.tetrad.algcomparison.score.SemBicScore")
         self.Fges = JClass("edu.cmu.tetrad.algcomparison.algorithm.oracle.cpdag.Fges")
         self.Gfci = JClass("edu.cmu.tetrad.algcomparison.algorithm.oracle.pag.Gfci")
+        self.Knowledge = JClass("edu.cmu.tetrad.data.Knowledge")
 
     def _fixture_graph(self, scene: SceneData, algorithm: str) -> dict[str, Any]:
         nodes = list(scene.anonymous_names)
@@ -57,6 +58,32 @@ class TetradAdapter:
         else:
             normalized = self._run_non_boss(scene, algorithm, parameters)
         return normalized, time.perf_counter() - started
+
+    def run_constrained(self, scene: SceneData, algorithm: str, parameters: dict[str, Any], allowed_edges: set[tuple[str, str]]) -> tuple[dict[str, Any], float]:
+        """Run BOSS/FGES with both directions forbidden outside a skeleton mask."""
+        if algorithm not in {"BOSS", "FGES"}:
+            raise TetradAdapterError("constrained adapter supports BOSS/FGES only")
+        nodes=set(scene.anonymous_names); allowed={tuple(sorted(e)) for e in allowed_edges}
+        if any(a not in nodes or b not in nodes or a == b for a,b in allowed):
+            raise TetradAdapterError("invalid constrained edge universe")
+        if self.fixture:
+            return self._fixture_graph(scene, algorithm), 0.0
+        knowledge=self.Knowledge()
+        for i,left in enumerate(sorted(nodes)):
+            for right in sorted(nodes)[i+1:]:
+                if (left,right) not in allowed:
+                    knowledge.setForbidden(left,right); knowledge.setForbidden(right,left)
+        started=time.perf_counter(); dataset=self.backend.to_java_dataset(scene)
+        params=self.backend.Parameters(); params.set(self.backend.Params.DEPTH, __import__('jpype').JInt(-1))
+        if algorithm == "BOSS":
+            searcher=self.backend.Boss(self.backend.BasisFunctionBicScore()); searcher.setKnowledge(knowledge)
+            jp=__import__('jpype'); params.set(self.backend.Params.PENALTY_DISCOUNT,jp.JDouble(float(parameters['penalty_discount']))); params.set(self.backend.Params.TRUNCATION_LIMIT,jp.JInt(int(parameters['truncation_limit']))); params.set(self.backend.Params.SINGULARITY_LAMBDA,jp.JDouble(0.0)); params.set(self.backend.Params.DO_ONE_EQUATION_ONLY,jp.JBoolean(False)); params.set(self.backend.Params.NUM_STARTS,jp.JInt(1)); params.set(self.backend.Params.USE_BES,jp.JBoolean(False)); params.set(self.backend.Params.USE_DATA_ORDER,jp.JBoolean(True)); params.set(self.backend.Params.OUTPUT_CPDAG,jp.JBoolean(True))
+        else:
+            searcher=self.Fges(self.SemBicScore()); searcher.setKnowledge(knowledge)
+            params.set(self.backend.Params.PENALTY_DISCOUNT,__import__('jpype').JDouble(float(parameters['penalty_discount']))); params.set(self.backend.Params.MAX_DEGREE,__import__('jpype').JInt(int(parameters['max_degree']))); params.set(self.backend.Params.SYMMETRIC_FIRST_STEP,__import__('jpype').JBoolean(bool(parameters['symmetric_first_step']))); params.set(self.backend.Params.FAITHFULNESS_ASSUMED,__import__('jpype').JBoolean(bool(parameters['faithfulness_assumed'])))
+        graph=self._parse(searcher.search(dataset,params),'cpdag')
+        if not {tuple(sorted(e)) for e in graph['directed']+graph['undirected']}.issubset(allowed): raise TetradAdapterError('backend violated forbidden-edge mask')
+        return graph,time.perf_counter()-started
 
     def _run_non_boss(self, scene: SceneData, algorithm: str, parameters: dict[str, Any]) -> dict[str, Any]:
         import jpype

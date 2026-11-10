@@ -64,6 +64,7 @@ class MMPCAdapter:
                 "names(d) <- paste0('X', sprintf('%03d', seq_len(ncol(d))-1))",
                 f"fit <- bnlearn::mmpc(d, test={test!r}, alpha={alpha!r}, max.sx={max_sx_r}, undirected={undirected})",
                 "a <- bnlearn::amat(fit)",
+                "if (!all(a == t(a))) stop('asymmetric MMPC adjacency; fail closed')",
                 "edges <- character(0)",
                 "for (i in seq_len(nrow(a))) for (j in seq_len(ncol(a))) if (i < j && a[i,j] != 0) edges <- c(edges, paste0(colnames(a)[i], '|', colnames(a)[j]))",
                 "writeLines(c(paste(colnames(a), collapse='|'), edges), args[[2]])",

@@ -1,0 +1,83 @@
+schema_version: fourgraph.p1_v4_causalarena_statistical_smoke.v1
+checkpoint: P1_V4_CAUSALARENA_STATISTICAL_ONLY_SMOKE_READINESS_FREEZE
+status: DRY_RUN_READY_LIVE_LOCKED
+parent_pre_smoke_config:
+  path: configs/p1_v4_causalarena_pre_smoke_readiness_amendment.yaml
+  sha256: 2AD792CCCC182D5A5BBC350CB5711E6866B631314C7CA97660707768C19ED5FE
+parent_pre_smoke_audit:
+  path: data/manifests/p1_v4_causalarena_pre_smoke_readiness_audit.json
+  sha256: 427D6712EA95AECA7BD5FBB7C6219FDACE21CF64C8797466C19E217F5746590E
+exact_250_input_manifest:
+  path: data/manifests/p1_v4_causalarena_verified_250_inputs.jsonl
+  sha256: 5D0001B305A8CDB1C36E0710C9D3B59819E537F8445D1388809E2026BBA9B7EB
+algorithm_manifest:
+  path: configs/p1v3_algorithm_manifest.yaml
+  sha256: 4444709F243050BF14D3B48E20D253286EEBF70958BD851533F6C28AA98A7B28
+matched_baseline_plan: configs/p1_v4_causalarena_matched_baseline_plan.yaml
+source_revision: 130d89da6eaac2b0763fff7495721c4b399b776d
+input_adapter: src/fourgraph/causalarena_exported_table_adapter.py
+cpdag_validator: src/fourgraph/causalarena_cpdag_validator.py
+fit_adapter: scripts/adapters/tetrad_adapter.py
+mmpc_adapter: scripts/adapters/mmpc_adapter.py
+smoke_selection_rule: rep000_at_sorted_node_count_positions_0_24_49
+exact_sources:
+  - scm_id: semantic_housing_and_real_estate_apartment_heat_exposure_shading_ac
+    repeat: 0
+    exported_nodes: 17
+    source_relative_path: scm/semantic/data/semantic_obs_only/semantic_housing_and_real_estate_apartment_heat_exposure_shading_ac__semantic_obs_only__rep000.npz
+    source_sha256: B261DDDA703205E8679AB3AFFEFE5A7E2CB937A73C090E75B8668B80C7D4DD2D
+  - scm_id: semantic_urban_transportation_bike_share_rebalancing_spatial_demand
+    repeat: 0
+    exported_nodes: 23
+    source_relative_path: scm/semantic/data/semantic_obs_only/semantic_urban_transportation_bike_share_rebalancing_spatial_demand__semantic_obs_only__rep000.npz
+    source_sha256: BEFDC249F9D33AE82BB18842B53A1F9A38C2197A588AD6A4EA163C4CCDB716D3
+  - scm_id: semantic_water_and_sanitation_reservoir_algae_light_nutrient_mixing
+    repeat: 0
+    exported_nodes: 25
+    source_relative_path: scm/semantic/data/semantic_obs_only/semantic_water_and_sanitation_reservoir_algae_light_nutrient_mixing__semantic_obs_only__rep000.npz
+    source_sha256: A32F5571B7B22251F79AA9FCEF4740748118B1EC3068D853D9D3877A27306D7D
+statistical_contract:
+  canonical_nodes: X000_through_X024_in_exported_column_order
+  single_boss: frozen_BasisFunctionBicScore_settings_from_algorithm_manifest
+  bootstrap_boss_repetitions: 200
+  bootstrap_resample_rows: 2000
+  bootstrap_source_row_count: 1000
+  bootstrap_seed: frozen_SHA256_scene_id_repetition_policy
+  method_level_bootstrap_adjacency_stability: 0.80
+  pc_mmpc_fges: frozen_settings_from_algorithm_manifest
+  ensemble: 3_of_5_or_3_of_4_if_exactly_one_INVALID_NO_VOTE
+  two_invalid_methods: fail_closed
+  constrained_boss_and_fges: same_ensemble_skeleton_mask
+  invalid_graph: retain_raw_and_record_INVALID_NO_VOTE
+  no_repair_or_tuning: true
+  no_reference_graph_or_mechanism_text: true
+environment:
+  python_executable: D:/Coding/Anaconda/envs/cau/python.exe
+  python_version: 3.10.21
+  java_version: 21.0.10
+  java_home: D:/Coding/Anaconda/envs/cau/Library/lib/jvm
+  tetrad_jar: data/raw/t05/py-tetrad/pytetrad/resources/tetrad-current.jar
+  tetrad_jar_sha256: 5A3BA56ADECE35DA8A209B39DB8B8BF29D4037FB79ED56C4B63F8D3B4C1A7051
+  rscript: D:/Coding/R44/R-4.4.3/bin/Rscript.exe
+  r_version: 4.4.3
+  r_library: D:/Coding/R44/library
+  bnlearn_version: 5.3-20260901
+resources:
+  platform: windows_job_object_required
+  concurrency: 1
+  worker_job_memory_mib: 6144
+  minimum_free_physical_memory_mib_before_each_fit: 2048
+  worker_timeout_seconds: 600
+  total_smoke_wall_seconds: 21600
+  no_automatic_retry: true
+outputs:
+  plan: data/manifests/p1_v4_causalarena_statistical_smoke_plan.json
+  readiness_audit: data/manifests/p1_v4_causalarena_statistical_smoke_readiness_audit.json
+  runtime_root: results/raw/p1_v4_causalarena_statistical_smoke
+  live_authorization: data/manifests/p1_v4_causalarena_statistical_smoke_live_authorization.json
+boundary:
+  statistical_fits_authorized: false
+  semantic_api_calls_authorized: false
+  reference_graph_reads_authorized: false
+  p1v4_validation_oracle_access_authorized: false
+  p1v4_holdout_access_authorized: false

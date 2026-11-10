@@ -1,0 +1,36 @@
+schema_version: fourgraph.p1_v4_causalarena_matched_baseline_plan.v1
+checkpoint: P1_V4_CAUSALARENA_MATCHED_BASELINE_PLAN_FREEZE
+status: PLAN_ONLY_BASELINE_EXECUTION_LOCKED
+study_slice:
+  family: semantic_operational_public
+  regime: observation_only
+  scenarios: 50
+  repeats_per_scenario: 5
+  exact_identity_manifest: data/manifests/p1_v4_causalarena_verified_250_inputs.jsonl
+  exact_identity_manifest_sha256: 5D0001B305A8CDB1C36E0710C9D3B59819E537F8445D1388809E2026BBA9B7EB
+  input_projection: all_columns_in_released_x_channel_0
+  target_projection: full_released_node_order
+  reference_graph_access: only_after_all_predictions_frozen_under_separate_authorization
+comparison:
+  required_primary_baselines: [PC, DAGMA, FoundCause, TabCausal]
+  pc_external_wrapper: stable_PC_FisherZ_alpha_0.05
+  pc_internal_p1v4_alpha_0.01_is_not_external_baseline: true
+  dagma_external_wrapper: automatic_linear_nonlinear_default_weight_threshold_0.3
+  foundcause_external_wrapper: released_checkpoint_pt_threshold_0.5
+  tabcausal_external_wrapper: paper_snapshot_tabcausal_v2_pt_threshold_0.5
+  exact_code_environment_checkpoint_hashes: PENDING_BASELINE_READINESS
+  input_and_target_must_match_p1v4: true
+  exact_per_file_published_prediction_equivalence_alternative: allowed_only_if_independently_verified
+  published_aggregate_scores_not_head_to_head: true
+  native_metrics: [skeleton_precision, skeleton_recall, skeleton_f1, graph_validity, runtime, failures]
+  converted_directed_metrics: [directed_precision, directed_recall, directed_f1, shd]
+  converted_rule: per_file_seeded_consistent_DAG_extension_for_all_partial_graph_methods
+  conversion_is_not_official_wrapper_byte_equivalent: true
+  p1v4_published_direction_metric_separate_from_arbitrary_scoring_orientation: true
+  aggregation: average_five_repeats_within_scenario_then_average_50_scenarios
+  uncertainty: paired_scenario_clustered
+  failed_timeout_invalid_rows: retain_in_status_and_denominator
+execution:
+  baseline_fits_authorized: false
+  reference_graph_reads_authorized: false
+  semantic_api_calls_authorized: false
