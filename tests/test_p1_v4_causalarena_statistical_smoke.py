@@ -38,17 +38,25 @@ def test_exact_single_boss_backend_dispatch_and_predecessor_incident() -> None:
 
 
 def test_frozen_three_input_618_job_dry_run_replay() -> None:
-    proc = subprocess.run([sys.executable,
-                           str(ROOT / "scripts/run_p1_v4_causalarena_statistical_smoke.py"),
-                           "--check"], capture_output=True, text=True, check=True, cwd=ROOT)
-    audit = json.loads(proc.stdout)
-    assert audit["status"] == "PASS_DRY_RUN_READY_LIVE_LOCKED"
-    assert audit["planned_jobs"] == 618
-    assert audit["jobs_by_algorithm"]["Bootstrap-BOSS"] == 600
-    assert audit["reference_graphs_decoded"] == 0
-    plan = json.loads((ROOT / config()["outputs"]["plan"]).read_text(encoding="utf-8"))
+    cfg = config()
+    expected_plan, expected_audit = smoke.build_plan(cfg)
+    assert (ROOT / cfg["outputs"]["plan"]).read_bytes() == smoke.canonical(expected_plan)
+    assert (ROOT / cfg["outputs"]["readiness_audit"]).read_bytes() == smoke.canonical(expected_audit)
+    assert expected_audit["status"] == "PASS_DRY_RUN_READY_LIVE_LOCKED"
+    assert expected_audit["planned_jobs"] == 618
+    assert expected_plan["jobs_by_algorithm"]["Bootstrap-BOSS"] == 600
+    assert expected_audit["reference_graphs_decoded"] == 0
+    plan = expected_plan
     assert len({row["run_id"] for row in plan["jobs"]}) == 618
     assert sorted({len(row["canonical_nodes"]) for row in plan["jobs"]}) == [17, 23, 25]
+    proc = subprocess.run([sys.executable,
+                           str(ROOT / "scripts/run_p1_v4_causalarena_statistical_smoke.py"),
+                           "--check"], capture_output=True, text=True, cwd=ROOT)
+    if (ROOT / cfg["outputs"]["runtime_root"]).exists():
+        assert proc.returncode != 0
+        assert "cannot claim zero fits" in proc.stderr
+    else:
+        assert proc.returncode == 0
 
 
 def test_missing_separate_authorization_is_fail_closed() -> None:
