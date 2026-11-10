@@ -1,0 +1,28 @@
+schema_version: fourgraph.p1_v4_validation_look160_descriptive_disposition.v1
+checkpoint: P1_V4_VALIDATION_LOOK160_DESCRIPTIVE_STOP_FREEZE
+scope: interpretation_and_provenance_only
+registered_scorer_decision: CONTINUE_TO_REGISTERED_LOOK_200
+user_disposition: STOP_AFTER_LOOK160_NO_LOOK200
+scientific_status: DESCRIPTIVE_NOT_CERTIFIED
+primary_parent: Constrained-BOSS
+robustness_parent: Constrained-FGES
+look: 160
+high_minimum_contributing_scenes: 60
+calibration_look440_status: STOP_FOR_FUTILITY_RETAINED
+supplemental80_status: SEPARATE_CALIBRATION_CONFIRMATION_NOT_VALIDATION
+validation_look200_authorized: false
+holdout_authorized: false
+model_or_prompt_reselection: false
+parents:
+  corrected_results:
+    path: data/manifests/p1_v4_validation_look160_corrected_overlay_results_v1.json
+    sha256: 0FD1AF95FA92FE0D4B9ECDA107963D4A54B85EED25BC560EF5B2FADA160146B9
+  corrected_review_audit:
+    path: data/manifests/p1_v4_validation_look160_corrected_overlay_execution_review_audit.json
+    sha256: 7AFAC7183ED3AEB607EF414E161024F6C46688320F53671B9C253DB7B3BE95BD
+  historical_incident_results:
+    path: data/manifests/p1_v4_validation_look160_overlay_oracle_metric_results_v2.json
+    sha256: 9244D3DB27D0F5A49FE428C393AAE08DC1D8CA24B80EB7039F05F8A14B4606CD
+outputs:
+  audit: data/manifests/p1_v4_validation_look160_descriptive_disposition_audit.json
+  report: reports/p1_v4_validation_look160_descriptive_disposition.md
