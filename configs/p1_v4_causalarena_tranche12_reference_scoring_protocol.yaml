@@ -1,0 +1,76 @@
+schema_version: fourgraph.p1_v4_causalarena_tranche12_reference_scoring_protocol.v1
+checkpoint: P1_V4_CAUSALARENA_TRANCHE12_REFERENCE_SCORING_PROTOCOL_FREEZE
+status: PROTOCOL_ONLY_REFERENCE_ACCESS_LOCKED
+inputs:
+  exact_inputs: data/manifests/p1_v4_causalarena_expanded_tranche12_exact_inputs.jsonl
+  execution_plan: data/manifests/p1_v4_causalarena_tranche12_execution_plan_v7.json
+  final_execution_audit: data/manifests/p1_v4_causalarena_tranche12_final_execution_audit.json
+  runtime_root: results/raw/p1_v4_causalarena_tranche12
+reference_contract:
+  container: exact_observation_npz_for_each_registered_identity
+  adjacency_member: g
+  node_identity_member: node_ids
+  mapping: source_node_ids_order_to_X000_through_Xn_minus_1
+  reference_is_never_available_to_prediction_or_graph_conversion: true
+  reference_graph_is_directed_DAG: true
+conditions:
+  - Single-BOSS
+  - Bootstrap-BOSS
+  - PC
+  - MMPC
+  - FGES
+  - Ensemble-3-of-5
+  - Constrained-BOSS
+  - Constrained-FGES
+bootstrap_boss_condition:
+  method_level_adjacency_stability_threshold: 0.80
+  repetitions: 200
+  output_for_primary_scoring: undirected_skeleton
+partial_graph_rules:
+  undirected_edge_is_an_adjacency_prediction: true
+  undirected_edge_is_not_a_direction_prediction: true
+  explicitly_directed_edge_only_counts_in_directed_precision_recall: true
+  reverse_direction_counts_as_directed_false_positive_and_false_negative: true
+  shd_role: sensitivity_only
+  shd_conversion: deterministic_seeded_consistent_DAG_extension_without_reference_access
+  shd_seed_rule: SHA256(P1V4_CAUSALARENA_TRANCHE12_SHD_V1|source_identity|condition)
+metrics:
+  primary: [skeleton_precision, skeleton_recall, skeleton_f1, graph_validity]
+  directional: [directed_precision, directed_recall, directed_f1]
+  sensitivity: [shd]
+  operational: [runtime, failure_rate, edge_count]
+  pooled: micro_counts_over_all_registered_unordered_pairs
+  macro: equal_weight_mean_over_12_files
+  confidence_intervals:
+    method: paired_scene_cluster_bootstrap_percentile_95
+    replicates: 10000
+    seed: 2026111101
+    resampling_unit: source_identity
+    undefined_precision: report_NA_and_zero_published_edges
+baselines:
+  required: [External-PC-alpha-0.05, DAGMA, FoundCause, TabCausal]
+  environment_audit: data/manifests/p1_v4_causalarena_baseline_source_environment_fixture_audit.json
+  same_12_inputs_and_projection_required: true
+  predictions_must_be_frozen_before_reference_access: true
+  published_aggregate_scores_forbidden_as_head_to_head_values: true
+  rerun_outputs_status: PENDING_SEPARATE_EXECUTION_AND_FREEZE
+scientific_rules:
+  no_parameter_threshold_or_method_selection_after_reference_access: true
+  all_registered_conditions_reported: true
+  tranche12_is_descriptive_external_feasibility_not_full_250_claim: true
+  no_automatic_expansion_decision_from_accuracy: true
+  expansion_requires_separate_review_and_authorization: true
+outputs:
+  reference_identity_manifest: data/manifests/p1_v4_causalarena_tranche12_reference_identities.jsonl
+  protocol_audit: data/manifests/p1_v4_causalarena_tranche12_reference_scoring_protocol_audit.json
+  report: reports/p1_v4_causalarena_tranche12_reference_scoring_protocol_freeze.md
+  future_metric_dataset: data/manifests/p1_v4_causalarena_tranche12_reference_metric_dataset.jsonl
+  future_metric_results: data/manifests/p1_v4_causalarena_tranche12_reference_metric_results.json
+boundary:
+  reference_graph_decodes: 0
+  metric_rows_computed: 0
+  statistical_fits: 0
+  baseline_fits: 0
+  semantic_api_calls: 0
+  p1v4_oracle_holdout_access: 0
+  reference_scoring_authorized: false
