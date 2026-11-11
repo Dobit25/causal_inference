@@ -1,0 +1,66 @@
+schema_version: fourgraph.p1_v4_causalarena_tranche12_live_authorization_config.v1
+checkpoint: P1_V4_CAUSALARENA_TRANCHE12_LIVE_STATISTICAL_AUTHORIZATION_CHECKPOINT
+explicit_user_authorization: true
+parents:
+  execution_plan:
+    path: data/manifests/p1_v4_causalarena_tranche12_execution_plan.json
+    sha256: B42F4E921279A0AACA1B0DBBB1AD66CC52B5435D9CF4E401032144982A0C7872
+  runner_readiness_audit:
+    path: data/manifests/p1_v4_causalarena_tranche12_runner_readiness_audit.json
+    sha256: B5A5A40A8AA67BA3B18E2174C91F0601C7ADE1027A7AF0716E424AA2EC0EF393
+  runner_readiness_config:
+    path: configs/p1_v4_causalarena_tranche12_runner_readiness.yaml
+    sha256: AA2EABCF8A3FAFD05FA4B7DA51F01EAECA284C2994D6E21B95CE941AEBBE4028
+  baseline_fixture_freeze:
+    path: configs/p1_v4_causalarena_baseline_source_environment_fixture_freeze.yaml
+    sha256: D1BCEB5D80F0920978971706C793E6A9040290652E168442B65251EDCDF53B3F
+  baseline_fixture_audit:
+    path: data/manifests/p1_v4_causalarena_baseline_source_environment_fixture_audit.json
+    sha256: 5B358346C56DD0D7423E82BFACB02BBCEEDF1421205DC1B198CE86B1B4DFC28E
+implementation:
+  runner:
+    path: scripts/run_p1_v4_causalarena_tranche12.py
+    sha256: 1781ECFE6FEB6145DED9A8F4EBD13D2D700F52F6C8E4B12A33203E9725F933FB
+  worker:
+    path: scripts/causalarena_tranche12_fit_worker.py
+    sha256: 85D4D1BEDC0FD38BCAE58C416E6ECA2222E20D46CA2EDBDD37BDEFA49D46CC13
+authorization:
+  exact_files: 12
+  exact_execution_identities: 2472
+  jobs_by_algorithm:
+    Single-BOSS: 12
+    Bootstrap-BOSS: 2400
+    PC: 12
+    MMPC: 12
+    FGES: 12
+    Constrained-BOSS: 12
+    Constrained-FGES: 12
+  concurrency: 1
+  automatic_retry: false
+  replacement_attempt_requires_amendment: true
+  total_wall_seconds: 10800
+  per_fit_timeout_seconds: 600
+  per_fit_memory_mib: 6144
+boundaries:
+  permitted:
+    - execute_exactly_the_2472_pinned_statistical_identities
+    - write_raw_normalized_and_resource_artifacts
+    - stop_and_record_first_failure
+    - audit_runtime_memory_graph_validity_and_completeness
+  forbidden:
+    - external_baseline_performance_execution
+    - reference_graph_access
+    - accuracy_scoring
+    - semantic_api
+    - p1v4_validation_oracle
+    - p1v4_holdout
+    - automatic_retry
+    - expansion_to_250_files
+outputs:
+  authorization: data/manifests/p1_v4_causalarena_tranche12_live_authorization.json
+  audit: data/manifests/p1_v4_causalarena_tranche12_live_authorization_audit.json
+  report: reports/p1_v4_causalarena_tranche12_live_authorization.md
+execution_state_at_checkpoint:
+  actual_fits: 0
+  reference_graph_reads: 0
+  semantic_api_calls: 0

@@ -39,12 +39,15 @@ def test_exact_2472_plan_and_byte_replay() -> None:
     assert audit["baseline_runtime_and_checkpoint_artifacts_ready"] is False
 
 
-def test_missing_live_authorization_fails_closed() -> None:
+def test_successor_live_authorization_matches_frozen_readiness() -> None:
     cfg = config()
     plan, audit = tranche.build_plan(cfg)
-    assert not (ROOT / cfg["outputs"]["live_authorization"]).exists()
-    with pytest.raises(RuntimeError, match="authorization is absent"):
-        tranche.authorized(cfg, plan, audit)
+    authorization = ROOT / cfg["outputs"]["live_authorization"]
+    assert authorization.is_file()
+    tranche.authorized(cfg, plan, audit)
+    grant = json.loads(authorization.read_text(encoding="utf-8"))
+    assert grant["execution_started"] is False
+    assert grant["maximum_planned_identities"] == 2472
 
 
 def test_resource_and_execution_boundaries() -> None:
