@@ -119,6 +119,10 @@ def main() -> None:
             (ROOT / "data/manifests/p1_v4_causalarena_tranche12_live_authorization_v4.json").resolve(),
         (ROOT / "data/manifests/p1_v4_causalarena_tranche12_execution_plan_v5.json").resolve():
             (ROOT / "data/manifests/p1_v4_causalarena_tranche12_live_authorization_v5.json").resolve(),
+        (ROOT / "data/manifests/p1_v4_causalarena_tranche12_execution_plan_v6.json").resolve():
+            (ROOT / "data/manifests/p1_v4_causalarena_tranche12_live_authorization_v6.json").resolve(),
+        (ROOT / "data/manifests/p1_v4_causalarena_tranche12_execution_plan_v7.json").resolve():
+            (ROOT / "data/manifests/p1_v4_causalarena_tranche12_live_authorization_v7.json").resolve(),
     }
     is_successor = (args.plan.resolve() in successor_pairs
                     and args.authorization.resolve() == successor_pairs[args.plan.resolve()])

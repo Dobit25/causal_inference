@@ -82,6 +82,7 @@ def run_job(job: dict, cfg: dict, plan: dict, mask: Path | None, deadline: float
         if (incident["status"] not in {
                     "STOP_FAIL_CLOSED_IMPLEMENTATION_AMENDMENT_REQUIRED",
                     "STOP_RESOURCE_GUARD_DISPOSITION_REQUIRED",
+                    "STOP_RESOURCE_GUARD_NEW_DISPOSITION_REQUIRED",
                     "STOP_EXTERNAL_PROCESS_INTERRUPTION_DISPOSITIONED",
                 }
                 or not normal["attempts"].is_file()
