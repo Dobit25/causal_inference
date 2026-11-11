@@ -1,0 +1,30 @@
+schema_version: fourgraph.p1_v4_causalarena_tranche12_resource_resume_disposition.v1
+checkpoint: P1_V4_CAUSALARENA_TRANCHE12_RESOURCE_RESUME_DISPOSITION_AND_AUTHORIZATION
+status: AUTHORIZATION_TARGET
+parent_plan:
+  path: data/manifests/p1_v4_causalarena_tranche12_execution_plan_v2.json
+  sha256: EE6F3EF7C3E10EFA93F5D01EE75547A8625A060AB4B7F3EF3A1E10FB62CD7912
+incident:
+  path: data/manifests/p1_v4_causalarena_tranche12_successor_resource_incident_audit.json
+  run_id: A79ADE6AF672A39E6E9B615D19489D6539534C7C42A57B00C326AC11DF9C5DD0
+authorization:
+  replacement_attempts: 1
+  cached_completed: 26
+  untouched: 2445
+  total_logical_identities: 2472
+  minimum_free_memory_mib: 2048
+  automatic_retry: false
+  explicit_user_authorization: true
+boundaries:
+  reference_graph_reads: 0
+  accuracy_scoring: false
+  semantic_api_calls: 0
+  p1v4_validation_oracle_access: 0
+  p1v4_holdout_access: 0
+  expansion_to_250_files: false
+outputs:
+  plan: data/manifests/p1_v4_causalarena_tranche12_execution_plan_v3.json
+  readiness: data/manifests/p1_v4_causalarena_tranche12_resource_resume_readiness_audit.json
+  authorization: data/manifests/p1_v4_causalarena_tranche12_live_authorization_v3.json
+  authorization_audit: data/manifests/p1_v4_causalarena_tranche12_live_authorization_v3_audit.json
+  report: reports/p1_v4_causalarena_tranche12_resource_resume_disposition.md

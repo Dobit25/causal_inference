@@ -110,10 +110,18 @@ def main() -> None:
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--allowed-mask", type=Path)
     args = parser.parse_args()
-    successor_plan = ROOT / "data/manifests/p1_v4_causalarena_tranche12_execution_plan_v2.json"
-    successor_authorization = ROOT / "data/manifests/p1_v4_causalarena_tranche12_live_authorization_v2.json"
-    is_successor = (args.plan.resolve() == successor_plan.resolve()
-                    and args.authorization.resolve() == successor_authorization.resolve())
+    successor_pairs = {
+        (ROOT / "data/manifests/p1_v4_causalarena_tranche12_execution_plan_v2.json").resolve():
+            (ROOT / "data/manifests/p1_v4_causalarena_tranche12_live_authorization_v2.json").resolve(),
+        (ROOT / "data/manifests/p1_v4_causalarena_tranche12_execution_plan_v3.json").resolve():
+            (ROOT / "data/manifests/p1_v4_causalarena_tranche12_live_authorization_v3.json").resolve(),
+        (ROOT / "data/manifests/p1_v4_causalarena_tranche12_execution_plan_v4.json").resolve():
+            (ROOT / "data/manifests/p1_v4_causalarena_tranche12_live_authorization_v4.json").resolve(),
+        (ROOT / "data/manifests/p1_v4_causalarena_tranche12_execution_plan_v5.json").resolve():
+            (ROOT / "data/manifests/p1_v4_causalarena_tranche12_live_authorization_v5.json").resolve(),
+    }
+    is_successor = (args.plan.resolve() in successor_pairs
+                    and args.authorization.resolve() == successor_pairs[args.plan.resolve()])
     is_original = (args.plan.resolve() == (ROOT / runner.load_config()["outputs"]["plan"]).resolve()
                    and args.authorization.resolve() == (ROOT / runner.load_config()["outputs"]["live_authorization"]).resolve())
     if args.config.resolve() != runner.CONFIG.resolve() or not (is_original or is_successor):
@@ -122,7 +130,11 @@ def main() -> None:
     plan = json.loads(args.plan.read_text(encoding="utf-8"))
     if is_successor:
         grant = json.loads(args.authorization.read_text(encoding="utf-8"))
-        if (grant.get("status") != "AUTHORIZED_P1V4_CAUSALARENA_TRANCHE12_SUCCESSOR_EXECUTION"
+        if (grant.get("status") not in {
+                    "AUTHORIZED_P1V4_CAUSALARENA_TRANCHE12_SUCCESSOR_EXECUTION",
+                    "AUTHORIZED_P1V4_CAUSALARENA_TRANCHE12_RESOURCE_RESUME_EXECUTION",
+                    "AUTHORIZED_P1V4_CAUSALARENA_TRANCHE12_INTERRUPTION_RESUME_EXECUTION",
+                }
                 or grant.get("plan_sha256") != file_sha(args.plan)
                 or args.run_id not in grant.get("authorized_execution_identities", [])):
             raise ValueError("Successor authorization does not match frozen plan/run ID")

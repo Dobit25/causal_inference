@@ -29,8 +29,12 @@ def successor_paths(cfg: dict, run_id: str) -> dict[str, Path]:
 
 def authorization(plan: dict, readiness: dict) -> dict:
     grant = json.loads(AUTHORIZATION.read_text(encoding="utf-8"))
+    allowed_statuses = {
+        "AUTHORIZED_P1V4_CAUSALARENA_TRANCHE12_SUCCESSOR_EXECUTION",
+        "AUTHORIZED_P1V4_CAUSALARENA_TRANCHE12_RESOURCE_RESUME_EXECUTION",
+        "AUTHORIZED_P1V4_CAUSALARENA_TRANCHE12_INTERRUPTION_RESUME_EXECUTION",
+    }
     expected = {
-        "status": "AUTHORIZED_P1V4_CAUSALARENA_TRANCHE12_SUCCESSOR_EXECUTION",
         "explicit_user_authorization": True,
         "plan_sha256": base.file_sha(PLAN),
         "readiness_audit_sha256": base.file_sha(READINESS),
@@ -38,7 +42,7 @@ def authorization(plan: dict, readiness: dict) -> dict:
         "maximum_planned_identities": 2472,
         "automatic_retry": False,
     }
-    if any(grant.get(key) != value for key, value in expected.items()):
+    if grant.get("status") not in allowed_statuses or any(grant.get(key) != value for key, value in expected.items()):
         raise RuntimeError("Successor live authorization fields/hash do not match")
     ids = grant.get("authorized_execution_identities", [])
     if ids != [job["run_id"] for job in plan["jobs"]] or len(ids) != 2472:
@@ -74,8 +78,15 @@ def run_job(job: dict, cfg: dict, plan: dict, mask: Path | None, deadline: float
     replacement = job["run_id"] == REPLACEMENT_RUN_ID
     if replacement:
         incident = json.loads(INCIDENT.read_text(encoding="utf-8"))
-        if (incident["status"] != "STOP_FAIL_CLOSED_IMPLEMENTATION_AMENDMENT_REQUIRED"
-                or not normal["attempts"].is_file() or not normal["errors"].is_file()
+        interruption = incident["status"] == "STOP_EXTERNAL_PROCESS_INTERRUPTION_DISPOSITIONED"
+        if (incident["status"] not in {
+                    "STOP_FAIL_CLOSED_IMPLEMENTATION_AMENDMENT_REQUIRED",
+                    "STOP_RESOURCE_GUARD_DISPOSITION_REQUIRED",
+                    "STOP_EXTERNAL_PROCESS_INTERRUPTION_DISPOSITIONED",
+                }
+                or not normal["attempts"].is_file()
+                or (not interruption and not normal["errors"].is_file())
+                or (interruption and normal["errors"].exists())
                 or normal["raw"].exists() or normal["normalized"].exists()):
             raise RuntimeError("Replacement incident evidence/state mismatch")
         paths = successor_paths(cfg, job["run_id"])
@@ -159,7 +170,9 @@ def main() -> None:
         execute(cfg, plan, readiness)
     print(json.dumps({"status": "PASS_SUCCESSOR_CHECK" if args.check else "EXECUTION_RETURNED",
                       "planned_jobs": len(plan["jobs"]), "replacement": 1,
-                      "untouched": 2471, "reference_graph_reads": 0,
+                      "untouched": readiness.get("untouched", 2471),
+                      "cached_completed": readiness.get("cached_completed", 0),
+                      "reference_graph_reads": 0,
                       "semantic_api_calls": 0}, sort_keys=True))
 
 
