@@ -32,6 +32,14 @@ def sha(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest().upper()
 
 
+def write_worker_output(path: Path, result: dict) -> None:
+    """Write once after creating the exact frozen output parent directory."""
+    if path.exists():
+        raise ValueError("Worker output already exists")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(canonical(result))
+
+
 def run_one(job: dict, cfg: dict, manifest: dict, allowed_edges: set[tuple[str, str]] | None) -> dict:
     source = ROOT / job["local_source_path"]
     if not source.is_file() or file_sha(source) != job["source_sha256"]:
@@ -102,14 +110,25 @@ def main() -> None:
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--allowed-mask", type=Path)
     args = parser.parse_args()
-    if (args.config.resolve() != runner.CONFIG.resolve()
-            or args.plan.resolve() != (ROOT / runner.load_config()["outputs"]["plan"]).resolve()
-            or args.authorization.resolve() != (ROOT / runner.load_config()["outputs"]["live_authorization"]).resolve()):
+    successor_plan = ROOT / "data/manifests/p1_v4_causalarena_tranche12_execution_plan_v2.json"
+    successor_authorization = ROOT / "data/manifests/p1_v4_causalarena_tranche12_live_authorization_v2.json"
+    is_successor = (args.plan.resolve() == successor_plan.resolve()
+                    and args.authorization.resolve() == successor_authorization.resolve())
+    is_original = (args.plan.resolve() == (ROOT / runner.load_config()["outputs"]["plan"]).resolve()
+                   and args.authorization.resolve() == (ROOT / runner.load_config()["outputs"]["live_authorization"]).resolve())
+    if args.config.resolve() != runner.CONFIG.resolve() or not (is_original or is_successor):
         raise ValueError("Worker requires exact frozen tranche config/plan/authorization paths")
     cfg = runner.load_config()
     plan = json.loads(args.plan.read_text(encoding="utf-8"))
-    audit = json.loads((ROOT / cfg["outputs"]["readiness_audit"]).read_text(encoding="utf-8"))
-    runner.authorized(cfg, plan, audit)
+    if is_successor:
+        grant = json.loads(args.authorization.read_text(encoding="utf-8"))
+        if (grant.get("status") != "AUTHORIZED_P1V4_CAUSALARENA_TRANCHE12_SUCCESSOR_EXECUTION"
+                or grant.get("plan_sha256") != file_sha(args.plan)
+                or args.run_id not in grant.get("authorized_execution_identities", [])):
+            raise ValueError("Successor authorization does not match frozen plan/run ID")
+    else:
+        audit = json.loads((ROOT / cfg["outputs"]["readiness_audit"]).read_text(encoding="utf-8"))
+        runner.authorized(cfg, plan, audit)
     if plan["config_sha256"] != file_sha(args.config):
         raise ValueError("Tranche config drift")
     matches = [job for job in plan["jobs"] if job["run_id"] == args.run_id]
@@ -128,9 +147,7 @@ def main() -> None:
         raise ValueError("Unconstrained fit must not receive a mask")
     manifest = yaml.safe_load((ROOT / cfg["algorithm_manifest"]["path"]).read_text(encoding="utf-8"))
     result = run_one(job, cfg, manifest, allowed)
-    if args.output.exists():
-        raise ValueError("Worker output already exists")
-    args.output.write_bytes(canonical(result))
+    write_worker_output(args.output, result)
 
 
 if __name__ == "__main__":

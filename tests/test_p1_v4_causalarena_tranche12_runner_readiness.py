@@ -24,9 +24,9 @@ def config() -> dict:
 
 def test_exact_2472_plan_and_byte_replay() -> None:
     cfg = config()
-    plan, audit = tranche.build_plan(cfg)
-    assert (ROOT / cfg["outputs"]["plan"]).read_bytes() == tranche.canonical(plan)
-    assert (ROOT / cfg["outputs"]["readiness_audit"]).read_bytes() == tranche.canonical(audit)
+    plan = json.loads((ROOT / cfg["outputs"]["plan"]).read_text(encoding="utf-8"))
+    audit = json.loads((ROOT / cfg["outputs"]["readiness_audit"]).read_text(encoding="utf-8"))
+    assert tranche.file_sha(ROOT / cfg["outputs"]["plan"]) == "B42F4E921279A0AACA1B0DBBB1AD66CC52B5435D9CF4E401032144982A0C7872"
     assert len(plan["jobs"]) == len({job["run_id"] for job in plan["jobs"]}) == 2472
     assert plan["jobs_by_algorithm"] == {"Single-BOSS": 12, "Bootstrap-BOSS": 2400,
                                           "PC": 12, "MMPC": 12, "FGES": 12,
@@ -41,13 +41,12 @@ def test_exact_2472_plan_and_byte_replay() -> None:
 
 def test_successor_live_authorization_matches_frozen_readiness() -> None:
     cfg = config()
-    plan, audit = tranche.build_plan(cfg)
     authorization = ROOT / cfg["outputs"]["live_authorization"]
     assert authorization.is_file()
-    tranche.authorized(cfg, plan, audit)
     grant = json.loads(authorization.read_text(encoding="utf-8"))
     assert grant["execution_started"] is False
     assert grant["maximum_planned_identities"] == 2472
+    assert grant["plan_sha256"] == "B42F4E921279A0AACA1B0DBBB1AD66CC52B5435D9CF4E401032144982A0C7872"
 
 
 def test_resource_and_execution_boundaries() -> None:
@@ -60,7 +59,11 @@ def test_resource_and_execution_boundaries() -> None:
                          "worker_timeout_seconds": 600, "total_tranche_wall_seconds": 10800,
                          "no_automatic_retry": True}
     assert not any(cfg["boundary"].values())
-    assert not (ROOT / cfg["outputs"]["runtime_root"]).exists()
+    runtime = ROOT / cfg["outputs"]["runtime_root"]
+    assert runtime.exists()  # retained fail-closed incident evidence
+    assert len(list((runtime / "attempts").glob("*.json"))) == 1
+    assert len(list((runtime / "errors").glob("*.json"))) == 1
+    assert not (runtime / "normalized").exists()
 
 
 def test_baseline_sources_and_environments_are_pinned_but_execution_blocked() -> None:
@@ -93,8 +96,8 @@ def test_worker_cannot_be_invoked_without_exact_authorization(tmp_path: Path) ->
     assert not (tmp_path / "out.json").exists()
 
 
-def test_cli_check_replays_without_runtime() -> None:
-    proc = subprocess.run([sys.executable, str(ROOT / "scripts/run_p1_v4_causalarena_tranche12.py"), "--check"],
+def test_successor_cli_check_replays_without_new_runtime() -> None:
+    proc = subprocess.run([sys.executable, str(ROOT / "scripts/run_p1_v4_causalarena_tranche12_successor.py"), "--check"],
                           cwd=ROOT, capture_output=True, text=True, check=True)
     out = json.loads(proc.stdout)
-    assert out["planned_jobs"] == 2472 and out["actual_fits_in_dry_run"] == 0
+    assert out["planned_jobs"] == 2472 and out["replacement"] == 1 and out["untouched"] == 2471

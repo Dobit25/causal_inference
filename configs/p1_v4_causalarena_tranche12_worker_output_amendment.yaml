@@ -1,0 +1,43 @@
+schema_version: fourgraph.p1_v4_causalarena_tranche12_worker_output_amendment.v1
+checkpoint: P1_V4_CAUSALARENA_TRANCHE12_WORKER_OUTPUT_AND_REPLACEMENT_AUTHORIZATION_AMENDMENT
+status: AMENDMENT_TARGET
+parents:
+  original_plan:
+    path: data/manifests/p1_v4_causalarena_tranche12_execution_plan.json
+    sha256: B42F4E921279A0AACA1B0DBBB1AD66CC52B5435D9CF4E401032144982A0C7872
+  original_authorization:
+    path: data/manifests/p1_v4_causalarena_tranche12_live_authorization.json
+    sha256: 9749D0E4818066BAEC26D9C46B6F3EDA533CF5A6566C93A9D215CC774FF03C02
+  incident_audit:
+    path: data/manifests/p1_v4_causalarena_tranche12_execution_incident_audit.json
+    sha256: FC1D1694FC3DBF1DB5E4856555424DEFAF5353DFF4251B9CA72C9B205A5F5F07
+incident_artifacts:
+  run_id: 83871A0F5781906E28BEFF152DE95BB05DBBDD094FA1475EEEAE72DF48C4732A
+  attempt_sha256: 3E3F7423312D4A550F854E2474352F64D04756F074F82991C63A6273B9B83B15
+  resource_sha256: 42743E0E5D70419EBB0B68FC6897361FB316E33E5C17564E52D8EB80001C1EFF
+  error_sha256: B1AF8A616E9D7696CF458E5D4B13AB43C1F60953ECE0C5E6E560B1EB818F0AF7
+implementation:
+  only_scientific_change: none
+  worker_change: create_output_parent_before_write
+  worker_write_once_preserved: true
+  original_incident_immutable: true
+  replacement_artifacts_use_separate_directories: true
+authorization_scope:
+  replacement_attempts: 1
+  untouched_identities: 2471
+  total_authorized_identities: 2472
+  automatic_retry: false
+  subsequent_failure_requires_new_disposition: true
+boundaries:
+  reference_graph_reads: 0
+  accuracy_scoring: false
+  semantic_api_calls: 0
+  p1v4_validation_oracle_access: 0
+  p1v4_holdout_access: 0
+  expansion_to_250_files: false
+outputs:
+  plan: data/manifests/p1_v4_causalarena_tranche12_execution_plan_v2.json
+  readiness: data/manifests/p1_v4_causalarena_tranche12_successor_readiness_audit.json
+  authorization: data/manifests/p1_v4_causalarena_tranche12_live_authorization_v2.json
+  authorization_audit: data/manifests/p1_v4_causalarena_tranche12_live_authorization_v2_audit.json
+  report: reports/p1_v4_causalarena_tranche12_worker_output_amendment.md
