@@ -1,0 +1,34 @@
+schema_version: fourgraph.p1_v4_causalarena_tranche12_matched_baseline_resume_amendment.v1
+checkpoint: P1_V4_CAUSALARENA_TRANCHE12_MATCHED_BASELINE_INCIDENT_RESOLUTION_AND_RESUME
+purpose: Resolve the interrupted FoundCause process tree without changing any scientific method or parameter.
+parents:
+  prediction_config: configs/p1_v4_causalarena_tranche12_matched_baseline_predictions.yaml
+  plan_v2: data/manifests/p1_v4_causalarena_tranche12_matched_baseline_plan_v2.json
+  reference_scoring_protocol: configs/p1_v4_causalarena_tranche12_reference_scoring_protocol.yaml
+execution:
+  expected_total_records: 48
+  cache_records_at_incident: 29
+  expected_missing_records: 19
+  concurrency: 1
+  per_logical_job_timeout_seconds: 1800
+  job_memory_bytes: 6442450944
+  # Reuse the already-frozen CausalArena tranche resource gate: 2048 MiB.
+  minimum_free_memory_bytes: 2147483648
+  automatic_retry: false
+  retain_failure_in_denominator: true
+  run_order: [FoundCause, TabCausal]
+  input_scope: missing_only
+scientific_invariants:
+  methods_and_parameters_unchanged: true
+  input_hashes_unchanged: true
+  completed_outputs_reused_byte_for_byte: true
+  reference_graph_forbidden: true
+  semantic_api_forbidden: true
+  oracle_holdout_forbidden: true
+outputs:
+  successor_plan: data/manifests/p1_v4_causalarena_tranche12_matched_baseline_resume_plan.json
+  readiness_audit: data/manifests/p1_v4_causalarena_tranche12_matched_baseline_resume_readiness_audit.json
+  incident_audit: data/manifests/p1_v4_causalarena_tranche12_foundcause_hang_incident_audit.json
+  execution_audit: data/manifests/p1_v4_causalarena_tranche12_matched_baseline_prediction_audit.json
+  readiness_report: reports/p1_v4_causalarena_tranche12_matched_baseline_resume_readiness.md
+  report: reports/p1_v4_causalarena_tranche12_matched_baseline_resume.md

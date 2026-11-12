@@ -1,0 +1,34 @@
+schema_version: fourgraph.p1_v4_causalarena_tranche12_matched_baseline_predictions.v1
+checkpoint: P1_V4_CAUSALARENA_TRANCHE12_MATCHED_BASELINE_PREDICTION_FREEZE
+status: AUTHORIZED_BY_USER_INPUT_ONLY_EXECUTION
+inputs:
+  identities: data/manifests/p1_v4_causalarena_tranche12_reference_identities.jsonl
+  input_only_root: results/raw/p1_v4_causalarena_tranche12_baselines/inputs
+  predictions_root: results/raw/p1_v4_causalarena_tranche12_baselines/predictions
+methods:
+  External-PC-alpha-0.05:
+    environment: causalarena_classical_baselines
+    parameters: {alpha: 0.05, test: fisherz, stable: true}
+  DAGMA:
+    environment: causalarena_classical_baselines
+    parameters: {variant: linear, lambda1: 0.03, T: 5, mu_init: 1.0, mu_factor: 0.1, s: [1.0, 0.9, 0.8, 0.7, 0.6], warm_iter: 30000, max_iter: 60000, lr: 0.0003, sparsification_cutoff: 0.3}
+  FoundCause:
+    environment: causalarena_foundcause
+    parameters: {n_runs: 10, threshold: 0.5, min_agreement: 0.5, max_samples: 5000, enforce_dag: false, device: cpu}
+  TabCausal:
+    environment: causalarena_tabcausal
+    parameters: {threshold: 0.5, prefer_ema: true, device: cpu, dtype: float32, max_observations: null}
+execution:
+  jobs: 48
+  concurrency: 1
+  reference_member_forbidden: g
+  reference_graph_access: 0
+  no_parameter_tuning: true
+  no_automatic_retry: true
+  per_method_timeout_seconds: 7200
+outputs:
+  plan: data/manifests/p1_v4_causalarena_tranche12_matched_baseline_plan_v2.json
+  readiness: data/manifests/p1_v4_causalarena_tranche12_matched_baseline_readiness_v2_audit.json
+  final_audit: data/manifests/p1_v4_causalarena_tranche12_matched_baseline_prediction_audit.json
+  report: reports/p1_v4_causalarena_tranche12_matched_baseline_predictions.md
+boundary: {reference_graph_reads: 0, semantic_api_calls: 0, p1v4_oracle_holdout_access: 0}
