@@ -24,13 +24,10 @@ def test_resume_freeze_has_exact_cache_and_missing_scope():
 
 
 def test_single_job_worker_refuses_existing_output(tmp_path):
-    plan = json.loads((ROOT / "data/manifests/p1_v4_causalarena_tranche12_matched_baseline_plan_v2.json").read_text())
-    cached = []
-    for job in plan["jobs"]:
-        path = ROOT / "results/raw/p1_v4_causalarena_tranche12_baselines/predictions" / job["method"] / f"{job['source_identity']}.json"
-        if path.exists():
-            cached.append((job, path))
-    assert len(cached) == 29
+    plan = json.loads((ROOT / "data/manifests/p1_v4_causalarena_tranche12_matched_baseline_resume_plan.json").read_text())
+    # The incident-time cache scope remains frozen even after resume completes.
+    assert len(plan["cached_prediction_hashes"]) == 29
+    assert len(plan["jobs"]) == 19
 
 
 def test_readiness_is_fail_closed_and_graph_blind():

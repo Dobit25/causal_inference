@@ -1,0 +1,32 @@
+schema_version: fourgraph.p1_v4_causalarena_tranche12_tabcausal_input_adapter_amendment.v1
+checkpoint: P1_V4_CAUSALARENA_TRANCHE12_TABCAUSAL_INPUT_ADAPTER_INCIDENT_RESOLUTION
+incident:
+  affected_method: TabCausal
+  affected_records: 12
+  original_status: FAILED_RETAINED_IN_DENOMINATOR
+  original_error: value_only_matrix_was_passed_where_public_two_channel_input_is_required
+resolution:
+  official_preprocessing_source: data/raw/benchmark_portfolio/causalarena/baselines/source/tabcausal/tabcausal/preprocessing.py
+  official_preprocessing_sha256: 751501C118C2847FF063177EC21C8DCF02D1CF6CD38444112697D0B5286F76F1
+  conversion: values_channel_plus_all_zero_observational_intervention_flags
+  replacement_attempts: 12
+  automatic_retry: false
+  old_failures_preserved: true
+  overlay_precedence: exact_method_and_source_identity_only
+resources:
+  concurrency: 1
+  timeout_seconds_per_identity: 1800
+  job_memory_bytes: 6442450944
+  minimum_free_memory_bytes: 2147483648
+parents:
+  plan: data/manifests/p1_v4_causalarena_tranche12_matched_baseline_plan_v2.json
+  incomplete_audit: data/manifests/p1_v4_causalarena_tranche12_matched_baseline_prediction_audit.json
+  original_predictions: results/raw/p1_v4_causalarena_tranche12_baselines/predictions
+outputs:
+  overlay_root: results/raw/p1_v4_causalarena_tranche12_baselines/overlays/tabcausal_two_channel_v1
+  replacement_plan: data/manifests/p1_v4_causalarena_tranche12_tabcausal_adapter_replacement_plan.json
+  readiness_audit: data/manifests/p1_v4_causalarena_tranche12_tabcausal_adapter_readiness_audit.json
+  incident_audit: data/manifests/p1_v4_causalarena_tranche12_tabcausal_adapter_incident_audit.json
+  effective_audit: data/manifests/p1_v4_causalarena_tranche12_matched_baseline_effective_prediction_audit.json
+  report: reports/p1_v4_causalarena_tranche12_matched_baseline_predictions.md
+boundary: {reference_graph_reads: 0, semantic_api_calls: 0, oracle_holdout_access: 0}
