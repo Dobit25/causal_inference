@@ -1,0 +1,29 @@
+schema_version: fourgraph.p1_v4_causalarena_tranche12_reference_scoring_execution.v1
+checkpoint: P1_V4_CAUSALARENA_TRANCHE12_REFERENCE_SCORING_EXECUTION_AUTHORIZATION
+parents:
+  protocol: configs/p1_v4_causalarena_tranche12_reference_scoring_protocol.yaml
+  protocol_audit: data/manifests/p1_v4_causalarena_tranche12_reference_scoring_protocol_audit.json
+  internal_execution_audit: data/manifests/p1_v4_causalarena_tranche12_final_execution_audit.json
+  effective_baseline_audit: data/manifests/p1_v4_causalarena_tranche12_matched_baseline_effective_prediction_audit.json
+  execution_plan: data/manifests/p1_v4_causalarena_tranche12_execution_plan_v7.json
+  reference_identities: data/manifests/p1_v4_causalarena_tranche12_reference_identities.jsonl
+  runtime_root: results/raw/p1_v4_causalarena_tranche12
+  baseline_original_root: results/raw/p1_v4_causalarena_tranche12_baselines/predictions
+  tabcausal_overlay_root: results/raw/p1_v4_causalarena_tranche12_baselines/overlays/tabcausal_two_channel_v1
+rules:
+  conditions: [Single-BOSS, Bootstrap-BOSS, PC, MMPC, FGES, Ensemble-3-of-5, Constrained-BOSS, Constrained-FGES, External-PC-alpha-0.05, DAGMA, FoundCause, TabCausal]
+  bootstrap_adjacency_count_minimum: 160
+  failure_row: no_prediction_graph_validity_zero_recall_zero_precision_NA
+  partial_directed_score: explicit_directions_only
+  skeleton_only_shd_extension: seeded_total_order
+  cpdag_shd_extension: deterministic_seeded_consistent_extension
+  bootstrap_ci_replicates: 10000
+  bootstrap_ci_seed: 2026111101
+outputs:
+  authorization: data/manifests/p1_v4_causalarena_tranche12_reference_scoring_execution_authorization.json
+  authorization_audit: data/manifests/p1_v4_causalarena_tranche12_reference_scoring_execution_authorization_audit.json
+  metric_dataset: data/manifests/p1_v4_causalarena_tranche12_reference_metric_dataset.jsonl
+  metric_results: data/manifests/p1_v4_causalarena_tranche12_reference_metric_results.json
+  execution_audit: data/manifests/p1_v4_causalarena_tranche12_reference_scoring_execution_audit.json
+  report: reports/p1_v4_causalarena_tranche12_reference_scoring_results.md
+boundary: {reference_graph_decodes: 12, statistical_fits: 0, baseline_fits: 0, semantic_api_calls: 0, p1v4_oracle_holdout_access: 0}
