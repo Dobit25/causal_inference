@@ -38,7 +38,12 @@ def extension(nodes,directed,undirected,seed,skeleton=False):
    neigh={next(iter(e-{x})) for e in u if x in e and len(e-{x})==1 and next(iter(e-{x})) in rem}
    parents={a for a,b in d if b==x and a in rem};clique=neigh|parents
    adj={frozenset((a,b)) for a,b in d if a in rem and b in rem}|{e for e in u if e<=rem}
-   if all(frozenset((a,b)) in adj for a in clique for b in clique if a<b):candidates.append(x)
+   # Dor--Tarsi: undirected neighbours must form a clique, and each such
+   # neighbour must be adjacent to every parent. Parents need not be adjacent
+   # to one another; requiring that incorrectly rejects valid CPDAGs.
+   neighbours_clique=all(frozenset((a,b)) in adj for a in neigh for b in neigh if a<b)
+   neighbours_touch_parents=all(frozenset((a,b)) in adj for a in neigh for b in parents if a!=b)
+   if neighbours_clique and neighbours_touch_parents:candidates.append(x)
   if not candidates:return None
   x=min(candidates,key=lambda n:hashlib.sha256(f"{seed}|{n}".encode()).hexdigest())
   for e in list(u):
@@ -120,7 +125,7 @@ def main():
  refs=[json.loads(x)for x in(ROOT/cfg["parents"]["reference_identities"]).read_text().splitlines()if x.strip()]
  if args.mode=="dry-run":print(json.dumps({"status":"PASS_DRY_RUN_REFERENCE_NOT_DECODED","references":len(refs),"conditions":len(cfg["rules"]["conditions"]),"reference_decodes":0}));return
  a=json.loads(auth.read_text());
- if a.get("status")!="PASS_EXPLICIT_REFERENCE_SCORING_AUTHORIZED"or a["scorer_sha256"]!=sha(Path(__file__)):raise RuntimeError("authorization mismatch")
+ if a.get("status")!="PASS_EXPLICIT_REFERENCE_SCORING_REPLAY_AUTHORIZED"or a["scorer_sha256"]!=sha(Path(__file__)):raise RuntimeError("authorization mismatch")
  rows=[]
  for ref in refs:
   with np.load(ROOT/ref["container_path"],allow_pickle=False)as z:g=np.asarray(z["g"],int)
