@@ -11,7 +11,7 @@ def main():
  cfg=yaml.safe_load(CFG.read_text());planp=ROOT/cfg['execution_plan']['path'];authp=a.authorization or ROOT/cfg['outputs']['authorization']
  if base.file_sha(planp)!=cfg['execution_plan']['sha256']:raise ValueError('Frozen plan drift')
  plan=json.loads(planp.read_text());grant=json.loads(authp.read_text())
- if grant.get('status') not in {'AUTHORIZED_INCREMENTAL38_STATISTICAL_EXECUTION','AUTHORIZED_INCREMENTAL38_SLEEP_INCIDENT_RESUME'} or grant.get('plan_sha256')!=base.file_sha(planp) or a.run_id not in grant.get('authorized_execution_identities',[]):raise ValueError('Authorization mismatch')
+ if grant.get('status') not in {'AUTHORIZED_INCREMENTAL38_STATISTICAL_EXECUTION','AUTHORIZED_INCREMENTAL38_SLEEP_INCIDENT_RESUME','AUTHORIZED_INCREMENTAL38_LOW_RAM_INCIDENT_RESUME'} or grant.get('plan_sha256')!=base.file_sha(planp) or a.run_id not in grant.get('authorized_execution_identities',[]):raise ValueError('Authorization mismatch')
  jobs=[j for j in plan['jobs'] if j['run_id']==a.run_id]
  if len(jobs)!=1:raise ValueError('Unknown or duplicate run ID')
  job=jobs[0];allowed=None
