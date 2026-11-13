@@ -1,0 +1,41 @@
+schema_version: fourgraph.p1_v4_causalarena_tranche12_result_review_full250_go_no_go.v1
+checkpoint: P1_V4_CAUSALARENA_TRANCHE12_RESULT_REVIEW_AND_FULL250_GO_NO_GO
+parents:
+  metric_dataset: data/manifests/p1_v4_causalarena_tranche12_reference_metric_dataset_v2.jsonl
+  metric_results: data/manifests/p1_v4_causalarena_tranche12_reference_metric_results_v2.json
+  scoring_audit: data/manifests/p1_v4_causalarena_tranche12_reference_scoring_execution_v2_audit.json
+  internal_execution_audit: data/manifests/p1_v4_causalarena_tranche12_final_execution_audit.json
+  baseline_audit: data/manifests/p1_v4_causalarena_tranche12_matched_baseline_effective_prediction_audit.json
+review:
+  registered_files: 12
+  full_benchmark_files: 250
+  full_scenarios: 50
+  replicates_per_scenario: 5
+  paired_bootstrap_replicates: 10000
+  paired_bootstrap_seed: 2026111301
+  key_comparisons:
+    - [Bootstrap-BOSS, FoundCause, skeleton_f1]
+    - [Ensemble-3-of-5, FoundCause, skeleton_f1]
+    - [Constrained-BOSS, FoundCause, skeleton_f1]
+    - [Single-BOSS, FoundCause, directed_f1]
+    - [Constrained-BOSS, FoundCause, directed_f1]
+decision:
+  outcome: GO_INTERMEDIATE_50_FILES_DO_NOT_AUTHORIZE_FULL250
+  intermediate_total_files: 50
+  reuse_completed_files: 12
+  incremental_files: 38
+  selection_rule: one_pre_registered_file_per_each_of_50_scenarios_reusing_the_12_frozen_files
+  full250_authorized: false
+  reason: uncertainty_overlap_and_large_compute_commitment
+next_gate:
+  require_exact_identity_freeze: true
+  require_runtime_storage_authorization: true
+  require_all_internal_outputs_reported: true
+  baseline_failures_retained_in_denominator: true
+  no_method_threshold_tuning: true
+  no_semantic_api: true
+outputs:
+  decision: data/manifests/p1_v4_causalarena_tranche12_result_review_decision.json
+  audit: data/manifests/p1_v4_causalarena_tranche12_result_review_full250_go_no_go_audit.json
+  report: reports/p1_v4_causalarena_tranche12_result_review_full250_go_no_go.md
+boundary: {new_fits: 0, reference_graph_decodes: 0, semantic_api_calls: 0, p1v4_holdout_access: 0}
