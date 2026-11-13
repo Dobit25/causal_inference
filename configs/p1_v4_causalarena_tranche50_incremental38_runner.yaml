@@ -1,0 +1,53 @@
+schema_version: fourgraph.p1_v4_causalarena_tranche50_incremental38_runner.v1
+checkpoint: P1_V4_CAUSALARENA_TRANCHE50_INCREMENTAL38_RUNNER_READINESS
+status: DRY_RUN_LIVE_LOCKED
+freeze_config:
+  path: configs/p1_v4_causalarena_tranche50_exact_identity_and_budget_freeze.yaml
+  sha256: C15E190CA432BC564F22AF301EBA548EAF28700D2BBF47126D553416AEBF794D
+exact_inputs:
+  path: data/manifests/p1_v4_causalarena_tranche50_incremental38_inputs.jsonl
+  sha256: B73815FBF6D65F665C341F1F14F2D5FC12F240DB6849498D258E7F2F7C317C5D
+execution_plan:
+  path: data/manifests/p1_v4_causalarena_tranche50_incremental38_execution_plan.json
+  sha256: 03916195F9788D380A967D0642475D5BE4034B112778F454943DD40CF328AF73
+resource_budget:
+  path: data/manifests/p1_v4_causalarena_tranche50_resource_budget.json
+  sha256: DA2303018FB496F382A6E68A4670E24525E69EED7939078F851D8E1429B99320
+freeze_audit:
+  path: data/manifests/p1_v4_causalarena_tranche50_exact_identity_freeze_audit.json
+  sha256: 8FEC5F5BF95E88977760FBB119BFAC3E23E152A0011F3A8801EECB3CA78DA48A
+algorithm_manifest:
+  path: configs/p1v3_algorithm_manifest.yaml
+  sha256: 4444709F243050BF14D3B48E20D253286EEBF70958BD851533F6C28AA98A7B28
+environment:
+  python_executable: D:/Coding/Anaconda/envs/cau/python.exe
+  python_version: 3.10.21
+  java_version: 21.0.10
+  java_home: D:/Coding/Anaconda/envs/cau/Library/lib/jvm
+  tetrad_jar: data/raw/t05/py-tetrad/pytetrad/resources/tetrad-current.jar
+  tetrad_jar_sha256: 5A3BA56ADECE35DA8A209B39DB8B8BF29D4037FB79ED56C4B63F8D3B4C1A7051
+  rscript: D:/Coding/R44/R-4.4.3/bin/Rscript.exe
+  r_version: 4.4.3
+  r_library: D:/Coding/R44/library
+  bnlearn_version: 5.3-20260901
+statistical_contract:
+  bootstrap_boss_repetitions: 200
+  bootstrap_resample_rows: 2000
+  bootstrap_source_row_count: 1000
+  method_level_bootstrap_adjacency_stability: 0.80
+resources:
+  platform: windows_job_object_required
+  concurrency: 1
+  worker_job_memory_mib: 6144
+  minimum_free_physical_memory_mib_before_each_fit: 2048
+  minimum_free_disk_mib_before_each_fit: 2048
+  worker_timeout_seconds: 600
+  total_tranche_wall_seconds: 60700
+  no_automatic_retry: true
+outputs:
+  runtime_root: results/raw/p1_v4_causalarena_tranche50_incremental38
+  readiness_audit: data/manifests/p1_v4_causalarena_tranche50_incremental38_runner_readiness_audit.json
+  authorization: data/manifests/p1_v4_causalarena_tranche50_incremental38_live_authorization.json
+  final_audit: data/manifests/p1_v4_causalarena_tranche50_incremental38_final_execution_audit.json
+  report: reports/p1_v4_causalarena_tranche50_incremental38_final_execution.md
+
