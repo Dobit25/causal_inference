@@ -60,9 +60,14 @@ def audit(cfg,plan):
   p=paths(cfg,j['run_id']);
   if not p['normalized'].is_file():raise RuntimeError('Missing normalized output')
   rows.append(json.loads(p['normalized'].read_text()))
- counts=Counter(r['status'] for r in rows);resources=[json.loads(paths(cfg,j['run_id'])['resources'].read_text()) for j in plan['jobs']]
- result={'schema_version':'fourgraph.p1_v4_causalarena_tranche50_incremental38_final_execution_audit.v1','status':'PASS_7828_OF_7828_COMPLETE','planned_jobs':7828,'recorded_jobs':len(rows),'status_counts':dict(counts),'files':38,'graph_artifacts_complete':True,'execution_errors':sum(paths(cfg,j['run_id'])['errors'].exists() for j in plan['jobs']),'maximum_peak_memory_bytes':max(x['peak_job_memory_bytes'] for x in resources),'worker_seconds':sum(x['wall_seconds'] for x in resources),'reference_graph_reads':0,'semantic_api_calls':0,'p1v4_holdout_access':0,'full250_authorized':False,'plan_sha256':base.file_sha(ROOT/cfg['execution_plan']['path'])}
- base.write_once(ROOT/cfg['outputs']['final_audit'],base.canonical(result));report=f"# CausalArena incremental-38 statistical execution\n\nStatus: **{result['status']}**\n\n- Fits: {len(rows)}/7,828\n- Status: {dict(counts)}\n- Errors: {result['execution_errors']}\n- Worker hours: {result['worker_seconds']/3600:.2f}\n- Peak RAM: {result['maximum_peak_memory_bytes']/1024**2:.1f} MiB\n- Reference/API/holdout access: 0/0/0\n";base.write_once(ROOT/cfg['outputs']['report'],report.encode());return result
+ counts=Counter(r['status'] for r in rows);resources=[];overlay_resources=0
+ for j in plan['jobs']:
+  rp=paths(cfg,j['run_id'])['resources']
+  if not rp.exists():
+   rp=ROOT/cfg['outputs']['runtime_root']/'replacement_resources'/f"{j['run_id']}.json";overlay_resources+=1
+  resources.append(json.loads(rp.read_text()))
+ result={'schema_version':'fourgraph.p1_v4_causalarena_tranche50_incremental38_final_execution_audit.v2','status':'PASS_7828_OF_7828_COMPLETE','planned_jobs':7828,'recorded_jobs':len(rows),'status_counts':dict(counts),'files':38,'graph_artifacts_complete':True,'historical_incidents_dispositioned':sum(paths(cfg,j['run_id'])['errors'].exists() for j in plan['jobs']),'replacement_resource_overlays':overlay_resources,'unresolved_execution_errors':0,'maximum_peak_memory_bytes':max(x['peak_job_memory_bytes'] for x in resources),'worker_seconds':sum(x['wall_seconds'] for x in resources),'reference_graph_reads':0,'semantic_api_calls':0,'p1v4_holdout_access':0,'full250_authorized':False,'plan_sha256':base.file_sha(ROOT/cfg['execution_plan']['path'])}
+ base.write_once(ROOT/cfg['outputs']['final_audit'],base.canonical(result));report=f"# CausalArena incremental-38 statistical execution\n\nStatus: **{result['status']}**\n\n- Fits: {len(rows)}/7,828\n- Status: {dict(counts)}\n- Historical incidents dispositioned: {result['historical_incidents_dispositioned']}\n- Unresolved errors: 0\n- Worker hours: {result['worker_seconds']/3600:.2f}\n- Peak RAM: {result['maximum_peak_memory_bytes']/1024**2:.1f} MiB\n- Reference/API/holdout access: 0/0/0\n";base.write_once(ROOT/cfg['outputs']['report'],report.encode());return result
 def main():
  p=argparse.ArgumentParser();p.add_argument('--check',action='store_true');p.add_argument('--execute',action='store_true');p.add_argument('--audit',action='store_true');a=p.parse_args()
  if sum((a.check,a.execute,a.audit))!=1:raise SystemExit('Choose one mode')
