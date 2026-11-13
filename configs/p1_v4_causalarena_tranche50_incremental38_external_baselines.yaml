@@ -1,0 +1,28 @@
+schema_version: fourgraph.p1_v4_causalarena_tranche50_incremental38_external_baselines.v1
+checkpoint: P1_V4_CAUSALARENA_TRANCHE50_INCREMENTAL38_EXTERNAL_BASELINE_FREEZE_AND_EXECUTION
+status: AUTHORIZED_INPUT_ONLY_EXECUTION
+inputs:
+  exact_inputs: data/manifests/p1_v4_causalarena_tranche50_incremental38_inputs.jsonl
+  exact_inputs_sha256: B73815FBF6D65F665C341F1F14F2D5FC12F240DB6849498D258E7F2F7C317C5D
+  input_only_root: results/raw/p1_v4_causalarena_tranche50_incremental38_baselines/inputs
+  predictions_root: results/raw/p1_v4_causalarena_tranche50_incremental38_baselines/predictions
+methods:
+  External-PC-alpha-0.05: {environment: causalarena_classical_baselines}
+  DAGMA: {environment: causalarena_classical_baselines}
+  FoundCause: {environment: causalarena_foundcause}
+  TabCausal: {environment: causalarena_tabcausal}
+execution:
+  jobs: 152
+  concurrency: 1
+  per_logical_job_timeout_seconds: 1800
+  job_memory_bytes: 6442450944
+  minimum_free_memory_bytes: 2147483648
+  automatic_retry: false
+  reference_graph_access: 0
+outputs:
+  plan: data/manifests/p1_v4_causalarena_tranche50_incremental38_external_baseline_plan.json
+  readiness: data/manifests/p1_v4_causalarena_tranche50_incremental38_external_baseline_readiness.json
+  authorization: data/manifests/p1_v4_causalarena_tranche50_incremental38_external_baseline_authorization.json
+  audit: data/manifests/p1_v4_causalarena_tranche50_incremental38_external_baseline_audit.json
+  report: reports/p1_v4_causalarena_tranche50_incremental38_external_baselines.md
+
