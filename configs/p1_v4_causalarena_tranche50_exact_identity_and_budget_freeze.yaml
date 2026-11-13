@@ -1,0 +1,59 @@
+schema_version: fourgraph.p1_v4_causalarena_tranche50_exact_identity_and_budget_freeze.v1
+checkpoint: P1_V4_CAUSALARENA_TRANCHE50_EXACT_IDENTITY_AND_EXECUTION_BUDGET_FREEZE
+status: OFFLINE_FREEZE_NO_EXECUTION
+parents:
+  source_manifest: data/manifests/p1_v4_causalarena_verified_250_inputs.jsonl
+  tranche12_inputs: data/manifests/p1_v4_causalarena_expanded_tranche12_exact_inputs.jsonl
+  tranche12_plan: data/manifests/p1_v4_causalarena_tranche12_execution_plan_v7.json
+  review_decision: data/manifests/p1_v4_causalarena_tranche12_result_review_decision.json
+selection:
+  retain_all_12_existing_identities: true
+  target_distinct_scenarios: 50
+  files_per_scenario: 1
+  supplemental_scenarios: 38
+  replicate_salt: P1V4_CAUSALARENA_TRANCHE50_V1
+  replicate_rule: SHA256_salt_pipe_scm_id_mod_5
+  no_result_or_reference_based_selection: true
+execution:
+  methods: [Single-BOSS, Bootstrap-BOSS, PC, MMPC, FGES, Constrained-BOSS, Constrained-FGES]
+  bootstrap_repetitions_per_file: 200
+  fits_per_file: 206
+  total_files: 50
+  total_identities: 10300
+  incremental_files: 38
+  incremental_identities: 7828
+  concurrency: 1
+  worker_timeout_seconds: 600
+  worker_job_memory_mib: 6144
+  minimum_free_physical_memory_mib: 2048
+  minimum_free_disk_mib: 2048
+  no_automatic_retry: true
+baseline:
+  methods: [External-PC-alpha-0.05, DAGMA, FoundCause, TabCausal]
+  predictions_per_file: 4
+  total_predictions: 200
+  incremental_predictions: 152
+resources:
+  measured_internal_worker_hours_12: 1.6993756478
+  measured_baseline_worker_hours_12: 1.8502446333
+  projected_incremental_internal_worker_hours: 5.3813562180
+  projected_incremental_baseline_worker_hours: 5.8591079512
+  projected_incremental_combined_worker_hours: 11.2404641692
+  planning_safety_multiplier: 1.5
+  incremental_combined_worker_hour_ceiling: 16.861
+outputs:
+  full_inputs: data/manifests/p1_v4_causalarena_tranche50_exact_inputs.jsonl
+  incremental_inputs: data/manifests/p1_v4_causalarena_tranche50_incremental38_inputs.jsonl
+  full_plan: data/manifests/p1_v4_causalarena_tranche50_execution_plan.json
+  incremental_plan: data/manifests/p1_v4_causalarena_tranche50_incremental38_execution_plan.json
+  resource_budget: data/manifests/p1_v4_causalarena_tranche50_resource_budget.json
+  audit: data/manifests/p1_v4_causalarena_tranche50_exact_identity_freeze_audit.json
+  report: reports/p1_v4_causalarena_tranche50_exact_identity_and_budget_freeze.md
+boundary:
+  statistical_fits: 0
+  baseline_predictions: 0
+  reference_graph_reads: 0
+  semantic_api_calls: 0
+  p1v4_holdout_access: 0
+  full250_authorized: false
+
