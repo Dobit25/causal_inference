@@ -1,0 +1,43 @@
+schema_version: fourgraph.p1_v4_paper_evidence_synthesis_manuscript_plan.v1
+checkpoint: P1_V4_PAPER_EVIDENCE_SYNTHESIS_AND_MANUSCRIPT_PLAN_FREEZE
+parents:
+  architecture: data/manifests/p1_v4_final_architecture_precalibration_amendment.json
+  development_review: data/manifests/p1_v4_stage3_development_scientific_review.json
+  calibration_final_review: data/manifests/p1_v4_look440_final_calibration_review.json
+  validation_response_freeze: data/manifests/p1_v4_validation_look160_response_freeze_rescore_audit.json
+  validation_corrected_results: data/manifests/p1_v4_validation_look160_corrected_overlay_results_v1.json
+  validation_corrected_audit: data/manifests/p1_v4_validation_look160_corrected_overlay_audit_v1.json
+  validation_descriptive_disposition: data/manifests/p1_v4_validation_look160_descriptive_disposition_audit.json
+  causalarena_package: data/manifests/p1_v4_causalarena_tranche50_paper_result_package.json
+  causalarena_package_audit: data/manifests/p1_v4_causalarena_tranche50_paper_result_package_audit.json
+paper_policy:
+  central_object: selective_evidence_annotated_partial_graph_framework
+  controlled_evidence_status: descriptive_independent_validation_not_certified
+  external_evidence_status: statistical_layer_only_one_file_per_50_scenarios
+  calibration_status: negative_or_inconclusive_under_registered_partial_high_gate
+  holdout_status: sealed
+  manuscript_must_separate:
+    - semantic_direction_selection
+    - statistical_parent_quality
+    - end_to_end_publication_overlay
+  forbidden_claims:
+    - certified_full_framework_generalization
+    - external_semantic_stage_validation
+    - full250_replicate_stability
+    - universal_algorithm_superiority
+    - real_world_causal_truth
+outputs:
+  evidence_snapshot: data/manifests/p1_v4_paper_evidence_snapshot.json
+  claim_matrix: reports/paper/p1_v4_claim_evidence_matrix.csv
+  table_figure_registry: data/manifests/p1_v4_paper_table_figure_registry.json
+  manuscript_plan: reports/paper/p1_v4_manuscript_plan.md
+  audit: data/manifests/p1_v4_paper_evidence_synthesis_manuscript_plan_audit.json
+  report: reports/p1_v4_paper_evidence_synthesis_manuscript_plan_freeze.md
+boundaries:
+  new_metrics: 0
+  new_fits: 0
+  semantic_api_calls: 0
+  oracle_access: 0
+  p1v4_holdout_access: 0
+  full250_authorized: false
+  manuscript_drafting_authorized_next: true
