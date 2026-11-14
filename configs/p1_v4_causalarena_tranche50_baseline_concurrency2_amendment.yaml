@@ -1,0 +1,26 @@
+schema_version: fourgraph.p1_v4_causalarena_tranche50_baseline_concurrency2_amendment.v1
+checkpoint: P1_V4_CAUSALARENA_TRANCHE50_BASELINE_CONCURRENCY2_AMENDMENT
+status: SMOKE_REQUIRED_BEFORE_RESUME
+scientific_invariants:
+  methods_unchanged: true
+  foundcause_n_runs: 10
+  thresholds_unchanged: true
+  inputs_unchanged: true
+  reference_graph_access: 0
+execution_change:
+  concurrency_old: 1
+  concurrency_proposed: 2
+  per_job_timeout_seconds: 1800
+  per_job_memory_bytes: 6442450944
+  minimum_free_memory_bytes_at_launch: 2147483648
+  automatic_retry: false
+smoke:
+  exact_parallel_foundcause_jobs: 2
+  use_completed_inputs_only: true
+  compare_adjacency_and_raw_matrix_to_frozen_serial_outputs: true
+  minimum_free_ram_gib_before_smoke: 7.0
+outputs:
+  audit: data/manifests/p1_v4_causalarena_tranche50_baseline_concurrency2_smoke_audit.json
+  resume_plan: data/manifests/p1_v4_causalarena_tranche50_baseline_concurrency2_resume_plan.json
+  authorization: data/manifests/p1_v4_causalarena_tranche50_baseline_concurrency2_authorization.json
+
