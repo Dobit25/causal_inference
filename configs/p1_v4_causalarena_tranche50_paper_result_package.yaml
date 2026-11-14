@@ -1,0 +1,51 @@
+schema_version: fourgraph.p1_v4_causalarena_tranche50_paper_result_package.v1
+checkpoint: P1_V4_CAUSALARENA_TRANCHE50_PAPER_FACING_RESULT_PACKAGE_FREEZE
+parents:
+  metric_results: data/manifests/p1_v4_causalarena_tranche50_reference_metric_results.json
+  scoring_audit: data/manifests/p1_v4_causalarena_tranche50_reference_scoring_audit.json
+  review_decision: data/manifests/p1_v4_causalarena_tranche50_result_review_decision.json
+  review_audit: data/manifests/p1_v4_causalarena_tranche50_result_review_full250_go_no_go_audit.json
+package:
+  conditions:
+    - Single-BOSS
+    - Bootstrap-BOSS
+    - PC
+    - MMPC
+    - FGES
+    - Ensemble-3-of-5
+    - Constrained-BOSS
+    - Constrained-FGES
+    - External-PC-alpha-0.05
+    - DAGMA
+    - FoundCause
+    - TabCausal
+  forest_effects:
+    - [Bootstrap-BOSS_vs_FoundCause, skeleton, f1]
+    - [Single-BOSS_vs_FoundCause, directed, f1]
+    - [Ensemble-3-of-5_vs_PC, skeleton, f1]
+    - [Ensemble-3-of-5_vs_DAGMA, skeleton, f1]
+    - [Ensemble-3-of-5_vs_TabCausal, skeleton, f1]
+    - [Constrained-BOSS_vs_PC, skeleton, f1]
+    - [Constrained-BOSS_vs_DAGMA, skeleton, f1]
+    - [Constrained-BOSS_vs_TabCausal, skeleton, f1]
+  confidence_level: 0.95
+  scenarios: 50
+  files_per_scenario: 1
+outputs:
+  package_manifest: data/manifests/p1_v4_causalarena_tranche50_paper_result_package.json
+  audit: data/manifests/p1_v4_causalarena_tranche50_paper_result_package_audit.json
+  main_table_csv: reports/paper/p1_v4_causalarena_tranche50_main_table.csv
+  main_table_tex: reports/paper/p1_v4_causalarena_tranche50_main_table.tex
+  paired_effects_csv: reports/paper/p1_v4_causalarena_tranche50_paired_effects.csv
+  failure_resource_csv: reports/paper/p1_v4_causalarena_tranche50_failure_resource_table.csv
+  forest_plot_svg: reports/paper/p1_v4_causalarena_tranche50_forest_plot.svg
+  claim_scope: reports/paper/p1_v4_causalarena_tranche50_claim_scope.md
+  report: reports/p1_v4_causalarena_tranche50_paper_result_package.md
+boundaries:
+  statistical_only: true
+  new_fits: 0
+  new_baseline_predictions: 0
+  reference_graph_decodes: 0
+  semantic_api_calls: 0
+  p1v4_holdout_access: 0
+  full250_authorized: false

@@ -1,0 +1,19 @@
+\begin{tabular}{lrrrrr}
+\toprule
+Method & Skel. P & Skel. R & Skel. F1 & Dir. F1 & Valid \\
+\midrule
+Single{-}BOSS & 76.75 & 68.47 & 72.37 & 62.61 & 100.00 \\
+Bootstrap{-}BOSS & 79.45 & 67.31 & 72.88 & NA & 100.00 \\
+PC & 84.70 & 46.57 & 60.09 & 40.40 & 92.00 \\
+MMPC & 83.98 & 45.89 & 59.35 & NA & 100.00 \\
+FGES & 61.74 & 69.15 & 65.24 & 49.40 & 100.00 \\
+Ensemble{-}3{-}of{-}5 & 82.88 & 61.80 & 70.80 & NA & 100.00 \\
+Constrained{-}BOSS & 85.26 & 59.86 & 70.34 & 59.11 & 100.00 \\
+Constrained{-}FGES & 83.95 & 60.69 & 70.45 & 52.18 & 100.00 \\
+External{-}PC{-}alpha{-}0.05 & 81.16 & 44.78 & 57.71 & 28.71 & 78.00 \\
+DAGMA & 69.34 & 42.99 & 53.07 & 18.57 & 100.00 \\
+FoundCause & 69.41 & 59.91 & 64.31 & 57.72 & 96.00 \\
+TabCausal & 74.20 & 41.44 & 53.18 & 37.59 & 88.00 \\
+\bottomrule
+\end{tabular}
+% All numeric entries except method names are percentages; NA means the condition does not publish directed edges.

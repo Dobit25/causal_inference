@@ -1,0 +1,11 @@
+category,item,value,interpretation
+failure,External-PC-alpha-0.05,11,retained in 50-scenario denominator
+failure,FoundCause,2,retained in 50-scenario denominator
+failure,PC,4,retained in 50-scenario denominator
+failure,TabCausal,6,retained in 50-scenario denominator
+failure,External-PC singular-matrix execution,3,subset of External-PC failures; no repair
+resource_observed,internal worker-hours,7.5637,"10,300 fits"
+resource_observed,external worker-hours,10.4498,200 predictions
+resource_observed,peak internal RAM MiB,1053.54,maximum observed job
+resource_projected,additional full250 worker-hours,72.0540,"41,200 fits + 800 predictions; not authorized"
+resource_projected,additional full250 storage bytes,291732048,linear projection; not authorized
