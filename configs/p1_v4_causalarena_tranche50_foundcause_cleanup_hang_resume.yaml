@@ -1,0 +1,20 @@
+schema_version: fourgraph.p1_v4_causalarena_tranche50_foundcause_cleanup_hang_resume.v1
+checkpoint: P1_V4_CAUSALARENA_TRANCHE50_FOUNDCAUSE_POST_OUTPUT_CLEANUP_HANG_DISPOSITION
+status: AUTHORIZED_MISSING_ONLY_RESUME
+quarantined_identity: semantic_manufacturing_conveyor_vibration_package_damage__rep001
+quarantined_sha256: D62BB5F1EDD87360DAFA994A5DA36377DC9769783C53C87B843F1F904A230116
+decision: ACCEPT_COMPLETE_PREDICTION_POST_OUTPUT_CLEANUP_HANG
+execution:
+  cached_records: 95
+  missing_records: 57
+  concurrency: 2
+  timeout_seconds: 1800
+  per_job_memory_bytes: 6442450944
+  minimum_free_memory_bytes: 2147483648
+  automatic_retry: false
+  schedule: group_FoundCause_first_then_other_methods
+outputs:
+  disposition: data/manifests/p1_v4_causalarena_tranche50_foundcause_cleanup_hang_disposition.json
+  resume_plan: data/manifests/p1_v4_causalarena_tranche50_post_cleanup_resume_plan.json
+  authorization: data/manifests/p1_v4_causalarena_tranche50_post_cleanup_resume_authorization.json
+
