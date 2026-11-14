@@ -1,0 +1,21 @@
+schema_version: fourgraph.p1_v4_causalarena_tranche50_external_baseline_interruption_resume.v1
+checkpoint: P1_V4_CAUSALARENA_TRANCHE50_EXTERNAL_BASELINE_INTERRUPTION_DISPOSITION_AND_RESUME
+status: AUTHORIZED_MISSING_ONLY_RESUME
+parents:
+  config: configs/p1_v4_causalarena_tranche50_incremental38_external_baselines.yaml
+  plan: data/manifests/p1_v4_causalarena_tranche50_incremental38_external_baseline_plan.json
+execution:
+  cached_records: 6
+  missing_records: 146
+  concurrency: 1
+  per_logical_job_timeout_seconds: 1800
+  job_memory_bytes: 6442450944
+  minimum_free_memory_bytes: 2147483648
+  automatic_retry: false
+  stop_on_resource_or_launch_error: true
+outputs:
+  disposition: data/manifests/p1_v4_causalarena_tranche50_external_baseline_interruption_disposition.json
+  resume_plan: data/manifests/p1_v4_causalarena_tranche50_external_baseline_resume_plan.json
+  authorization: data/manifests/p1_v4_causalarena_tranche50_external_baseline_resume_authorization.json
+  report: reports/p1_v4_causalarena_tranche50_external_baseline_interruption_disposition.md
+
