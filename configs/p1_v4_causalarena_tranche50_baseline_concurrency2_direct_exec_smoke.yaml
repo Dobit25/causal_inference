@@ -1,0 +1,22 @@
+schema_version: fourgraph.p1_v4_causalarena_tranche50_baseline_concurrency2_direct_exec_smoke.v1
+checkpoint: P1_V4_CAUSALARENA_TRANCHE50_BASELINE_CONCURRENCY2_DIRECT_EXEC_FINAL_SMOKE
+status: AUTHORIZED_EXACT_TWO_JOB_FINAL_SMOKE
+parent_audit: data/manifests/p1_v4_causalarena_tranche50_baseline_concurrency2_smoke_v2_audit.json
+direct_python: D:/Coding/Anaconda/envs/causalarena_foundcause/python.exe
+exact_identities:
+  - semantic_cybersecurity_and_it_operations_backup_frequency_ransomware_loss__rep000
+  - semantic_cybersecurity_and_it_operations_dns_cache_ttl_failover_latency__rep000
+limits:
+  concurrency: 2
+  timeout_seconds: 1800
+  per_job_memory_bytes: 6442450944
+  minimum_free_memory_bytes: 2147483648
+  minimum_free_memory_before_pair_bytes: 7516192768
+  automatic_retry: false
+outputs:
+  root: results/raw/p1_v4_causalarena_tranche50_baseline_concurrency2_direct_exec_smoke
+  audit: data/manifests/p1_v4_causalarena_tranche50_baseline_concurrency2_direct_exec_smoke_audit.json
+  resume_plan: data/manifests/p1_v4_causalarena_tranche50_baseline_concurrency2_direct_exec_resume_plan.json
+  authorization: data/manifests/p1_v4_causalarena_tranche50_baseline_concurrency2_direct_exec_authorization.json
+  report: reports/p1_v4_causalarena_tranche50_baseline_concurrency2_direct_exec_smoke.md
+
