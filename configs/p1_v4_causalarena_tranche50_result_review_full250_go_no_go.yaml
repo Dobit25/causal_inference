@@ -1,0 +1,40 @@
+schema_version: fourgraph.p1_v4_causalarena_tranche50_result_review_full250_go_no_go.v1
+checkpoint: P1_V4_CAUSALARENA_TRANCHE50_RESULT_REVIEW_AND_FULL250_GO_NO_GO
+parents:
+  exact_inputs: data/manifests/p1_v4_causalarena_tranche50_exact_inputs.jsonl
+  baseline_predictions_new38: data/manifests/p1_v4_causalarena_tranche50_incremental38_external_baseline_audit.json
+  metric_dataset: data/manifests/p1_v4_causalarena_tranche50_reference_metric_dataset.jsonl
+  metric_results: data/manifests/p1_v4_causalarena_tranche50_reference_metric_results.json
+  scoring_audit: data/manifests/p1_v4_causalarena_tranche50_reference_scoring_audit.json
+  internal_tranche12_audit: data/manifests/p1_v4_causalarena_tranche12_final_execution_audit.json
+  internal_incremental38_audit: data/manifests/p1_v4_causalarena_tranche50_incremental38_final_execution_audit.json
+review:
+  files: 50
+  scenarios: 50
+  full_benchmark_files: 250
+  paired_bootstrap_replicates: 10000
+  paired_bootstrap_seed: 2026111401
+  comparisons:
+    - [Bootstrap-BOSS, FoundCause]
+    - [Single-BOSS, FoundCause]
+    - [Ensemble-3-of-5, PC]
+    - [Ensemble-3-of-5, DAGMA]
+    - [Ensemble-3-of-5, TabCausal]
+    - [Constrained-BOSS, PC]
+    - [Constrained-BOSS, DAGMA]
+    - [Constrained-BOSS, TabCausal]
+decision:
+  allowed: [STOP_AT_50_FOR_PAPER, GO_FULL_250, INCONCLUSIVE_TARGETED_SENSITIVITY]
+  selected: STOP_AT_50_FOR_PAPER
+  reason: paired_advantages_are_clear_across_all_50_scenarios_and_full250_is_not_required_for_the_primary_descriptive_benchmark
+outputs:
+  review_results: data/manifests/p1_v4_causalarena_tranche50_result_review_decision.json
+  audit: data/manifests/p1_v4_causalarena_tranche50_result_review_full250_go_no_go_audit.json
+  report: reports/p1_v4_causalarena_tranche50_result_review_full250_go_no_go.md
+boundary:
+  new_fits: 0
+  new_baseline_predictions: 0
+  reference_graph_decodes: 0
+  semantic_api_calls: 0
+  p1v4_holdout_access: 0
+  full250_authorized: false
