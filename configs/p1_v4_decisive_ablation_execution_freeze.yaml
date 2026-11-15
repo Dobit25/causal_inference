@@ -1,0 +1,59 @@
+checkpoint: P1_V4_DECISIVE_ABLATION_REPLAY_AND_SCORING_EXECUTION_FREEZE
+status: OFFLINE_FREEZE_ONLY
+cache_audit: data/manifests/p1_v4_decisive_ablation_cache_audit.json
+statistical_plan: data/manifests/p1_v4_validation_look160_statistical_plan.json
+semantic_plan: data/manifests/p1_v4_validation_look160_mini_semantic_plan_v2.json
+frozen_groups: data/manifests/p1_v4_validation_look160_six_vote_groups.jsonl
+frozen_votes: data/manifests/p1_v4_validation_look160_pair_rescore.jsonl
+effective_responses: data/manifests/p1_v4_validation_look160_effective_responses.jsonl
+parent_conditions: [Constrained-BOSS, Constrained-FGES]
+policies: [six_prompt_reference, parser_only, one_prompt_P1, naive_P1, confirmation_off]
+scope:
+  validation_scenes: 160
+  full_partial_inputs: 320
+  ambiguous_inputs: 120
+  parent_graphs: 320
+  planned_replay_units: 4400
+  expected_edge_records: 29990
+rules:
+  output: immutable_parent_evidence_overlay
+  semantic_global_conflict: suppress_entire_semantic_step_as_frozen_reference
+  reference_and_confirmation_off: frozen_six_vote_groups_VERY_HIGH_HIGH
+  one_prompt: P1_valid_DIRECTED_only
+  naive: P1_schema_mapping_only_no_evidence_acceptance
+  parser: existing_public_template_grammar_unique_direction_no_conflicting_clause
+  closure: forbidden
+  missing_cache: BLOCKED_not_abstain
+  keep_original_shared_prompt_context: true
+  historical_outputs: immutable
+  certification_or_gate_revisions: forbidden
+  study_role: exploratory_post_validation_ablation
+  blocked_full_parent: [Single-BOSS, Bootstrap-BOSS]
+  intersection_study: BLOCKED_PENDING_SEPARATE_DESIGN_APPROVAL
+  new_evidence_calls: not_authorized
+uncertainty:
+  bootstrap_unit: paired_scene_all_edges_together
+  repetitions: 10000
+  seed: 2026111501
+  primary_parent: Constrained-BOSS
+  family_size: 12
+  currently_estimable_contrasts: 8
+  blocked_reserved_contrasts: 4
+  alpha_not_reallocated: true
+  robustness_parent: descriptive_pointwise_only_no_confirmatory_claim
+  zero_error_bootstrap_interval: descriptive_not_a_zero_population_risk_guarantee
+  precision_tolerance: 0.01
+  practical_coverage_recall_difference: 0.02
+  no_certification_claim: true
+outputs:
+  plan: data/manifests/p1_v4_decisive_ablation_execution_plan.json
+  freeze_audit: data/manifests/p1_v4_decisive_ablation_execution_freeze_audit.json
+  report: reports/p1_v4_decisive_ablation_execution_freeze.md
+  replay: data/manifests/p1_v4_decisive_ablation_replayed_outputs.jsonl
+  score: data/manifests/p1_v4_decisive_ablation_metric_results.json
+authorization:
+  replay_status: AUTHORIZED_DECISIVE_ABLATION_REPLAY_ONLY
+  score_status: AUTHORIZED_DECISIVE_ABLATION_ORACLE_SCORING
+  new_artifact_required_each_stage: true
+  current_replay_authorized: false
+  current_oracle_authorized: false
