@@ -1,0 +1,5 @@
+publication_state,parent_edge,semantic_rule,published_output,provenance
+certified_compelled,Parent directed,Mini automatic direction matches parent direction,Publish parent direction,Statistical parent + semantic confirmation
+certified_semantic_orientation,Parent undirected,Mini VERY_HIGH or HIGH direction,Publish semantic direction,Semantic evidence
+parent_compelled_unconfirmed,Parent directed,No matching automatic confirmation or conflict,Keep adjacency unresolved,Framework abstention
+unresolved_parent_undirected,Parent undirected,"MEDIUM, UNCERTAIN, CONFLICT, or invalid pair",Keep adjacency unresolved,Framework abstention

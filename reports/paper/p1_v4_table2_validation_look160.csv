@@ -1,0 +1,3 @@
+variant,scenes,correct,published,point_precision_pct,scene_mean_coverage_pct,scene_mean_abstention_pct,semantic_selected,certified_compelled,high_contributing_scenes,overall_certified,valid_overlays
+Full,160,889,889,100.00,80.70,19.30,413,476,37,NO,160/160
+Partial,160,513,513,100.00,46.96,53.04,253,260,18,NO,160/160

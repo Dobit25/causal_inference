@@ -1,0 +1,42 @@
+schema_version: fourgraph.p1_v4_manuscript_draft_v1_build.v1
+checkpoint: P1_V4_MANUSCRIPT_DRAFT_V1_AND_CORE_FIGURES_TABLES_BUILD
+parents:
+  evidence_snapshot: data/manifests/p1_v4_paper_evidence_snapshot.json
+  evidence_audit: data/manifests/p1_v4_paper_evidence_synthesis_manuscript_plan_audit.json
+  claim_matrix: reports/paper/p1_v4_claim_evidence_matrix.csv
+  manuscript_plan: reports/paper/p1_v4_manuscript_plan.md
+  architecture: data/manifests/p1_v4_final_architecture_precalibration_amendment.json
+  validation_response_freeze: data/manifests/p1_v4_validation_look160_response_freeze_rescore_audit.json
+  validation_results: data/manifests/p1_v4_validation_look160_corrected_overlay_results_v1.json
+  validation_disposition: data/manifests/p1_v4_validation_look160_descriptive_disposition_audit.json
+  causalarena_review: data/manifests/p1_v4_causalarena_tranche50_result_review_decision.json
+  causalarena_package: data/manifests/p1_v4_causalarena_tranche50_paper_result_package.json
+  figure3: reports/paper/p1_v4_causalarena_tranche50_forest_plot.svg
+  table3: reports/paper/p1_v4_causalarena_tranche50_main_table.tex
+  prompt: prompts/p1_semantic_sentence_ids_v1.md
+  schema: schemas/semantic_sentence_id_response_v1.schema.json
+outputs:
+  manuscript: reports/paper/p1_v4_manuscript_draft_v1.md
+  figure1: reports/paper/p1_v4_figure1_framework_pipeline.svg
+  figure1_png: reports/paper/p1_v4_figure1_framework_pipeline.png
+  figure2: reports/paper/p1_v4_figure2_validation_selective_performance.svg
+  figure2_png: reports/paper/p1_v4_figure2_validation_selective_performance.png
+  table1_csv: reports/paper/p1_v4_table1_publication_states.csv
+  table1_tex: reports/paper/p1_v4_table1_publication_states.tex
+  table2_csv: reports/paper/p1_v4_table2_validation_look160.csv
+  table2_tex: reports/paper/p1_v4_table2_validation_look160.tex
+  supplementary_outline: reports/paper/p1_v4_supplementary_outline.md
+  incident_appendix: reports/paper/p1_v4_incident_appendix.md
+  reproducibility_checklist: reports/paper/p1_v4_reproducibility_checklist.md
+  release_manifest: data/manifests/p1_v4_manuscript_v1_clean_release_manifest.json
+  audit: data/manifests/p1_v4_manuscript_draft_v1_build_audit.json
+  report: reports/p1_v4_manuscript_draft_v1_build.md
+boundaries:
+  new_metrics: 0
+  new_fits: 0
+  semantic_api_calls: 0
+  oracle_access: 0
+  p1v4_holdout_access: 0
+  full250_authorized: false
+  bibliography_status: provisional_requires_source_audit_before_submission
+  release_policy: whitelist_only_no_bulk_git_add
