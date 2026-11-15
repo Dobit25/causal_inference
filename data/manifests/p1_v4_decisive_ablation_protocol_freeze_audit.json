@@ -1,0 +1,35 @@
+{
+  "boundaries": {
+    "api_calls": 0,
+    "fits": 0,
+    "holdout_access": 0,
+    "metrics_computed": 0,
+    "new_scenes": 0,
+    "oracle_reference_decodes": 0
+  },
+  "cache_inventory": {
+    "all_groups_have_six_prompt_ids": true,
+    "by_variant": {
+      "ambiguous": 834,
+      "full": 1104,
+      "partial": 1104
+    },
+    "duplicate_groups": 0,
+    "groups": 3042,
+    "parent_required_pair_set_comparison": "PENDING_SEPARATE_ADMISSIBILITY_AUDIT",
+    "raw_cache_integrity": "NOT_RECHECKED_BY_GROUP_INVENTORY",
+    "scenes": 160
+  },
+  "checkpoint": "P1_V4_PAPER_CONTRIBUTION_GAP_AND_DECISIVE_ABLATION_PROTOCOL_FREEZE",
+  "execution_gate": "BLOCKED_UNTIL_PARENT_PAIR_COVERAGE_AND_RAW_CACHE_AUDIT",
+  "hashes": {
+    "data/manifests/p1_v4_paper_evidence_snapshot.json": "CD755E8C09FAD93E64517F3A173E8D716FB9983241DE610CADA9A93E0F10F210",
+    "data/manifests/p1_v4_validation_look160_response_freeze.json": "B0B131142542AF4BF7C567BD753DD698F222D8FD2966A59E88D5CD83D7FEADE5",
+    "data/manifests/p1_v4_validation_look160_six_vote_groups.jsonl": "ECCD195328E20BECA915DD4BF1293C4DA372A9DB26FFA9A9CE2DC0C6A70E09CB",
+    "reports/paper/p1_v4_decisive_ablation_protocol.md": "9447996BC16AE6B5186EFF4B49B6F73253B1A50886247AF8FC2D09775E02B869",
+    "scripts/freeze_p1_v4_decisive_ablation_protocol.py": "DA2F81B1F2200089C601F986B94C4DFBA54527E63D9FCA944ABA0CAF06F1B685",
+    "src/fourgraph/p1_stories.py": "73915B96BBD7E690FB95E6C7D8CDAB7B88C815655255FEC54E31597BED6A1F81",
+    "src/fourgraph/semantic_sentence_id_contract.py": "6F2B3F84EBD5CBD95FAFFD11E9C78253BC39F0C3BD26BB4E9C52B679602F8BD9"
+  },
+  "status": "PASS_DESIGN_FREEZE_ONLY"
+}
