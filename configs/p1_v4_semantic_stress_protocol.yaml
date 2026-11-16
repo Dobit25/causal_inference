@@ -1,0 +1,68 @@
+checkpoint: P1_V4_SEMANTIC_STRESS_PROTOCOL_AND_ANNOTATION_CONTRACT_FREEZE
+status: DESIGN_AND_LABEL_SCHEMA_ONLY_GOLD_NOT_FROZEN
+research_question: Useful supported directions beyond strong simpler extractors at comparable risk and acceptable cost
+cohort:
+  evaluation_scenarios: 120
+  scenarios_per_stratum: 20
+  strata: [paraphrase_passive, multi_sentence, negation_hypothesis, association_indirect, conflicting_sources, missing_evidence]
+  renderings: [neutral_aliases, meaningful_names]
+  domains: [simple_engineering, production_process, elementary_physics]
+  requested_pairs_per_input: 1
+  id_prefix: P1V4ST
+  seed_namespace: P1V4_SEMANTIC_STRESS_20261116_V1
+  ids_are_reservations_not_materialized_scenes: true
+  no_reuse_of_validation_or_holdout: true
+annotation:
+  independent_human_annotators: 2
+  third_human_adjudicator_for_unresolved_disagreements: required
+  blind_to_model_outputs: true
+  blind_to_design_stratum_and_other_annotator: true
+  annotator_is_not_text_author: true
+  no_label_inference_from_intended_stratum: true
+  evaluate_each_rendering_independently: true
+  text_support_truth_separate_from_causal_truth: true
+  gold_before_predictions: true
+  label_schema: schemas/p1_v4_semantic_stress_annotation.schema.json
+comparators:
+  template_parser: frozen_historical_comparator_only
+  general_rule_extractor: BLOCKED_EXACT_IMPLEMENTATION_PENDING
+  small_language_extractor: BLOCKED_MODEL_VERSION_TRAINING_THRESHOLD_PENDING
+  mini_model: gpt-5.4-mini-2026-03-17
+  reasoning_effort: medium
+  P1_is_subset_of_P1_to_P6: true
+  statistical_only: BLOCKED_UNTIL_MATCHED_OBSERVATIONAL_INPUT_AND_PARENT_PLAN
+validation:
+  tier1: schema_mapping_sentence_ids_only_no_semantic_gold_access
+  tier2: BLOCKED_INDEPENDENT_VERIFIER_IMPLEMENTATION_PENDING
+  historical_regex_is_not_gold: true
+  raw_vs_filtered_reported_separately: true
+metrics:
+  primary: [text_direction_precision, publication_coverage, abstention, supported_direction_recall, unsupported_direction_rate]
+  secondary: [evidence_span_precision_recall, label_confusion, conflict_detection, wrong_source_vs_SCM_disagreement, cost, latency]
+  annotate_agreement_before_adjudication: [raw_agreement, Cohen_kappa, disagreement_count]
+  bootstrap_cluster: scenario_keep_renderings_prompts_edges_together
+  bootstrap_repetitions: 10000
+  bootstrap_seed: 2026111601
+  primary_contrasts: [Mini_P1_vs_general_rule, Mini_P1_vs_small_extractor, Mini_six_vs_Mini_P1]
+  multiplicity: Bonferroni_three_per_metric_family_not_joint_over_all_metrics
+  precision_margin: 0.01
+  useful_coverage_gain: 0.02
+  risk_coverage_thresholds: prefreeze_before_evaluation_no_test_tuning
+  descriptive_stress_test_not_population_certification: true
+budget:
+  new_calls_now: 0
+  new_fits_now: 0
+  maximum_future_study_calls: 1440
+  future_synthetic_preflight_calls: 1_separate_authorization
+  exact_token_dollar_envelope: BLOCKED_RENDERING_AND_PROVIDER_PREFLIGHT_PENDING
+gates_before_API:
+  - corpus_text_sources_alias_maps_sentence_boundaries_and_hashes_frozen
+  - two_independent_annotation_exports_and_adjudication_signed_and_hash_frozen
+  - baselines_verifier_prompt_schema_exact_versions_and_thresholds_frozen
+  - no_gold_access_by_predictors_or_verifiers
+  - readiness_tests_and_new_explicit_live_authorization
+boundaries:
+  API: forbidden
+  discovery: forbidden
+  new_Oracle_or_holdout: forbidden
+  original_P1V4_results: immutable

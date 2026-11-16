@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Human semantic stress annotation, not a model response schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["input_id", "text_sha256", "annotator_id", "direction", "directness", "epistemic_status", "evidence_sentence_ids", "evidence_spans", "rationale", "blind_attestation"],
+  "properties": {
+    "input_id": {"type":"string", "pattern":"^P1V4ST[0-9]{3}/(neutral_aliases|meaningful_names)$"},
+    "text_sha256": {"type":"string", "pattern":"^[A-F0-9]{64}$"},
+    "annotator_id": {"type":"string", "minLength":1},
+    "direction": {"enum":["A_TO_B", "B_TO_A", "NO_SUPPORTED_DIRECT_DIRECTION", "CONFLICT", "UNRESOLVED_ANNOTATION"]},
+    "directness": {"enum":["DIRECT", "INDIRECT", "ASSOCIATION_ONLY", "NOT_ESTABLISHED", "MIXED_OR_CONFLICTING"]},
+    "epistemic_status": {"enum":["ASSERTED", "NEGATED", "HYPOTHETICAL", "UNCERTAIN", "CONFLICTING", "ABSENT"]},
+    "evidence_sentence_ids": {"type":"array", "uniqueItems":true, "items":{"type":"string"}},
+    "evidence_spans": {"type":"array", "items":{"type":"object", "additionalProperties":false, "required":["start", "end", "quote"], "properties":{"start":{"type":"integer", "minimum":0},"end":{"type":"integer", "minimum":1},"quote":{"type":"string", "minLength":1}}}},
+    "rationale": {"type":"string", "minLength":1},
+    "blind_attestation": {"const":true}
+  }
+}
