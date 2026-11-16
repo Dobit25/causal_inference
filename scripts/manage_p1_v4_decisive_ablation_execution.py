@@ -47,10 +47,17 @@ def audit_replay():
     # Frozen runner writes this output only after two full byte-identical replays.
     # Verify canonical serialization here without a redundant third CPDAG enumeration.
     if path.read_bytes()!=b''.join(runner.canon(r) for r in records):raise RuntimeError('serialization mismatch')
+    runtime_path=ROOT/(PREFIX+'validation_cache_runtime_audit.json')
+    runtime=json.loads(runtime_path.read_text()) if runtime_path.exists() else None
+    if runtime is not None:
+        assert runtime['status']=='PASS_EXACT_VALIDATOR_MEMOIZED_DOUBLE_REPLAY'
+        assert runtime['replay_sha256']==runner.sha(path) and runtime['scientific_changes']==0
     result={'status':'PASS_REPLAY_FROZEN','replay_units':len(records),'edge_records':29990,
         'replay_sha256':runner.sha(path),'byte_for_byte_replay':'PASS','historical_reference_parity_units':880,
         'parent_immutability_units':4400,'plan_sha256':audit['plan_sha256'],
         'oracle_access':0,'api_calls':0,'fits':0,'metrics_computed':0,'holdout_access':0}
+    if runtime is not None:
+        result['technical_runtime_audit_sha256']=runner.sha(runtime_path)
     save('replay_audit',result)
     return result
 

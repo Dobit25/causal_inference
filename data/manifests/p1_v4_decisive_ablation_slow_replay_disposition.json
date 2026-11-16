@@ -1,0 +1,19 @@
+{
+  "status": "DISPOSITIONED_TECHNICAL_REDUNDANT_VALIDATION",
+  "date": "2026-11-16",
+  "original_process_id": 24040,
+  "original_environment": "cau",
+  "original_command": "scripts/run_p1_v4_decisive_ablation.py replay --authorization data/manifests/p1_v4_decisive_ablation_replay_authorization.json",
+  "last_observed_cpu_seconds_lower_bound": 973.921875,
+  "original_process_stopped_after_exact_command_identity_check": true,
+  "original_attempt_exit_code_after_stop": 1,
+  "original_partial_output_file_written": false,
+  "original_scientific_outputs_accepted": 0,
+  "cause": "Repeated factorial exact CPDAG validation of identical immutable parent graphs; not algorithm failure, provider failure or a graph repair",
+  "disposition": "Exact-validator memoization via separately hashed technical adapter and successor scoped authorization; preserve frozen source files",
+  "successor_runtime_audit": "data/manifests/p1_v4_decisive_ablation_validation_cache_runtime_audit.json",
+  "scientific_changes": 0,
+  "api_calls": 0,
+  "oracle_access_during_replay": 0,
+  "historical_artifacts_deleted_or_overwritten": false
+}

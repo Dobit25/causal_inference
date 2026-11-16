@@ -62,7 +62,7 @@ def main():
         c=counts[k]
         lines.append(f"| {parent} / {variant} | {policy} | {c['correct']}/{c['published']} | {fmt(m['micro']['precision'])} | {fmt(m['micro']['coverage'])} | {fmt(m['macro']['coverage'])} | {fmt(m['macro']['abstention'])} | {fmt(m['micro']['reference_recall'])} |")
     lines+=['','## Paired differences against six-prompt reference (percentage points)',
-        'Primary Constrained-BOSS family reserves 12 comparisons; no alpha reallocation for four blocked comparisons. FGES is descriptive robustness only. Intervals refer to micro-ratio differences under paired scene resampling, not independent edges or prompts.',
+        'Primary Constrained-BOSS family reserves 12 comparisons per metric family; no alpha reallocation for four blocked comparisons. This is not simultaneous familywise control across all different metrics. FGES is descriptive robustness only. Intervals refer to micro-ratio differences under paired scene resampling, not independent edges or prompts.',
         '', '| Contrast | Metric | Difference pp | Pointwise 95% CI pp | Familywise-12 CI pp |',
         '|---|---|---:|---:|---:|']
     for k,metrics in sorted(results['paired_intervals'].items()):
