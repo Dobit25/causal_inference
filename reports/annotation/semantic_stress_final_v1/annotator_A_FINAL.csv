@@ -1,0 +1,543 @@
+﻿input_id,text_sha256,pair_A,pair_B,numbered_text,annotator_id,direction,directness,epistemic_status,evidence_sentence_ids,evidence_spans,rationale,blind_attestation
+P1V4ST094/neutral_aliases,E579FBD9FFEBA013AF248CCEA36EE55A1FFCB6D7C75349E61A8F99ED49CD11B3,Quantity K,Quantity M,"[S001] The two current process maps disagree about Quantity K and Quantity M.
+[S002] One shows the first directly causing the second and explicitly excludes the reverse; the other shows the reverse and explicitly excludes the first path.
+[S003] Both maps have the same approval level.",,,,,,,,
+P1V4ST039/meaningful_names,79DFA487BD4503F3B5EB338EA326906826F1A804B80CFEFC0ECF8C1BC4AF379F,drive signal,actuator response,"[S001] The test procedure changes drive signal first.
+[S002] This adjustment acts directly on the designated recipient.
+[S003] The recipient is actuator response.",,,,,,,,
+P1V4ST107/neutral_aliases,108817F999F0F7A2A223D90DF38A3EEF069047F72A8BD0556AF9ED814EE6049A,Quantity K,Quantity M,"[S001] The north panel shows Quantity K.
+[S002] The south panel shows Quantity M, according to the operator's layout note.",,,,,,,,
+P1V4ST095/meaningful_names,025202FD9D788FAE54E2AAAC800BC840126E28D2812BACD0E8E807B31812DDA3,input setting,measured response,"[S001] Two equally vetted lab notes make incompatible claims about measured response and input setting.
+[S002] One supports a direct effect from the first to the second; the other rules that effect out.
+[S003] No adjudication follows.",,,,,,,,
+P1V4ST005/neutral_aliases,306D2E72B98A9133B4A7665CF9EC52F19A492ED2A0CC3D156656B94667B97E6B,Quantity K,Quantity M,"[S001] A change in Quantity M directly modulates Quantity K in the test fixture.
+[S002] The logger tracks Quantity R independently.",,,,,,,,
+P1V4ST015/neutral_aliases,5328610BEF0BB73A1A5F0A60842D232BF43E1A986B4A1BC2ABFCB0E02F7FB701,Quantity K,Quantity M,"[S001] The engineering note says that varying Quantity K directly alters Quantity M.
+[S002] The note places no intermediate component on this path.",,,,,,,,
+P1V4ST014/neutral_aliases,618C4BE62153A1AEEA4EAB753548C05E8D2D90BB1D2369F4EC73E86692AC070F,Quantity K,Quantity M,"[S001] For this operating mode, Quantity M is directly controlled by Quantity K.
+[S002] The operator's checklist also includes Quantity R.",,,,,,,,
+P1V4ST115/meaningful_names,14FE66C46CCFD95DD052C514345474440F49C45AA16E6F078727B778D58861F5,feed setting,output reading,"[S001] The batch record has one column for feed setting and another for output reading.
+[S002] A clerk entered values from the instrument sheet.",,,,,,,,
+P1V4ST083/neutral_aliases,B41EB1FB159B8FE55CFB6A282C353BDCD0379F86FA0DCF6C5522AB6C4E400D94,Quantity K,Quantity M,"[S001] Two equally supported test summaries address Quantity K and Quantity M.
+[S002] One asserts a direct effect from the first to the second; the other explicitly denies that effect.
+[S003] The discrepancy remains unresolved.",,,,,,,,
+P1V4ST000/meaningful_names,289EB58EEA00CD03157EF68F21DF84AAD680685E178782B2488B6C6DA7CFF7AC,drive signal,actuator response,"[S001] In the bench controller, drive signal governs actuator response directly.
+[S002] The calibration log records sensor offset on a separate channel.",,,,,,,,
+P1V4ST008/meaningful_names,59A0FA59E2E1218B943B693D20FEB94B7C024973BABB2EBFC526A29C3B3587E9,input setting,measured response,"[S001] The panel documentation describes input setting as the direct driver of measured response.
+[S002] It separately inventories intermediate signal.",,,,,,,,
+P1V4ST084/neutral_aliases,C1E5A1574D50110E0764843410C0F4A71683D0FCEF7F781BDB10DEF501E824C1,Quantity K,Quantity M,"[S001] The maintenance manual and its equally vetted supplement disagree about Quantity M and Quantity K.
+[S002] One gives only the first a direct causal role over the second; the other gives only the second that role over the first.
+[S003] Both remain current in the file.",,,,,,,,
+P1V4ST063/meaningful_names,7F1778ACD37675EB393F8EB726C96B2A44A0B1BF587437F981739273DFCF7428,drive signal,actuator response,"[S001] The inspection sheet reports a correlation between drive signal and actuator response.
+[S002] It offers no causal direction or direct mechanism for the pair.",,,,,,,,
+P1V4ST098/meaningful_names,3B4DE166F17BA55DE539F360D55303448352DFC45637BD5C038D1BF556D2EFEA,input setting,measured response,"[S001] A pair of equally reviewed schematics conflicts.
+[S002] One connects input setting directly to measured response as its cause and bars the reverse; the other connects measured response to input setting and bars the first path.
+[S003] The revision log has no resolution.",,,,,,,,
+P1V4ST110/neutral_aliases,D20C6770117BC934A7A51E5D16ABAF677BEDEC307750CECC62F64386CBB4E933,Quantity K,Quantity M,"[S001] The morning checklist records Quantity K at 09:00.
+[S002] The afternoon checklist has a separate entry for Quantity M.",,,,,,,,
+P1V4ST109/neutral_aliases,2E11BDDA570C25E1EF25273E6C281F0F0943FF0970D0D787471A109F788CBD9C,Quantity K,Quantity M,"[S001] The report archive stores a value under Quantity K.
+[S002] A second table in that archive stores a value under Quantity M.",,,,,,,,
+P1V4ST012/meaningful_names,6585C9B447F7D792A31E25BAF4109C421D1316C870E56512EB74600922597166,drive signal,actuator response,"[S001] The test rig routes the influence of actuator response straight to drive signal.
+[S002] A separate display shows sensor offset.",,,,,,,,
+P1V4ST057/neutral_aliases,FCC0A0E6D4E58860A2D574EB3DBF2D0015C5BB7069CF72D803B9844CD22030BB,Quantity K,Quantity M,"[S001] The maintenance ticket asks if Quantity K responds directly to Quantity M.
+[S002] It records an open question, with no observed effect reported.",,,,,,,,
+P1V4ST111/meaningful_names,6C7516D14E2A2FE5FFC0D471F13002ABD0747AC198E268BBD77063C47C14F884,drive signal,actuator response,"[S001] Both drive signal and actuator response appear in the equipment index.
+[S002] The index provides their channel locations and inspection dates.",,,,,,,,
+P1V4ST016/meaningful_names,63EDAC7C7DEBF0D950B990E4885B8906E08536A1D2B0CF0C895919E4B008916A,feed setting,output reading,"[S001] The wiring description assigns feed setting a direct role in setting output reading.
+[S002] The spare channel records intermediate stage.",,,,,,,,
+P1V4ST113/neutral_aliases,744BA34A9631CB6826EBCA794CD51C1A4625062E2791309FA0BE675635584F80,Quantity K,Quantity M,"[S001] The display guide places Quantity K on the first screen.
+[S002] Its next page shows where to find Quantity M.",,,,,,,,
+P1V4ST028/meaningful_names,89361DB1A38BA43894A000867AC26CF5E40D77D6BD8E7CE12C0C07F38786DC08,feed setting,output reading,"[S001] The operating guide labels feed setting the initiating control.
+[S002] Its direct effect appears in output reading.",,,,,,,,
+P1V4ST034/neutral_aliases,755E785C233F09C4DAF76F87C9BDA6FC3CA757A42217A27A59C7A2BD6712C1E1,Quantity K,Quantity M,"[S001] The maintenance record treats Quantity M as the upstream control.
+[S002] Its direct response is recorded under Quantity K.",,,,,,,,
+P1V4ST089/meaningful_names,4FA2E8CF014D4D5C00914F64F5336C2AB5471A4923DA7571D4A25C6C8D536FBF,input setting,measured response,"[S001] The two signed engineering statements conflict.
+[S002] One attributes a direct effect on measured response to input setting; the other expressly rejects that attribution.
+[S003] Neither statement has been withdrawn.",,,,,,,,
+P1V4ST007/meaningful_names,DA51F8057229666A4CC12BDABF6B41C21A3B2A8F8850E24CFFBB5A6AD432572D,feed setting,output reading,"[S001] The operator's adjustment of feed setting directly shifts output reading.
+[S002] The maintenance sheet identifies no intervening stage.",,,,,,,,
+P1V4ST111/neutral_aliases,DF092EDC27A00B632A91EF02A6460375859B8D37E1F76DCF518479770913CD10,Quantity K,Quantity M,"[S001] Both Quantity K and Quantity M appear in the equipment index.
+[S002] The index provides their channel locations and inspection dates.",,,,,,,,
+P1V4ST089/neutral_aliases,E7DD33853F44DE73BBDA5EFA610F5B77CA848677AFA6A771CEF858A9D20287CA,Quantity K,Quantity M,"[S001] The two signed engineering statements conflict.
+[S002] One attributes a direct effect on Quantity M to Quantity K; the other expressly rejects that attribution.
+[S003] Neither statement has been withdrawn.",,,,,,,,
+P1V4ST041/meaningful_names,7F5D2DC72D6105AFD7E1BC99F279DD2126EE40D1CCD218495C268109D35832EC,input setting,measured response,"[S001] The lab notebook treats a direct effect of input setting on measured response as an untested hypothesis.
+[S002] No confirming run is recorded.",,,,,,,,
+P1V4ST066/neutral_aliases,511DB22B0FD50F5E7FB3A3A08748095BF72B0751CEE3C439F079BEE0081F84E5,Quantity K,Quantity M,"[S001] The morning trend plot places Quantity K alongside Quantity M.
+[S002] Their curves track one another, but the analyst does not assign either a causal role.",,,,,,,,
+P1V4ST109/meaningful_names,680F9DF6A10A563997AAB77B6831E75749804D8B04A0FD0942E0FCAEB11293BA,feed setting,output reading,"[S001] The report archive stores a value under feed setting.
+[S002] A second table in that archive stores a value under output reading.",,,,,,,,
+P1V4ST017/neutral_aliases,A6D5FBA05184B6E830EB30A9AC16942D1EBA89630F6506A7F51C88DA89145A7F,Quantity K,Quantity M,"[S001] The controller update attributes each direct adjustment of Quantity K to Quantity M.
+[S002] The logger records Quantity R separately.",,,,,,,,
+P1V4ST048/meaningful_names,0D8D82AEDEC5AB1945B53BE088F72DD2FCAB7E38BBD134EC032FF3B01FA08218,drive signal,actuator response,"[S001] The shift notes once suggested that actuator response drives drive signal.
+[S002] The signed correction retracts that suggestion without endorsing another direction.",,,,,,,,
+P1V4ST043/neutral_aliases,AB85AF0E801B30A1AE2FFDD2A9E015BA5C64CA93F0F3F89B13A3FDED8D511506,Quantity K,Quantity M,"[S001] The validation note explicitly ruled out the proposed direct effect of Quantity M on Quantity K.
+[S002] It makes no claim about a reverse effect.",,,,,,,,
+P1V4ST058/meaningful_names,1E9A7227BB61A949CF7465987DF332AB1C11AEE11234CF175EAD078BC70A574E,feed setting,output reading,"[S001] The technician considered a direct influence of output reading on feed setting.
+[S002] After measuring intermediate stage, the report still declined to establish that influence.",,,,,,,,
+P1V4ST101/meaningful_names,648F6E6266F75C70DF0AF5A119E6320C1FAC572F44C32218F1A67FDE9B75810C,input setting,measured response,"[S001] The operator wrote down input setting on the left panel.
+[S002] A separate panel displayed measured response during the same inspection.",,,,,,,,
+P1V4ST044/neutral_aliases,4E14E14EE089B8F4A72EB9DD4A00572DF618354FD723C26ABBF3119752DC5E89,Quantity K,Quantity M,"[S001] The design brief assumes that Quantity M would control Quantity K directly if the planned circuit worked.
+[S002] That conditional behavior has not been verified.",,,,,,,,
+P1V4ST118/neutral_aliases,33AAAC197C78F4A33CE938AE9E71FE7454408E08A9F53F51B8DFE5C96B43BCE8,Quantity K,Quantity M,"[S001] The station register catalogs Quantity K, Quantity M, and Quantity R.
+[S002] The entry is limited to their display positions.",,,,,,,,
+P1V4ST078/meaningful_names,617C7ADC62CE9F85DB4E50FB87ECF9DC035BA24B6E245CFB05CA2E4188ABEDC7,drive signal,actuator response,"[S001] The archived plots show drive signal and actuator response changing in tandem.
+[S002] The summary does not say what caused either change.",,,,,,,,
+P1V4ST045/neutral_aliases,905355688843B118DD35C45E1D1CC6F509379C52F186E1C806956CC608FDDA42,Quantity K,Quantity M,"[S001] The technician asks whether Quantity K directly changes Quantity M.
+[S002] The follow-up test is still pending, so the log gives no answer.",,,,,,,,
+P1V4ST038/neutral_aliases,11B2C0FBEA114C814A604C4AA1B9E2DC9A3C897EEF8A395190D812E5FD4563AE,Quantity K,Quantity M,"[S001] The setup log highlights Quantity K as the source of the adjustment.
+[S002] The downstream response is directly caused by that adjustment and is logged as Quantity M.",,,,,,,,
+P1V4ST043/meaningful_names,9D5681BDB1473F322EBC77525808273FE479B15553FFB8EFA158A174DB48CDA6,feed setting,output reading,"[S001] The validation note explicitly ruled out the proposed direct effect of output reading on feed setting.
+[S002] It makes no claim about a reverse effect.",,,,,,,,
+P1V4ST059/neutral_aliases,E5C74B1CC0870740C2302DF2365F133D98EC5002965C56CEFC1CB791F90DAE19,Quantity K,Quantity M,"[S001] A possible direct link from Quantity M to Quantity K appears in the planning notes.
+[S002] No run has yet confirmed or rejected it.",,,,,,,,
+P1V4ST012/neutral_aliases,E7DBA873CFF630B5D547BEBE609F12D0469509DD4CF806A07D775FF02001A791,Quantity K,Quantity M,"[S001] The test rig routes the influence of Quantity M straight to Quantity K.
+[S002] A separate display shows Quantity R.",,,,,,,,
+P1V4ST048/neutral_aliases,97009800E955A789B74B7356B70D4D1B313C412D03F5C2D8E83E44CAD93770AE,Quantity K,Quantity M,"[S001] The shift notes once suggested that Quantity M drives Quantity K.
+[S002] The signed correction retracts that suggestion without endorsing another direction.",,,,,,,,
+P1V4ST046/neutral_aliases,72C0F5280EEDCB647EB6BAAE278F5EE6EDDC97D7B8E8DA74B14D84FF5B5CCA4F,Quantity K,Quantity M,"[S001] The inspection report cannot establish that Quantity K causes Quantity M.
+[S002] Although Quantity R was recorded, the team drew no causal conclusion.",,,,,,,,
+P1V4ST040/neutral_aliases,30DF08889DEE8DBB7C9AC718849ADAA2E2A751CE980C7FB455E8A3342C716733,Quantity K,Quantity M,"[S001] A draft service memo proposed that Quantity M might directly set Quantity K.
+[S002] The review sheet says the available checks do not establish that proposal.",,,,,,,,
+P1V4ST086/meaningful_names,413039801042AB774FA746F443F90C0B181F218F3ABED9A3EDDB424998C9B11A,input setting,measured response,"[S001] Two technicians independently signed equally credible accounts.
+[S002] One reports input setting directly changing measured response but denies a reverse effect; the other reports measured response directly changing input setting but denies the first effect.
+[S003] The supervisor has not resolved the difference.",,,,,,,,
+P1V4ST046/meaningful_names,6A031C59E70DDF1D4723C4813F90131454AD8E394D72FBB49CD7759A9B7660C8,feed setting,output reading,"[S001] The inspection report cannot establish that feed setting causes output reading.
+[S002] Although intermediate stage was recorded, the team drew no causal conclusion.",,,,,,,,
+P1V4ST099/neutral_aliases,5BB1E9A74B0272ACD5EEC9063A88DFB7B7385FD4F178D0722DA045ACE7F8B4C9,Quantity K,Quantity M,"[S001] The two current test briefs differ on Quantity M and Quantity K.
+[S002] One allows a direct effect only from the first to the second; the other allows it only from the second to the first.
+[S003] Both have equal review standing.",,,,,,,,
+P1V4ST016/neutral_aliases,B82334F583BADD51314A9D4B6B98C4316AA8A6EB71DAC0117F1F2B0D199330D2,Quantity K,Quantity M,"[S001] The wiring description assigns Quantity K a direct role in setting Quantity M.
+[S002] The spare channel records Quantity R.",,,,,,,,
+P1V4ST003/neutral_aliases,70F2495249B05BA6A728E5261F2BD69BFA354F021FFFCB97F2A393B8F82DC138,Quantity K,Quantity M,"[S001] The control diagram assigns Quantity K a direct influence on Quantity M.
+[S002] The inspection sheet also lists Quantity R.",,,,,,,,
+P1V4ST064/meaningful_names,D2D6DFFF3FC71FD2E54D78E1555602CAC2DD8A7E9D428F5B8FB697A42E942E2E,feed setting,output reading,"[S001] In the event ledger, output reading is recorded before feed setting.
+[S002] The reviewer says this ordering alone cannot establish a causal link.",,,,,,,,
+P1V4ST026/meaningful_names,CF144E22FCC0166D47B9F333872E62B022F049EC351C463C50B4DD903F5B5ABA,input setting,measured response,"[S001] The shift record places measured response at the start of the adjustment.
+[S002] That adjustment directly sets the downstream quantity.
+[S003] The quantity is input setting.",,,,,,,,
+P1V4ST053/neutral_aliases,672035785C02AA664185EE7459443D1C8DC82B08E8FCCAAD9FDE93C6AAB71CD6,Quantity K,Quantity M,"[S001] The draft protocol predicts a direct response in Quantity M after varying Quantity K.
+[S002] Its outcome section is blank, and the prediction remains unconfirmed.",,,,,,,,
+P1V4ST068/neutral_aliases,ED3168F6D73F76A77CFFA09C2A3D94DEF566F32F9D2A490E2C7525265C606B5F,Quantity K,Quantity M,"[S001] According to the diagnostic model, Quantity R separately drives Quantity K and Quantity M.
+[S002] The pair's association is attributed to this shared input.",,,,,,,,
+P1V4ST034/meaningful_names,D942C37ADC5BD5710771EA173EA8BF0A5612834F28774DD1CC0ACACD349E9C7D,feed setting,output reading,"[S001] The maintenance record treats output reading as the upstream control.
+[S002] Its direct response is recorded under feed setting.",,,,,,,,
+P1V4ST021/neutral_aliases,24A87F6E7A7F7AB64BBADBEC7795AFACBD0922DF5CE6CB750C4887C81ED7BD3D,Quantity K,Quantity M,"[S001] During setup, the operator varies Quantity M.
+[S002] The resulting change reaches the designated output without a relay.
+[S003] The output is Quantity K.",,,,,,,,
+P1V4ST070/meaningful_names,06322A6EEA8838F71CF46F200D311863684D4F447DA6020283F6DFF83A0FA8B2,feed setting,output reading,"[S001] The timestamp record places feed setting ahead of output reading.
+[S002] Its author warns that timestamps alone do not demonstrate causation.",,,,,,,,
+P1V4ST036/meaningful_names,FD317DFE6DED69E75E8C455BAA18DE95340DCE0BE27835A8CFF57C2A9A86673C,drive signal,actuator response,"[S001] The technician's note starts with drive signal as the manipulated reading.
+[S002] The manipulation directly sets the other reading.
+[S003] That reading is actuator response.",,,,,,,,
+P1V4ST041/neutral_aliases,B3BAA2235747D9608E65F5746A6104BE6CA3893F48A42010B7061E2B641C3688,Quantity K,Quantity M,"[S001] The lab notebook treats a direct effect of Quantity K on Quantity M as an untested hypothesis.
+[S002] No confirming run is recorded.",,,,,,,,
+P1V4ST019/neutral_aliases,D321B480F13D253AF9EBD9861E811EDE12BC895B495F9C588966D19CE3731716,Quantity K,Quantity M,"[S001] A service diagram shows Quantity M being set directly by Quantity K.
+[S002] Its annotation specifies no intervening step.",,,,,,,,
+P1V4ST059/meaningful_names,ECCC0B4A38EA6FB2AB9AECA3709C60CBA766A876DD6300CA6E75D2955AFE5716,input setting,measured response,"[S001] A possible direct link from measured response to input setting appears in the planning notes.
+[S002] No run has yet confirmed or rejected it.",,,,,,,,
+P1V4ST105/meaningful_names,433C68781626D24DB2794BCC0A14F89500600509BD00CAA88BC5EAE2B18EDC73,drive signal,actuator response,"[S001] The stocktake lists the channel names drive signal and actuator response.
+[S002] Their labels were transcribed into the maintenance register.",,,,,,,,
+P1V4ST106/meaningful_names,F48C72BA4E04417891118CD20DCF1E99794C565354819A2888946DC5D3DBC521,feed setting,output reading,"[S001] The calibration form has boxes for feed setting, output reading, and intermediate stage.
+[S002] The clerk checked the labels against the instrument display.",,,,,,,,
+P1V4ST056/meaningful_names,5CAEF8712E8936CC90968AF26635E9203CBA4F8DC25666C3123713AF113E50DE,input setting,measured response,"[S001] The concept drawing relies on the possibility that measured response controls input setting.
+[S002] The team has not tested whether that possibility holds.",,,,,,,,
+P1V4ST003/meaningful_names,DF918114C718E1450EC518B4F5049043DD7AACD76895F42192C5743FA8226862,drive signal,actuator response,"[S001] The control diagram assigns drive signal a direct influence on actuator response.
+[S002] The inspection sheet also lists sensor offset.",,,,,,,,
+P1V4ST009/meaningful_names,7844DB4EC94C77405F59D5B7A45CDEA29BA33B2D382886FF4B58B5A1044483D6,drive signal,actuator response,"[S001] In the commissioning record, drive signal directly causes the observed change in actuator response.
+[S002] The technician also checks sensor offset.",,,,,,,,
+P1V4ST010/meaningful_names,3E053D48E1A2590918CDF8CC7FDBB709D69F1DBB717913EF9173A50EA27D1AA7,feed setting,output reading,"[S001] The process map gives output reading a direct causal role in determining feed setting.
+[S002] This entry concerns the local control loop.",,,,,,,,
+P1V4ST098/neutral_aliases,B2309B2A07518B888AC0D4C6328F24A51A6270781A97A19E07999870CC9858D0,Quantity K,Quantity M,"[S001] A pair of equally reviewed schematics conflicts.
+[S002] One connects Quantity K directly to Quantity M as its cause and bars the reverse; the other connects Quantity M to Quantity K and bars the first path.
+[S003] The revision log has no resolution.",,,,,,,,
+P1V4ST085/meaningful_names,26F74AC0F35FF114B4A312DEC8C5A97486A09717D634E2AF12D2A4C5E04E69D2,feed setting,output reading,"[S001] Two peer-reviewed internal descriptions assign incompatible roles to feed setting and output reading.
+[S002] One says the first directly drives the second and denies the reverse; the other says the second directly drives the first and denies the first path.
+[S003] The archive gives neither priority.",,,,,,,,
+P1V4ST064/neutral_aliases,66D576083A73BEF06A73A0ADC148B17C7ACF79E6CF568290DBCF66F42325DBEA,Quantity K,Quantity M,"[S001] In the event ledger, Quantity M is recorded before Quantity K.
+[S002] The reviewer says this ordering alone cannot establish a causal link.",,,,,,,,
+P1V4ST037/neutral_aliases,F516BE8A581AA2D2A4A8A102C55345E35B2074416B84E0F3BFDBEC0CC11CBD5E,Quantity K,Quantity M,"[S001] The controller map assigns the first stage to Quantity K.
+[S002] It directly sets the named output, Quantity M.",,,,,,,,
+P1V4ST105/neutral_aliases,266B29ABF108A92FA3B59D5AC0C5B1B812209AB17602011BF706D13288A0A304,Quantity K,Quantity M,"[S001] The stocktake lists the channel names Quantity K and Quantity M.
+[S002] Their labels were transcribed into the maintenance register.",,,,,,,,
+P1V4ST005/meaningful_names,B4944502A8D99DE69E36D74656F0E6E662C002648DF90EE5EF5983B87454BDDC,input setting,measured response,"[S001] A change in measured response directly modulates input setting in the test fixture.
+[S002] The logger tracks intermediate signal independently.",,,,,,,,
+P1V4ST092/meaningful_names,8B0B6C6ABDAF5B40424B60EE597CDD2F9CE92D1B67670D9222075012DF5D9E89,input setting,measured response,"[S001] The assembly dossier holds two equally credible causal accounts.
+[S002] One puts a direct arrow from input setting to measured response and excludes its reverse; the other does the opposite.
+[S003] Neither has been selected.",,,,,,,,
+P1V4ST007/neutral_aliases,5053507D1ED0279A529E5F28CE692580245BA964770A561A824E70BF380F25F1,Quantity K,Quantity M,"[S001] The operator's adjustment of Quantity K directly shifts Quantity M.
+[S002] The maintenance sheet identifies no intervening stage.",,,,,,,,
+P1V4ST076/neutral_aliases,564020794E70ACD68CA203311D2F249C96C27C4129C2475549E98EF601B584DB,Quantity K,Quantity M,"[S001] The alarm log shows Quantity M occurring after Quantity K.
+[S002] The technician explicitly treats that sequence as insufficient to infer cause.",,,,,,,,
+P1V4ST075/neutral_aliases,816A976E54F94A1653B1D215316126A8F4A9119AF763DE5C8133B0B62F54565F,Quantity K,Quantity M,"[S001] The service analyst found a statistical relationship between Quantity K and Quantity M.
+[S002] The record does not determine whether either drives the other.",,,,,,,,
+P1V4ST100/neutral_aliases,9AA485E05D7532A627150BAC01EBC4EC8B28EF0B514A1E0ADA5D9CCC92AD037B,Quantity K,Quantity M,"[S001] The instrument inventory lists Quantity K, Quantity M, and Quantity R.
+[S002] A technician verified the channel names during the morning check.",,,,,,,,
+P1V4ST038/meaningful_names,FAB9F437ECBD1FCF2D87A8B4917717C6DC65A37FE83A81A9341A589930C1A42C,input setting,measured response,"[S001] The setup log highlights input setting as the source of the adjustment.
+[S002] The downstream response is directly caused by that adjustment and is logged as measured response.",,,,,,,,
+P1V4ST019/meaningful_names,647BDBBC86A5797291550B8EE82E74DF5476B6D76ED7F2AB058A1233A1A8DC72,feed setting,output reading,"[S001] A service diagram shows output reading being set directly by feed setting.
+[S002] Its annotation specifies no intervening step.",,,,,,,,
+P1V4ST062/meaningful_names,C873ECF200239A21CC20F4D735159E34040C7A22E8AF1674320FC87D74EBE309,input setting,measured response,"[S001] The equipment model assigns intermediate signal separate effects on input setting and measured response.
+[S002] Their co-movement is recorded as a common-cause pattern.",,,,,,,,
+P1V4ST103/meaningful_names,926AB85DCCFE18FC6BB864EDEE590A00F2F35E43EA443AFC22E7733284E2B67B,feed setting,output reading,"[S001] The daily report includes entries for feed setting and output reading.
+[S002] Both values appear in the equipment ledger.",,,,,,,,
+P1V4ST047/meaningful_names,EDE76D0D90F76331E8B789EB7C5636C22D05AF0455FF43034E9480106FF25E97,input setting,measured response,"[S001] A proposed mechanism assigns input setting a direct effect on measured response.
+[S002] The experiment list marks this as a hypothesis awaiting its first check.",,,,,,,,
+P1V4ST103/neutral_aliases,BC145554E500E62877F2AAA8979624DF81DE3F8DCD6B20CFE6625A9FC37AE98C,Quantity K,Quantity M,"[S001] The daily report includes entries for Quantity K and Quantity M.
+[S002] Both values appear in the equipment ledger.",,,,,,,,
+P1V4ST021/meaningful_names,BF26820F991E0297F300136D796D11A9A9041CC3412B558A3020642F9EB6EA23,drive signal,actuator response,"[S001] During setup, the operator varies actuator response.
+[S002] The resulting change reaches the designated output without a relay.
+[S003] The output is drive signal.",,,,,,,,
+P1V4ST037/meaningful_names,8C699A98362A24FCAC7E23D939D3DA37E626FEEDE9762090FEF2EED88DBD9315,feed setting,output reading,"[S001] The controller map assigns the first stage to feed setting.
+[S002] It directly sets the named output, output reading.",,,,,,,,
+P1V4ST061/meaningful_names,B57697C35C8FD39802D321BDDC6C658F366A4134AE6D8982042023B2147F6A55,feed setting,output reading,"[S001] The process description routes changes in feed setting through intermediate stage.
+[S002] This stage then changes output reading; the diagram excludes a direct connection between the endpoints.",,,,,,,,
+P1V4ST018/neutral_aliases,D482C70F72BCCC68E194CC1AF545A7191773267B6FF633D5D003CF62D5E5B12D,Quantity K,Quantity M,"[S001] The bench procedure specifies a direct effect of Quantity K on Quantity M.
+[S002] An unrelated meter displays Quantity R.",,,,,,,,
+P1V4ST047/neutral_aliases,8B69C5D56D62B00B6D599E21587A5569FC05F29CD62EABA8C2AB26B1A09A2177,Quantity K,Quantity M,"[S001] A proposed mechanism assigns Quantity K a direct effect on Quantity M.
+[S002] The experiment list marks this as a hypothesis awaiting its first check.",,,,,,,,
+P1V4ST067/neutral_aliases,AD4EF7F0109A665F38B0B41916D4C9FEB13E041CF07592DFDD0FD09FB719153A,Quantity K,Quantity M,"[S001] The routing table has Quantity M alter Quantity R first.
+[S002] Only that stage alters Quantity K, with no direct endpoint link specified.",,,,,,,,
+P1V4ST018/meaningful_names,7B6CDD62254BD321DF84F5D3A24835ABA8D17D38E7218E651798A3DE37290187,drive signal,actuator response,"[S001] The bench procedure specifies a direct effect of drive signal on actuator response.
+[S002] An unrelated meter displays sensor offset.",,,,,,,,
+P1V4ST091/meaningful_names,9276C6B16D4B853814F660653B4BF9F21096951FF5EEC6795A304C239754D783,feed setting,output reading,"[S001] Two reports of equal evidentiary status give opposing accounts of feed setting and output reading.
+[S002] The first says the former directly drives the latter and rejects the reverse; the second asserts the reverse and rejects the first direction.
+[S003] No decision is recorded.",,,,,,,,
+P1V4ST060/neutral_aliases,1456E68C5737CD00964F82E1F69240E2E98F33B4FB8CBF94A230AF2E164633F6,Quantity K,Quantity M,"[S001] The shift chart shows Quantity K and Quantity M rising on the same days.
+[S002] The log does not identify a cause for their shared pattern.",,,,,,,,
+P1V4ST068/meaningful_names,E6C18DE98D8CF0DDBC5E99E173F977DAEF773D3810462F1FA7760647AC371127,input setting,measured response,"[S001] According to the diagnostic model, intermediate signal separately drives input setting and measured response.
+[S002] The pair's association is attributed to this shared input.",,,,,,,,
+P1V4ST080/meaningful_names,DF0AF59BE7DC6F094BCA690AE7804759D99D7AA3877F02675AA1CD15D69DBAE0,input setting,measured response,"[S001] Two equally reviewed diagnostic notes disagree.
+[S002] One assigns a direct effect only from input setting to measured response; the other assigns it only from measured response to input setting.
+[S003] The file leaves both exclusive accounts open.",,,,,,,,
+P1V4ST032/meaningful_names,12BF70353C3B3FFF5DA4A846308E962541AAC92DA2E71A9FD5AFC85B4D811641,input setting,measured response,"[S001] The process note identifies measured response as the changed parameter.
+[S002] This parameter directly determines the next reported quantity, input setting.",,,,,,,,
+P1V4ST067/meaningful_names,D0A80DAEB3D4A539BA4DDAC87D8CDABE00553944EC7EFCB2191F288D5C8418B4,feed setting,output reading,"[S001] The routing table has output reading alter intermediate stage first.
+[S002] Only that stage alters feed setting, with no direct endpoint link specified.",,,,,,,,
+P1V4ST056/neutral_aliases,CA1F5500E3881DB0FD0935DAD95520D797F802DBB23ED651CFC338563F58814B,Quantity K,Quantity M,"[S001] The concept drawing relies on the possibility that Quantity M controls Quantity K.
+[S002] The team has not tested whether that possibility holds.",,,,,,,,
+P1V4ST094/meaningful_names,A9B3045BAE4D4928BD978E38E800C254787CD807BC8ED13C20B27FE228899C55,feed setting,output reading,"[S001] The two current process maps disagree about feed setting and output reading.
+[S002] One shows the first directly causing the second and explicitly excludes the reverse; the other shows the reverse and explicitly excludes the first path.
+[S003] Both maps have the same approval level.",,,,,,,,
+P1V4ST025/neutral_aliases,4ECF7D8F2F5831B7CA51234378043B82B0ED57282FB148C70356B1F454536010,Quantity K,Quantity M,"[S001] The control note begins with Quantity K as the applied input.
+[S002] Its direct recipient is identified on the next line as Quantity M.",,,,,,,,
+P1V4ST119/meaningful_names,942EF4999FD70E9AADDD60A0C72A9093C1033F232AA3E097C1749B555F7C26F2,input setting,measured response,"[S001] The operator's worksheet has a line for input setting.
+[S002] The next page contains a line for measured response and a space for initials.",,,,,,,,
+P1V4ST078/neutral_aliases,599F8C7C1BCA6F88A3D635C152519DB9AE4FFD8FE55AEB7E19F20BF3F19E59A4,Quantity K,Quantity M,"[S001] The archived plots show Quantity K and Quantity M changing in tandem.
+[S002] The summary does not say what caused either change.",,,,,,,,
+P1V4ST062/neutral_aliases,5BA5BF7BA45D3629EB0D7AD436E98092D33A88EAF0D19860017314E6657B8525,Quantity K,Quantity M,"[S001] The equipment model assigns Quantity R separate effects on Quantity K and Quantity M.
+[S002] Their co-movement is recorded as a common-cause pattern.",,,,,,,,
+P1V4ST096/neutral_aliases,D09DEAEC9C1B2F89EE9A3BB7BFEC65CCB9EEBABB54009C9C17FFB9E16A98BD04,Quantity K,Quantity M,"[S001] The paired service accounts are equally credible.
+[S002] One states that Quantity M directly drives Quantity K and that Quantity K does not drive Quantity M; the other states the converse.
+[S003] The discrepancy is still open.",,,,,,,,
+P1V4ST097/meaningful_names,60F08ADBEC38DA91441C6A51BFB785953A4C4125D6697EB9557C66759EB649FE,feed setting,output reading,"[S001] Two approved technician handovers assign exclusive causal roles to output reading and feed setting.
+[S002] The first makes only the former the direct driver; the second makes only the latter the direct driver.
+[S003] No source takes precedence.",,,,,,,,
+P1V4ST104/neutral_aliases,3B4D61F0C4F2EE9503797827162CD7DB7B78EB945E3BD7E0E0FC27A86B40A07A,Quantity K,Quantity M,"[S001] The technician checked Quantity K before the midday handover.
+[S002] The later checklist includes Quantity M.",,,,,,,,
+P1V4ST097/neutral_aliases,173F7DE4D02006AD2B4E8EE0864DECE531F9B5E89863F9DED7BE424C77ACF221,Quantity K,Quantity M,"[S001] Two approved technician handovers assign exclusive causal roles to Quantity M and Quantity K.
+[S002] The first makes only the former the direct driver; the second makes only the latter the direct driver.
+[S003] No source takes precedence.",,,,,,,,
+P1V4ST006/neutral_aliases,FC77AA6FE73EB71E8746C6E0463F406198EE953ADE3280A0FDE40F4EEAB2182D,Quantity K,Quantity M,"[S001] For this actuator channel, Quantity M responds directly to Quantity K.
+[S002] The handover note places Quantity R in a separate readout.",,,,,,,,
+P1V4ST022/neutral_aliases,93475584726D19715EFA1FE4795446A265111A6B21ABB05AB733A5D9059880E6,Quantity K,Quantity M,"[S001] The handover sheet marks Quantity M as the upstream setting.
+[S002] It directly changes the downstream reading labeled Quantity K.",,,,,,,,
+P1V4ST053/meaningful_names,0C5D8975F3E55F8996D65C3AC07F69BB7CEF5FA18F2712BA243EE368E23103A2,input setting,measured response,"[S001] The draft protocol predicts a direct response in measured response after varying input setting.
+[S002] Its outcome section is blank, and the prediction remains unconfirmed.",,,,,,,,
+P1V4ST042/meaningful_names,4303682043C1A8E8DED1E97C4C48D8AFE59F9AA09CEE8AD6C071158C193116FF,drive signal,actuator response,"[S001] An early schematic tentatively drew a link from drive signal to actuator response.
+[S002] The final handover withdrew that claim and supplied no replacement finding.",,,,,,,,
+P1V4ST108/neutral_aliases,BFBF52537EA99C509678FD4625ACE0CF22DAF128CEDE6C848B046062499EFFE3,Quantity K,Quantity M,"[S001] A technician photographed the meter for Quantity K.
+[S002] The same inspection folder also contains a photograph labeled Quantity M.",,,,,,,,
+P1V4ST091/neutral_aliases,BF59A7B7A23DD4270AC84C7E1A955F045807E9074F110BA0ECDAF29DEBF18805,Quantity K,Quantity M,"[S001] Two reports of equal evidentiary status give opposing accounts of Quantity K and Quantity M.
+[S002] The first says the former directly drives the latter and rejects the reverse; the second asserts the reverse and rejects the first direction.
+[S003] No decision is recorded.",,,,,,,,
+P1V4ST086/neutral_aliases,4CFAE97DCAE075CCBEDBF31EF3DCA1F7A0EF546AFF69C6FB0A92736C9DE1EEB5,Quantity K,Quantity M,"[S001] Two technicians independently signed equally credible accounts.
+[S002] One reports Quantity K directly changing Quantity M but denies a reverse effect; the other reports Quantity M directly changing Quantity K but denies the first effect.
+[S003] The supervisor has not resolved the difference.",,,,,,,,
+P1V4ST004/meaningful_names,623BABC42AB748B2D85C2026D7EA056AA3FAE18DED977A5C0826CEFF662E5FDB,feed setting,output reading,"[S001] According to the subsystem specification, output reading sets feed setting without an intervening step.
+[S002] The statement applies to this assembly.",,,,,,,,
+P1V4ST099/meaningful_names,37A1B9DEC85BEDEB79A046807033B4FF742A6E73925E660D27E21EC5C51E0CE9,drive signal,actuator response,"[S001] The two current test briefs differ on actuator response and drive signal.
+[S002] One allows a direct effect only from the first to the second; the other allows it only from the second to the first.
+[S003] Both have equal review standing.",,,,,,,,
+P1V4ST077/meaningful_names,E35FE609D7EABCCCBE0D40836C16B3EE2CFEBA134E26A5999CBC24D16AABA5F7,input setting,measured response,"[S001] The only depicted route starts at measured response, passes through intermediate signal, and ends at input setting.
+[S002] No direct endpoint effect is claimed.",,,,,,,,
+P1V4ST114/neutral_aliases,68C86DA36CC280BCB987F81267456667D9836ABAF1B26B52F1FA393D4D1A1E36,Quantity K,Quantity M,"[S001] The technician signed off the inspection of Quantity K.
+[S002] A second sign-off records that Quantity M was inspected.",,,,,,,,
+P1V4ST119/neutral_aliases,D9E551A9255415DF302EB960921172959E5629156FA5C442234E353AAB8D081B,Quantity K,Quantity M,"[S001] The operator's worksheet has a line for Quantity K.
+[S002] The next page contains a line for Quantity M and a space for initials.",,,,,,,,
+P1V4ST081/neutral_aliases,1B62A7BB7E6677B6E671B84FA138B2DF89033C7EF5C26A2A179C892DDD640384,Quantity K,Quantity M,"[S001] The two signed service reports have equal standing.
+[S002] One says Quantity M directly sets Quantity K and rules out the reverse path; the other says Quantity K directly sets Quantity M and rules out the first path.
+[S003] No reconciliation is filed.",,,,,,,,
+P1V4ST025/meaningful_names,6B1F74A326EA2410957557CB452C0D832C328EB31AA5BDBF1C6D0BCBC1FFA319,feed setting,output reading,"[S001] The control note begins with feed setting as the applied input.
+[S002] Its direct recipient is identified on the next line as output reading.",,,,,,,,
+P1V4ST079/meaningful_names,9ACF01FBE8A8242FCFFF488A08AA1C6450CAF71447C838333D3BFCD0D2834077,feed setting,output reading,"[S001] The flow chart gives output reading an effect on intermediate stage.
+[S002] That stage then affects feed setting, and the chart omits any direct connection between the endpoints.",,,,,,,,
+P1V4ST011/meaningful_names,B6E15F8E4FC761EC722408AE97FC5084A6DD804D580F173BFB84ADE7919515AF,input setting,measured response,"[S001] The observed change in input setting originates directly from measured response, according to the device specification.
+[S002] The channel list also includes intermediate signal.",,,,,,,,
+P1V4ST106/neutral_aliases,E42F2DAEC0EBB3463CBFB1449AED61F11CD886F1C37DFF8E3080E71FE577B86F,Quantity K,Quantity M,"[S001] The calibration form has boxes for Quantity K, Quantity M, and Quantity R.
+[S002] The clerk checked the labels against the instrument display.",,,,,,,,
+P1V4ST085/neutral_aliases,9498E8EC56466E9283456B970975538BE2EE499ABD17EA7A298E810676B9E5BC,Quantity K,Quantity M,"[S001] Two peer-reviewed internal descriptions assign incompatible roles to Quantity K and Quantity M.
+[S002] One says the first directly drives the second and denies the reverse; the other says the second directly drives the first and denies the first path.
+[S003] The archive gives neither priority.",,,,,,,,
+P1V4ST039/neutral_aliases,C406FA10CEEA01CB62D97889BC949F747ADA6DCE65435F8E42D8150A9989D8ED,Quantity K,Quantity M,"[S001] The test procedure changes Quantity K first.
+[S002] This adjustment acts directly on the designated recipient.
+[S003] The recipient is Quantity M.",,,,,,,,
+P1V4ST055/meaningful_names,96C9DA9CC7F95EBD1E583E6433B3C84C606FFB0D5388EAEE63EC026F97BCF6C7,feed setting,output reading,"[S001] Quality review expressly excluded a direct effect of feed setting on output reading for this proposed model.
+[S002] No alternative causal path is asserted.",,,,,,,,
+P1V4ST023/meaningful_names,B51C8E375AD3C4D2EBA90663B0BD281624F7B6FE7802EB6212505AC6B00870D6,input setting,measured response,"[S001] The bench log names measured response as the response channel.
+[S002] That channel is changed directly by the preceding adjustment.
+[S003] The adjustment concerns input setting.",,,,,,,,
+P1V4ST112/meaningful_names,CDBB1685ACAA09AB77F72A2C5B6AD12DB48CF7A2C7E18A84EAA4F7CEEBD32D37,feed setting,output reading,"[S001] The bench monitor has readouts labeled feed setting, output reading, and intermediate stage.
+[S002] The operator copied the labels into the shift log.",,,,,,,,
+P1V4ST051/neutral_aliases,EF0DAB6768F89AB61D2F5FF7BF578F145292B0A57DD7C8345E6BD93D249CD9F3,Quantity K,Quantity M,"[S001] The commissioning team has not determined whether Quantity K directly affects Quantity M.
+[S002] A scheduled trial, rather than any current result, will address it.",,,,,,,,
+P1V4ST031/meaningful_names,84F9DE7FE08A14AD72029484E76A370347479E94E1E7EEA559721B0ABF66BD6D,feed setting,output reading,"[S001] The run sheet assigns the intervention to feed setting.
+[S002] Its effect on the specified recipient is direct.
+[S003] The recipient is output reading.",,,,,,,,
+P1V4ST087/neutral_aliases,6D2463EAAB5AF4EADB2EB2ED5BBC88DC9E749BF16276BFB588DEF565C34F0523,Quantity K,Quantity M,"[S001] The paired calibration notes carry the same review status.
+[S002] One makes Quantity M the direct cause of Quantity K and excludes the reverse; the other reverses those roles and excludes the first account's path.
+[S003] Both claims remain disputed.",,,,,,,,
+P1V4ST020/neutral_aliases,3B11290A10F1EA6B86C303332869D3843A3B915ACB8337675B45AC2AAF6DD27F,Quantity K,Quantity M,"[S001] The calibration note identifies Quantity M as the active control.
+[S002] Its next adjustment changes the receiving channel directly.
+[S003] That channel is Quantity K.",,,,,,,,
+P1V4ST054/meaningful_names,21D1FE0A162E088C09F04BAA1BE7CD9D0AF7DA2A0C5DEA219112B20DEBAA1B06,drive signal,actuator response,"[S001] The preliminary report attributed actuator response to drive signal.
+[S002] A later erratum withdrew the attribution, leaving the mechanism unresolved.",,,,,,,,
+P1V4ST115/neutral_aliases,38A7B0C62061C477B19F220D6B1F0A10261B7F7990DF6BCA3F767C4A9F9726A3,Quantity K,Quantity M,"[S001] The batch record has one column for Quantity K and another for Quantity M.
+[S002] A clerk entered values from the instrument sheet.",,,,,,,,
+P1V4ST066/meaningful_names,6CF9329FC0DE9AB3E37B3072AF31CC6F5A25B841D5D342D976195B354A4C836C,drive signal,actuator response,"[S001] The morning trend plot places drive signal alongside actuator response.
+[S002] Their curves track one another, but the analyst does not assign either a causal role.",,,,,,,,
+P1V4ST107/meaningful_names,21E6E8DE14C329EBCDE5485571CEDE4B0EADAA55346F486AFA57DDCFFC4F3412,input setting,measured response,"[S001] The north panel shows input setting.
+[S002] The south panel shows measured response, according to the operator's layout note.",,,,,,,,
+P1V4ST090/neutral_aliases,92F0AB639F66EF99CCF72885E0C073BEA3A8B25389CCB906D1018C00B379482A,Quantity K,Quantity M,"[S001] An approved diagram permits a direct arrow only from Quantity K to Quantity M.
+[S002] An equally approved diagram permits it only from Quantity M to Quantity K.
+[S003] The document register has no accepted revision.",,,,,,,,
+P1V4ST072/neutral_aliases,FA2AFA12E91A6AAB38BE461533CC772B0702B50F46DC55EE63FB8966B9ACA711,Quantity K,Quantity M,"[S001] The calibration summary shows matched variation in Quantity K and Quantity M.
+[S002] It reports an association only, without a directional explanation.",,,,,,,,
+P1V4ST104/meaningful_names,8D82B965215BDEF48F583317A034DB381BDFCBD23BDF41F38285DB60C862CCF1,input setting,measured response,"[S001] The technician checked input setting before the midday handover.
+[S002] The later checklist includes measured response.",,,,,,,,
+P1V4ST001/neutral_aliases,068B1F7C9ADCA36C5805E165A6B24B71AFC2523933CAB668D5CB58C47BE98229,Quantity K,Quantity M,"[S001] The service note identifies Quantity M as the direct cause of each change in Quantity K.
+[S002] The specified connection has no intervening step.",,,,,,,,
+P1V4ST023/neutral_aliases,F2083AA29CA82CB0E4BCFAE9F2A111D41FCB4F8F5907AB5E4265DD812B82C8A5,Quantity K,Quantity M,"[S001] The bench log names Quantity M as the response channel.
+[S002] That channel is changed directly by the preceding adjustment.
+[S003] The adjustment concerns Quantity K.",,,,,,,,
+P1V4ST069/meaningful_names,8F7CAE63CAA87794003A3EEF4449FC5D52EB4FB4B4BBFD70F62B1F13AD4D72BC,drive signal,actuator response,"[S001] A field log notes that drive signal and actuator response fluctuate together.
+[S002] The entry leaves open what produces the pattern.",,,,,,,,
+P1V4ST029/meaningful_names,BA1AAC01D1C9D5B470BAB87243ED03F39BF08C599992A15D77273DF66446785B,input setting,measured response,"[S001] The instrument sheet names input setting as the affected reading.
+[S002] Its direct driver is the setting called measured response.",,,,,,,,
+P1V4ST090/meaningful_names,B03CF9CADC4A1E6AD0EA9308ECF572DE622CFDEA23422FC16C4C40FFB06F1DE4,drive signal,actuator response,"[S001] An approved diagram permits a direct arrow only from drive signal to actuator response.
+[S002] An equally approved diagram permits it only from actuator response to drive signal.
+[S003] The document register has no accepted revision.",,,,,,,,
+P1V4ST073/neutral_aliases,225AAD7A4E07AD71B5BA72594C60895319A8B797CEF0C24CD1A72546AF2D13E3,Quantity K,Quantity M,"[S001] The stage diagram sends the influence of Quantity M into Quantity R.
+[S002] From there it reaches Quantity K; the endpoints are not directly connected.",,,,,,,,
+P1V4ST117/neutral_aliases,04FBEB7D41D613F795C7A30324E02A17BEA8DED0ED8A04ECC6A0DEE600C863FC,Quantity K,Quantity M,"[S001] The asset list includes both Quantity K and Quantity M.
+[S002] It also gives a separate calibration date for each channel.",,,,,,,,
+P1V4ST071/meaningful_names,E804E29CEB9B2B5F9CA4C92B33FEC406CE3F665FFEC01CFB6F61115A08564BE5,input setting,measured response,"[S001] In the proposed route, measured response changes intermediate signal, which subsequently changes input setting.
+[S002] The route contains no direct endpoint connection.",,,,,,,,
+P1V4ST093/neutral_aliases,E96A4D3ADBA46C48DB4FB606A4B68C5913459D9457B14D760C0CD3055C54C690,Quantity K,Quantity M,"[S001] Separate reviewers issued equally supported findings for Quantity K and Quantity M.
+[S002] The first says the former directly controls the latter but denies the reverse; the second claims the reverse and denies the first direction.
+[S003] The review remains unsettled.",,,,,,,,
+P1V4ST102/neutral_aliases,AF39E3F01FF0D9AC98BD8E0F7EDEB5F863A74A1C6B1DFABFC43DE39A518D1A66,Quantity K,Quantity M,"[S001] The service card contains an inspection field for Quantity K.
+[S002] Another field holds the recorded value of Quantity M.",,,,,,,,
+P1V4ST117/meaningful_names,A4371FE9EE13FF0EFACFA4D40CC959DB9373F263DCC936FC006E541F0AE32848,drive signal,actuator response,"[S001] The asset list includes both drive signal and actuator response.
+[S002] It also gives a separate calibration date for each channel.",,,,,,,,
+P1V4ST065/neutral_aliases,8466EC297CCDD07EAA366F702C5916CC36D9A06654CD20F91E14D7E7F9F0DA85,Quantity K,Quantity M,"[S001] The schematic carries an effect from Quantity M to Quantity R and then from that signal to Quantity K.
+[S002] It shows no direct path between the endpoints.",,,,,,,,
+P1V4ST008/neutral_aliases,3CA1E830739ED09BEB9A01B9869F3A099DF7C7DEAC86B24D50B988C5431D2B1A,Quantity K,Quantity M,"[S001] The panel documentation describes Quantity K as the direct driver of Quantity M.
+[S002] It separately inventories Quantity R.",,,,,,,,
+P1V4ST040/meaningful_names,4A59A7EF966793098B95EBB942FE2DCD3649B31CB52525469E12C9B8C4A43BEF,feed setting,output reading,"[S001] A draft service memo proposed that output reading might directly set feed setting.
+[S002] The review sheet says the available checks do not establish that proposal.",,,,,,,,
+P1V4ST113/meaningful_names,7DC6F8A92A54602DB3431B27923DDC859F216EC9904C57A6DA3C503DAAB2D3D1,input setting,measured response,"[S001] The display guide places input setting on the first screen.
+[S002] Its next page shows where to find measured response.",,,,,,,,
+P1V4ST027/neutral_aliases,79A470E6846B383C85151C8008F9AFB3B9E4CB1AA8BAEA7C9417F03A8C807E06,Quantity K,Quantity M,"[S001] A technician selects Quantity M for the trial.
+[S002] The selected quantity acts directly on the other recorded channel.
+[S003] That channel is Quantity K.",,,,,,,,
+P1V4ST045/meaningful_names,FC79E1F1D44D3E097D8C7A4E0022DD67DEED530B2D3BA52779D36FB6457B7BFD,drive signal,actuator response,"[S001] The technician asks whether drive signal directly changes actuator response.
+[S002] The follow-up test is still pending, so the log gives no answer.",,,,,,,,
+P1V4ST036/neutral_aliases,32C344BED8D99E137635DAB450E80AE60C3BF1B78136D670F58C77DB17D3EB38,Quantity K,Quantity M,"[S001] The technician's note starts with Quantity K as the manipulated reading.
+[S002] The manipulation directly sets the other reading.
+[S003] That reading is Quantity M.",,,,,,,,
+P1V4ST071/neutral_aliases,0328B0120F4D8F6CD6E65C7F504F32E5297E55B984B9793F6D8AFC7D1BC2FFBF,Quantity K,Quantity M,"[S001] In the proposed route, Quantity M changes Quantity R, which subsequently changes Quantity K.
+[S002] The route contains no direct endpoint connection.",,,,,,,,
+P1V4ST108/meaningful_names,96821209D8C82DD9A116C20DF934CC69DF2A4D5F662576479952AF034CA186B7,drive signal,actuator response,"[S001] A technician photographed the meter for drive signal.
+[S002] The same inspection folder also contains a photograph labeled actuator response.",,,,,,,,
+P1V4ST026/neutral_aliases,2F3D0A0EEDF8BC9000A822747B12BFF9F4361352AD65B5E943F1D702AFC58E4C,Quantity K,Quantity M,"[S001] The shift record places Quantity M at the start of the adjustment.
+[S002] That adjustment directly sets the downstream quantity.
+[S003] The quantity is Quantity K.",,,,,,,,
+P1V4ST032/neutral_aliases,1BCF7BAC8341647C671D292CA6F0BAC8E8BDC0F6C703B3DE5DD04DAC95E79475,Quantity K,Quantity M,"[S001] The process note identifies Quantity M as the changed parameter.
+[S002] This parameter directly determines the next reported quantity, Quantity K.",,,,,,,,
+P1V4ST017/meaningful_names,898E5183332EE23640808981A18DA202F94AAF3737C7870EAE35A4523622A49F,input setting,measured response,"[S001] The controller update attributes each direct adjustment of input setting to measured response.
+[S002] The logger records intermediate signal separately.",,,,,,,,
+P1V4ST044/meaningful_names,68CE7835576374982A9E6A027BB572D9D6C9BC99F6E901D17B5441A09EF08C3E,input setting,measured response,"[S001] The design brief assumes that measured response would control input setting directly if the planned circuit worked.
+[S002] That conditional behavior has not been verified.",,,,,,,,
+P1V4ST022/meaningful_names,C41ADBC7C02320D84A5F33AE392C7C9F10DAA74825614439A8FD6226FB0DC09E,feed setting,output reading,"[S001] The handover sheet marks output reading as the upstream setting.
+[S002] It directly changes the downstream reading labeled feed setting.",,,,,,,,
+P1V4ST084/meaningful_names,6FFECD450C18F557575A2AB566E8395B5339ED885C34CE788E7AC8AAAC7E7E75,drive signal,actuator response,"[S001] The maintenance manual and its equally vetted supplement disagree about actuator response and drive signal.
+[S002] One gives only the first a direct causal role over the second; the other gives only the second that role over the first.
+[S003] Both remain current in the file.",,,,,,,,
+P1V4ST006/meaningful_names,F27843BF905B150D8B5F4FC42E619858A2408431C4D05D406FB1AB1C950191AD,drive signal,actuator response,"[S001] For this actuator channel, actuator response responds directly to drive signal.
+[S002] The handover note places sensor offset in a separate readout.",,,,,,,,
+P1V4ST073/meaningful_names,4CDB9A95B807C08064193F9A0494DA8CEB2C7132F03EF9392C4B86958D219EBA,feed setting,output reading,"[S001] The stage diagram sends the influence of output reading into intermediate stage.
+[S002] From there it reaches feed setting; the endpoints are not directly connected.",,,,,,,,
+P1V4ST035/neutral_aliases,9D7AEE39D348311889BDEF1FF325244690257E7F2610D38C092591DF1E27998B,Quantity K,Quantity M,"[S001] The local diagram puts Quantity K at the receiving end.
+[S002] Its direct causal input is the channel labeled Quantity M.",,,,,,,,
+P1V4ST096/meaningful_names,C27D1BBE5A6D63C1F80D99F6AE9750C8EEFE563A45085800653E893F10A39ABE,drive signal,actuator response,"[S001] The paired service accounts are equally credible.
+[S002] One states that actuator response directly drives drive signal and that drive signal does not drive actuator response; the other states the converse.
+[S003] The discrepancy is still open.",,,,,,,,
+P1V4ST009/neutral_aliases,7A4342AC5FD5E651FF5F31F63EF7FEF302D872D2B32A4542A43111D6C2420A74,Quantity K,Quantity M,"[S001] In the commissioning record, Quantity K directly causes the observed change in Quantity M.
+[S002] The technician also checks Quantity R.",,,,,,,,
+P1V4ST014/meaningful_names,7EA1676B91955F76B923C8C502B8AA406FC9856CA067FE3372F2C2A230DF5094,input setting,measured response,"[S001] For this operating mode, measured response is directly controlled by input setting.
+[S002] The operator's checklist also includes intermediate signal.",,,,,,,,
+P1V4ST049/meaningful_names,017FC426153438B32A3A6DFD11A099A62B7DA5444004487DA2C08A84F6038238,feed setting,output reading,"[S001] The review panel rejected the claim that feed setting directly governs output reading.
+[S002] Its decision does not imply that output reading governs feed setting.",,,,,,,,
+P1V4ST055/neutral_aliases,19B15AA57BF2FEA676063803012841D4496928BF149F22692DBD767F95D6963A,Quantity K,Quantity M,"[S001] Quality review expressly excluded a direct effect of Quantity K on Quantity M for this proposed model.
+[S002] No alternative causal path is asserted.",,,,,,,,
+P1V4ST024/meaningful_names,DF57697184FDBCFC8ADBB2F0645D82741CA59A3A7BEA17B1A51FC5FD96D9F4B0,drive signal,actuator response,"[S001] The diagnostic form lists drive signal as the first of two channels.
+[S002] It says this first channel directly governs the second.
+[S003] The second is actuator response.",,,,,,,,
+P1V4ST083/meaningful_names,5D79D7F2A350595266E8496FEE47F7F4A8007290AC45664AB887F4C35588C0C2,input setting,measured response,"[S001] Two equally supported test summaries address input setting and measured response.
+[S002] One asserts a direct effect from the first to the second; the other explicitly denies that effect.
+[S003] The discrepancy remains unresolved.",,,,,,,,
+P1V4ST074/neutral_aliases,24F2FB9FB3C3B9FA403F209B839BFBF7FDA7891376D8716817FDCBE45CD41C1A,Quantity K,Quantity M,"[S001] The plant model lists Quantity R as a separate driver of Quantity K and of Quantity M.
+[S002] It does not draw a direct link between those two readings.",,,,,,,,
+P1V4ST027/meaningful_names,2527E48AA9856F42EB1EADAAB6317C67BD33DDF6A5AFE221CA2A4D504A72FB97,drive signal,actuator response,"[S001] A technician selects actuator response for the trial.
+[S002] The selected quantity acts directly on the other recorded channel.
+[S003] That channel is drive signal.",,,,,,,,
+P1V4ST030/meaningful_names,92F1A0D15A7C9581B9B5794A91CB391F57491AB4568A115F8947A1484470497C,drive signal,actuator response,"[S001] Two channels appear on the service card: drive signal and a separate response.
+[S002] The first directly causes the second.
+[S003] The response is actuator response.",,,,,,,,
+P1V4ST082/meaningful_names,ADD86744209B271CD593EB047C0ECB364B900A27884D3BB19DD5575B2A189889,feed setting,output reading,"[S001] A pair of approved wiring descriptions conflict.
+[S002] The first allows only a direct influence from output reading to feed setting; the second allows only the opposite direction.
+[S003] Neither supersedes the other.",,,,,,,,
+P1V4ST050/neutral_aliases,CE6E2C75067ABF4151A4FEDFA8364A451A8E73B55BDD874D8E7775285DF7E0EA,Quantity K,Quantity M,"[S001] If Quantity K were to determine Quantity M, the prototype could use the proposed control scheme.
+[S002] The notebook labels this a design assumption only.",,,,,,,,
+P1V4ST035/meaningful_names,B8A7F54F8E73D9C0D1F16880D86114D557B2FAB7B7BE99F6DE054D08019A896E,input setting,measured response,"[S001] The local diagram puts input setting at the receiving end.
+[S002] Its direct causal input is the channel labeled measured response.",,,,,,,,
+P1V4ST060/meaningful_names,CA1BFE1F7246AAE25327BE6C988476A6F0D709A298B0955297A52B901C83D18C,drive signal,actuator response,"[S001] The shift chart shows drive signal and actuator response rising on the same days.
+[S002] The log does not identify a cause for their shared pattern.",,,,,,,,
+P1V4ST087/meaningful_names,F140F14A2AA80F3A693D02B36B9AF961B93A634CCF4011E4FE498CDB63695001,drive signal,actuator response,"[S001] The paired calibration notes carry the same review status.
+[S002] One makes actuator response the direct cause of drive signal and excludes the reverse; the other reverses those roles and excludes the first account's path.
+[S003] Both claims remain disputed.",,,,,,,,
+P1V4ST088/meaningful_names,1AFC05E17065CD68C4D31605969B196404A0A9AB9DE119D23D28B54113E54781,feed setting,output reading,"[S001] Two teams with matching evidence ratings disagree over feed setting and output reading.
+[S002] One permits a direct effect only from the first to the second; the other permits it only from the second to the first.
+[S003] The review is still open.",,,,,,,,
+P1V4ST061/neutral_aliases,934F4B72B83C1B11680E5C6357BC81D45B829446CEFAF1151A6D63001CEDB9C5,Quantity K,Quantity M,"[S001] The process description routes changes in Quantity K through Quantity R.
+[S002] This stage then changes Quantity M; the diagram excludes a direct connection between the endpoints.",,,,,,,,
+P1V4ST088/neutral_aliases,87499C12188BB59D9C5EB916619188E93D22F8742D987EB0932A14C785E6A97C,Quantity K,Quantity M,"[S001] Two teams with matching evidence ratings disagree over Quantity K and Quantity M.
+[S002] One permits a direct effect only from the first to the second; the other permits it only from the second to the first.
+[S003] The review is still open.",,,,,,,,
+P1V4ST015/meaningful_names,E809334E0C69BD922AC9069BC530B400517548FFDB1145BB2223543B335BE9FA,drive signal,actuator response,"[S001] The engineering note says that varying drive signal directly alters actuator response.
+[S002] The note places no intermediate component on this path.",,,,,,,,
+P1V4ST052/neutral_aliases,B2E89A021CB713439EC4CE15C9F5AB53BB758B7E06B883CC25A97B1C993BDD0C,Quantity K,Quantity M,"[S001] A margin note asks whether Quantity M is a cause of Quantity K.
+[S002] The accompanying Quantity R measurement offers no answer to that question.",,,,,,,,
+P1V4ST095/neutral_aliases,960B5AE257070D2CBE8DE633F4985660B7724CE4CD7619A108A39AF049C14273,Quantity K,Quantity M,"[S001] Two equally vetted lab notes make incompatible claims about Quantity M and Quantity K.
+[S002] One supports a direct effect from the first to the second; the other rules that effect out.
+[S003] No adjudication follows.",,,,,,,,
+P1V4ST112/neutral_aliases,AB26CD88F270DC2CC6A1C70D1CD2A66AD6F29C3AF5E3002482CE44CAF9891E14,Quantity K,Quantity M,"[S001] The bench monitor has readouts labeled Quantity K, Quantity M, and Quantity R.
+[S002] The operator copied the labels into the shift log.",,,,,,,,
+P1V4ST049/neutral_aliases,EE31A0A1C3E3490C5EAB3417B0400E58454A82CB944783A380217B9BD0A12301,Quantity K,Quantity M,"[S001] The review panel rejected the claim that Quantity K directly governs Quantity M.
+[S002] Its decision does not imply that Quantity M governs Quantity K.",,,,,,,,
+P1V4ST052/meaningful_names,0D1CFCF3B1C2255F45490D0C57585FF4C04BC97C5C02ADB7F3995A698A0222D1,feed setting,output reading,"[S001] A margin note asks whether output reading is a cause of feed setting.
+[S002] The accompanying intermediate stage measurement offers no answer to that question.",,,,,,,,
+P1V4ST076/meaningful_names,4C32473DA488957A95596AD007A3A8765FBEC2293CAC016846ECC7FEF16A146B,feed setting,output reading,"[S001] The alarm log shows output reading occurring after feed setting.
+[S002] The technician explicitly treats that sequence as insufficient to infer cause.",,,,,,,,
+P1V4ST042/neutral_aliases,10A9A746C922038F592EE6330A942B2E2B3BF0ABFFED304A65828933F8889393,Quantity K,Quantity M,"[S001] An early schematic tentatively drew a link from Quantity K to Quantity M.
+[S002] The final handover withdrew that claim and supplied no replacement finding.",,,,,,,,
+P1V4ST100/meaningful_names,0228D38DC896F51263CCA6B9A76A757EDC6CC188BF16B931C503170C2302A379,feed setting,output reading,"[S001] The instrument inventory lists feed setting, output reading, and intermediate stage.
+[S002] A technician verified the channel names during the morning check.",,,,,,,,
+P1V4ST057/meaningful_names,08389478388B2B01400F7AB1859930DBC8C498EE73DD89E67F195A68D29C1AF7,drive signal,actuator response,"[S001] The maintenance ticket asks if drive signal responds directly to actuator response.
+[S002] It records an open question, with no observed effect reported.",,,,,,,,
+P1V4ST004/neutral_aliases,08F635005D0AC5962CB1C87D74EF902C521760A74BE97F8741905675316C5B71,Quantity K,Quantity M,"[S001] According to the subsystem specification, Quantity M sets Quantity K without an intervening step.
+[S002] The statement applies to this assembly.",,,,,,,,
+P1V4ST072/meaningful_names,B9004FB247A6110D9BF60DB228E33339EDF1F17830213FBD5C327CF84A54DDD3,drive signal,actuator response,"[S001] The calibration summary shows matched variation in drive signal and actuator response.
+[S002] It reports an association only, without a directional explanation.",,,,,,,,
+P1V4ST102/meaningful_names,DCAEA387499A12977574477B5919ACA2163379D872CC1B4637F80D439F7C61E5,drive signal,actuator response,"[S001] The service card contains an inspection field for drive signal.
+[S002] Another field holds the recorded value of actuator response.",,,,,,,,
+P1V4ST054/neutral_aliases,413432A7872F8131C8B65540C1ED6A12F341E9658A6857C0E7FEB404F941E4E8,Quantity K,Quantity M,"[S001] The preliminary report attributed Quantity M to Quantity K.
+[S002] A later erratum withdrew the attribution, leaving the mechanism unresolved.",,,,,,,,
+P1V4ST074/meaningful_names,26E9D4758B41F669F1CC9179558926AE9457991D67A643BBD9344137CE4EACF7,input setting,measured response,"[S001] The plant model lists intermediate signal as a separate driver of input setting and of measured response.
+[S002] It does not draw a direct link between those two readings.",,,,,,,,
+P1V4ST001/meaningful_names,63995BBECA6915843F5FB693B582DAA7724443E7FA9FD7DA36BD6A7B0F5DA22D,feed setting,output reading,"[S001] The service note identifies output reading as the direct cause of each change in feed setting.
+[S002] The specified connection has no intervening step.",,,,,,,,
+P1V4ST020/meaningful_names,FFEC65FCEB8C80448446E95AAA411E0088B50A29665BD14D26836DF6A31CAD4E,input setting,measured response,"[S001] The calibration note identifies measured response as the active control.
+[S002] Its next adjustment changes the receiving channel directly.
+[S003] That channel is input setting.",,,,,,,,
+P1V4ST011/neutral_aliases,7FAF34A66E1FEFC00C1F7C8290F6FE22875DF5D31C557A7C9F7DF7B0AC5EACAB,Quantity K,Quantity M,"[S001] The observed change in Quantity K originates directly from Quantity M, according to the device specification.
+[S002] The channel list also includes Quantity R.",,,,,,,,
+P1V4ST030/neutral_aliases,7C835E1759AFCFAB09F6EE435797288866CEB05FE83E9C2C8CD0CEF572889EF1,Quantity K,Quantity M,"[S001] Two channels appear on the service card: Quantity K and a separate response.
+[S002] The first directly causes the second.
+[S003] The response is Quantity M.",,,,,,,,
+P1V4ST114/meaningful_names,C10DE3F1E07B206DC0C5FFCB4C7E7089CCFCBCEE36EC4ADC0D0E42F649D19A4F,drive signal,actuator response,"[S001] The technician signed off the inspection of drive signal.
+[S002] A second sign-off records that actuator response was inspected.",,,,,,,,
+P1V4ST024/neutral_aliases,ECD363BB76D87B933DA9A73108A54E7B7AAB35ABC2B44DE1E2A0D817202000D6,Quantity K,Quantity M,"[S001] The diagnostic form lists Quantity K as the first of two channels.
+[S002] It says this first channel directly governs the second.
+[S003] The second is Quantity M.",,,,,,,,
+P1V4ST051/meaningful_names,4472A862FAE734470D16192843333C9C519C2A339C3F62F6C59F390AF028A2D9,drive signal,actuator response,"[S001] The commissioning team has not determined whether drive signal directly affects actuator response.
+[S002] A scheduled trial, rather than any current result, will address it.",,,,,,,,
+P1V4ST118/meaningful_names,1732B64A12C8EC6EBB9007AABED8427E777A00028747E2A3A33282DFF6A1FA73,feed setting,output reading,"[S001] The station register catalogs feed setting, output reading, and intermediate stage.
+[S002] The entry is limited to their display positions.",,,,,,,,
+P1V4ST110/meaningful_names,F45A67138ABEED6635E679BD13844CB025DE8F7611D1F86019E6878C710DFA68,input setting,measured response,"[S001] The morning checklist records input setting at 09:00.
+[S002] The afternoon checklist has a separate entry for measured response.",,,,,,,,
+P1V4ST000/neutral_aliases,7857D8961111531708EF54240255D3D6E29C372F55EEA1F11F3EDE01E5F9AB01,Quantity K,Quantity M,"[S001] In the bench controller, Quantity K governs Quantity M directly.
+[S002] The calibration log records Quantity R on a separate channel.",,,,,,,,
+P1V4ST058/neutral_aliases,1D302E15079CC3E84BA8A2024E164A524F287CBDF0B18FA7162033826CC1A089,Quantity K,Quantity M,"[S001] The technician considered a direct influence of Quantity M on Quantity K.
+[S002] After measuring Quantity R, the report still declined to establish that influence.",,,,,,,,
+P1V4ST077/neutral_aliases,836077A020052BAE0B3FE67A6046D5AAA6D73B6E6AA6BCDCA98401A7D959613D,Quantity K,Quantity M,"[S001] The only depicted route starts at Quantity M, passes through Quantity R, and ends at Quantity K.
+[S002] No direct endpoint effect is claimed.",,,,,,,,
+P1V4ST075/meaningful_names,461DBF722AD985A54EF24871804CB452792809000DAACDB4F503B8D3C36F9C49,drive signal,actuator response,"[S001] The service analyst found a statistical relationship between drive signal and actuator response.
+[S002] The record does not determine whether either drives the other.",,,,,,,,
+P1V4ST092/neutral_aliases,559DA71F73195A5E6CB24E65252E586E53733C95FC73914D55DF71E14992DD71,Quantity K,Quantity M,"[S001] The assembly dossier holds two equally credible causal accounts.
+[S002] One puts a direct arrow from Quantity K to Quantity M and excludes its reverse; the other does the opposite.
+[S003] Neither has been selected.",,,,,,,,
+P1V4ST081/meaningful_names,C1878F15910EEEA8D3CADA5A5B16C60B501E33893343CC120CCB56DB5C36F1A6,drive signal,actuator response,"[S001] The two signed service reports have equal standing.
+[S002] One says actuator response directly sets drive signal and rules out the reverse path; the other says drive signal directly sets actuator response and rules out the first path.
+[S003] No reconciliation is filed.",,,,,,,,
+P1V4ST013/neutral_aliases,2C667781D7ABFF7E4C8D6E1B1D529DEFFA5B5F12F8B1515E57C2263E77A7AFE7,Quantity K,Quantity M,"[S001] The setup sheet identifies Quantity K as the immediate cause of Quantity M.
+[S002] No relay stage is included in that link.",,,,,,,,
+P1V4ST010/neutral_aliases,A5A39E57568347E7F1E4C7ADE8FFFBCD7BC021EFF38390C6584BB00D6C5C6B02,Quantity K,Quantity M,"[S001] The process map gives Quantity M a direct causal role in determining Quantity K.
+[S002] This entry concerns the local control loop.",,,,,,,,
+P1V4ST033/neutral_aliases,C0A9A9C62978DDF367FB6F494E5F8638D7A4F9A1F031D0688839B7219D46381C,Quantity K,Quantity M,"[S001] The operator adjusts Quantity M at the panel.
+[S002] That adjustment directly changes the channel listed afterward.
+[S003] The listed channel is Quantity K.",,,,,,,,
+P1V4ST031/neutral_aliases,7005466741D090B5FAC8F123A0F5CC2DA4F41FE2031DD7833696FAAA85A399D0,Quantity K,Quantity M,"[S001] The run sheet assigns the intervention to Quantity K.
+[S002] Its effect on the specified recipient is direct.
+[S003] The recipient is Quantity M.",,,,,,,,
+P1V4ST050/meaningful_names,311A6129292E9D7EAE3BA75A7869A60466FC6508DB40F001A1D18E4FE4F95B2A,input setting,measured response,"[S001] If input setting were to determine measured response, the prototype could use the proposed control scheme.
+[S002] The notebook labels this a design assumption only.",,,,,,,,
+P1V4ST082/neutral_aliases,0BA725B961D17ECFBF7EBE83858D601D20A251DF0EAA7A72E5AFBDE47E57BBF6,Quantity K,Quantity M,"[S001] A pair of approved wiring descriptions conflict.
+[S002] The first allows only a direct influence from Quantity M to Quantity K; the second allows only the opposite direction.
+[S003] Neither supersedes the other.",,,,,,,,
+P1V4ST093/meaningful_names,528EC31010C71D04A7EF409BEED1237D1574D5A2F0BF808ECE8B73C92CF649E0,drive signal,actuator response,"[S001] Separate reviewers issued equally supported findings for drive signal and actuator response.
+[S002] The first says the former directly controls the latter but denies the reverse; the second claims the reverse and denies the first direction.
+[S003] The review remains unsettled.",,,,,,,,
+P1V4ST002/meaningful_names,1E7CC20030437FDFB83012BD66809AA49A429A0220FADD87F0C24DC0AF5E7190,input setting,measured response,"[S001] During the diagnostic run, input setting was driven directly by measured response.
+[S002] A technician recorded intermediate signal for a different check.",,,,,,,,
+P1V4ST013/meaningful_names,EB00327C152684B46A9213BD886FEB265D900B882B839B2228BC454CB0395B58,feed setting,output reading,"[S001] The setup sheet identifies feed setting as the immediate cause of output reading.
+[S002] No relay stage is included in that link.",,,,,,,,
+P1V4ST063/neutral_aliases,4BA1501C40154FF21131C87398B43857196554DC36C14B7CE5C7860210F40FD5,Quantity K,Quantity M,"[S001] The inspection sheet reports a correlation between Quantity K and Quantity M.
+[S002] It offers no causal direction or direct mechanism for the pair.",,,,,,,,
+P1V4ST033/meaningful_names,F425CA0F12F1296DF3275EEDFEB6F285F5E07A6644E674130DBAA372B5EFAEFC,drive signal,actuator response,"[S001] The operator adjusts actuator response at the panel.
+[S002] That adjustment directly changes the channel listed afterward.
+[S003] The listed channel is drive signal.",,,,,,,,
+P1V4ST028/neutral_aliases,C62E77C07D7E1F4282E84AAF465D1AD8FCF54F88A3353C5DB47ACFD2E0F2F6F6,Quantity K,Quantity M,"[S001] The operating guide labels Quantity K the initiating control.
+[S002] Its direct effect appears in Quantity M.",,,,,,,,
+P1V4ST079/neutral_aliases,296F9CB113063F4BACC057A5CB96CA84BF2503F5F352C7E6D1B5A48D9883BFFE,Quantity K,Quantity M,"[S001] The flow chart gives Quantity M an effect on Quantity R.
+[S002] That stage then affects Quantity K, and the chart omits any direct connection between the endpoints.",,,,,,,,
+P1V4ST065/meaningful_names,9A6728371C79C7209EF5A17800F924578D6C054FC4CBCD9453C6C2FED7838A01,input setting,measured response,"[S001] The schematic carries an effect from measured response to intermediate signal and then from that signal to input setting.
+[S002] It shows no direct path between the endpoints.",,,,,,,,
+P1V4ST029/neutral_aliases,92D517DEBB75504FF10081D368304FE07404B7E6727C09576C0AD998EAE9CF73,Quantity K,Quantity M,"[S001] The instrument sheet names Quantity K as the affected reading.
+[S002] Its direct driver is the setting called Quantity M.",,,,,,,,
+P1V4ST116/meaningful_names,2DE25A7D9AF168F548FB465200871E0F8AA263726D20CF1D9709709ED9AB4731,input setting,measured response,"[S001] A service visit logged input setting in the morning.
+[S002] The same visit logged measured response in the afternoon.",,,,,,,,
+P1V4ST080/neutral_aliases,CDBF075D0AC0E404DDE4903A06F7D4B6845366D45E41EB8391D50DC0D626895D,Quantity K,Quantity M,"[S001] Two equally reviewed diagnostic notes disagree.
+[S002] One assigns a direct effect only from Quantity K to Quantity M; the other assigns it only from Quantity M to Quantity K.
+[S003] The file leaves both exclusive accounts open.",,,,,,,,
+P1V4ST069/neutral_aliases,89A051B94571C917009EE1A291AA86D962F0E191E9AF7448EA1637FECEF66E4A,Quantity K,Quantity M,"[S001] A field log notes that Quantity K and Quantity M fluctuate together.
+[S002] The entry leaves open what produces the pattern.",,,,,,,,
+P1V4ST101/neutral_aliases,98D80A80AC1CEC53DA1B830853489C3479F7652E93A5724DDFB7F479C0A8F502,Quantity K,Quantity M,"[S001] The operator wrote down Quantity K on the left panel.
+[S002] A separate panel displayed Quantity M during the same inspection.",,,,,,,,
+P1V4ST116/neutral_aliases,D8C3DCC39F0DDDBAD3E7E145AA4F251665A4A5CA8BA7821F05C97E347279C23C,Quantity K,Quantity M,"[S001] A service visit logged Quantity K in the morning.
+[S002] The same visit logged Quantity M in the afternoon.",,,,,,,,
+P1V4ST070/neutral_aliases,BB2703E73B156C0FEFAFB435F96EB6FC2D04650F9600872C626CF43A1E06D0A4,Quantity K,Quantity M,"[S001] The timestamp record places Quantity K ahead of Quantity M.
+[S002] Its author warns that timestamps alone do not demonstrate causation.",,,,,,,,
+P1V4ST002/neutral_aliases,F5B997A36BFECEBE34343BC35098294EE9F955E2085F008DB60DD054CF8C6911,Quantity K,Quantity M,"[S001] During the diagnostic run, Quantity K was driven directly by Quantity M.
+[S002] A technician recorded Quantity R for a different check.",,,,,,,,
