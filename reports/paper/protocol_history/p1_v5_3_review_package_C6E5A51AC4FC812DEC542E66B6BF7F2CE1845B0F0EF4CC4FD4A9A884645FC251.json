@@ -1,0 +1,21 @@
+{
+  "status": "UNSIGNED_REVIEW_ONLY",
+  "files": {
+    "reports/paper/p1_v5_preregistration_draft_v5_3.md": "2c87ec0f70621ab066d50c9356a40f815391153271d3eac101b58c3f9841b11c",
+    "reports/paper/p1_v5_3_null_simulation_appendix.md": "126f66768f773c9dc46922b354cf8e19513407cdd27c15ab2d9623458e302b8f",
+    "reports/paper/p1_v5_3_scorer_spec.md": "08dd7ef38dc17c460cb5468d5c1cb73aa7c259b061e7d38ea771ad7c9711bb29",
+    "scripts/verify_p1_v5_3_package.py": "c4d686ef09b8a942f73c3003e5b5ad28e3a295e384f3dd4d937d7d6966a0c8eb",
+    "scripts/verify_p1_v5_preregistration_hashes.py": "68b0825a45c42067f114b7096486ae2fedd97646bce0d6ad2c6c81044d3de740",
+    "scripts/verify_p1_v5_causalarena_n.py": "fb04b67e8270e5cb1b74cda3630e65b4ac7a765f6ee5a7b61bd4f2a4f80211e2",
+    "data/manifests/p1_v5_causalarena_n_provenance.json": "568661cb08390e952c87936f82d9b9330a301de02df02a614fb84bac9b4319f9",
+    "reports/paper/p1_v5_preregistration_draft_v5_2.md": "e4755c278614be669c9592623ecfe8dc455818182569733c2d269f705a76efdf",
+    "reports/paper/protocol_history/v5_2_e4755c278614be669c9592623ecfe8dc455818182569733c2d269f705a76efdf.md": "e4755c278614be669c9592623ecfe8dc455818182569733c2d269f705a76efdf",
+    "reports/paper/protocol_history/v5_1_5c388ab692cf8488c321a11e0616aa2243d35319f62766ee9ae3ed0c78fcb50f.md": "5c388ab692cf8488c321a11e0616aa2243d35319f62766ee9ae3ed0c78fcb50f"
+  },
+  "strict_text": [
+    "reports/paper/p1_v5_preregistration_draft_v5_3.md",
+    "reports/paper/p1_v5_3_null_simulation_appendix.md",
+    "reports/paper/p1_v5_3_scorer_spec.md",
+    "scripts/verify_p1_v5_3_package.py"
+  ]
+}
