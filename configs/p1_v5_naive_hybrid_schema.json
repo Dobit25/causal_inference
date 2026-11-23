@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type":"object","additionalProperties":false,
+  "required":["schema","scene","parent_sha256","reader_sha256","edges","source_counts","compelled_overrides","cyclic_graphs","cyclic_edges"],
+  "$defs":{"hash":{"type":"string","pattern":"^[0-9a-f]{64}$"},"pair":{"type":"array","items":{"type":"string"},"uniqueItems":true,"minItems":2,"maxItems":2},"nullable":{"anyOf":[{"$ref":"#/$defs/pair"},{"type":"null"}]},"count":{"type":"integer","minimum":0}},
+  "properties":{"schema":{"const":"p1v5.naive.v1"},"scene":{"type":"string"},"parent_sha256":{"$ref":"#/$defs/hash"},"reader_sha256":{"$ref":"#/$defs/hash"},"compelled_overrides":{"$ref":"#/$defs/count"},"cyclic_graphs":{"enum":[0,1]},"cyclic_edges":{"$ref":"#/$defs/count"},
+  "source_counts":{"type":"object","required":["llm_direction","parent_compelled_fallback","hash_coin"],"minProperties":3,"maxProperties":3,"additionalProperties":{"$ref":"#/$defs/count"}},
+  "edges":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["pair","compelled","proposal","direction","source","coin_bit","parent_row_sha256","reader_row_sha256","in_cycle"],"properties":{"pair":{"$ref":"#/$defs/pair"},"compelled":{"$ref":"#/$defs/nullable"},"proposal":{"$ref":"#/$defs/nullable"},"direction":{"$ref":"#/$defs/pair"},"source":{"enum":["llm_direction","parent_compelled_fallback","hash_coin"]},"coin_bit":{"enum":[null,0,1]},"parent_row_sha256":{"$ref":"#/$defs/hash"},"reader_row_sha256":{"$ref":"#/$defs/hash"},"in_cycle":{"type":"boolean"}}}}}
+}

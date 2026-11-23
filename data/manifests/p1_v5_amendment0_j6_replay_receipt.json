@@ -1,0 +1,29 @@
+{
+    "scope":  "offline fixture candidate, not authorization",
+    "manifest":  "p1_v5_amendment0_j6_candidate.sha256",
+    "manifest_sha256":  "d4aa2b65f8361a69f65158d7975c4f6bd57a222778bfc8f22becbcb0b4c5a8f7",
+    "prefix_relative_to_TEMP":  "p1v5-amendment0-rebuild-20261123/runtime-9ff5199f-a87c-42d4-817e-8a9f4486ea90",
+    "python_exe_sha256":  "5812759bdd07062547301f59c2aaffeb4b4f50618601238380fcf3c9928ee6bb",
+    "stage_relative_to_TEMP":  "p1v5-j6-review-6bafd6e9-a4a8-469e-8c35-e4448cf1b876",
+    "command":  [
+                    "python",
+                    "-m",
+                    "pytest",
+                    "-o",
+                    "addopts=",
+                    "-q",
+                    "-s"
+                ],
+    "environment":  {
+                        "PYTHONPATH":  "\u003cstage\u003e/src",
+                        "PYTEST_DISABLE_PLUGIN_AUTOLOAD":  "1",
+                        "PYTHONNOUSERSITE":  "1"
+                    },
+    "exit_code":  0,
+    "passed":  45,
+    "pytest_seconds":  144.6,
+    "naive_output_sha256":  "0debf230089a9039ca8002a3eae4c028cf147a47c5c97549954f091db54f4cae",
+    "primary_report_sha256":  "1f579db5c6b82a90713dd9286ae42c143d58e3121e5c1a6986995b61b96df272",
+    "phase_trace_sha256":  "0465a58caca022a41c8ef7c8823301e2cccb61d0f3b17b45b0a2575db641a01d",
+    "j6_phase_fixture_sha256":  "83b11ff02c85dcac6ea96472a1246ea08827ee2667e644d381b908d765c6b96b"
+}
