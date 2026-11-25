@@ -25,7 +25,9 @@ def sensitivity(rows, scenes, priors, draws, labels, audits, primary, **settings
         for row in rows:
             key = row["scene"], tuple(sorted(row["edge"]))
             filtered.append(dict(row, rq2_eligible=key in mapping, supported=mapping.get(key, False)))
-        result = score_cell_a(filtered, info, priors, draws, selected=selected, **settings)
+        call_settings = dict(settings)
+        call_settings.setdefault("families", (prefix,))
+        result = score_cell_a(filtered, info, priors, draws, selected=selected, **call_settings)
         return {k:v for k,v in result.items() if k.startswith(prefix)}
 
     audited = {s for s, _ in audits}

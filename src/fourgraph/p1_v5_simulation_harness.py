@@ -172,70 +172,131 @@ def _null_diagnostics(scenario, rows):
     return report
 
 
-def score_fixture_tally(phase, scenario, expected_studies, fixtures, multipliers):
-    """Reduced replay only: tally scorer decisions without applying gate thresholds."""
+def _score_fixture_tally_impl(phase, scenario, expected_studies, fixtures, multiplier_list):
+    """Shared single-pass scorer over one or more multiplier pairs for frozen fixtures."""
     from .p1_v5_scoring_replay import digest, score_simulation_fixture
     allowed = {Fraction(1), *(Fraction(x) for x in CONFIG["fallback"])}
-    if set(multipliers) != {"rq1", "rq2"} or any(
-            not isinstance(x, Fraction) or x not in allowed for x in multipliers.values()):
+    if not multiplier_list:
         raise ValueError("invalid fixture tail configuration")
+    for multipliers in multiplier_list:
+        if set(multipliers) != {"rq1", "rq2"} or any(
+                not isinstance(x, Fraction) or x not in allowed for x in multipliers.values()):
+            raise ValueError("invalid fixture tail configuration")
     expected = {(phase, scenario, i) for i in expected_studies}
     if not expected or len(expected) != len(expected_studies):
         raise ValueError("invalid expected study inventory")
     indexed = {}
+    draws_by_key = {}
     for item in fixtures:
         key = item["identity"]
         if key not in expected or key in indexed:
             raise ValueError("unexpected or duplicate fixture identity")
         if "parts" in item:
-            _validate_parts(item, digest(paired_draws(*key).tolist()))
+            draws_arr = paired_draws(*key)
+            draws_hash = digest(draws_arr.tolist())
+            _validate_parts(item, draws_hash)
+            draws_by_key[key] = (draws_arr, draws_hash)
         elif digest([item["records"], item["priors"]]) != item["payload_sha256"]:
             raise ValueError("fixture payload hash mismatch")
         indexed[key] = item
     if set(indexed) != expected:
         raise ValueError("missing fixture identity")
-    null, positive, rows = {}, {}, []
-    configuration = {k: str(multipliers[k]) for k in ("rq1", "rq2")}
+
+    def to_tail_spec(m):
+        return (m["rq1"], {k: m["rq2"] / 40 for k in RQ2})
+
+    states = [dict(configuration={k: str(m[k]) for k in ("rq1", "rq2")},
+                   null={}, positive={}, rows=[]) for m in multiplier_list]
     for key in sorted(indexed):
         item = indexed[key]
-        draws = paired_draws(*key).tolist()
+        if key in draws_by_key:
+            draws_arr, draws_hash = draws_by_key[key]
+        else:
+            draws_arr = paired_draws(*key)
+            draws_hash = digest(draws_arr.tolist())
         clones = (RQ2 if scenario == "F4" else ("rq2_parser",)
                   if scenario in ("F1", "F2", "F3") else ())
         audit = {k: {label: dict(opportunities=0, violations=0)
                      for label in ("empty_zero", "matched_clone")} for k in clones}
-        def score(part, diagnostics, tails=multipliers):
-            return score_simulation_fixture(part["records"], part["priors"], draws,
-                clone_audit=diagnostics or None, rq1_multiplier=tails["rq1"],
-                rq2_tails={k: tails["rq2"] / 40 for k in RQ2})
-        bound_report = {}
         if "parts" in item:
-            first = score(item["parts"]["rq1"], None)
-            second = score(item["parts"]["rq2"], audit)
-            decisions = {**{k:first[k] for k in RQ1}, **{k:second[k] for k in RQ2}}
+            rq1_tails = {i: to_tail_spec(m) for i, m in enumerate(multiplier_list)}
+            rq2_tails = {i: to_tail_spec(m) for i, m in enumerate(multiplier_list)}
             if phase == "VERIFY":
-                nominal = dict.fromkeys(("rq1","rq2"), Fraction(1))
-                for role, keys in (("rq1", RQ1), ("rq2", RQ2)):
-                    base = (score(item["parts"][role], None, nominal)
-                            if multipliers[role] != 1 else decisions)
-                    for k in keys:
-                        bound_report[k] = {label: {f: obj[k][f] for f in ("lower","na","alpha")}
-                                           for label,obj in (("nominal",base),("selected",decisions))}
+                nom_spec = (Fraction(1), {k: Fraction(1, 40) for k in RQ2})
+                if any(m["rq1"] != 1 for m in multiplier_list):
+                    rq1_tails["nominal"] = nom_spec
+                if any(m["rq2"] != 1 for m in multiplier_list):
+                    rq2_tails["nominal"] = nom_spec
+            first_all = score_simulation_fixture(
+                item["parts"]["rq1"]["records"], item["parts"]["rq1"]["priors"], draws_arr,
+                clone_audit=None, families=("rq1",), tail_sets=rq1_tails)
+            second_all = score_simulation_fixture(
+                item["parts"]["rq2"]["records"], item["parts"]["rq2"]["priors"], draws_arr,
+                clone_audit=audit or None, families=("rq2",), tail_sets=rq2_tails)
+            rq_hashes = dict(item["rq_hashes"])
         else:
-            decisions = score(item, audit)
-        flags = classify_study(scenario, decisions)
-        for group, counts in ((flags["null"], null), (flags["positive"], positive)):
-            for name, claim in group.items():
-                counts[name] = counts.get(name, 0) + int(claim)
-        rows.append(dict(identity=key, configuration=configuration, decisions=decisions,
-                         **({"cutoffs": _cutoff_counts(item.get("parts", {}).get("rq1", item),
-                               decisions["rq1_prior"]["matched_thresholds"])} if scenario=="J6" else {}),
-                         **({"bound_report": bound_report} if bound_report else {}),
-                         **({"rq_hashes": {k:digest(v) for k,v in item["parts"].items()}}
-                            if "parts" in item else {}),
-                         **({"clone_audit": audit} if audit else {}),
-                         payload_sha256=item["payload_sha256"], draws_sha256=digest(draws)))
-    positive_na = {k:sum(r["decisions"][k]["na"] is not None for r in rows) for k in positive}
-    return dict(studies=len(rows), null=null, positive=positive, positive_na=positive_na, rows=rows)
+            all_tails = {i: to_tail_spec(m) for i, m in enumerate(multiplier_list)}
+            combined_all = score_simulation_fixture(
+                item["records"], item["priors"], draws_arr,
+                clone_audit=audit or None, tail_sets=all_tails)
+            rq_hashes = None
+
+        cutoffs_cache = {}
+        for idx, m in enumerate(multiplier_list):
+            if "parts" in item:
+                decisions = {**{k: first_all[idx][k] for k in RQ1},
+                             **{k: second_all[idx][k] for k in RQ2}}
+                bound_report = {}
+                if phase == "VERIFY":
+                    base_rq1 = first_all["nominal"] if m["rq1"] != 1 else decisions
+                    base_rq2 = second_all["nominal"] if m["rq2"] != 1 else decisions
+                    for keys, base in ((RQ1, base_rq1), (RQ2, base_rq2)):
+                        for k in keys:
+                            bound_report[k] = {
+                                label: {f: obj[k][f] for f in ("lower", "na", "alpha")}
+                                for label, obj in (("nominal", base), ("selected", decisions))
+                            }
+            else:
+                decisions = combined_all[idx]
+                bound_report = {}
+            st = states[idx]
+            flags = classify_study(scenario, decisions)
+            for group, counts in ((flags["null"], st["null"]), (flags["positive"], st["positive"])):
+                for name, claim in group.items():
+                    counts[name] = counts.get(name, 0) + int(claim)
+            row_extra = {}
+            if scenario == "J6":
+                matched_key = tuple(decisions["rq1_prior"]["matched_thresholds"])
+                if matched_key not in cutoffs_cache:
+                    cutoffs_cache[matched_key] = _cutoff_counts(
+                        item.get("parts", {}).get("rq1", item), list(matched_key))
+                row_extra["cutoffs"] = dict(cutoffs_cache[matched_key])
+            if bound_report:
+                row_extra["bound_report"] = bound_report
+            if rq_hashes is not None:
+                row_extra["rq_hashes"] = dict(rq_hashes)
+            if audit:
+                row_extra["clone_audit"] = {
+                    ak: {albl: dict(acnts) for albl, acnts in aval.items()}
+                    for ak, aval in audit.items()
+                }
+            st["rows"].append(dict(
+                identity=key, configuration=st["configuration"], decisions=decisions,
+                **row_extra, payload_sha256=item["payload_sha256"], draws_sha256=draws_hash))
+    return [dict(studies=len(st["rows"]), null=st["null"], positive=st["positive"],
+                 positive_na={k: sum(r["decisions"][k]["na"] is not None for r in st["rows"])
+                              for k in st["positive"]},
+                 rows=st["rows"]) for st in states]
+
+
+def score_fixture_tally(phase, scenario, expected_studies, fixtures, multipliers):
+    """Reduced replay only: tally scorer decisions without applying gate thresholds."""
+    return _score_fixture_tally_impl(phase, scenario, expected_studies, fixtures, [multipliers])[0]
+
+
+def score_fixture_tally_grid(phase, scenario, expected_studies, fixtures, multiplier_list):
+    """Score multiple multiplier pairs over frozen fixtures in a single draw pass per study."""
+    return _score_fixture_tally_impl(phase, scenario, expected_studies, fixtures, list(multiplier_list))
 
 
 def assess_counts(scenario, studies, null, positive, *, positive_na=None, logic_violations=0, invariants=None, bound_reports=None, diagnostics=None):
@@ -278,6 +339,34 @@ def run_fixture_phases(prepare, tally):
     return _run_phases(prepare, tally, assess_counts)
 
 
+def _make_cal_cached_tally():
+    """Reuse all 5 fallback evaluations within a single frozen CAL dataset only."""
+    cal_state = {"frozen": None, "cache": {}}
+
+    def tally_bound(frozen, multipliers):
+        if frozen[0] != "CAL":
+            return _score_phase_fixture_tallies(frozen, multipliers)
+        if cal_state["frozen"] is not frozen:
+            cal_state["frozen"] = frozen
+            cal_state["cache"] = {}
+        key = (str(multipliers["rq1"]), str(multipliers["rq2"]))
+        if key not in cal_state["cache"]:
+            nominal = Fraction(1)
+            adjusted = [f for f in ("rq1", "rq2") if multipliers[f] != nominal]
+            if len(adjusted) == 1:
+                fam = adjusted[0]
+                mult_list = [{**{"rq1": nominal, "rq2": nominal}, fam: Fraction(x)}
+                             for x in CONFIG["fallback"]]
+                outputs = _score_phase_fixture_tallies_grid(frozen, mult_list)
+                for m, out in zip(mult_list, outputs):
+                    cal_state["cache"][(str(m["rq1"]), str(m["rq2"]))] = out
+            else:
+                cal_state["cache"][key] = _score_phase_fixture_tallies(frozen, multipliers)
+        return cal_state["cache"][key]
+
+    return tally_bound
+
+
 def run_registered_fixture_phases(prepare):
     """Strict inventory path. This entrypoint is for offline fixtures only."""
     def prepare_bound(phase):
@@ -293,7 +382,52 @@ def run_registered_fixture_phases(prepare):
                 raise ValueError("incorrect phase study inventory")
         return phase, fixtures
 
-    return run_fixture_phases(prepare_bound, _score_phase_fixture_tallies)
+    return run_fixture_phases(prepare_bound, _make_cal_cached_tally())
+
+
+def _format_phase_scenario_tally(phase, scenario, result, multipliers):
+    violations = 0
+    invariants = {}
+    def log(name, opportunities, failures):
+        counts = invariants.setdefault(name, dict(opportunities=0, violations=0))
+        counts["opportunities"] += opportunities
+        counts["violations"] += failures
+    if CELLS[scenario]["kind"] == "logic":
+        for row in result["rows"]:
+            before = sum(x["violations"] for x in invariants.values())
+            for k, audit in row["clone_audit"].items():
+                for name, counts in audit.items():
+                    log(f"{k}.{name}", counts["opportunities"], counts["violations"])
+            for key, contrast in row["decisions"].items():
+                if key not in RQ2:
+                    continue
+                undefined = not all(contrast[k] for k in (
+                    "primary_yield", "supported_pairs", "non_supported_pairs"))
+                expected = ("NA_UNDEFINED_YIELD_OR_STRATUM" if undefined else
+                            "NA_LOW_COVERAGE_COMPARATOR"
+                            if 4 * contrast["baseline_yield"] < contrast["primary_yield"]
+                            else None)
+                clone = key == "rq2_parser" or scenario == "F4"
+                log(f"{key}.availability", 1, int(contrast["na"] != expected))
+                log(f"{key}.fixed_tail", 1, int(Fraction(contrast["alpha"]) != multipliers["rq2"] / 40))
+                if expected is not None:
+                    log(f"{key}.no_na_claim", 1, int(contrast["favorable"]))
+                if clone and expected is None:
+                    log(f"{key}.observed_clone", 1, int(
+                        contrast["effect"] is None
+                        or abs(Fraction(contrast["effect"])) > Fraction(1, 10**12)))
+            violations += int(sum(x["violations"] for x in invariants.values()) > before)
+    entry = dict(studies=result["studies"], null=result["null"],
+                 positive=result["positive"], positive_na=result["positive_na"],
+                 logic_violations=violations)
+    if invariants:
+        entry["invariants"] = invariants
+    entry["diagnostics"] = _null_diagnostics(scenario, result["rows"])
+    if phase == "VERIFY":
+        entry["bound_reports"] = [
+            dict(identity=r["identity"], contrasts=r["bound_report"])
+            for r in result["rows"] if "bound_report" in r]
+    return entry
 
 
 def _score_phase_fixture_tallies(frozen, multipliers):
@@ -302,48 +436,19 @@ def _score_phase_fixture_tallies(frozen, multipliers):
     for scenario, items in fixtures.items():
         result = score_fixture_tally(
             phase, scenario, tuple(item["identity"][2] for item in items), items, multipliers)
-        violations = 0
-        invariants = {}
-        def log(name, opportunities, failures):
-            counts = invariants.setdefault(name, dict(opportunities=0, violations=0))
-            counts["opportunities"] += opportunities
-            counts["violations"] += failures
-        if CELLS[scenario]["kind"] == "logic":
-            for row in result["rows"]:
-                before = sum(x["violations"] for x in invariants.values())
-                for k, audit in row["clone_audit"].items():
-                    for name, counts in audit.items():
-                        log(f"{k}.{name}", counts["opportunities"], counts["violations"])
-                for key, contrast in row["decisions"].items():
-                    if key not in RQ2:
-                        continue
-                    undefined = not all(contrast[k] for k in (
-                        "primary_yield", "supported_pairs", "non_supported_pairs"))
-                    expected = ("NA_UNDEFINED_YIELD_OR_STRATUM" if undefined else
-                                "NA_LOW_COVERAGE_COMPARATOR"
-                                if 4 * contrast["baseline_yield"] < contrast["primary_yield"]
-                                else None)
-                    clone = key == "rq2_parser" or scenario == "F4"
-                    log(f"{key}.availability", 1, int(contrast["na"] != expected))
-                    log(f"{key}.fixed_tail", 1, int(Fraction(contrast["alpha"]) != multipliers["rq2"] / 40))
-                    if expected is not None:
-                        log(f"{key}.no_na_claim", 1, int(contrast["favorable"]))
-                    if clone and expected is None:
-                        log(f"{key}.observed_clone", 1, int(
-                            contrast["effect"] is None
-                            or abs(Fraction(contrast["effect"])) > Fraction(1, 10**12)))
-                violations += int(sum(x["violations"] for x in invariants.values()) > before)
-        output[scenario] = dict(studies=result["studies"], null=result["null"],
-                                positive=result["positive"], positive_na=result["positive_na"],
-                                logic_violations=violations)
-        if invariants:
-            output[scenario]["invariants"] = invariants
-        output[scenario]["diagnostics"] = _null_diagnostics(scenario, result["rows"])
-        if phase == "VERIFY":
-            output[scenario]["bound_reports"] = [
-                dict(identity=r["identity"], contrasts=r["bound_report"])
-                for r in result["rows"] if "bound_report" in r]
+        output[scenario] = _format_phase_scenario_tally(phase, scenario, result, multipliers)
     return output
+
+
+def _score_phase_fixture_tallies_grid(frozen, multiplier_list):
+    phase, fixtures = frozen
+    outputs = [{} for _ in multiplier_list]
+    for scenario, items in fixtures.items():
+        results = score_fixture_tally_grid(
+            phase, scenario, tuple(item["identity"][2] for item in items), items, multiplier_list)
+        for idx, (m, res) in enumerate(zip(multiplier_list, results)):
+            outputs[idx][scenario] = _format_phase_scenario_tally(phase, scenario, res, m)
+    return outputs
 
 
 def _run_phases(prepare, tally, evaluate_counts):
