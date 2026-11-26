@@ -1,0 +1,542 @@
+{
+  "sweep": {
+    "by_degree": {
+      "2.0": {
+        "avg_degree": 2.0,
+        "cell_a_summary": {
+          "by_node_stratum": {
+            "11_13": {
+              "absent": 95,
+              "association_indirect": 24,
+              "direct_paraphrase_passive": 24,
+              "hypothesis": 24,
+              "internal_conflict": 24,
+              "multisentence": 24,
+              "negation_retraction": 24
+            },
+            "14_16": {
+              "absent": 119,
+              "association_indirect": 30,
+              "direct_paraphrase_passive": 30,
+              "hypothesis": 30,
+              "internal_conflict": 30,
+              "multisentence": 30,
+              "negation_retraction": 30
+            },
+            "17_20": {
+              "absent": 148,
+              "association_indirect": 37,
+              "direct_paraphrase_passive": 37,
+              "hypothesis": 37,
+              "internal_conflict": 37,
+              "multisentence": 37,
+              "negation_retraction": 37
+            },
+            "8_10": {
+              "absent": 71,
+              "association_indirect": 18,
+              "direct_paraphrase_passive": 18,
+              "hypothesis": 18,
+              "internal_conflict": 18,
+              "multisentence": 18,
+              "negation_retraction": 18
+            }
+          },
+          "pooled_counts": {
+            "absent": 433,
+            "association_indirect": 109,
+            "direct_paraphrase_passive": 109,
+            "hypothesis": 109,
+            "internal_conflict": 109,
+            "multisentence": 109,
+            "negation_retraction": 109
+          },
+          "supported_edges": 218,
+          "supported_fraction": 0.20055197792088317,
+          "text_bearing_edges": 654,
+          "text_coverage_fraction": 0.6016559337626495,
+          "total_reference_edges": 1087
+        },
+        "eligible_scenes_by_class": {
+          "GT-i": 49,
+          "GT-ii": 69,
+          "GT-iii": 80
+        },
+        "feasible": false,
+        "scene_count": 80
+      },
+      "2.5": {
+        "avg_degree": 2.5,
+        "cell_a_summary": {
+          "by_node_stratum": {
+            "11_13": {
+              "absent": 119,
+              "association_indirect": 30,
+              "direct_paraphrase_passive": 30,
+              "hypothesis": 30,
+              "internal_conflict": 30,
+              "multisentence": 30,
+              "negation_retraction": 30
+            },
+            "14_16": {
+              "absent": 151,
+              "association_indirect": 38,
+              "direct_paraphrase_passive": 38,
+              "hypothesis": 38,
+              "internal_conflict": 38,
+              "multisentence": 38,
+              "negation_retraction": 38
+            },
+            "17_20": {
+              "absent": 184,
+              "association_indirect": 46,
+              "direct_paraphrase_passive": 46,
+              "hypothesis": 46,
+              "internal_conflict": 46,
+              "multisentence": 46,
+              "negation_retraction": 46
+            },
+            "8_10": {
+              "absent": 87,
+              "association_indirect": 22,
+              "direct_paraphrase_passive": 22,
+              "hypothesis": 22,
+              "internal_conflict": 22,
+              "multisentence": 22,
+              "negation_retraction": 22
+            }
+          },
+          "pooled_counts": {
+            "absent": 541,
+            "association_indirect": 136,
+            "direct_paraphrase_passive": 136,
+            "hypothesis": 136,
+            "internal_conflict": 136,
+            "multisentence": 136,
+            "negation_retraction": 136
+          },
+          "supported_edges": 272,
+          "supported_fraction": 0.20044215180545322,
+          "text_bearing_edges": 816,
+          "text_coverage_fraction": 0.6013264554163597,
+          "total_reference_edges": 1357
+        },
+        "eligible_scenes_by_class": {
+          "GT-i": 75,
+          "GT-ii": 69,
+          "GT-iii": 80
+        },
+        "feasible": true,
+        "scene_count": 80
+      },
+      "3.0": {
+        "avg_degree": 3.0,
+        "cell_a_summary": {
+          "by_node_stratum": {
+            "11_13": {
+              "absent": 143,
+              "association_indirect": 36,
+              "direct_paraphrase_passive": 36,
+              "hypothesis": 36,
+              "internal_conflict": 35,
+              "multisentence": 36,
+              "negation_retraction": 36
+            },
+            "14_16": {
+              "absent": 178,
+              "association_indirect": 44,
+              "direct_paraphrase_passive": 45,
+              "hypothesis": 44,
+              "internal_conflict": 44,
+              "multisentence": 45,
+              "negation_retraction": 45
+            },
+            "17_20": {
+              "absent": 222,
+              "association_indirect": 55,
+              "direct_paraphrase_passive": 56,
+              "hypothesis": 55,
+              "internal_conflict": 55,
+              "multisentence": 56,
+              "negation_retraction": 56
+            },
+            "8_10": {
+              "absent": 109,
+              "association_indirect": 27,
+              "direct_paraphrase_passive": 28,
+              "hypothesis": 27,
+              "internal_conflict": 27,
+              "multisentence": 27,
+              "negation_retraction": 27
+            }
+          },
+          "pooled_counts": {
+            "absent": 652,
+            "association_indirect": 162,
+            "direct_paraphrase_passive": 165,
+            "hypothesis": 162,
+            "internal_conflict": 161,
+            "multisentence": 164,
+            "negation_retraction": 164
+          },
+          "supported_edges": 329,
+          "supported_fraction": 0.201840490797546,
+          "text_bearing_edges": 978,
+          "text_coverage_fraction": 0.6,
+          "total_reference_edges": 1630
+        },
+        "eligible_scenes_by_class": {
+          "GT-i": 79,
+          "GT-ii": 65,
+          "GT-iii": 80
+        },
+        "feasible": true,
+        "scene_count": 80
+      },
+      "3.5": {
+        "avg_degree": 3.5,
+        "cell_a_summary": {
+          "by_node_stratum": {
+            "11_13": {
+              "absent": 167,
+              "association_indirect": 42,
+              "direct_paraphrase_passive": 42,
+              "hypothesis": 42,
+              "internal_conflict": 41,
+              "multisentence": 42,
+              "negation_retraction": 42
+            },
+            "14_16": {
+              "absent": 207,
+              "association_indirect": 52,
+              "direct_paraphrase_passive": 52,
+              "hypothesis": 52,
+              "internal_conflict": 51,
+              "multisentence": 52,
+              "negation_retraction": 52
+            },
+            "17_20": {
+              "absent": 260,
+              "association_indirect": 65,
+              "direct_paraphrase_passive": 65,
+              "hypothesis": 65,
+              "internal_conflict": 65,
+              "multisentence": 65,
+              "negation_retraction": 65
+            },
+            "8_10": {
+              "absent": 127,
+              "association_indirect": 32,
+              "direct_paraphrase_passive": 32,
+              "hypothesis": 32,
+              "internal_conflict": 31,
+              "multisentence": 32,
+              "negation_retraction": 32
+            }
+          },
+          "pooled_counts": {
+            "absent": 761,
+            "association_indirect": 191,
+            "direct_paraphrase_passive": 191,
+            "hypothesis": 191,
+            "internal_conflict": 188,
+            "multisentence": 191,
+            "negation_retraction": 191
+          },
+          "supported_edges": 382,
+          "supported_fraction": 0.20063025210084034,
+          "text_bearing_edges": 1143,
+          "text_coverage_fraction": 0.6003151260504201,
+          "total_reference_edges": 1904
+        },
+        "eligible_scenes_by_class": {
+          "GT-i": 80,
+          "GT-ii": 52,
+          "GT-iii": 80
+        },
+        "feasible": false,
+        "scene_count": 80
+      }
+    },
+    "candidate_degrees": [
+      2.0,
+      2.5,
+      3.0,
+      3.5
+    ],
+    "cohort": "SWEEP",
+    "min_eligible_required": 60,
+    "selected_avg_degree": 2.5,
+    "status": "PASS_DENSITY_FEASIBLE"
+  },
+  "test_verification": {
+    "by_degree": {
+      "2.0": {
+        "avg_degree": 2.0,
+        "cell_a_summary": {
+          "by_node_stratum": {
+            "11_13": {
+              "absent": 95,
+              "association_indirect": 24,
+              "direct_paraphrase_passive": 24,
+              "hypothesis": 24,
+              "internal_conflict": 24,
+              "multisentence": 24,
+              "negation_retraction": 24
+            },
+            "14_16": {
+              "absent": 119,
+              "association_indirect": 30,
+              "direct_paraphrase_passive": 30,
+              "hypothesis": 30,
+              "internal_conflict": 30,
+              "multisentence": 30,
+              "negation_retraction": 30
+            },
+            "17_20": {
+              "absent": 148,
+              "association_indirect": 37,
+              "direct_paraphrase_passive": 37,
+              "hypothesis": 37,
+              "internal_conflict": 37,
+              "multisentence": 37,
+              "negation_retraction": 37
+            },
+            "8_10": {
+              "absent": 71,
+              "association_indirect": 18,
+              "direct_paraphrase_passive": 18,
+              "hypothesis": 18,
+              "internal_conflict": 18,
+              "multisentence": 18,
+              "negation_retraction": 18
+            }
+          },
+          "pooled_counts": {
+            "absent": 433,
+            "association_indirect": 109,
+            "direct_paraphrase_passive": 109,
+            "hypothesis": 109,
+            "internal_conflict": 109,
+            "multisentence": 109,
+            "negation_retraction": 109
+          },
+          "supported_edges": 218,
+          "supported_fraction": 0.20055197792088317,
+          "text_bearing_edges": 654,
+          "text_coverage_fraction": 0.6016559337626495,
+          "total_reference_edges": 1087
+        },
+        "eligible_scenes_by_class": {
+          "GT-i": 56,
+          "GT-ii": 79,
+          "GT-iii": 80
+        },
+        "feasible": false,
+        "scene_count": 80
+      },
+      "2.5": {
+        "avg_degree": 2.5,
+        "cell_a_summary": {
+          "by_node_stratum": {
+            "11_13": {
+              "absent": 119,
+              "association_indirect": 30,
+              "direct_paraphrase_passive": 30,
+              "hypothesis": 30,
+              "internal_conflict": 30,
+              "multisentence": 30,
+              "negation_retraction": 30
+            },
+            "14_16": {
+              "absent": 151,
+              "association_indirect": 38,
+              "direct_paraphrase_passive": 38,
+              "hypothesis": 38,
+              "internal_conflict": 38,
+              "multisentence": 38,
+              "negation_retraction": 38
+            },
+            "17_20": {
+              "absent": 184,
+              "association_indirect": 46,
+              "direct_paraphrase_passive": 46,
+              "hypothesis": 46,
+              "internal_conflict": 46,
+              "multisentence": 46,
+              "negation_retraction": 46
+            },
+            "8_10": {
+              "absent": 87,
+              "association_indirect": 22,
+              "direct_paraphrase_passive": 22,
+              "hypothesis": 22,
+              "internal_conflict": 22,
+              "multisentence": 22,
+              "negation_retraction": 22
+            }
+          },
+          "pooled_counts": {
+            "absent": 541,
+            "association_indirect": 136,
+            "direct_paraphrase_passive": 136,
+            "hypothesis": 136,
+            "internal_conflict": 136,
+            "multisentence": 136,
+            "negation_retraction": 136
+          },
+          "supported_edges": 272,
+          "supported_fraction": 0.20044215180545322,
+          "text_bearing_edges": 816,
+          "text_coverage_fraction": 0.6013264554163597,
+          "total_reference_edges": 1357
+        },
+        "eligible_scenes_by_class": {
+          "GT-i": 77,
+          "GT-ii": 70,
+          "GT-iii": 80
+        },
+        "feasible": true,
+        "scene_count": 80
+      },
+      "3.0": {
+        "avg_degree": 3.0,
+        "cell_a_summary": {
+          "by_node_stratum": {
+            "11_13": {
+              "absent": 143,
+              "association_indirect": 36,
+              "direct_paraphrase_passive": 36,
+              "hypothesis": 36,
+              "internal_conflict": 35,
+              "multisentence": 36,
+              "negation_retraction": 36
+            },
+            "14_16": {
+              "absent": 178,
+              "association_indirect": 44,
+              "direct_paraphrase_passive": 45,
+              "hypothesis": 44,
+              "internal_conflict": 44,
+              "multisentence": 45,
+              "negation_retraction": 45
+            },
+            "17_20": {
+              "absent": 222,
+              "association_indirect": 55,
+              "direct_paraphrase_passive": 56,
+              "hypothesis": 55,
+              "internal_conflict": 55,
+              "multisentence": 56,
+              "negation_retraction": 56
+            },
+            "8_10": {
+              "absent": 109,
+              "association_indirect": 27,
+              "direct_paraphrase_passive": 28,
+              "hypothesis": 27,
+              "internal_conflict": 27,
+              "multisentence": 27,
+              "negation_retraction": 27
+            }
+          },
+          "pooled_counts": {
+            "absent": 652,
+            "association_indirect": 162,
+            "direct_paraphrase_passive": 165,
+            "hypothesis": 162,
+            "internal_conflict": 161,
+            "multisentence": 164,
+            "negation_retraction": 164
+          },
+          "supported_edges": 329,
+          "supported_fraction": 0.201840490797546,
+          "text_bearing_edges": 978,
+          "text_coverage_fraction": 0.6,
+          "total_reference_edges": 1630
+        },
+        "eligible_scenes_by_class": {
+          "GT-i": 80,
+          "GT-ii": 60,
+          "GT-iii": 80
+        },
+        "feasible": true,
+        "scene_count": 80
+      },
+      "3.5": {
+        "avg_degree": 3.5,
+        "cell_a_summary": {
+          "by_node_stratum": {
+            "11_13": {
+              "absent": 167,
+              "association_indirect": 42,
+              "direct_paraphrase_passive": 42,
+              "hypothesis": 42,
+              "internal_conflict": 41,
+              "multisentence": 42,
+              "negation_retraction": 42
+            },
+            "14_16": {
+              "absent": 207,
+              "association_indirect": 52,
+              "direct_paraphrase_passive": 52,
+              "hypothesis": 52,
+              "internal_conflict": 51,
+              "multisentence": 52,
+              "negation_retraction": 52
+            },
+            "17_20": {
+              "absent": 260,
+              "association_indirect": 65,
+              "direct_paraphrase_passive": 65,
+              "hypothesis": 65,
+              "internal_conflict": 65,
+              "multisentence": 65,
+              "negation_retraction": 65
+            },
+            "8_10": {
+              "absent": 127,
+              "association_indirect": 32,
+              "direct_paraphrase_passive": 32,
+              "hypothesis": 32,
+              "internal_conflict": 31,
+              "multisentence": 32,
+              "negation_retraction": 32
+            }
+          },
+          "pooled_counts": {
+            "absent": 761,
+            "association_indirect": 191,
+            "direct_paraphrase_passive": 191,
+            "hypothesis": 191,
+            "internal_conflict": 188,
+            "multisentence": 191,
+            "negation_retraction": 191
+          },
+          "supported_edges": 382,
+          "supported_fraction": 0.20063025210084034,
+          "text_bearing_edges": 1143,
+          "text_coverage_fraction": 0.6003151260504201,
+          "total_reference_edges": 1904
+        },
+        "eligible_scenes_by_class": {
+          "GT-i": 80,
+          "GT-ii": 56,
+          "GT-iii": 80
+        },
+        "feasible": false,
+        "scene_count": 80
+      }
+    },
+    "candidate_degrees": [
+      2.0,
+      2.5,
+      3.0,
+      3.5
+    ],
+    "cohort": "TEST",
+    "min_eligible_required": 60,
+    "selected_avg_degree": 2.5,
+    "status": "PASS_DENSITY_FEASIBLE"
+  }
+}
