@@ -1,0 +1,1999 @@
+{
+  "bound_reports_summary": {
+    "F1": {
+      "rq1_bootstrap": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 500,
+        "flipped_from_nominal_count": 1,
+        "lower_tightening_max": 0.002982565433814409,
+        "lower_tightening_mean": 0.0012398423509158015,
+        "lower_tightening_median": 0.0012093675053242488,
+        "lower_tightening_min": 0.0004200428259108198,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 12,
+        "selected_positive_lower_count": 11,
+        "studies": 500
+      },
+      "rq1_llm_only": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 500,
+        "flipped_from_nominal_count": 2,
+        "lower_tightening_max": 0.002705182958722269,
+        "lower_tightening_mean": 0.0012450301691534359,
+        "lower_tightening_median": 0.0012004735604331587,
+        "lower_tightening_min": 0.0004778924215192479,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 15,
+        "selected_positive_lower_count": 13,
+        "studies": 500
+      },
+      "rq1_prior": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 500,
+        "flipped_from_nominal_count": 2,
+        "lower_tightening_max": 0.0019194225085436719,
+        "lower_tightening_mean": 0.0009117261720893714,
+        "lower_tightening_median": 0.000892174616373601,
+        "lower_tightening_min": 0.0003615293388499242,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 10,
+        "selected_positive_lower_count": 8,
+        "studies": 500
+      },
+      "rq2_llm_only": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 500,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 10,
+        "selected_positive_lower_count": 10,
+        "studies": 500
+      },
+      "rq2_parser": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 16,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 484,
+        "na_selected_count": 484,
+        "nominal_positive_lower_count": 0,
+        "selected_positive_lower_count": 0,
+        "studies": 500
+      }
+    },
+    "F2": {
+      "rq1_bootstrap": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 500,
+        "flipped_from_nominal_count": 2,
+        "lower_tightening_max": 0.0023672187279629125,
+        "lower_tightening_mean": 0.0012777402936730408,
+        "lower_tightening_median": 0.00125570896775617,
+        "lower_tightening_min": 0.00040616309877764635,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 4,
+        "selected_positive_lower_count": 2,
+        "studies": 500
+      },
+      "rq1_llm_only": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 500,
+        "flipped_from_nominal_count": 2,
+        "lower_tightening_max": 0.0029634061620190766,
+        "lower_tightening_mean": 0.0012447257963843254,
+        "lower_tightening_median": 0.0011999857443435614,
+        "lower_tightening_min": 0.0004502881209321621,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 8,
+        "selected_positive_lower_count": 6,
+        "studies": 500
+      },
+      "rq1_prior": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 500,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0021763272009994433,
+        "lower_tightening_mean": 0.0009312270739835754,
+        "lower_tightening_median": 0.0009042796716674976,
+        "lower_tightening_min": 0.00040457740132033524,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 8,
+        "selected_positive_lower_count": 8,
+        "studies": 500
+      },
+      "rq2_llm_only": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 500,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 10,
+        "selected_positive_lower_count": 10,
+        "studies": 500
+      },
+      "rq2_parser": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 250,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 250,
+        "na_selected_count": 250,
+        "nominal_positive_lower_count": 0,
+        "selected_positive_lower_count": 0,
+        "studies": 500
+      }
+    },
+    "F3": {
+      "rq1_bootstrap": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 500,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0025508500219260997,
+        "lower_tightening_mean": 0.0012545706432873914,
+        "lower_tightening_median": 0.001212915101814097,
+        "lower_tightening_min": 0.00042350294780309564,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 5,
+        "selected_positive_lower_count": 5,
+        "studies": 500
+      },
+      "rq1_llm_only": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 500,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.002530735916296947,
+        "lower_tightening_mean": 0.0012618371792717633,
+        "lower_tightening_median": 0.0012376888147294894,
+        "lower_tightening_min": 0.0004682864263276298,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 8,
+        "selected_positive_lower_count": 8,
+        "studies": 500
+      },
+      "rq1_prior": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 500,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.001827271154687572,
+        "lower_tightening_mean": 0.0009236825804961539,
+        "lower_tightening_median": 0.0008943821654814701,
+        "lower_tightening_min": 0.0003143788469581331,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 5,
+        "selected_positive_lower_count": 5,
+        "studies": 500
+      },
+      "rq2_llm_only": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 500,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 11,
+        "selected_positive_lower_count": 11,
+        "studies": 500
+      },
+      "rq2_parser": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 468,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 32,
+        "na_selected_count": 32,
+        "nominal_positive_lower_count": 0,
+        "selected_positive_lower_count": 0,
+        "studies": 500
+      }
+    },
+    "F4": {
+      "rq1_bootstrap": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 500,
+        "flipped_from_nominal_count": 1,
+        "lower_tightening_max": 0.002296948804629421,
+        "lower_tightening_mean": 0.0012468615803721281,
+        "lower_tightening_median": 0.0012181747603587309,
+        "lower_tightening_min": 0.00040481681403697385,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 14,
+        "selected_positive_lower_count": 13,
+        "studies": 500
+      },
+      "rq1_llm_only": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 500,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.002571966746955379,
+        "lower_tightening_mean": 0.001254825109285705,
+        "lower_tightening_median": 0.0012178773096391156,
+        "lower_tightening_min": 0.0003891832415133377,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 8,
+        "selected_positive_lower_count": 8,
+        "studies": 500
+      },
+      "rq1_prior": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 500,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0019342820748164127,
+        "lower_tightening_mean": 0.0009169728290332345,
+        "lower_tightening_median": 0.0008935171730207365,
+        "lower_tightening_min": 0.0003819042891931895,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 6,
+        "selected_positive_lower_count": 6,
+        "studies": 500
+      },
+      "rq2_llm_only": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 0,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": null,
+        "lower_tightening_mean": null,
+        "lower_tightening_median": null,
+        "lower_tightening_min": null,
+        "na_nominal_count": 500,
+        "na_selected_count": 500,
+        "nominal_positive_lower_count": 0,
+        "selected_positive_lower_count": 0,
+        "studies": 500
+      },
+      "rq2_parser": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 0,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": null,
+        "lower_tightening_mean": null,
+        "lower_tightening_median": null,
+        "lower_tightening_min": null,
+        "na_nominal_count": 500,
+        "na_selected_count": 500,
+        "nominal_positive_lower_count": 0,
+        "selected_positive_lower_count": 0,
+        "studies": 500
+      }
+    },
+    "J0": {
+      "rq1_bootstrap": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 9,
+        "lower_tightening_max": 0.003761165075419704,
+        "lower_tightening_mean": 0.001534531247963297,
+        "lower_tightening_median": 0.001494449394239347,
+        "lower_tightening_min": 0.0004597779624663038,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 98,
+        "selected_positive_lower_count": 89,
+        "studies": 5000
+      },
+      "rq1_llm_only": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 10,
+        "lower_tightening_max": 0.0038256149627181085,
+        "lower_tightening_mean": 0.0015309335263097622,
+        "lower_tightening_median": 0.0014869408353141871,
+        "lower_tightening_min": 0.0005059311005208073,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 94,
+        "selected_positive_lower_count": 84,
+        "studies": 5000
+      },
+      "rq1_prior": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 8,
+        "lower_tightening_max": 0.0034918325908021614,
+        "lower_tightening_mean": 0.0013730573888227119,
+        "lower_tightening_median": 0.0013404988592334685,
+        "lower_tightening_min": 0.00036443090735474966,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 83,
+        "selected_positive_lower_count": 75,
+        "studies": 5000
+      },
+      "rq2_llm_only": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 129,
+        "selected_positive_lower_count": 129,
+        "studies": 5000
+      },
+      "rq2_parser": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 117,
+        "selected_positive_lower_count": 117,
+        "studies": 5000
+      }
+    },
+    "J1": {
+      "rq1_bootstrap": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 9,
+        "lower_tightening_max": 0.0029703026724129033,
+        "lower_tightening_mean": 0.001242550482852416,
+        "lower_tightening_median": 0.0012085598959039531,
+        "lower_tightening_min": 0.0004040126816976057,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 109,
+        "selected_positive_lower_count": 100,
+        "studies": 5000
+      },
+      "rq1_llm_only": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 10,
+        "lower_tightening_max": 0.003246683245636417,
+        "lower_tightening_mean": 0.001235353483868404,
+        "lower_tightening_median": 0.0012023795872094746,
+        "lower_tightening_min": 0.00043323684426948146,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 97,
+        "selected_positive_lower_count": 87,
+        "studies": 5000
+      },
+      "rq1_prior": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 6,
+        "lower_tightening_max": 0.0024020760830275006,
+        "lower_tightening_mean": 0.0009306590179692992,
+        "lower_tightening_median": 0.0009023702005412045,
+        "lower_tightening_min": 0.0003340213442234222,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 85,
+        "selected_positive_lower_count": 79,
+        "studies": 5000
+      },
+      "rq2_llm_only": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 119,
+        "selected_positive_lower_count": 119,
+        "studies": 5000
+      },
+      "rq2_parser": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 134,
+        "selected_positive_lower_count": 134,
+        "studies": 5000
+      }
+    },
+    "J2": {
+      "rq1_bootstrap": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 6,
+        "lower_tightening_max": 0.0020886523345183313,
+        "lower_tightening_mean": 0.0009593397059968886,
+        "lower_tightening_median": 0.0009307538150387504,
+        "lower_tightening_min": 0.00027619761375943975,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 80,
+        "selected_positive_lower_count": 74,
+        "studies": 5000
+      },
+      "rq1_llm_only": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 7,
+        "lower_tightening_max": 0.002254211374211991,
+        "lower_tightening_mean": 0.0009565264720581149,
+        "lower_tightening_median": 0.0009252436148116275,
+        "lower_tightening_min": 0.00034668147499794153,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 96,
+        "selected_positive_lower_count": 89,
+        "studies": 5000
+      },
+      "rq1_prior": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 13,
+        "lower_tightening_max": 0.001922974598892598,
+        "lower_tightening_mean": 0.0007040550080056517,
+        "lower_tightening_median": 0.0006862268858236897,
+        "lower_tightening_min": 0.00010492652002085964,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 96,
+        "selected_positive_lower_count": 83,
+        "studies": 5000
+      },
+      "rq2_llm_only": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 143,
+        "selected_positive_lower_count": 143,
+        "studies": 5000
+      },
+      "rq2_parser": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 130,
+        "selected_positive_lower_count": 130,
+        "studies": 5000
+      }
+    },
+    "J3": {
+      "rq1_bootstrap": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 9,
+        "lower_tightening_max": 0.002454637033553933,
+        "lower_tightening_mean": 0.0010878474527833354,
+        "lower_tightening_median": 0.0010576093400237957,
+        "lower_tightening_min": 0.000326832727096497,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 93,
+        "selected_positive_lower_count": 84,
+        "studies": 5000
+      },
+      "rq1_llm_only": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 14,
+        "lower_tightening_max": 0.0024681569866134207,
+        "lower_tightening_mean": 0.0011012481274128524,
+        "lower_tightening_median": 0.0010680273746664316,
+        "lower_tightening_min": 0.0003364034929015771,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 81,
+        "selected_positive_lower_count": 67,
+        "studies": 5000
+      },
+      "rq1_prior": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 6,
+        "lower_tightening_max": 0.0024394478688851196,
+        "lower_tightening_mean": 0.0009115274922811945,
+        "lower_tightening_median": 0.000887417125741546,
+        "lower_tightening_min": 0.0002812379434402349,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 93,
+        "selected_positive_lower_count": 87,
+        "studies": 5000
+      },
+      "rq2_llm_only": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 135,
+        "selected_positive_lower_count": 135,
+        "studies": 5000
+      },
+      "rq2_parser": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 124,
+        "selected_positive_lower_count": 124,
+        "studies": 5000
+      }
+    },
+    "J4": {
+      "rq1_bootstrap": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 10,
+        "lower_tightening_max": 0.0030542786937816243,
+        "lower_tightening_mean": 0.0012874794049813555,
+        "lower_tightening_median": 0.0012567678965958486,
+        "lower_tightening_min": 0.00037671458664067587,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 86,
+        "selected_positive_lower_count": 76,
+        "studies": 5000
+      },
+      "rq1_llm_only": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 10,
+        "lower_tightening_max": 0.002822668865482624,
+        "lower_tightening_mean": 0.0012885168638747373,
+        "lower_tightening_median": 0.001259593983567514,
+        "lower_tightening_min": 0.0004210628235828471,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 110,
+        "selected_positive_lower_count": 100,
+        "studies": 5000
+      },
+      "rq1_prior": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 12,
+        "lower_tightening_max": 0.0022395316810879095,
+        "lower_tightening_mean": 0.0010192631592212936,
+        "lower_tightening_median": 0.0009918097385671488,
+        "lower_tightening_min": 0.0003283165602312976,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 97,
+        "selected_positive_lower_count": 85,
+        "studies": 5000
+      },
+      "rq2_llm_only": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 143,
+        "selected_positive_lower_count": 143,
+        "studies": 5000
+      },
+      "rq2_parser": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 126,
+        "selected_positive_lower_count": 126,
+        "studies": 5000
+      }
+    },
+    "J5": {
+      "rq1_bootstrap": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 11,
+        "lower_tightening_max": 0.0024676427648689307,
+        "lower_tightening_mean": 0.0010635153319043635,
+        "lower_tightening_median": 0.0010336827512764449,
+        "lower_tightening_min": 0.0003155225521976636,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 96,
+        "selected_positive_lower_count": 85,
+        "studies": 5000
+      },
+      "rq1_llm_only": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 6,
+        "lower_tightening_max": 0.0024511917242835417,
+        "lower_tightening_mean": 0.00106142716080085,
+        "lower_tightening_median": 0.0010266817635798554,
+        "lower_tightening_min": 0.00031116372733611927,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 92,
+        "selected_positive_lower_count": 86,
+        "studies": 5000
+      },
+      "rq1_prior": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 10,
+        "lower_tightening_max": 0.0018386851890190414,
+        "lower_tightening_mean": 0.0007950866082993195,
+        "lower_tightening_median": 0.0007734078258215315,
+        "lower_tightening_min": 0.0002770339527457769,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 98,
+        "selected_positive_lower_count": 88,
+        "studies": 5000
+      },
+      "rq2_llm_only": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 156,
+        "selected_positive_lower_count": 156,
+        "studies": 5000
+      },
+      "rq2_parser": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 128,
+        "selected_positive_lower_count": 128,
+        "studies": 5000
+      }
+    },
+    "J6": {
+      "rq1_bootstrap": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 11,
+        "lower_tightening_max": 0.0027187222023641365,
+        "lower_tightening_mean": 0.0011013058468193906,
+        "lower_tightening_median": 0.0010713183773304977,
+        "lower_tightening_min": 0.0002721422536912819,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 86,
+        "selected_positive_lower_count": 75,
+        "studies": 5000
+      },
+      "rq1_llm_only": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 14,
+        "lower_tightening_max": 0.0026498419272579987,
+        "lower_tightening_mean": 0.0010984089088739207,
+        "lower_tightening_median": 0.0010581888230345648,
+        "lower_tightening_min": 0.00036806239638098945,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 96,
+        "selected_positive_lower_count": 82,
+        "studies": 5000
+      },
+      "rq1_prior": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 6,
+        "lower_tightening_max": 0.0020213228261072853,
+        "lower_tightening_mean": 0.0009092997668724097,
+        "lower_tightening_median": 0.0008767503358819466,
+        "lower_tightening_min": 0.00027917968141920676,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 88,
+        "selected_positive_lower_count": 82,
+        "studies": 5000
+      },
+      "rq2_llm_only": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 130,
+        "selected_positive_lower_count": 130,
+        "studies": 5000
+      },
+      "rq2_parser": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 133,
+        "selected_positive_lower_count": 133,
+        "studies": 5000
+      }
+    },
+    "P1": {
+      "rq1_bootstrap": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 4,
+        "lower_tightening_max": 0.003436893496185975,
+        "lower_tightening_mean": 0.001402361686127066,
+        "lower_tightening_median": 0.0013647329103921657,
+        "lower_tightening_min": 0.0004673814292084772,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 4943,
+        "selected_positive_lower_count": 4939,
+        "studies": 5000
+      },
+      "rq1_llm_only": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 6,
+        "lower_tightening_max": 0.0030012053695911444,
+        "lower_tightening_mean": 0.0012407167077302602,
+        "lower_tightening_median": 0.0012035400541350395,
+        "lower_tightening_min": 0.000395632625276103,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 108,
+        "selected_positive_lower_count": 102,
+        "studies": 5000
+      },
+      "rq1_prior": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 11,
+        "lower_tightening_max": 0.0023584816338167286,
+        "lower_tightening_mean": 0.0009236039081099675,
+        "lower_tightening_median": 0.0008963845253937457,
+        "lower_tightening_min": 0.00030608003148156906,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 106,
+        "selected_positive_lower_count": 95,
+        "studies": 5000
+      },
+      "rq2_llm_only": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 122,
+        "selected_positive_lower_count": 122,
+        "studies": 5000
+      },
+      "rq2_parser": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 130,
+        "selected_positive_lower_count": 130,
+        "studies": 5000
+      }
+    },
+    "P2": {
+      "rq1_bootstrap": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 7,
+        "lower_tightening_max": 0.003092402443631963,
+        "lower_tightening_mean": 0.0012420385030757453,
+        "lower_tightening_median": 0.0012100230339803465,
+        "lower_tightening_min": 0.0003331672062143443,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 106,
+        "selected_positive_lower_count": 99,
+        "studies": 5000
+      },
+      "rq1_llm_only": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 16,
+        "lower_tightening_max": 0.0028721399320321985,
+        "lower_tightening_mean": 0.00123061400573078,
+        "lower_tightening_median": 0.001200105418879262,
+        "lower_tightening_min": 0.0003586305939438337,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 122,
+        "selected_positive_lower_count": 106,
+        "studies": 5000
+      },
+      "rq1_prior": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 10,
+        "lower_tightening_max": 0.0022521919138377127,
+        "lower_tightening_mean": 0.0009267905897162914,
+        "lower_tightening_median": 0.0009006432499577182,
+        "lower_tightening_min": 0.0002849169196301506,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 113,
+        "selected_positive_lower_count": 103,
+        "studies": 5000
+      },
+      "rq2_llm_only": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 134,
+        "selected_positive_lower_count": 134,
+        "studies": 5000
+      },
+      "rq2_parser": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 5000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 5000,
+        "selected_positive_lower_count": 5000,
+        "studies": 5000
+      }
+    },
+    "P3": {
+      "rq1_bootstrap": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 2000,
+        "flipped_from_nominal_count": 5,
+        "lower_tightening_max": 0.002708199194927273,
+        "lower_tightening_mean": 0.0012342675316421032,
+        "lower_tightening_median": 0.0012103649048749582,
+        "lower_tightening_min": 0.0004343084013719077,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 39,
+        "selected_positive_lower_count": 34,
+        "studies": 2000
+      },
+      "rq1_llm_only": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 2000,
+        "flipped_from_nominal_count": 4,
+        "lower_tightening_max": 0.0032656637743103604,
+        "lower_tightening_mean": 0.0014081043321358486,
+        "lower_tightening_median": 0.0013690481677123081,
+        "lower_tightening_min": 0.0004767575982211282,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 1980,
+        "selected_positive_lower_count": 1976,
+        "studies": 2000
+      },
+      "rq1_prior": {
+        "alpha_nominal": "1/60",
+        "alpha_selected": "3/200",
+        "estimable_pairs": 2000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0024397616147907764,
+        "lower_tightening_mean": 0.0010621517320690168,
+        "lower_tightening_median": 0.001040490028521473,
+        "lower_tightening_min": 0.00037151743968866945,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 2000,
+        "selected_positive_lower_count": 2000,
+        "studies": 2000
+      },
+      "rq2_llm_only": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 2000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 2000,
+        "selected_positive_lower_count": 2000,
+        "studies": 2000
+      },
+      "rq2_parser": {
+        "alpha_nominal": "1/40",
+        "alpha_selected": "1/40",
+        "estimable_pairs": 2000,
+        "flipped_from_nominal_count": 0,
+        "lower_tightening_max": 0.0,
+        "lower_tightening_mean": 0.0,
+        "lower_tightening_median": 0.0,
+        "lower_tightening_min": 0.0,
+        "na_nominal_count": 0,
+        "na_selected_count": 0,
+        "nominal_positive_lower_count": 66,
+        "selected_positive_lower_count": 66,
+        "studies": 2000
+      }
+    }
+  },
+  "cal_summary_sha256": "1d7fe7cfa5b09d88fa8ceba71238661aea606665e3e88bfec985695a9b67ecdb",
+  "checks": {
+    "F1": {
+      "diagnostics": {
+        "null_contrasts": {}
+      },
+      "invariants": {
+        "rq2_llm_only.availability": {
+          "opportunities": 500,
+          "violations": 0
+        },
+        "rq2_llm_only.fixed_tail": {
+          "opportunities": 500,
+          "violations": 0
+        },
+        "rq2_parser.availability": {
+          "opportunities": 500,
+          "violations": 0
+        },
+        "rq2_parser.empty_zero": {
+          "opportunities": 0,
+          "violations": 0
+        },
+        "rq2_parser.fixed_tail": {
+          "opportunities": 500,
+          "violations": 0
+        },
+        "rq2_parser.matched_clone": {
+          "opportunities": 5000000,
+          "violations": 0
+        },
+        "rq2_parser.no_na_claim": {
+          "opportunities": 484,
+          "violations": 0
+        },
+        "rq2_parser.observed_clone": {
+          "opportunities": 16,
+          "violations": 0
+        }
+      },
+      "logic_violations": 0,
+      "null": {},
+      "passed": true,
+      "positive": {},
+      "studies": 500
+    },
+    "F2": {
+      "diagnostics": {
+        "null_contrasts": {}
+      },
+      "invariants": {
+        "rq2_llm_only.availability": {
+          "opportunities": 500,
+          "violations": 0
+        },
+        "rq2_llm_only.fixed_tail": {
+          "opportunities": 500,
+          "violations": 0
+        },
+        "rq2_parser.availability": {
+          "opportunities": 500,
+          "violations": 0
+        },
+        "rq2_parser.empty_zero": {
+          "opportunities": 0,
+          "violations": 0
+        },
+        "rq2_parser.fixed_tail": {
+          "opportunities": 500,
+          "violations": 0
+        },
+        "rq2_parser.matched_clone": {
+          "opportunities": 5000000,
+          "violations": 0
+        },
+        "rq2_parser.no_na_claim": {
+          "opportunities": 250,
+          "violations": 0
+        },
+        "rq2_parser.observed_clone": {
+          "opportunities": 250,
+          "violations": 0
+        }
+      },
+      "logic_violations": 0,
+      "null": {},
+      "passed": true,
+      "positive": {},
+      "studies": 500
+    },
+    "F3": {
+      "diagnostics": {
+        "null_contrasts": {}
+      },
+      "invariants": {
+        "rq2_llm_only.availability": {
+          "opportunities": 500,
+          "violations": 0
+        },
+        "rq2_llm_only.fixed_tail": {
+          "opportunities": 500,
+          "violations": 0
+        },
+        "rq2_parser.availability": {
+          "opportunities": 500,
+          "violations": 0
+        },
+        "rq2_parser.empty_zero": {
+          "opportunities": 0,
+          "violations": 0
+        },
+        "rq2_parser.fixed_tail": {
+          "opportunities": 500,
+          "violations": 0
+        },
+        "rq2_parser.matched_clone": {
+          "opportunities": 5000000,
+          "violations": 0
+        },
+        "rq2_parser.no_na_claim": {
+          "opportunities": 32,
+          "violations": 0
+        },
+        "rq2_parser.observed_clone": {
+          "opportunities": 468,
+          "violations": 0
+        }
+      },
+      "logic_violations": 0,
+      "null": {},
+      "passed": true,
+      "positive": {},
+      "studies": 500
+    },
+    "F4": {
+      "diagnostics": {
+        "null_contrasts": {}
+      },
+      "invariants": {
+        "rq2_llm_only.availability": {
+          "opportunities": 500,
+          "violations": 0
+        },
+        "rq2_llm_only.empty_zero": {
+          "opportunities": 2270,
+          "violations": 0
+        },
+        "rq2_llm_only.fixed_tail": {
+          "opportunities": 500,
+          "violations": 0
+        },
+        "rq2_llm_only.matched_clone": {
+          "opportunities": 4997730,
+          "violations": 0
+        },
+        "rq2_llm_only.no_na_claim": {
+          "opportunities": 500,
+          "violations": 0
+        },
+        "rq2_parser.availability": {
+          "opportunities": 500,
+          "violations": 0
+        },
+        "rq2_parser.empty_zero": {
+          "opportunities": 2270,
+          "violations": 0
+        },
+        "rq2_parser.fixed_tail": {
+          "opportunities": 500,
+          "violations": 0
+        },
+        "rq2_parser.matched_clone": {
+          "opportunities": 4997730,
+          "violations": 0
+        },
+        "rq2_parser.no_na_claim": {
+          "opportunities": 500,
+          "violations": 0
+        }
+      },
+      "logic_violations": 0,
+      "null": {},
+      "passed": true,
+      "positive": {},
+      "studies": 500
+    },
+    "J0": {
+      "diagnostics": {
+        "null_contrasts": {
+          "rq1_bootstrap": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 89,
+            "rejection_given_eligible": 0.0178,
+            "rejection_rate": 0.0178,
+            "studies": 5000
+          },
+          "rq1_llm_only": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 84,
+            "rejection_given_eligible": 0.0168,
+            "rejection_rate": 0.0168,
+            "studies": 5000
+          },
+          "rq1_prior": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 75,
+            "rejection_given_eligible": 0.015,
+            "rejection_rate": 0.015,
+            "studies": 5000
+          },
+          "rq2_llm_only": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 129,
+            "rejection_given_eligible": 0.0258,
+            "rejection_rate": 0.0258,
+            "studies": 5000
+          },
+          "rq2_parser": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 117,
+            "rejection_given_eligible": 0.0234,
+            "rejection_rate": 0.0234,
+            "studies": 5000
+          }
+        }
+      },
+      "logic_violations": 0,
+      "null": {
+        "rq1": {
+          "count": 210,
+          "passed": true,
+          "upper": 0.046968672069791995
+        },
+        "rq2": {
+          "count": 223,
+          "passed": true,
+          "upper": 0.04970298654663456
+        }
+      },
+      "passed": true,
+      "positive": {},
+      "studies": 5000
+    },
+    "J1": {
+      "diagnostics": {
+        "null_contrasts": {
+          "rq1_bootstrap": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 100,
+            "rejection_given_eligible": 0.02,
+            "rejection_rate": 0.02,
+            "studies": 5000
+          },
+          "rq1_llm_only": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 87,
+            "rejection_given_eligible": 0.0174,
+            "rejection_rate": 0.0174,
+            "studies": 5000
+          },
+          "rq1_prior": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 79,
+            "rejection_given_eligible": 0.0158,
+            "rejection_rate": 0.0158,
+            "studies": 5000
+          },
+          "rq2_llm_only": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 119,
+            "rejection_given_eligible": 0.0238,
+            "rejection_rate": 0.0238,
+            "studies": 5000
+          },
+          "rq2_parser": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 134,
+            "rejection_given_eligible": 0.0268,
+            "rejection_rate": 0.0268,
+            "studies": 5000
+          }
+        }
+      },
+      "logic_violations": 0,
+      "null": {
+        "rq1": {
+          "count": 236,
+          "passed": true,
+          "upper": 0.052432849835243066
+        },
+        "rq2": {
+          "count": 229,
+          "passed": true,
+          "upper": 0.0509634545271885
+        }
+      },
+      "passed": true,
+      "positive": {},
+      "studies": 5000
+    },
+    "J2": {
+      "diagnostics": {
+        "null_contrasts": {
+          "rq1_bootstrap": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 74,
+            "rejection_given_eligible": 0.0148,
+            "rejection_rate": 0.0148,
+            "studies": 5000
+          },
+          "rq1_llm_only": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 89,
+            "rejection_given_eligible": 0.0178,
+            "rejection_rate": 0.0178,
+            "studies": 5000
+          },
+          "rq1_prior": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 83,
+            "rejection_given_eligible": 0.0166,
+            "rejection_rate": 0.0166,
+            "studies": 5000
+          },
+          "rq2_llm_only": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 143,
+            "rejection_given_eligible": 0.0286,
+            "rejection_rate": 0.0286,
+            "studies": 5000
+          },
+          "rq2_parser": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 130,
+            "rejection_given_eligible": 0.026,
+            "rejection_rate": 0.026,
+            "studies": 5000
+          }
+        }
+      },
+      "logic_violations": 0,
+      "null": {
+        "rq1": {
+          "count": 220,
+          "passed": true,
+          "upper": 0.04907239955713363
+        },
+        "rq2": {
+          "count": 250,
+          "passed": true,
+          "upper": 0.055368119640891014
+        }
+      },
+      "passed": true,
+      "positive": {},
+      "studies": 5000
+    },
+    "J3": {
+      "diagnostics": {
+        "null_contrasts": {
+          "rq1_bootstrap": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 84,
+            "rejection_given_eligible": 0.0168,
+            "rejection_rate": 0.0168,
+            "studies": 5000
+          },
+          "rq1_llm_only": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 67,
+            "rejection_given_eligible": 0.0134,
+            "rejection_rate": 0.0134,
+            "studies": 5000
+          },
+          "rq1_prior": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 87,
+            "rejection_given_eligible": 0.0174,
+            "rejection_rate": 0.0174,
+            "studies": 5000
+          },
+          "rq2_llm_only": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 135,
+            "rejection_given_eligible": 0.027,
+            "rejection_rate": 0.027,
+            "studies": 5000
+          },
+          "rq2_parser": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 124,
+            "rejection_given_eligible": 0.0248,
+            "rejection_rate": 0.0248,
+            "studies": 5000
+          }
+        }
+      },
+      "logic_violations": 0,
+      "null": {
+        "rq1": {
+          "count": 208,
+          "passed": true,
+          "upper": 0.046547588626925616
+        },
+        "rq2": {
+          "count": 229,
+          "passed": true,
+          "upper": 0.0509634545271885
+        }
+      },
+      "passed": true,
+      "positive": {},
+      "studies": 5000
+    },
+    "J4": {
+      "diagnostics": {
+        "null_contrasts": {
+          "rq1_bootstrap": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 76,
+            "rejection_given_eligible": 0.0152,
+            "rejection_rate": 0.0152,
+            "studies": 5000
+          },
+          "rq1_llm_only": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 100,
+            "rejection_given_eligible": 0.02,
+            "rejection_rate": 0.02,
+            "studies": 5000
+          },
+          "rq1_prior": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 85,
+            "rejection_given_eligible": 0.017,
+            "rejection_rate": 0.017,
+            "studies": 5000
+          },
+          "rq2_llm_only": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 143,
+            "rejection_given_eligible": 0.0286,
+            "rejection_rate": 0.0286,
+            "studies": 5000
+          },
+          "rq2_parser": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 126,
+            "rejection_given_eligible": 0.0252,
+            "rejection_rate": 0.0252,
+            "studies": 5000
+          }
+        }
+      },
+      "logic_violations": 0,
+      "null": {
+        "rq1": {
+          "count": 234,
+          "passed": true,
+          "upper": 0.05201314621009989
+        },
+        "rq2": {
+          "count": 245,
+          "passed": true,
+          "upper": 0.05432033105498057
+        }
+      },
+      "passed": true,
+      "positive": {},
+      "studies": 5000
+    },
+    "J5": {
+      "diagnostics": {
+        "null_contrasts": {
+          "rq1_bootstrap": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 85,
+            "rejection_given_eligible": 0.017,
+            "rejection_rate": 0.017,
+            "studies": 5000
+          },
+          "rq1_llm_only": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 86,
+            "rejection_given_eligible": 0.0172,
+            "rejection_rate": 0.0172,
+            "studies": 5000
+          },
+          "rq1_prior": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 88,
+            "rejection_given_eligible": 0.0176,
+            "rejection_rate": 0.0176,
+            "studies": 5000
+          },
+          "rq2_llm_only": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 156,
+            "rejection_given_eligible": 0.0312,
+            "rejection_rate": 0.0312,
+            "studies": 5000
+          },
+          "rq2_parser": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 128,
+            "rejection_given_eligible": 0.0256,
+            "rejection_rate": 0.0256,
+            "studies": 5000
+          }
+        }
+      },
+      "logic_violations": 0,
+      "null": {
+        "rq1": {
+          "count": 232,
+          "passed": true,
+          "upper": 0.05159334430542666
+        },
+        "rq2": {
+          "count": 251,
+          "passed": true,
+          "upper": 0.05557760973966731
+        }
+      },
+      "passed": true,
+      "positive": {},
+      "studies": 5000
+    },
+    "J6": {
+      "diagnostics": {
+        "cutoffs": {
+          "eligible": 25000,
+          "interior": 19125,
+          "interpretation": "INTERPRETABLE",
+          "studies": 5000,
+          "studies_with_interior": 5000
+        },
+        "null_contrasts": {
+          "rq1_bootstrap": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 75,
+            "rejection_given_eligible": 0.015,
+            "rejection_rate": 0.015,
+            "studies": 5000
+          },
+          "rq1_llm_only": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 82,
+            "rejection_given_eligible": 0.0164,
+            "rejection_rate": 0.0164,
+            "studies": 5000
+          },
+          "rq1_prior": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 82,
+            "rejection_given_eligible": 0.0164,
+            "rejection_rate": 0.0164,
+            "studies": 5000
+          },
+          "rq2_llm_only": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 130,
+            "rejection_given_eligible": 0.026,
+            "rejection_rate": 0.026,
+            "studies": 5000
+          },
+          "rq2_parser": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 133,
+            "rejection_given_eligible": 0.0266,
+            "rejection_rate": 0.0266,
+            "studies": 5000
+          }
+        }
+      },
+      "logic_violations": 0,
+      "null": {
+        "rq1": {
+          "count": 210,
+          "passed": true,
+          "upper": 0.046968672069791995
+        },
+        "rq2": {
+          "count": 239,
+          "passed": true,
+          "upper": 0.05306222357693135
+        }
+      },
+      "passed": true,
+      "positive": {},
+      "studies": 5000
+    },
+    "P1": {
+      "diagnostics": {
+        "null_contrasts": {
+          "rq1_llm_only": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 102,
+            "rejection_given_eligible": 0.0204,
+            "rejection_rate": 0.0204,
+            "studies": 5000
+          },
+          "rq1_prior": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 95,
+            "rejection_given_eligible": 0.019,
+            "rejection_rate": 0.019,
+            "studies": 5000
+          },
+          "rq2_llm_only": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 122,
+            "rejection_given_eligible": 0.0244,
+            "rejection_rate": 0.0244,
+            "studies": 5000
+          },
+          "rq2_parser": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 130,
+            "rejection_given_eligible": 0.026,
+            "rejection_rate": 0.026,
+            "studies": 5000
+          }
+        }
+      },
+      "logic_violations": 0,
+      "null": {
+        "rq1": {
+          "count": 187,
+          "passed": true,
+          "upper": 0.04211886793848228
+        },
+        "rq2": {
+          "count": 231,
+          "passed": true,
+          "upper": 0.05138340612212704
+        }
+      },
+      "passed": true,
+      "positive": {
+        "rq1_bootstrap": {
+          "ci95": [
+            0.9843558392021489,
+            0.9906554673106122
+          ],
+          "count": 4939,
+          "denominator": 5000,
+          "detected": 4939,
+          "detection_rate": 0.9878,
+          "estimable_not_detected": 61,
+          "na": 0,
+          "na_rate": 0.0,
+          "passed": true
+        }
+      },
+      "studies": 5000
+    },
+    "P2": {
+      "diagnostics": {
+        "null_contrasts": {
+          "rq1_bootstrap": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 99,
+            "rejection_given_eligible": 0.0198,
+            "rejection_rate": 0.0198,
+            "studies": 5000
+          },
+          "rq1_llm_only": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 106,
+            "rejection_given_eligible": 0.0212,
+            "rejection_rate": 0.0212,
+            "studies": 5000
+          },
+          "rq1_prior": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 103,
+            "rejection_given_eligible": 0.0206,
+            "rejection_rate": 0.0206,
+            "studies": 5000
+          },
+          "rq2_llm_only": {
+            "eligible": 5000,
+            "na": 0,
+            "na_rate": 0.0,
+            "rejected": 134,
+            "rejection_given_eligible": 0.0268,
+            "rejection_rate": 0.0268,
+            "studies": 5000
+          }
+        }
+      },
+      "logic_violations": 0,
+      "null": {
+        "rq1": {
+          "count": 266,
+          "passed": true,
+          "upper": 0.05871735993937939
+        },
+        "rq2": {
+          "count": 134,
+          "passed": true,
+          "upper": 0.030868329321492673
+        }
+      },
+      "passed": true,
+      "positive": {
+        "rq2_parser": {
+          "ci95": [
+            0.9992624961988918,
+            1.0
+          ],
+          "count": 5000,
+          "denominator": 5000,
+          "detected": 5000,
+          "detection_rate": 1.0,
+          "estimable_not_detected": 0,
+          "na": 0,
+          "na_rate": 0.0,
+          "passed": true
+        }
+      },
+      "studies": 5000
+    },
+    "P3": {
+      "diagnostics": {
+        "null_contrasts": {}
+      },
+      "logic_violations": 0,
+      "null": {},
+      "passed": true,
+      "positive": {
+        "rq1_llm_only": {
+          "ci95": [
+            0.982197268643678,
+            0.9922966566297815
+          ],
+          "count": 1976,
+          "denominator": 2000,
+          "detected": 1976,
+          "detection_rate": 0.988,
+          "estimable_not_detected": 24,
+          "na": 0,
+          "na_rate": 0.0,
+          "passed": true
+        },
+        "rq1_prior": {
+          "ci95": [
+            0.998157260206594,
+            1.0
+          ],
+          "count": 2000,
+          "denominator": 2000,
+          "detected": 2000,
+          "detection_rate": 1.0,
+          "estimable_not_detected": 0,
+          "na": 0,
+          "na_rate": 0.0,
+          "passed": true
+        },
+        "rq2_llm_only": {
+          "ci95": [
+            0.998157260206594,
+            1.0
+          ],
+          "count": 2000,
+          "denominator": 2000,
+          "detected": 2000,
+          "detection_rate": 1.0,
+          "estimable_not_detected": 0,
+          "na": 0,
+          "na_rate": 0.0,
+          "passed": true
+        }
+      },
+      "studies": 2000
+    }
+  },
+  "chunk_size": 20,
+  "cumulative_cpu_h": 13.276705729166666,
+  "cumulative_cpu_s": 47796.140625,
+  "cumulative_worker_h": 13.442311700555308,
+  "cumulative_worker_s": 48392.32212199911,
+  "disposition": "PASS_VERIFY",
+  "j6_cutoff_interpretation": "INTERPRETABLE",
+  "jsonl_sha256": {
+    "verify_F1.jsonl": "2609ecda127778e13bbd12f6a6f09e1cdfd39eb4a663f7dac442915f9784888d",
+    "verify_F2.jsonl": "930e0785376a0bc69d9b0bc421acc48f967cf07f3c24334cf191b5e8388fdda3",
+    "verify_F3.jsonl": "a3be5729b298c13a384825342441442630109eb450525991ce3979a45f63150e",
+    "verify_F4.jsonl": "0df6795ae31a9b2c2919bc7a23214d8990e456564ff8921f463a82411d1eda38",
+    "verify_J0.jsonl": "c78589da7f127ea9a8129a41189baa94516018c1bd8ed91057f4d4533d26c34c",
+    "verify_J1.jsonl": "8ac9ac9b66717ec2802727a2f25375d9eb1002aa239225d2dbc901dcfefebe21",
+    "verify_J2.jsonl": "f011b6007e908058fb183dba1a4b163a8810af92e6c7efeb23e6910ebd5e4776",
+    "verify_J3.jsonl": "7390171337a36fe8130022c69c94f82a9c578f12ed94bf2759197f0831d01b38",
+    "verify_J4.jsonl": "6249928f4df11507fcd841e7108e32631964c4a2049f15a6bd31e5ccdf99ec22",
+    "verify_J5.jsonl": "0775ba9f925394bc0e4a2f459e85f7ac05d62d2542f490412bb230162b627e09",
+    "verify_J6.jsonl": "6629e72761072f035ac8212a1c8abdf9a12191d87a1198db6b84cbf4e4a72a1e",
+    "verify_P1.jsonl": "925213433d73f69ca61d976d25553b05e63f08cb458c6e39b00e0d496dd42bb0",
+    "verify_P2.jsonl": "16f080f5b6b0d2b0fa5ff31110d276c4f1a18110fd6791618ffe98f758eeece4",
+    "verify_P3.jsonl": "0f0f17b8ff69a6e75b9e2da4762882e1b63a4983d8a0fc2b5a1e1408da3618be"
+  },
+  "last_session_wall_s": 8092.783829199994,
+  "logic_violations": 0,
+  "max_peak_rss_mib": 107.375,
+  "operational_deviation": {
+    "actual_workers": 6,
+    "blas_threads_per_worker": 1,
+    "owner_approved": true,
+    "registered_appendix_limit_workers": 2,
+    "scientific_or_rng_impact": "none (independent PCG64 study keys; 1:1 parity verified by --smoke)"
+  },
+  "osf_amendment1": "https://osf.io/atcsk/overview",
+  "phase": "VERIFY",
+  "preflight": {
+    "commit": "fbb0c515edb747e71ef90cdf797b048f85f5be2b",
+    "manifest_rel": "data/manifests/p1_v5_amendment1_candidate.sha256",
+    "manifest_sha256": "c64115478132e520458b8f21fc9cba165c61d128d4d50c378717aed903e13610",
+    "manifest_verified": 35,
+    "packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.13.1"
+    },
+    "python_executable": "D:\\Coding\\Anaconda\\envs\\cau\\python.exe",
+    "python_sha256": "5812759bdd07062547301f59c2aaffeb4b4f50618601238380fcf3c9928ee6bb",
+    "tag": "p1v5-v5.6-amendment1"
+  },
+  "selected_multipliers": {
+    "rq1": "9/10",
+    "rq2": "1"
+  },
+  "studies_completed": 49000,
+  "within_6gib_worker_limit": true,
+  "workers": 6
+}

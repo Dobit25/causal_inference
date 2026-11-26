@@ -1,0 +1,4395 @@
+{
+  "affected_families": [
+    "rq1"
+  ],
+  "candidates": [
+    "0.9",
+    "0.8",
+    "0.7",
+    "0.6",
+    "0.5"
+  ],
+  "checks_by_candidate": {
+    "0.5": {
+      "F1": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "invariants": {
+          "rq2_llm_only.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.empty_zero": {
+            "opportunities": 0,
+            "violations": 0
+          },
+          "rq2_parser.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.matched_clone": {
+            "opportunities": 5000000,
+            "violations": 0
+          },
+          "rq2_parser.no_na_claim": {
+            "opportunities": 489,
+            "violations": 0
+          },
+          "rq2_parser.observed_clone": {
+            "opportunities": 11,
+            "violations": 0
+          }
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {},
+        "studies": 500
+      },
+      "F2": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "invariants": {
+          "rq2_llm_only.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.empty_zero": {
+            "opportunities": 0,
+            "violations": 0
+          },
+          "rq2_parser.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.matched_clone": {
+            "opportunities": 5000000,
+            "violations": 0
+          },
+          "rq2_parser.no_na_claim": {
+            "opportunities": 258,
+            "violations": 0
+          },
+          "rq2_parser.observed_clone": {
+            "opportunities": 242,
+            "violations": 0
+          }
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {},
+        "studies": 500
+      },
+      "F3": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "invariants": {
+          "rq2_llm_only.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.empty_zero": {
+            "opportunities": 0,
+            "violations": 0
+          },
+          "rq2_parser.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.matched_clone": {
+            "opportunities": 5000000,
+            "violations": 0
+          },
+          "rq2_parser.no_na_claim": {
+            "opportunities": 23,
+            "violations": 0
+          },
+          "rq2_parser.observed_clone": {
+            "opportunities": 477,
+            "violations": 0
+          }
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {},
+        "studies": 500
+      },
+      "F4": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "invariants": {
+          "rq2_llm_only.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.empty_zero": {
+            "opportunities": 2147,
+            "violations": 0
+          },
+          "rq2_llm_only.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.matched_clone": {
+            "opportunities": 4997853,
+            "violations": 0
+          },
+          "rq2_llm_only.no_na_claim": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.empty_zero": {
+            "opportunities": 2147,
+            "violations": 0
+          },
+          "rq2_parser.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.matched_clone": {
+            "opportunities": 4997853,
+            "violations": 0
+          },
+          "rq2_parser.no_na_claim": {
+            "opportunities": 500,
+            "violations": 0
+          }
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {},
+        "studies": 500
+      },
+      "J0": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 47,
+              "rejection_given_eligible": 0.0094,
+              "rejection_rate": 0.0094,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 49,
+              "rejection_given_eligible": 0.0098,
+              "rejection_rate": 0.0098,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 53,
+              "rejection_given_eligible": 0.0106,
+              "rejection_rate": 0.0106,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 137,
+              "rejection_given_eligible": 0.0274,
+              "rejection_rate": 0.0274,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 143,
+              "rejection_given_eligible": 0.0286,
+              "rejection_rate": 0.0286,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 123,
+            "passed": true,
+            "upper": 0.028516361702161572
+          },
+          "rq2": {
+            "count": 249,
+            "passed": true,
+            "upper": 0.05515860717375514
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J1": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 57,
+              "rejection_given_eligible": 0.0114,
+              "rejection_rate": 0.0114,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 59,
+              "rejection_given_eligible": 0.0118,
+              "rejection_rate": 0.0118,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 70,
+              "rejection_given_eligible": 0.014,
+              "rejection_rate": 0.014,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 119,
+              "rejection_given_eligible": 0.0238,
+              "rejection_rate": 0.0238,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 128,
+              "rejection_given_eligible": 0.0256,
+              "rejection_rate": 0.0256,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 172,
+            "passed": true,
+            "upper": 0.03894647115254904
+          },
+          "rq2": {
+            "count": 225,
+            "passed": true,
+            "upper": 0.0501232460268398
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J2": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 62,
+              "rejection_given_eligible": 0.0124,
+              "rejection_rate": 0.0124,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 55,
+              "rejection_given_eligible": 0.011,
+              "rejection_rate": 0.011,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 57,
+              "rejection_given_eligible": 0.0114,
+              "rejection_rate": 0.0114,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 120,
+              "rejection_given_eligible": 0.024,
+              "rejection_rate": 0.024,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 124,
+              "rejection_given_eligible": 0.0248,
+              "rejection_rate": 0.0248,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 162,
+            "passed": true,
+            "upper": 0.03682682686928693
+          },
+          "rq2": {
+            "count": 223,
+            "passed": true,
+            "upper": 0.04970298654663456
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J3": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 58,
+              "rejection_given_eligible": 0.0116,
+              "rejection_rate": 0.0116,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 53,
+              "rejection_given_eligible": 0.0106,
+              "rejection_rate": 0.0106,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 49,
+              "rejection_given_eligible": 0.0098,
+              "rejection_rate": 0.0098,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 130,
+              "rejection_given_eligible": 0.026,
+              "rejection_rate": 0.026,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 110,
+              "rejection_given_eligible": 0.022,
+              "rejection_rate": 0.022,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 145,
+            "passed": true,
+            "upper": 0.033213657372609555
+          },
+          "rq2": {
+            "count": 226,
+            "passed": true,
+            "upper": 0.05033333671475063
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J4": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 51,
+              "rejection_given_eligible": 0.0102,
+              "rejection_rate": 0.0102,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 38,
+              "rejection_given_eligible": 0.0076,
+              "rejection_rate": 0.0076,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 45,
+              "rejection_given_eligible": 0.009,
+              "rejection_rate": 0.009,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 128,
+              "rejection_given_eligible": 0.0256,
+              "rejection_rate": 0.0256,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 139,
+              "rejection_given_eligible": 0.0278,
+              "rejection_rate": 0.0278,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 124,
+            "passed": true,
+            "upper": 0.028730473121218802
+          },
+          "rq2": {
+            "count": 243,
+            "passed": true,
+            "upper": 0.053901055412513894
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J5": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 63,
+              "rejection_given_eligible": 0.0126,
+              "rejection_rate": 0.0126,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 49,
+              "rejection_given_eligible": 0.0098,
+              "rejection_rate": 0.0098,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 60,
+              "rejection_given_eligible": 0.012,
+              "rejection_rate": 0.012,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 134,
+              "rejection_given_eligible": 0.0268,
+              "rejection_rate": 0.0268,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 111,
+              "rejection_given_eligible": 0.0222,
+              "rejection_rate": 0.0222,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 161,
+            "passed": true,
+            "upper": 0.03661463944781209
+          },
+          "rq2": {
+            "count": 226,
+            "passed": true,
+            "upper": 0.05033333671475063
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J6": {
+        "diagnostics": {
+          "cutoffs": {
+            "eligible": 25000,
+            "interior": 19141,
+            "interpretation": "INTERPRETABLE",
+            "studies": 5000,
+            "studies_with_interior": 5000
+          },
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 66,
+              "rejection_given_eligible": 0.0132,
+              "rejection_rate": 0.0132,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 54,
+              "rejection_given_eligible": 0.0108,
+              "rejection_rate": 0.0108,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 47,
+              "rejection_given_eligible": 0.0094,
+              "rejection_rate": 0.0094,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 124,
+              "rejection_given_eligible": 0.0248,
+              "rejection_rate": 0.0248,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 129,
+              "rejection_given_eligible": 0.0258,
+              "rejection_rate": 0.0258,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 146,
+            "passed": true,
+            "upper": 0.033426565695636415
+          },
+          "rq2": {
+            "count": 221,
+            "passed": true,
+            "upper": 0.04928262181558825
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "P1": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 57,
+              "rejection_given_eligible": 0.0114,
+              "rejection_rate": 0.0114,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 64,
+              "rejection_given_eligible": 0.0128,
+              "rejection_rate": 0.0128,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 140,
+              "rejection_given_eligible": 0.028,
+              "rejection_rate": 0.028,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 122,
+              "rejection_given_eligible": 0.0244,
+              "rejection_rate": 0.0244,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 118,
+            "passed": true,
+            "upper": 0.027444859365343657
+          },
+          "rq2": {
+            "count": 236,
+            "passed": true,
+            "upper": 0.052432849835243066
+          }
+        },
+        "passed": true,
+        "positive": {
+          "rq1_bootstrap": {
+            "ci95": [
+              0.9752900205929557,
+              0.9833363853409139
+            ],
+            "count": 4898,
+            "denominator": 5000,
+            "detected": 4898,
+            "detection_rate": 0.9796,
+            "estimable_not_detected": 102,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          }
+        },
+        "studies": 5000
+      },
+      "P2": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 56,
+              "rejection_given_eligible": 0.0112,
+              "rejection_rate": 0.0112,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 53,
+              "rejection_given_eligible": 0.0106,
+              "rejection_rate": 0.0106,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 61,
+              "rejection_given_eligible": 0.0122,
+              "rejection_rate": 0.0122,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 137,
+              "rejection_given_eligible": 0.0274,
+              "rejection_rate": 0.0274,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 157,
+            "passed": true,
+            "upper": 0.03576546604998594
+          },
+          "rq2": {
+            "count": 137,
+            "passed": true,
+            "upper": 0.03150858988019794
+          }
+        },
+        "passed": true,
+        "positive": {
+          "rq2_parser": {
+            "ci95": [
+              0.9992624961988918,
+              1.0
+            ],
+            "count": 5000,
+            "denominator": 5000,
+            "detected": 5000,
+            "detection_rate": 1.0,
+            "estimable_not_detected": 0,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          }
+        },
+        "studies": 5000
+      },
+      "P3": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {
+          "rq1_llm_only": {
+            "ci95": [
+              0.970577590517262,
+              0.983970352830151
+            ],
+            "count": 1956,
+            "denominator": 2000,
+            "detected": 1956,
+            "detection_rate": 0.978,
+            "estimable_not_detected": 44,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          },
+          "rq1_prior": {
+            "ci95": [
+              0.9956226798954704,
+              0.9996905570506877
+            ],
+            "count": 1997,
+            "denominator": 2000,
+            "detected": 1997,
+            "detection_rate": 0.9985,
+            "estimable_not_detected": 3,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          },
+          "rq2_llm_only": {
+            "ci95": [
+              0.998157260206594,
+              1.0
+            ],
+            "count": 2000,
+            "denominator": 2000,
+            "detected": 2000,
+            "detection_rate": 1.0,
+            "estimable_not_detected": 0,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          }
+        },
+        "studies": 2000
+      }
+    },
+    "0.6": {
+      "F1": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "invariants": {
+          "rq2_llm_only.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.empty_zero": {
+            "opportunities": 0,
+            "violations": 0
+          },
+          "rq2_parser.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.matched_clone": {
+            "opportunities": 5000000,
+            "violations": 0
+          },
+          "rq2_parser.no_na_claim": {
+            "opportunities": 489,
+            "violations": 0
+          },
+          "rq2_parser.observed_clone": {
+            "opportunities": 11,
+            "violations": 0
+          }
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {},
+        "studies": 500
+      },
+      "F2": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "invariants": {
+          "rq2_llm_only.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.empty_zero": {
+            "opportunities": 0,
+            "violations": 0
+          },
+          "rq2_parser.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.matched_clone": {
+            "opportunities": 5000000,
+            "violations": 0
+          },
+          "rq2_parser.no_na_claim": {
+            "opportunities": 258,
+            "violations": 0
+          },
+          "rq2_parser.observed_clone": {
+            "opportunities": 242,
+            "violations": 0
+          }
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {},
+        "studies": 500
+      },
+      "F3": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "invariants": {
+          "rq2_llm_only.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.empty_zero": {
+            "opportunities": 0,
+            "violations": 0
+          },
+          "rq2_parser.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.matched_clone": {
+            "opportunities": 5000000,
+            "violations": 0
+          },
+          "rq2_parser.no_na_claim": {
+            "opportunities": 23,
+            "violations": 0
+          },
+          "rq2_parser.observed_clone": {
+            "opportunities": 477,
+            "violations": 0
+          }
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {},
+        "studies": 500
+      },
+      "F4": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "invariants": {
+          "rq2_llm_only.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.empty_zero": {
+            "opportunities": 2147,
+            "violations": 0
+          },
+          "rq2_llm_only.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.matched_clone": {
+            "opportunities": 4997853,
+            "violations": 0
+          },
+          "rq2_llm_only.no_na_claim": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.empty_zero": {
+            "opportunities": 2147,
+            "violations": 0
+          },
+          "rq2_parser.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.matched_clone": {
+            "opportunities": 4997853,
+            "violations": 0
+          },
+          "rq2_parser.no_na_claim": {
+            "opportunities": 500,
+            "violations": 0
+          }
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {},
+        "studies": 500
+      },
+      "J0": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 59,
+              "rejection_given_eligible": 0.0118,
+              "rejection_rate": 0.0118,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 54,
+              "rejection_given_eligible": 0.0108,
+              "rejection_rate": 0.0108,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 63,
+              "rejection_given_eligible": 0.0126,
+              "rejection_rate": 0.0126,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 137,
+              "rejection_given_eligible": 0.0274,
+              "rejection_rate": 0.0274,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 143,
+              "rejection_given_eligible": 0.0286,
+              "rejection_rate": 0.0286,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 148,
+            "passed": true,
+            "upper": 0.033852237726362804
+          },
+          "rq2": {
+            "count": 249,
+            "passed": true,
+            "upper": 0.05515860717375514
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J1": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 60,
+              "rejection_given_eligible": 0.012,
+              "rejection_rate": 0.012,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 65,
+              "rejection_given_eligible": 0.013,
+              "rejection_rate": 0.013,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 80,
+              "rejection_given_eligible": 0.016,
+              "rejection_rate": 0.016,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 119,
+              "rejection_given_eligible": 0.0238,
+              "rejection_rate": 0.0238,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 128,
+              "rejection_given_eligible": 0.0256,
+              "rejection_rate": 0.0256,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 188,
+            "passed": true,
+            "upper": 0.04233008005666291
+          },
+          "rq2": {
+            "count": 225,
+            "passed": true,
+            "upper": 0.0501232460268398
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J2": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 73,
+              "rejection_given_eligible": 0.0146,
+              "rejection_rate": 0.0146,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 63,
+              "rejection_given_eligible": 0.0126,
+              "rejection_rate": 0.0126,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 68,
+              "rejection_given_eligible": 0.0136,
+              "rejection_rate": 0.0136,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 120,
+              "rejection_given_eligible": 0.024,
+              "rejection_rate": 0.024,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 124,
+              "rejection_given_eligible": 0.0248,
+              "rejection_rate": 0.0248,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 185,
+            "passed": true,
+            "upper": 0.041696341894641206
+          },
+          "rq2": {
+            "count": 223,
+            "passed": true,
+            "upper": 0.04970298654663456
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J3": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 68,
+              "rejection_given_eligible": 0.0136,
+              "rejection_rate": 0.0136,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 63,
+              "rejection_given_eligible": 0.0126,
+              "rejection_rate": 0.0126,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 55,
+              "rejection_given_eligible": 0.011,
+              "rejection_rate": 0.011,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 130,
+              "rejection_given_eligible": 0.026,
+              "rejection_rate": 0.026,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 110,
+              "rejection_given_eligible": 0.022,
+              "rejection_rate": 0.022,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 167,
+            "passed": true,
+            "upper": 0.03788714701950269
+          },
+          "rq2": {
+            "count": 226,
+            "passed": true,
+            "upper": 0.05033333671475063
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J4": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 60,
+              "rejection_given_eligible": 0.012,
+              "rejection_rate": 0.012,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 47,
+              "rejection_given_eligible": 0.0094,
+              "rejection_rate": 0.0094,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 55,
+              "rejection_given_eligible": 0.011,
+              "rejection_rate": 0.011,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 128,
+              "rejection_given_eligible": 0.0256,
+              "rejection_rate": 0.0256,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 139,
+              "rejection_given_eligible": 0.0278,
+              "rejection_rate": 0.0278,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 146,
+            "passed": true,
+            "upper": 0.033426565695636415
+          },
+          "rq2": {
+            "count": 243,
+            "passed": true,
+            "upper": 0.053901055412513894
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J5": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 77,
+              "rejection_given_eligible": 0.0154,
+              "rejection_rate": 0.0154,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 56,
+              "rejection_given_eligible": 0.0112,
+              "rejection_rate": 0.0112,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 74,
+              "rejection_given_eligible": 0.0148,
+              "rejection_rate": 0.0148,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 134,
+              "rejection_given_eligible": 0.0268,
+              "rejection_rate": 0.0268,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 111,
+              "rejection_given_eligible": 0.0222,
+              "rejection_rate": 0.0222,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 194,
+            "passed": true,
+            "upper": 0.043596656169354916
+          },
+          "rq2": {
+            "count": 226,
+            "passed": true,
+            "upper": 0.05033333671475063
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J6": {
+        "diagnostics": {
+          "cutoffs": {
+            "eligible": 25000,
+            "interior": 19141,
+            "interpretation": "INTERPRETABLE",
+            "studies": 5000,
+            "studies_with_interior": 5000
+          },
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 73,
+              "rejection_given_eligible": 0.0146,
+              "rejection_rate": 0.0146,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 63,
+              "rejection_given_eligible": 0.0126,
+              "rejection_rate": 0.0126,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 54,
+              "rejection_given_eligible": 0.0108,
+              "rejection_rate": 0.0108,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 124,
+              "rejection_given_eligible": 0.0248,
+              "rejection_rate": 0.0248,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 129,
+              "rejection_given_eligible": 0.0258,
+              "rejection_rate": 0.0258,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 163,
+            "passed": true,
+            "upper": 0.037038972675325056
+          },
+          "rq2": {
+            "count": 221,
+            "passed": true,
+            "upper": 0.04928262181558825
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "P1": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 72,
+              "rejection_given_eligible": 0.0144,
+              "rejection_rate": 0.0144,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 72,
+              "rejection_given_eligible": 0.0144,
+              "rejection_rate": 0.0144,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 140,
+              "rejection_given_eligible": 0.028,
+              "rejection_rate": 0.028,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 122,
+              "rejection_given_eligible": 0.0244,
+              "rejection_rate": 0.0244,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 138,
+            "passed": true,
+            "upper": 0.03172190324305122
+          },
+          "rq2": {
+            "count": 236,
+            "passed": true,
+            "upper": 0.052432849835243066
+          }
+        },
+        "passed": true,
+        "positive": {
+          "rq1_bootstrap": {
+            "ci95": [
+              0.978801190035452,
+              0.986219793399194
+            ],
+            "count": 4914,
+            "denominator": 5000,
+            "detected": 4914,
+            "detection_rate": 0.9828,
+            "estimable_not_detected": 86,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          }
+        },
+        "studies": 5000
+      },
+      "P2": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 75,
+              "rejection_given_eligible": 0.015,
+              "rejection_rate": 0.015,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 64,
+              "rejection_given_eligible": 0.0128,
+              "rejection_rate": 0.0128,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 68,
+              "rejection_given_eligible": 0.0136,
+              "rejection_rate": 0.0136,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 137,
+              "rejection_given_eligible": 0.0274,
+              "rejection_rate": 0.0274,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 189,
+            "passed": true,
+            "upper": 0.04254125858439016
+          },
+          "rq2": {
+            "count": 137,
+            "passed": true,
+            "upper": 0.03150858988019794
+          }
+        },
+        "passed": true,
+        "positive": {
+          "rq2_parser": {
+            "ci95": [
+              0.9992624961988918,
+              1.0
+            ],
+            "count": 5000,
+            "denominator": 5000,
+            "detected": 5000,
+            "detection_rate": 1.0,
+            "estimable_not_detected": 0,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          }
+        },
+        "studies": 5000
+      },
+      "P3": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {
+          "rq1_llm_only": {
+            "ci95": [
+              0.9751668018386306,
+              0.9873619819188686
+            ],
+            "count": 1964,
+            "denominator": 2000,
+            "detected": 1964,
+            "detection_rate": 0.982,
+            "estimable_not_detected": 36,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          },
+          "rq1_prior": {
+            "ci95": [
+              0.9963923714301715,
+              0.9998788724094432
+            ],
+            "count": 1998,
+            "denominator": 2000,
+            "detected": 1998,
+            "detection_rate": 0.999,
+            "estimable_not_detected": 2,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          },
+          "rq2_llm_only": {
+            "ci95": [
+              0.998157260206594,
+              1.0
+            ],
+            "count": 2000,
+            "denominator": 2000,
+            "detected": 2000,
+            "detection_rate": 1.0,
+            "estimable_not_detected": 0,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          }
+        },
+        "studies": 2000
+      }
+    },
+    "0.7": {
+      "F1": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "invariants": {
+          "rq2_llm_only.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.empty_zero": {
+            "opportunities": 0,
+            "violations": 0
+          },
+          "rq2_parser.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.matched_clone": {
+            "opportunities": 5000000,
+            "violations": 0
+          },
+          "rq2_parser.no_na_claim": {
+            "opportunities": 489,
+            "violations": 0
+          },
+          "rq2_parser.observed_clone": {
+            "opportunities": 11,
+            "violations": 0
+          }
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {},
+        "studies": 500
+      },
+      "F2": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "invariants": {
+          "rq2_llm_only.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.empty_zero": {
+            "opportunities": 0,
+            "violations": 0
+          },
+          "rq2_parser.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.matched_clone": {
+            "opportunities": 5000000,
+            "violations": 0
+          },
+          "rq2_parser.no_na_claim": {
+            "opportunities": 258,
+            "violations": 0
+          },
+          "rq2_parser.observed_clone": {
+            "opportunities": 242,
+            "violations": 0
+          }
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {},
+        "studies": 500
+      },
+      "F3": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "invariants": {
+          "rq2_llm_only.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.empty_zero": {
+            "opportunities": 0,
+            "violations": 0
+          },
+          "rq2_parser.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.matched_clone": {
+            "opportunities": 5000000,
+            "violations": 0
+          },
+          "rq2_parser.no_na_claim": {
+            "opportunities": 23,
+            "violations": 0
+          },
+          "rq2_parser.observed_clone": {
+            "opportunities": 477,
+            "violations": 0
+          }
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {},
+        "studies": 500
+      },
+      "F4": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "invariants": {
+          "rq2_llm_only.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.empty_zero": {
+            "opportunities": 2147,
+            "violations": 0
+          },
+          "rq2_llm_only.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.matched_clone": {
+            "opportunities": 4997853,
+            "violations": 0
+          },
+          "rq2_llm_only.no_na_claim": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.empty_zero": {
+            "opportunities": 2147,
+            "violations": 0
+          },
+          "rq2_parser.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.matched_clone": {
+            "opportunities": 4997853,
+            "violations": 0
+          },
+          "rq2_parser.no_na_claim": {
+            "opportunities": 500,
+            "violations": 0
+          }
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {},
+        "studies": 500
+      },
+      "J0": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 66,
+              "rejection_given_eligible": 0.0132,
+              "rejection_rate": 0.0132,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 61,
+              "rejection_given_eligible": 0.0122,
+              "rejection_rate": 0.0122,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 67,
+              "rejection_given_eligible": 0.0134,
+              "rejection_rate": 0.0134,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 137,
+              "rejection_given_eligible": 0.0274,
+              "rejection_rate": 0.0274,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 143,
+              "rejection_given_eligible": 0.0286,
+              "rejection_rate": 0.0286,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 160,
+            "passed": true,
+            "upper": 0.03640241003739878
+          },
+          "rq2": {
+            "count": 249,
+            "passed": true,
+            "upper": 0.05515860717375514
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J1": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 72,
+              "rejection_given_eligible": 0.0144,
+              "rejection_rate": 0.0144,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 79,
+              "rejection_given_eligible": 0.0158,
+              "rejection_rate": 0.0158,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 86,
+              "rejection_given_eligible": 0.0172,
+              "rejection_rate": 0.0172,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 119,
+              "rejection_given_eligible": 0.0238,
+              "rejection_rate": 0.0238,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 128,
+              "rejection_given_eligible": 0.0256,
+              "rejection_rate": 0.0256,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 214,
+            "passed": true,
+            "upper": 0.047810496488436154
+          },
+          "rq2": {
+            "count": 225,
+            "passed": true,
+            "upper": 0.0501232460268398
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J2": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 82,
+              "rejection_given_eligible": 0.0164,
+              "rejection_rate": 0.0164,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 66,
+              "rejection_given_eligible": 0.0132,
+              "rejection_rate": 0.0132,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 75,
+              "rejection_given_eligible": 0.015,
+              "rejection_rate": 0.015,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 120,
+              "rejection_given_eligible": 0.024,
+              "rejection_rate": 0.024,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 124,
+              "rejection_given_eligible": 0.0248,
+              "rejection_rate": 0.0248,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 202,
+            "passed": true,
+            "upper": 0.04528363429700319
+          },
+          "rq2": {
+            "count": 223,
+            "passed": true,
+            "upper": 0.04970298654663456
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J3": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 76,
+              "rejection_given_eligible": 0.0152,
+              "rejection_rate": 0.0152,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 74,
+              "rejection_given_eligible": 0.0148,
+              "rejection_rate": 0.0148,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 65,
+              "rejection_given_eligible": 0.013,
+              "rejection_rate": 0.013,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 130,
+              "rejection_given_eligible": 0.026,
+              "rejection_rate": 0.026,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 110,
+              "rejection_given_eligible": 0.022,
+              "rejection_rate": 0.022,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 192,
+            "passed": true,
+            "upper": 0.04317459515629872
+          },
+          "rq2": {
+            "count": 226,
+            "passed": true,
+            "upper": 0.05033333671475063
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J4": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 78,
+              "rejection_given_eligible": 0.0156,
+              "rejection_rate": 0.0156,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 59,
+              "rejection_given_eligible": 0.0118,
+              "rejection_rate": 0.0118,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 65,
+              "rejection_given_eligible": 0.013,
+              "rejection_rate": 0.013,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 128,
+              "rejection_given_eligible": 0.0256,
+              "rejection_rate": 0.0256,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 139,
+              "rejection_given_eligible": 0.0278,
+              "rejection_rate": 0.0278,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 179,
+            "passed": true,
+            "upper": 0.04042793001766738
+          },
+          "rq2": {
+            "count": 243,
+            "passed": true,
+            "upper": 0.053901055412513894
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J5": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 84,
+              "rejection_given_eligible": 0.0168,
+              "rejection_rate": 0.0168,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 64,
+              "rejection_given_eligible": 0.0128,
+              "rejection_rate": 0.0128,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 83,
+              "rejection_given_eligible": 0.0166,
+              "rejection_rate": 0.0166,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 134,
+              "rejection_given_eligible": 0.0268,
+              "rejection_rate": 0.0268,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 111,
+              "rejection_given_eligible": 0.0222,
+              "rejection_rate": 0.0222,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 211,
+            "passed": true,
+            "upper": 0.04717917069280138
+          },
+          "rq2": {
+            "count": 226,
+            "passed": true,
+            "upper": 0.05033333671475063
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J6": {
+        "diagnostics": {
+          "cutoffs": {
+            "eligible": 25000,
+            "interior": 19141,
+            "interpretation": "INTERPRETABLE",
+            "studies": 5000,
+            "studies_with_interior": 5000
+          },
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 86,
+              "rejection_given_eligible": 0.0172,
+              "rejection_rate": 0.0172,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 72,
+              "rejection_given_eligible": 0.0144,
+              "rejection_rate": 0.0144,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 63,
+              "rejection_given_eligible": 0.0126,
+              "rejection_rate": 0.0126,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 124,
+              "rejection_given_eligible": 0.0248,
+              "rejection_rate": 0.0248,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 129,
+              "rejection_given_eligible": 0.0258,
+              "rejection_rate": 0.0258,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 190,
+            "passed": true,
+            "upper": 0.04275240377645918
+          },
+          "rq2": {
+            "count": 221,
+            "passed": true,
+            "upper": 0.04928262181558825
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "P1": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 80,
+              "rejection_given_eligible": 0.016,
+              "rejection_rate": 0.016,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 82,
+              "rejection_given_eligible": 0.0164,
+              "rejection_rate": 0.0164,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 140,
+              "rejection_given_eligible": 0.028,
+              "rejection_rate": 0.028,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 122,
+              "rejection_given_eligible": 0.0244,
+              "rejection_rate": 0.0244,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 154,
+            "passed": true,
+            "upper": 0.03512813014606037
+          },
+          "rq2": {
+            "count": 236,
+            "passed": true,
+            "upper": 0.052432849835243066
+          }
+        },
+        "passed": true,
+        "positive": {
+          "rq1_bootstrap": {
+            "ci95": [
+              0.9821219432264386,
+              0.9888934722843624
+            ],
+            "count": 4929,
+            "denominator": 5000,
+            "detected": 4929,
+            "detection_rate": 0.9858,
+            "estimable_not_detected": 71,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          }
+        },
+        "studies": 5000
+      },
+      "P2": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 83,
+              "rejection_given_eligible": 0.0166,
+              "rejection_rate": 0.0166,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 74,
+              "rejection_given_eligible": 0.0148,
+              "rejection_rate": 0.0148,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 81,
+              "rejection_given_eligible": 0.0162,
+              "rejection_rate": 0.0162,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 137,
+              "rejection_given_eligible": 0.0274,
+              "rejection_rate": 0.0274,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 214,
+            "passed": true,
+            "upper": 0.047810496488436154
+          },
+          "rq2": {
+            "count": 137,
+            "passed": true,
+            "upper": 0.03150858988019794
+          }
+        },
+        "passed": true,
+        "positive": {
+          "rq2_parser": {
+            "ci95": [
+              0.9992624961988918,
+              1.0
+            ],
+            "count": 5000,
+            "denominator": 5000,
+            "detected": 5000,
+            "detection_rate": 1.0,
+            "estimable_not_detected": 0,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          }
+        },
+        "studies": 5000
+      },
+      "P3": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {
+          "rq1_llm_only": {
+            "ci95": [
+              0.9774872880441305,
+              0.9890309386557792
+            ],
+            "count": 1968,
+            "denominator": 2000,
+            "detected": 1968,
+            "detection_rate": 0.984,
+            "estimable_not_detected": 32,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          },
+          "rq1_prior": {
+            "ci95": [
+              0.9963923714301715,
+              0.9998788724094432
+            ],
+            "count": 1998,
+            "denominator": 2000,
+            "detected": 1998,
+            "detection_rate": 0.999,
+            "estimable_not_detected": 2,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          },
+          "rq2_llm_only": {
+            "ci95": [
+              0.998157260206594,
+              1.0
+            ],
+            "count": 2000,
+            "denominator": 2000,
+            "detected": 2000,
+            "detection_rate": 1.0,
+            "estimable_not_detected": 0,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          }
+        },
+        "studies": 2000
+      }
+    },
+    "0.8": {
+      "F1": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "invariants": {
+          "rq2_llm_only.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.empty_zero": {
+            "opportunities": 0,
+            "violations": 0
+          },
+          "rq2_parser.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.matched_clone": {
+            "opportunities": 5000000,
+            "violations": 0
+          },
+          "rq2_parser.no_na_claim": {
+            "opportunities": 489,
+            "violations": 0
+          },
+          "rq2_parser.observed_clone": {
+            "opportunities": 11,
+            "violations": 0
+          }
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {},
+        "studies": 500
+      },
+      "F2": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "invariants": {
+          "rq2_llm_only.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.empty_zero": {
+            "opportunities": 0,
+            "violations": 0
+          },
+          "rq2_parser.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.matched_clone": {
+            "opportunities": 5000000,
+            "violations": 0
+          },
+          "rq2_parser.no_na_claim": {
+            "opportunities": 258,
+            "violations": 0
+          },
+          "rq2_parser.observed_clone": {
+            "opportunities": 242,
+            "violations": 0
+          }
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {},
+        "studies": 500
+      },
+      "F3": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "invariants": {
+          "rq2_llm_only.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.empty_zero": {
+            "opportunities": 0,
+            "violations": 0
+          },
+          "rq2_parser.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.matched_clone": {
+            "opportunities": 5000000,
+            "violations": 0
+          },
+          "rq2_parser.no_na_claim": {
+            "opportunities": 23,
+            "violations": 0
+          },
+          "rq2_parser.observed_clone": {
+            "opportunities": 477,
+            "violations": 0
+          }
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {},
+        "studies": 500
+      },
+      "F4": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "invariants": {
+          "rq2_llm_only.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.empty_zero": {
+            "opportunities": 2147,
+            "violations": 0
+          },
+          "rq2_llm_only.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.matched_clone": {
+            "opportunities": 4997853,
+            "violations": 0
+          },
+          "rq2_llm_only.no_na_claim": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.empty_zero": {
+            "opportunities": 2147,
+            "violations": 0
+          },
+          "rq2_parser.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.matched_clone": {
+            "opportunities": 4997853,
+            "violations": 0
+          },
+          "rq2_parser.no_na_claim": {
+            "opportunities": 500,
+            "violations": 0
+          }
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {},
+        "studies": 500
+      },
+      "J0": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 72,
+              "rejection_given_eligible": 0.0144,
+              "rejection_rate": 0.0144,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 69,
+              "rejection_given_eligible": 0.0138,
+              "rejection_rate": 0.0138,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 81,
+              "rejection_given_eligible": 0.0162,
+              "rejection_rate": 0.0162,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 137,
+              "rejection_given_eligible": 0.0274,
+              "rejection_rate": 0.0274,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 143,
+              "rejection_given_eligible": 0.0286,
+              "rejection_rate": 0.0286,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 186,
+            "passed": true,
+            "upper": 0.041907621971677786
+          },
+          "rq2": {
+            "count": 249,
+            "passed": true,
+            "upper": 0.05515860717375514
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J1": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 79,
+              "rejection_given_eligible": 0.0158,
+              "rejection_rate": 0.0158,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 90,
+              "rejection_given_eligible": 0.018,
+              "rejection_rate": 0.018,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 93,
+              "rejection_given_eligible": 0.0186,
+              "rejection_rate": 0.0186,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 119,
+              "rejection_given_eligible": 0.0238,
+              "rejection_rate": 0.0238,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 128,
+              "rejection_given_eligible": 0.0256,
+              "rejection_rate": 0.0256,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 234,
+            "passed": true,
+            "upper": 0.05201314621009989
+          },
+          "rq2": {
+            "count": 225,
+            "passed": true,
+            "upper": 0.0501232460268398
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J2": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 95,
+              "rejection_given_eligible": 0.019,
+              "rejection_rate": 0.019,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 72,
+              "rejection_given_eligible": 0.0144,
+              "rejection_rate": 0.0144,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 87,
+              "rejection_given_eligible": 0.0174,
+              "rejection_rate": 0.0174,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 120,
+              "rejection_given_eligible": 0.024,
+              "rejection_rate": 0.024,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 124,
+              "rejection_given_eligible": 0.0248,
+              "rejection_rate": 0.0248,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 229,
+            "passed": true,
+            "upper": 0.0509634545271885
+          },
+          "rq2": {
+            "count": 223,
+            "passed": true,
+            "upper": 0.04970298654663456
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J3": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 88,
+              "rejection_given_eligible": 0.0176,
+              "rejection_rate": 0.0176,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 82,
+              "rejection_given_eligible": 0.0164,
+              "rejection_rate": 0.0164,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 72,
+              "rejection_given_eligible": 0.0144,
+              "rejection_rate": 0.0144,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 130,
+              "rejection_given_eligible": 0.026,
+              "rejection_rate": 0.026,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 110,
+              "rejection_given_eligible": 0.022,
+              "rejection_rate": 0.022,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 216,
+            "passed": true,
+            "upper": 0.0482312405133387
+          },
+          "rq2": {
+            "count": 226,
+            "passed": true,
+            "upper": 0.05033333671475063
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J4": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 85,
+              "rejection_given_eligible": 0.017,
+              "rejection_rate": 0.017,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 69,
+              "rejection_given_eligible": 0.0138,
+              "rejection_rate": 0.0138,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 73,
+              "rejection_given_eligible": 0.0146,
+              "rejection_rate": 0.0146,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 128,
+              "rejection_given_eligible": 0.0256,
+              "rejection_rate": 0.0256,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 139,
+              "rejection_given_eligible": 0.0278,
+              "rejection_rate": 0.0278,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 197,
+            "passed": true,
+            "upper": 0.0442295074444401
+          },
+          "rq2": {
+            "count": 243,
+            "passed": true,
+            "upper": 0.053901055412513894
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J5": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 92,
+              "rejection_given_eligible": 0.0184,
+              "rejection_rate": 0.0184,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 79,
+              "rejection_given_eligible": 0.0158,
+              "rejection_rate": 0.0158,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 88,
+              "rejection_given_eligible": 0.0176,
+              "rejection_rate": 0.0176,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 134,
+              "rejection_given_eligible": 0.0268,
+              "rejection_rate": 0.0268,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 111,
+              "rejection_given_eligible": 0.0222,
+              "rejection_rate": 0.0222,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 233,
+            "passed": true,
+            "upper": 0.05180325761753333
+          },
+          "rq2": {
+            "count": 226,
+            "passed": true,
+            "upper": 0.05033333671475063
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J6": {
+        "diagnostics": {
+          "cutoffs": {
+            "eligible": 25000,
+            "interior": 19141,
+            "interpretation": "INTERPRETABLE",
+            "studies": 5000,
+            "studies_with_interior": 5000
+          },
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 96,
+              "rejection_given_eligible": 0.0192,
+              "rejection_rate": 0.0192,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 84,
+              "rejection_given_eligible": 0.0168,
+              "rejection_rate": 0.0168,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 75,
+              "rejection_given_eligible": 0.015,
+              "rejection_rate": 0.015,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 124,
+              "rejection_given_eligible": 0.0248,
+              "rejection_rate": 0.0248,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 129,
+              "rejection_given_eligible": 0.0258,
+              "rejection_rate": 0.0258,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 216,
+            "passed": true,
+            "upper": 0.0482312405133387
+          },
+          "rq2": {
+            "count": 221,
+            "passed": true,
+            "upper": 0.04928262181558825
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "P1": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 92,
+              "rejection_given_eligible": 0.0184,
+              "rejection_rate": 0.0184,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 89,
+              "rejection_given_eligible": 0.0178,
+              "rejection_rate": 0.0178,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 140,
+              "rejection_given_eligible": 0.028,
+              "rejection_rate": 0.028,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 122,
+              "rejection_given_eligible": 0.0244,
+              "rejection_rate": 0.0244,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 172,
+            "passed": true,
+            "upper": 0.03894647115254904
+          },
+          "rq2": {
+            "count": 236,
+            "passed": true,
+            "upper": 0.052432849835243066
+          }
+        },
+        "passed": true,
+        "positive": {
+          "rq1_bootstrap": {
+            "ci95": [
+              0.9830133170152311,
+              0.9896005017872967
+            ],
+            "count": 4933,
+            "denominator": 5000,
+            "detected": 4933,
+            "detection_rate": 0.9866,
+            "estimable_not_detected": 67,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          }
+        },
+        "studies": 5000
+      },
+      "P2": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 95,
+              "rejection_given_eligible": 0.019,
+              "rejection_rate": 0.019,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 84,
+              "rejection_given_eligible": 0.0168,
+              "rejection_rate": 0.0168,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 90,
+              "rejection_given_eligible": 0.018,
+              "rejection_rate": 0.018,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 137,
+              "rejection_given_eligible": 0.0274,
+              "rejection_rate": 0.0274,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 236,
+            "passed": true,
+            "upper": 0.052432849835243066
+          },
+          "rq2": {
+            "count": 137,
+            "passed": true,
+            "upper": 0.03150858988019794
+          }
+        },
+        "passed": true,
+        "positive": {
+          "rq2_parser": {
+            "ci95": [
+              0.9992624961988918,
+              1.0
+            ],
+            "count": 5000,
+            "denominator": 5000,
+            "detected": 5000,
+            "detection_rate": 1.0,
+            "estimable_not_detected": 0,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          }
+        },
+        "studies": 5000
+      },
+      "P3": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {
+          "rq1_llm_only": {
+            "ci95": [
+              0.9798292487682051,
+              0.9906774799112164
+            ],
+            "count": 1972,
+            "denominator": 2000,
+            "detected": 1972,
+            "detection_rate": 0.986,
+            "estimable_not_detected": 28,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          },
+          "rq1_prior": {
+            "ci95": [
+              0.9963923714301715,
+              0.9998788724094432
+            ],
+            "count": 1998,
+            "denominator": 2000,
+            "detected": 1998,
+            "detection_rate": 0.999,
+            "estimable_not_detected": 2,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          },
+          "rq2_llm_only": {
+            "ci95": [
+              0.998157260206594,
+              1.0
+            ],
+            "count": 2000,
+            "denominator": 2000,
+            "detected": 2000,
+            "detection_rate": 1.0,
+            "estimable_not_detected": 0,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          }
+        },
+        "studies": 2000
+      }
+    },
+    "0.9": {
+      "F1": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "invariants": {
+          "rq2_llm_only.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.empty_zero": {
+            "opportunities": 0,
+            "violations": 0
+          },
+          "rq2_parser.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.matched_clone": {
+            "opportunities": 5000000,
+            "violations": 0
+          },
+          "rq2_parser.no_na_claim": {
+            "opportunities": 489,
+            "violations": 0
+          },
+          "rq2_parser.observed_clone": {
+            "opportunities": 11,
+            "violations": 0
+          }
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {},
+        "studies": 500
+      },
+      "F2": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "invariants": {
+          "rq2_llm_only.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.empty_zero": {
+            "opportunities": 0,
+            "violations": 0
+          },
+          "rq2_parser.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.matched_clone": {
+            "opportunities": 5000000,
+            "violations": 0
+          },
+          "rq2_parser.no_na_claim": {
+            "opportunities": 258,
+            "violations": 0
+          },
+          "rq2_parser.observed_clone": {
+            "opportunities": 242,
+            "violations": 0
+          }
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {},
+        "studies": 500
+      },
+      "F3": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "invariants": {
+          "rq2_llm_only.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.empty_zero": {
+            "opportunities": 0,
+            "violations": 0
+          },
+          "rq2_parser.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.matched_clone": {
+            "opportunities": 5000000,
+            "violations": 0
+          },
+          "rq2_parser.no_na_claim": {
+            "opportunities": 23,
+            "violations": 0
+          },
+          "rq2_parser.observed_clone": {
+            "opportunities": 477,
+            "violations": 0
+          }
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {},
+        "studies": 500
+      },
+      "F4": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "invariants": {
+          "rq2_llm_only.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.empty_zero": {
+            "opportunities": 2147,
+            "violations": 0
+          },
+          "rq2_llm_only.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_llm_only.matched_clone": {
+            "opportunities": 4997853,
+            "violations": 0
+          },
+          "rq2_llm_only.no_na_claim": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.availability": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.empty_zero": {
+            "opportunities": 2147,
+            "violations": 0
+          },
+          "rq2_parser.fixed_tail": {
+            "opportunities": 500,
+            "violations": 0
+          },
+          "rq2_parser.matched_clone": {
+            "opportunities": 4997853,
+            "violations": 0
+          },
+          "rq2_parser.no_na_claim": {
+            "opportunities": 500,
+            "violations": 0
+          }
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {},
+        "studies": 500
+      },
+      "J0": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 81,
+              "rejection_given_eligible": 0.0162,
+              "rejection_rate": 0.0162,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 75,
+              "rejection_given_eligible": 0.015,
+              "rejection_rate": 0.015,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 89,
+              "rejection_given_eligible": 0.0178,
+              "rejection_rate": 0.0178,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 137,
+              "rejection_given_eligible": 0.0274,
+              "rejection_rate": 0.0274,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 143,
+              "rejection_given_eligible": 0.0286,
+              "rejection_rate": 0.0286,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 205,
+            "passed": true,
+            "upper": 0.04591574499206368
+          },
+          "rq2": {
+            "count": 249,
+            "passed": true,
+            "upper": 0.05515860717375514
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J1": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 94,
+              "rejection_given_eligible": 0.0188,
+              "rejection_rate": 0.0188,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 94,
+              "rejection_given_eligible": 0.0188,
+              "rejection_rate": 0.0188,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 104,
+              "rejection_given_eligible": 0.0208,
+              "rejection_rate": 0.0208,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 119,
+              "rejection_given_eligible": 0.0238,
+              "rejection_rate": 0.0238,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 128,
+              "rejection_given_eligible": 0.0256,
+              "rejection_rate": 0.0256,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 260,
+            "passed": true,
+            "upper": 0.05746203446208414
+          },
+          "rq2": {
+            "count": 225,
+            "passed": true,
+            "upper": 0.0501232460268398
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J2": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 103,
+              "rejection_given_eligible": 0.0206,
+              "rejection_rate": 0.0206,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 81,
+              "rejection_given_eligible": 0.0162,
+              "rejection_rate": 0.0162,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 94,
+              "rejection_given_eligible": 0.0188,
+              "rejection_rate": 0.0188,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 120,
+              "rejection_given_eligible": 0.024,
+              "rejection_rate": 0.024,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 124,
+              "rejection_given_eligible": 0.0248,
+              "rejection_rate": 0.0248,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 248,
+            "passed": true,
+            "upper": 0.05494907221088664
+          },
+          "rq2": {
+            "count": 223,
+            "passed": true,
+            "upper": 0.04970298654663456
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J3": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 96,
+              "rejection_given_eligible": 0.0192,
+              "rejection_rate": 0.0192,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 88,
+              "rejection_given_eligible": 0.0176,
+              "rejection_rate": 0.0176,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 83,
+              "rejection_given_eligible": 0.0166,
+              "rejection_rate": 0.0166,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 130,
+              "rejection_given_eligible": 0.026,
+              "rejection_rate": 0.026,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 110,
+              "rejection_given_eligible": 0.022,
+              "rejection_rate": 0.022,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 234,
+            "passed": true,
+            "upper": 0.05201314621009989
+          },
+          "rq2": {
+            "count": 226,
+            "passed": true,
+            "upper": 0.05033333671475063
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J4": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 90,
+              "rejection_given_eligible": 0.018,
+              "rejection_rate": 0.018,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 77,
+              "rejection_given_eligible": 0.0154,
+              "rejection_rate": 0.0154,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 81,
+              "rejection_given_eligible": 0.0162,
+              "rejection_rate": 0.0162,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 128,
+              "rejection_given_eligible": 0.0256,
+              "rejection_rate": 0.0256,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 139,
+              "rejection_given_eligible": 0.0278,
+              "rejection_rate": 0.0278,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 215,
+            "passed": true,
+            "upper": 0.04802088236065784
+          },
+          "rq2": {
+            "count": 243,
+            "passed": true,
+            "upper": 0.053901055412513894
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J5": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 102,
+              "rejection_given_eligible": 0.0204,
+              "rejection_rate": 0.0204,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 86,
+              "rejection_given_eligible": 0.0172,
+              "rejection_rate": 0.0172,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 97,
+              "rejection_given_eligible": 0.0194,
+              "rejection_rate": 0.0194,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 134,
+              "rejection_given_eligible": 0.0268,
+              "rejection_rate": 0.0268,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 111,
+              "rejection_given_eligible": 0.0222,
+              "rejection_rate": 0.0222,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 258,
+            "passed": true,
+            "upper": 0.05704342455748714
+          },
+          "rq2": {
+            "count": 226,
+            "passed": true,
+            "upper": 0.05033333671475063
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "J6": {
+        "diagnostics": {
+          "cutoffs": {
+            "eligible": 25000,
+            "interior": 19141,
+            "interpretation": "INTERPRETABLE",
+            "studies": 5000,
+            "studies_with_interior": 5000
+          },
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 108,
+              "rejection_given_eligible": 0.0216,
+              "rejection_rate": 0.0216,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 89,
+              "rejection_given_eligible": 0.0178,
+              "rejection_rate": 0.0178,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 79,
+              "rejection_given_eligible": 0.0158,
+              "rejection_rate": 0.0158,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 124,
+              "rejection_given_eligible": 0.0248,
+              "rejection_rate": 0.0248,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 129,
+              "rejection_given_eligible": 0.0258,
+              "rejection_rate": 0.0258,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 233,
+            "passed": true,
+            "upper": 0.05180325761753333
+          },
+          "rq2": {
+            "count": 221,
+            "passed": true,
+            "upper": 0.04928262181558825
+          }
+        },
+        "passed": true,
+        "positive": {},
+        "studies": 5000
+      },
+      "P1": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 99,
+              "rejection_given_eligible": 0.0198,
+              "rejection_rate": 0.0198,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 96,
+              "rejection_given_eligible": 0.0192,
+              "rejection_rate": 0.0192,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 140,
+              "rejection_given_eligible": 0.028,
+              "rejection_rate": 0.028,
+              "studies": 5000
+            },
+            "rq2_parser": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 122,
+              "rejection_given_eligible": 0.0244,
+              "rejection_rate": 0.0244,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 182,
+            "passed": true,
+            "upper": 0.04106229433311781
+          },
+          "rq2": {
+            "count": 236,
+            "passed": true,
+            "upper": 0.052432849835243066
+          }
+        },
+        "passed": true,
+        "positive": {
+          "rq1_bootstrap": {
+            "ci95": [
+              0.9843558392021489,
+              0.9906554673106122
+            ],
+            "count": 4939,
+            "denominator": 5000,
+            "detected": 4939,
+            "detection_rate": 0.9878,
+            "estimable_not_detected": 61,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          }
+        },
+        "studies": 5000
+      },
+      "P2": {
+        "diagnostics": {
+          "null_contrasts": {
+            "rq1_bootstrap": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 104,
+              "rejection_given_eligible": 0.0208,
+              "rejection_rate": 0.0208,
+              "studies": 5000
+            },
+            "rq1_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 93,
+              "rejection_given_eligible": 0.0186,
+              "rejection_rate": 0.0186,
+              "studies": 5000
+            },
+            "rq1_prior": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 95,
+              "rejection_given_eligible": 0.019,
+              "rejection_rate": 0.019,
+              "studies": 5000
+            },
+            "rq2_llm_only": {
+              "eligible": 5000,
+              "na": 0,
+              "na_rate": 0.0,
+              "rejected": 137,
+              "rejection_given_eligible": 0.0274,
+              "rejection_rate": 0.0274,
+              "studies": 5000
+            }
+          }
+        },
+        "logic_violations": 0,
+        "null": {
+          "rq1": {
+            "count": 255,
+            "passed": true,
+            "upper": 0.056415348955138805
+          },
+          "rq2": {
+            "count": 137,
+            "passed": true,
+            "upper": 0.03150858988019794
+          }
+        },
+        "passed": true,
+        "positive": {
+          "rq2_parser": {
+            "ci95": [
+              0.9992624961988918,
+              1.0
+            ],
+            "count": 5000,
+            "denominator": 5000,
+            "detected": 5000,
+            "detection_rate": 1.0,
+            "estimable_not_detected": 0,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          }
+        },
+        "studies": 5000
+      },
+      "P3": {
+        "diagnostics": {
+          "null_contrasts": {}
+        },
+        "logic_violations": 0,
+        "null": {},
+        "passed": true,
+        "positive": {
+          "rq1_llm_only": {
+            "ci95": [
+              0.9816025065860621,
+              0.9918947691611225
+            ],
+            "count": 1975,
+            "denominator": 2000,
+            "detected": 1975,
+            "detection_rate": 0.9875,
+            "estimable_not_detected": 25,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          },
+          "rq1_prior": {
+            "ci95": [
+              0.9963923714301715,
+              0.9998788724094432
+            ],
+            "count": 1998,
+            "denominator": 2000,
+            "detected": 1998,
+            "detection_rate": 0.999,
+            "estimable_not_detected": 2,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          },
+          "rq2_llm_only": {
+            "ci95": [
+              0.998157260206594,
+              1.0
+            ],
+            "count": 2000,
+            "denominator": 2000,
+            "detected": 2000,
+            "detection_rate": 1.0,
+            "estimable_not_detected": 0,
+            "na": 0,
+            "na_rate": 0.0,
+            "passed": true
+          }
+        },
+        "studies": 2000
+      }
+    }
+  },
+  "chunk_size": 20,
+  "cumulative_cpu_h": 20.171484375,
+  "cumulative_cpu_s": 72617.34375,
+  "cumulative_worker_h": 37.72919693075029,
+  "cumulative_worker_s": 135825.10895070105,
+  "disposition": "CAL_SELECTED_READY_FOR_VERIFY",
+  "jsonl_sha256": {
+    "cal_F1.jsonl": "44c0dd1664a67d51ae1e53e9f189af10a6d9b1e357b1616f6df6e04b5212a38f",
+    "cal_F2.jsonl": "4366ab90be7e4f355db8932a1e52f52c4dd33be4317ef2e82b030d30924902a9",
+    "cal_F3.jsonl": "50fb57abd702ac4cedbf7040550d0d764f81cd9d5b53b94142fcb36583037d5e",
+    "cal_F4.jsonl": "eb27173024fdf4af9106cbed87aed7e85a76e4b35e96cc7c7b38dc3f62e0852d",
+    "cal_J0.jsonl": "326f93962ad537dca2f30bb48279315a29b8b25926463df08fe18c786b0547cb",
+    "cal_J1.jsonl": "b60b2baf750328e66635ba9f7afc0a0f183fe3dc8417a0122ec3c60706938c49",
+    "cal_J2.jsonl": "88e7baaf758917af2c6b9ce42c6927b91988424d444580a52696753b8836af52",
+    "cal_J3.jsonl": "e2e4db4d14f16ba9aedc1e91e55a760755efa29f4392b16694e7faef9e44aa65",
+    "cal_J4.jsonl": "8592d7736e7c4ee33976b9babfdb0a4bf8b94c1d5451ef77b23f82008b0f01a0",
+    "cal_J5.jsonl": "cc3ff7789dd18001aedf1c5350d492f75e273310745d6cb95d5b88bb54b9609e",
+    "cal_J6.jsonl": "4fb1f41604dd61a8249624a4bc2cc0354d55ba2f10dc9da05c51c108b70f6ac0",
+    "cal_P1.jsonl": "d4231cc40e7a062b59d30d1034edae4da1887c258ecef66b85507e817899e6e7",
+    "cal_P2.jsonl": "8554bc14a8eada925c48296632d600d9206eee7280f8d09e12969bd7502d7b0d",
+    "cal_P3.jsonl": "071b0874c24d6bc2e2548d9dcded22026c955204ab825ee3f4c70509a4242d19"
+  },
+  "last_session_wall_s": 22687.130692,
+  "logic_violations": 0,
+  "logic_violations_by_candidate": {
+    "0.5": 0,
+    "0.6": 0,
+    "0.7": 0,
+    "0.8": 0,
+    "0.9": 0
+  },
+  "max_peak_rss_mib": 106.2109375,
+  "nominal_summary_sha256": "f7cef30aec28c1dcd17c2a9f5a77f4401caec239bf18a26fd2686f69ab2e12bc",
+  "operational_deviation": {
+    "actual_workers": 6,
+    "blas_threads_per_worker": 1,
+    "owner_approved": true,
+    "registered_appendix_limit_workers": 2,
+    "scientific_or_rng_impact": "none (independent PCG64 study keys; 1:1 parity verified by --smoke)"
+  },
+  "osf_amendment1": "https://osf.io/atcsk/overview",
+  "phase": "CAL",
+  "preflight": {
+    "commit": "fbb0c515edb747e71ef90cdf797b048f85f5be2b",
+    "manifest_rel": "data/manifests/p1_v5_amendment1_candidate.sha256",
+    "manifest_sha256": "c64115478132e520458b8f21fc9cba165c61d128d4d50c378717aed903e13610",
+    "manifest_verified": 35,
+    "packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.13.1"
+    },
+    "python_executable": "D:\\Coding\\Anaconda\\envs\\cau\\python.exe",
+    "python_sha256": "5812759bdd07062547301f59c2aaffeb4b4f50618601238380fcf3c9928ee6bb",
+    "tag": "p1v5-v5.6-amendment1"
+  },
+  "rq1_null_pass_by_candidate": {
+    "0.5": true,
+    "0.6": true,
+    "0.7": true,
+    "0.8": true,
+    "0.9": true
+  },
+  "rq2_null_pass_by_candidate": {
+    "0.5": true,
+    "0.6": true,
+    "0.7": true,
+    "0.8": true,
+    "0.9": true
+  },
+  "selected_multipliers": {
+    "rq1": "9/10",
+    "rq2": "1"
+  },
+  "studies_completed": 49000,
+  "within_6gib_worker_limit": true,
+  "workers": 6
+}
