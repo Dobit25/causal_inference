@@ -1,0 +1,182 @@
+[
+  {
+    "audit_index": 1,
+    "block_id": "DEV_0060|cellA|X007__X009",
+    "audit_stratum": "internal_conflict",
+    "stratum": "internal_conflict",
+    "cell": "A",
+    "injection_class": null,
+    "construction_label": "CONFLICT_OR_ABSENT"
+  },
+  {
+    "audit_index": 2,
+    "block_id": "DEV_0020|cellA|X000__X009",
+    "audit_stratum": "multisentence",
+    "stratum": "multisentence",
+    "cell": "A",
+    "injection_class": null,
+    "construction_label": "A_TO_B_DIRECT"
+  },
+  {
+    "audit_index": 3,
+    "block_id": "DEV_0060|cellA|X007__X012",
+    "audit_stratum": "negation_retraction",
+    "stratum": "negation_retraction",
+    "cell": "A",
+    "injection_class": null,
+    "construction_label": "NEGATED"
+  },
+  {
+    "audit_index": 4,
+    "block_id": "DEV_0020|cellA|X000__X010",
+    "audit_stratum": "negation_retraction",
+    "stratum": "negation_retraction",
+    "cell": "A",
+    "injection_class": null,
+    "construction_label": "NEGATED"
+  },
+  {
+    "audit_index": 5,
+    "block_id": "DEV_0060|cellA|X016__X018",
+    "audit_stratum": "hypothesis",
+    "stratum": "hypothesis",
+    "cell": "A",
+    "injection_class": null,
+    "construction_label": "HYPOTHETICAL_UNCERTAIN"
+  },
+  {
+    "audit_index": 6,
+    "block_id": "DEV_0020|cellA|X004__X010",
+    "audit_stratum": "negation_retraction",
+    "stratum": "negation_retraction",
+    "cell": "A",
+    "injection_class": null,
+    "construction_label": "NEGATED"
+  },
+  {
+    "audit_index": 7,
+    "block_id": "DEV_0040|cellA|X005__X009",
+    "audit_stratum": "association_indirect",
+    "stratum": "association_indirect",
+    "cell": "A",
+    "injection_class": null,
+    "construction_label": "ASSOCIATION_OR_INDIRECT"
+  },
+  {
+    "audit_index": 8,
+    "block_id": "DEV_0040|cellA|X001__X006",
+    "audit_stratum": "internal_conflict",
+    "stratum": "internal_conflict",
+    "cell": "A",
+    "injection_class": null,
+    "construction_label": "CONFLICT_OR_ABSENT"
+  },
+  {
+    "audit_index": 9,
+    "block_id": "DEV_0000|cellA|X005__X008",
+    "audit_stratum": "multisentence",
+    "stratum": "multisentence",
+    "cell": "A",
+    "injection_class": null,
+    "construction_label": "B_TO_A_DIRECT"
+  },
+  {
+    "audit_index": 10,
+    "block_id": "DEV_0000|cellA|X001__X008",
+    "audit_stratum": "internal_conflict",
+    "stratum": "internal_conflict",
+    "cell": "A",
+    "injection_class": null,
+    "construction_label": "CONFLICT_OR_ABSENT"
+  },
+  {
+    "audit_index": 11,
+    "block_id": "DEV_0060|cellA|X000__X002",
+    "audit_stratum": "association_indirect",
+    "stratum": "association_indirect",
+    "cell": "A",
+    "injection_class": null,
+    "construction_label": "ASSOCIATION_OR_INDIRECT"
+  },
+  {
+    "audit_index": 12,
+    "block_id": "DEV_0060|cellA|X003__X014",
+    "audit_stratum": "direct_paraphrase_passive",
+    "stratum": "direct_paraphrase_passive",
+    "cell": "A",
+    "injection_class": null,
+    "construction_label": "A_TO_B_DIRECT"
+  },
+  {
+    "audit_index": 13,
+    "block_id": "DEV_0060|cellA|X004__X017",
+    "audit_stratum": "hypothesis",
+    "stratum": "hypothesis",
+    "cell": "A",
+    "injection_class": null,
+    "construction_label": "HYPOTHETICAL_UNCERTAIN"
+  },
+  {
+    "audit_index": 14,
+    "block_id": "DEV_0060|cellA|X013__X019",
+    "audit_stratum": "multisentence",
+    "stratum": "multisentence",
+    "cell": "A",
+    "injection_class": null,
+    "construction_label": "B_TO_A_DIRECT"
+  },
+  {
+    "audit_index": 15,
+    "block_id": "DEV_0040|cellA|X013__X014",
+    "audit_stratum": "direct_paraphrase_passive",
+    "stratum": "direct_paraphrase_passive",
+    "cell": "A",
+    "injection_class": null,
+    "construction_label": "A_TO_B_DIRECT"
+  },
+  {
+    "audit_index": 16,
+    "block_id": "DEV_0020|cellA|X000__X001",
+    "audit_stratum": "association_indirect",
+    "stratum": "association_indirect",
+    "cell": "A",
+    "injection_class": null,
+    "construction_label": "ASSOCIATION_OR_INDIRECT"
+  },
+  {
+    "audit_index": 17,
+    "block_id": "DEV_0040|cellA|X001__X003",
+    "audit_stratum": "hypothesis",
+    "stratum": "hypothesis",
+    "cell": "A",
+    "injection_class": null,
+    "construction_label": "HYPOTHETICAL_UNCERTAIN"
+  },
+  {
+    "audit_index": 18,
+    "block_id": "DEV_0020|cellA|X001__X004",
+    "audit_stratum": "association_indirect",
+    "stratum": "association_indirect",
+    "cell": "A",
+    "injection_class": null,
+    "construction_label": "ASSOCIATION_OR_INDIRECT"
+  },
+  {
+    "audit_index": 19,
+    "block_id": "DEV_0060|cellA|X013__X018",
+    "audit_stratum": "hypothesis",
+    "stratum": "hypothesis",
+    "cell": "A",
+    "injection_class": null,
+    "construction_label": "HYPOTHETICAL_UNCERTAIN"
+  },
+  {
+    "audit_index": 20,
+    "block_id": "DEV_0060|cellA|X011__X012",
+    "audit_stratum": "negation_retraction",
+    "stratum": "negation_retraction",
+    "cell": "A",
+    "injection_class": null,
+    "construction_label": "NEGATED"
+  }
+]

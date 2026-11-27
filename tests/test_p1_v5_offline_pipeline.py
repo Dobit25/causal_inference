@@ -26,6 +26,7 @@ from fourgraph.p1_v5_text_and_audit import (
     AUDIT_LABELS,
     AUDIT_QUOTAS_CELL_A,
     OllamaParaphraser,
+    _template_sentences,
     build_scene_text_blocks,
     compute_corpus_diversity,
     mechanical_filter_text,
@@ -88,6 +89,28 @@ def test_text_generation_mechanical_filter_and_diversity() -> None:
     assert 0.0 < div["distinct_1"] <= 1.0
     assert 0.0 <= div["self_bleu_4"] <= 1.0
 
+    # Ensure all 6 template variants across every text-bearing stratum pass mechanical_filter_text
+    # and prompts never leak raw internal stratum identifiers
+    for st in PHENOMENON_STRATA[:-1]:
+        seen_texts = set()
+        for idx in range(1, 60):
+            sents = _template_sentences(st, "Aethel", "Bramin", idx)
+            joined = " ".join(s["text"] for s in sents)
+            seen_texts.add(joined)
+            assert mechanical_filter_text(
+                text=joined, alias_a="Aethel", alias_b="Bramin", stratum=st,
+            )["passed"], f"Template failed mechanical filter for {st}: {joined}"
+        assert len(seen_texts) == 6, f"Expected 6 distinct variants for {st}, got {len(seen_texts)}"
+
+        prompt = OllamaParaphraser.build_prompt(
+            {"alias_a": "Aethel", "alias_b": "Bramin", "stratum": st, "base_text": next(iter(seen_texts))}
+        )
+        instruction = prompt.split("Example 1 Input:")[0]
+        assert st not in instruction, f"Prompt instruction leaked raw stratum name {st!r}: {instruction}"
+        assert "Example 1 Input:" in prompt and "Example 2 Output:" in prompt
+    sent_prompt = OllamaParaphraser.build_sentence_prompt("Field logs isolate Aethel as the driver.", "Aethel", "Bramin")
+    assert "Example 1 Input:" in sent_prompt and "Example 2 Output:" in sent_prompt
+
 
 def test_ollama_paraphraser_retry_telemetry_and_fallback() -> None:
     scenes = generate_cohort_scenes("OLL", avg_degree=2.5, scenes_per_stratum=1)
@@ -109,6 +132,28 @@ def test_ollama_paraphraser_retry_telemetry_and_fallback() -> None:
     assert out["telemetry"]["block_count"] == 2
     assert out["telemetry"]["mechanical_rejections"] >= 1
     assert out["telemetry"]["fallback_to_base_count"] == 0
+
+    # Verify reject_verbatim_copy=True forces retry on exact copy before accepting genuine rewrite
+    copy_calls = {"n": 0}
+    sample_blk = {
+        "block_id": "COPY_TEST",
+        "alias_a": "Aethel",
+        "alias_b": "Bramin",
+        "stratum": "direct_paraphrase_passive",
+        "base_text": "Bramin is directly driven by Aethel.",
+    }
+
+    def copy_then_rewrite(url: str, payload: dict, timeout_s: float) -> str:
+        copy_calls["n"] += 1
+        if copy_calls["n"] == 1:
+            return "Bramin is directly driven by Aethel."
+        return "Empirical tests demonstrate that Aethel directly regulates Bramin."
+
+    strict_para = OllamaParaphraser(max_attempts=2, reject_verbatim_copy=True, transport=copy_then_rewrite)
+    strict_out = strict_para.paraphrase_corpus([sample_blk])
+    assert strict_out["telemetry"]["fallback_to_base_count"] == 0
+    assert strict_out["telemetry"]["verbatim_copy_count"] == 0
+    assert strict_out["telemetry"]["rejection_reasons"]["verbatim_copy_of_base"] == 1
 
 
 def test_human_audit_sampling_scoring_and_cli(tmp_path: Path) -> None:

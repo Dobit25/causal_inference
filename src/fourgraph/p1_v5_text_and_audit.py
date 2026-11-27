@@ -59,8 +59,104 @@ _CONFLICT_RE = re.compile(
     re.IGNORECASE,
 )
 _DIRECT_CUE_RE = re.compile(
-    r"\b(?:causes?|drives?|controls?|activates?|changes?|sets?|determines?|governs?|modulates?|alters?|shifts?|triggers?|affects?|influences?|forces?|produces?|caused by|driven by|controlled by|activated by|determined by)\b",
+    r"\b(?:causes?|drives?|controls?|activates?|changes?|sets?|determines?|governs?|modulates?|alters?|shifts?|triggers?|affects?|influences?|forces?|produces?|regulates?|induces?|induce[ds]?|shapes?|generates?|leads?\s+to|results?\s+in|caused\s+by|driven\s+by|controlled\s+by|activated\s+by|determined\s+by|induced\s+by|regulated\s+by|governed\s+by)\b",
     re.IGNORECASE,
+)
+
+_STRATUM_SEMANTIC_GUIDANCE: dict[str, str] = {
+    "direct_paraphrase_passive": (
+        "Keep the explicit direct causal link from cause to effect unambiguous using natural phrasing "
+        "(varying active/passive voice and clause structure)."
+    ),
+    "multisentence": (
+        "Keep a clear two-sentence narrative that preserves the exact same direct causal direction across separate sentences."
+    ),
+    "negation_retraction": (
+        "Keep the explicit negation or retraction clearly denying any direct causal influence between the two variables."
+    ),
+    "hypothesis": (
+        "Keep the speculative, tentative, or unconfirmed framing clearly uncertain without stating it as an established fact."
+    ),
+    "association_indirect": (
+        "Keep clear that the connection is only correlational, co-occurring, indirect, or mediated via a common cause—not direct causation."
+    ),
+    "internal_conflict": (
+        "Keep the unresolved contradiction or disagreement between opposing accounts clear without resolving it."
+    ),
+}
+
+_STRATUM_FEW_SHOT_EXAMPLES: dict[str, tuple[tuple[str, str], ...]] = {
+    "direct_paraphrase_passive": (
+        (
+            "VarQ is directly driven by VarP.",
+            "VarP exerts a direct causal influence on VarQ.",
+        ),
+        (
+            "Adjusting VarP directly alters the behavior of VarQ.",
+            "Changes in VarQ are directly produced by intervening on VarP.",
+        ),
+    ),
+    "multisentence": (
+        (
+            "Field logs isolate VarP as the upstream driver. Follow-up measurements confirm that this upstream signal directly shifts VarQ.",
+            "Experimental records identify VarP as the initiating factor. Subsequent measurements verify that this signal directly alters VarQ.",
+        ),
+        (
+            "Bench audits identify VarP as the initiating factor. Repeated runs establish that this initiating factor directly regulates VarQ.",
+            "Diagnostic traces highlight VarP as the active source. Further observations show that this source directly governs VarQ.",
+        ),
+    ),
+    "negation_retraction": (
+        (
+            "Follow-up testing denies that VarP directly causes VarQ; VarP does not drive VarQ.",
+            "Further testing rules out any direct causal effect of VarP on VarQ, confirming that VarP does not influence VarQ.",
+        ),
+        (
+            "Controlled ablation shows VarP does not modulate VarQ, refuting the proposed direct path.",
+            "Ablation checks confirm that VarP fails to alter VarQ, rejecting the claimed direct causal link.",
+        ),
+    ),
+    "hypothesis": (
+        (
+            "Analysts hypothesize that VarP might influence VarQ, though this remains unconfirmed.",
+            "Researchers speculate that VarP could affect VarQ, although empirical confirmation is still lacking.",
+        ),
+        (
+            "Early modeling examines whether VarP might trigger shifts in VarQ, leaving the hypothesis tentative.",
+            "Initial analyses ask whether VarP may induce changes in VarQ, treating the proposed link as unconfirmed.",
+        ),
+    ),
+    "association_indirect": (
+        (
+            "Measurements of VarP are correlated with VarQ, mediated indirectly via an unmeasured common cause.",
+            "Recorded values of VarP correlate with VarQ because both are shaped indirectly through a shared unmeasured factor.",
+        ),
+        (
+            "Field telemetry shows VarP and VarQ co-occur consistently due to a shared common cause.",
+            "Observed logs indicate that VarP and VarQ co-occur reliably via a shared upstream confounder.",
+        ),
+    ),
+    "internal_conflict": (
+        (
+            "Report A indicates VarP affects VarQ. However, Report B presents opposing accounts that contradict any direct link between VarP and VarQ, leaving the claim unresolved.",
+            "While Report A points to VarP influencing VarQ, Report B offers conflicting findings that dispute that link, leaving the disagreement unresolved.",
+        ),
+        (
+            "Study I suggests VarP drives VarQ. In contrast, Study II records incompatible findings that dispute any link between VarP and VarQ.",
+            "Study I claims that VarP drives VarQ; in contrast, Study II reports opposing evidence on VarP and VarQ, so the contradiction remains unresolved.",
+        ),
+    ),
+}
+
+_MULTISENTENCE_SINGLE_SENT_EXAMPLES: tuple[tuple[str, str], ...] = (
+    (
+        "Field logs isolate VarP as the upstream driver.",
+        "Experimental records identify VarP as the initiating factor.",
+    ),
+    (
+        "Follow-up measurements confirm that this upstream signal directly shifts VarQ.",
+        "Subsequent measurements verify that this signal directly alters VarQ.",
+    ),
 )
 
 
@@ -82,29 +178,122 @@ def _construction_label(stratum: str, src: str, dst: str, canon_pair: Edge) -> s
     raise ValueError(f"Unsupported text stratum: {stratum}")
 
 
+def _template_index(*parts: object, count: int) -> int:
+    digest = hashlib.sha256("|".join(str(p) for p in parts).encode("utf-8")).digest()
+    return int.from_bytes(digest[:8], "big") % count
+
+
 def _template_sentences(stratum: str, src_name: str, dst_name: str, block_idx: int) -> list[dict[str, str]]:
     prefix = f"B{block_idx:03d}"
     if stratum == "direct_paraphrase_passive":
-        if block_idx % 2 == 0:
-            s1 = f"{dst_name} is directly driven by {src_name}."
-        else:
-            s1 = f"{src_name} directly causes changes in {dst_name}."
-        return [{"sentence_id": f"{prefix}_S1", "text": s1}]
+        variants = (
+            f"{dst_name} is directly driven by {src_name}.",
+            f"{src_name} directly causes measurable shifts in {dst_name}.",
+            f"Experimental intervention on {src_name} directly regulates {dst_name}.",
+            f"Adjusting {src_name} directly alters the behavior of {dst_name}.",
+            f"Empirical records establish that {src_name} directly governs {dst_name}.",
+            f"Changes in {dst_name} are directly induced by upstream shifts in {src_name}.",
+        )
+        idx = _template_index(stratum, src_name, dst_name, block_idx, count=len(variants))
+        return [{"sentence_id": f"{prefix}_S1", "text": variants[idx]}]
     if stratum == "multisentence":
+        variants = (
+            (
+                f"Field logs isolate {src_name} as the upstream driver.",
+                f"Follow-up measurements confirm that this upstream signal directly shifts {dst_name}.",
+            ),
+            (
+                f"Perturbation tests target {src_name} as the primary intervention point.",
+                f"Subsequent readouts show that the intervention directly governs {dst_name}.",
+            ),
+            (
+                f"Initial monitoring traces signal origin back to {src_name}.",
+                f"Controlled trials verify that this signal directly drives {dst_name}.",
+            ),
+            (
+                f"Bench audits identify {src_name} as the initiating factor.",
+                f"Repeated runs establish that this initiating factor directly regulates {dst_name}.",
+            ),
+            (
+                f"Diagnostic traces pinpoint {src_name} as the active source.",
+                f"Empirical observations demonstrate that this source directly triggers changes in {dst_name}.",
+            ),
+            (
+                f"Time-series logs highlight {src_name} as the leading variable.",
+                f"Further evidence shows that this leading variable directly alters {dst_name}.",
+            ),
+        )
+        idx = _template_index(stratum, src_name, dst_name, block_idx, count=len(variants))
+        s1, s2 = variants[idx]
         return [
-            {"sentence_id": f"{prefix}_S1", "text": f"{src_name} is the input to this pair."},
-            {"sentence_id": f"{prefix}_S2", "text": f"That input directly affects {dst_name}."},
+            {"sentence_id": f"{prefix}_S1", "text": s1},
+            {"sentence_id": f"{prefix}_S2", "text": s2},
         ]
     if stratum == "negation_retraction":
-        return [{"sentence_id": f"{prefix}_S1", "text": f"Follow-up testing denies that {src_name} directly causes {dst_name}; {src_name} does not drive {dst_name}."}]
+        variants = (
+            f"Follow-up testing denies that {src_name} directly causes {dst_name}; {src_name} does not drive {dst_name}.",
+            f"Replication analysis rules out any direct link from {src_name} to {dst_name}; {src_name} fails to activate {dst_name}.",
+            f"A revised audit rejects the claim that {src_name} governs {dst_name}, confirming no direct influence exists.",
+            f"Controlled ablation shows {src_name} does not modulate {dst_name}, refuting the proposed direct path.",
+            f"Independent verification finds that {dst_name} operates without direct control from {src_name} and is not driven by {src_name}.",
+            f"Corrected records state that {src_name} never directly alters {dst_name}, retracting the prior assertion.",
+        )
+        idx = _template_index(stratum, src_name, dst_name, block_idx, count=len(variants))
+        return [{"sentence_id": f"{prefix}_S1", "text": variants[idx]}]
     if stratum == "hypothesis":
-        return [{"sentence_id": f"{prefix}_S1", "text": f"Analysts hypothesize that {src_name} might influence {dst_name}, though this remains unconfirmed."}]
+        variants = (
+            f"Analysts hypothesize that {src_name} might influence {dst_name}, though this remains unconfirmed.",
+            f"Preliminary notes speculate that {src_name} could drive {dst_name}, leaving the mechanism untested.",
+            f"A tentative proposal suggests {src_name} may modulate {dst_name}, pending confirmation of whether the link holds.",
+            f"Early modeling examines whether {src_name} might trigger shifts in {dst_name}, leaving the hypothesis tentative.",
+            f"Research memos treat a link from {src_name} to {dst_name} as unconfirmed, noting {src_name} could possibly alter {dst_name}.",
+            f"Exploratory reviews conjecture that {src_name} may govern {dst_name}, though the claim remains untested.",
+        )
+        idx = _template_index(stratum, src_name, dst_name, block_idx, count=len(variants))
+        return [{"sentence_id": f"{prefix}_S1", "text": variants[idx]}]
     if stratum == "association_indirect":
-        return [{"sentence_id": f"{prefix}_S1", "text": f"Measurements of {src_name} are correlated with {dst_name}, mediated indirectly via an unmeasured common cause."}]
+        variants = (
+            f"Measurements of {src_name} are correlated with {dst_name}, mediated indirectly via an unmeasured common cause.",
+            f"Observed shifts in {src_name} are associated with {dst_name} solely through an indirect upstream pathway.",
+            f"Field telemetry shows {src_name} and {dst_name} co-occur consistently due to a shared common cause.",
+            f"Changes in {src_name} merely precede fluctuations in {dst_name} via an indirect mediated route.",
+            f"Statistical logs indicate {dst_name} follows variation in {src_name} through an indirect association driven by shared context.",
+            f"Survey summaries note that {src_name} is indirectly linked to {dst_name} and correlates only via a latent confounder.",
+        )
+        idx = _template_index(stratum, src_name, dst_name, block_idx, count=len(variants))
+        return [{"sentence_id": f"{prefix}_S1", "text": variants[idx]}]
     if stratum == "internal_conflict":
+        variants = (
+            (
+                f"Report A indicates {src_name} affects {dst_name}.",
+                f"However, Report B presents opposing accounts that contradict any direct link between {src_name} and {dst_name}, leaving the claim unresolved.",
+            ),
+            (
+                f"Study I suggests {src_name} drives {dst_name}.",
+                f"In contrast, Study II records incompatible findings that dispute any link between {src_name} and {dst_name}.",
+            ),
+            (
+                f"Primary lab logs point to {src_name} regulating {dst_name}.",
+                f"However, secondary teams report conflicting results over {src_name} and {dst_name}, keeping the matter unresolved.",
+            ),
+            (
+                f"One audit concludes {src_name} shifts {dst_name}.",
+                f"Another audit disagrees completely and offers opposing evidence regarding {src_name} and {dst_name}.",
+            ),
+            (
+                f"Initial briefings state {src_name} activates {dst_name}.",
+                f"Subsequent reviews present contradictory records on {src_name} and {dst_name}, leaving a sharp dispute.",
+            ),
+            (
+                f"Team Alpha reports that {src_name} governs {dst_name}.",
+                f"Team Beta counters with incompatible observations on {src_name} and {dst_name}; the disagreement stays unresolved.",
+            ),
+        )
+        idx = _template_index(stratum, src_name, dst_name, block_idx, count=len(variants))
+        s1, s2 = variants[idx]
         return [
-            {"sentence_id": f"{prefix}_S1", "text": f"Report A indicates {src_name} affects {dst_name}."},
-            {"sentence_id": f"{prefix}_S2", "text": f"However, Report B reports opposing accounts that contradict any direct link between {src_name} and {dst_name}, leaving the claim unresolved."},
+            {"sentence_id": f"{prefix}_S1", "text": s1},
+            {"sentence_id": f"{prefix}_S2", "text": s2},
         ]
     raise ValueError(f"No text template for stratum={stratum}")
 
@@ -145,9 +334,7 @@ def build_scene_text_blocks(
             eff_stratum = "direct_paraphrase_passive"
             src_alias = scene.neutral_aliases[src_node]
             dst_alias = scene.neutral_aliases[dst_node]
-            sentences = [
-                {"sentence_id": f"B{block_idx:03d}_S1", "text": f"{dst_alias} is directly driven by {src_alias}."}
-            ]
+            sentences = _template_sentences(eff_stratum, src_alias, dst_alias, block_idx)
             label = _construction_label(eff_stratum, src_node, dst_node, pair)
         else:
             src_node, dst_node = edge
@@ -313,6 +500,10 @@ def _default_ollama_transport(url: str, payload: dict[str, Any], timeout_s: floa
     return str(body["response"]).strip()
 
 
+def _normalize_for_copy_check(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
+
+
 class OllamaParaphraser:
     """Local Ollama paraphraser with mechanical pre-freeze filtering and rejection logging."""
 
@@ -324,6 +515,8 @@ class OllamaParaphraser:
         base_url: str = "http://127.0.0.1:11434",
         timeout_s: float = 60.0,
         max_attempts: int = 4,
+        num_ctx: int | None = 2048,
+        reject_verbatim_copy: bool = False,
         transport: Callable[[str, dict[str, Any], float], str] | None = None,
     ):
         self.model = model
@@ -331,16 +524,60 @@ class OllamaParaphraser:
         self.base_url = base_url.rstrip("/")
         self.timeout_s = float(timeout_s)
         self.max_attempts = int(max_attempts)
+        self.num_ctx = num_ctx
+        self.reject_verbatim_copy = bool(reject_verbatim_copy)
         self.transport = transport or _default_ollama_transport
 
     @staticmethod
     def build_prompt(block: Mapping[str, Any]) -> str:
-        return (
-            "Rewrite the causal evidence text naturally in English while preserving exact variable names "
-            f"'{block['alias_a']}' and '{block['alias_b']}' and keeping the exact epistemic relation ({block['stratum']}). "
-            "Do not add disclaimers or labels.\n\nText: "
-            f"{block['base_text']}"
+        stratum = str(block["stratum"])
+        guidance = _STRATUM_SEMANTIC_GUIDANCE.get(
+            stratum,
+            "Preserve the exact factual or epistemic claim between the two variables.",
         )
+        examples = _STRATUM_FEW_SHOT_EXAMPLES.get(stratum, ())
+        shot_lines = []
+        for idx, (src_ex, tgt_ex) in enumerate(examples, start=1):
+            shot_lines.append(f"Example {idx} Input: {src_ex}\nExample {idx} Output: {tgt_ex}")
+        few_shot_block = ("\n\n" + "\n\n".join(shot_lines)) if shot_lines else ""
+        return (
+            "Rewrite the passage naturally in fresh English wording and varied sentence structure without copying the original phrasing verbatim. "
+            f"Keep the exact variable names '{block['alias_a']}' and '{block['alias_b']}'. "
+            f"{guidance} Do not add disclaimers, explanations, or labels."
+            f"{few_shot_block}\n\nText: "
+            f"{block['base_text']}\nOutput:"
+        )
+
+    @staticmethod
+    def build_sentence_prompt(sentence_text: str, alias_a: str, alias_b: str) -> str:
+        shot_lines = [
+            f"Example {idx} Input: {src_ex}\nExample {idx} Output: {tgt_ex}"
+            for idx, (src_ex, tgt_ex) in enumerate(_MULTISENTENCE_SINGLE_SENT_EXAMPLES, start=1)
+        ]
+        few_shot_block = "\n\n" + "\n\n".join(shot_lines)
+        return (
+            "Rewrite this single sentence in fresh English wording and varied structure as one sentence without copying it verbatim, "
+            f"preserving any exact occurrence of '{alias_a}' or '{alias_b}' and keeping the exact causal role. "
+            "Do not add disclaimers or labels."
+            f"{few_shot_block}\n\nSentence: "
+            f"{sentence_text}\nOutput:"
+        )
+
+    def _call_generate(self, prompt: str, *, seed: int) -> str:
+        options: dict[str, Any] = {
+            "temperature": self.temperature,
+            "seed": seed,
+        }
+        if self.num_ctx is not None:
+            options["num_ctx"] = self.num_ctx
+        payload = {
+            "model": self.model,
+            "prompt": prompt,
+            "stream": False,
+            "think": False,
+            "options": options,
+        }
+        return self.transport(f"{self.base_url}/api/generate", payload, self.timeout_s)
 
     def paraphrase_corpus(
         self, blocks: Sequence[Mapping[str, Any]], *, seed: int = 20261126,
@@ -358,6 +595,13 @@ class OllamaParaphraser:
                 else str(block["stratum"])
             )
             prompt = self.build_prompt({**block, "stratum": eff_stratum})
+            raw_sents = block.get("sentences")
+            split_multisentence = (
+                eff_stratum == "multisentence"
+                and isinstance(raw_sents, Sequence)
+                and not isinstance(raw_sents, (str, bytes))
+                and len(raw_sents) >= 2
+            )
             chosen_text = str(block["base_text"])
             used_base = True
             block_attempts = 0
@@ -365,26 +609,36 @@ class OllamaParaphraser:
             for attempt in range(self.max_attempts):
                 block_attempts += 1
                 total_attempts += 1
-                payload = {
-                    "model": self.model,
-                    "prompt": prompt,
-                    "stream": False,
-                    "think": False,
-                    "options": {"temperature": self.temperature, "seed": seed + pos * 31 + attempt},
-                }
-                cand_text = self.transport(f"{self.base_url}/api/generate", payload, self.timeout_s)
+                if split_multisentence:
+                    rewritten_parts: list[str] = []
+                    for s_idx, sent_obj in enumerate(raw_sents):
+                        sent_prompt = self.build_sentence_prompt(
+                            str(sent_obj["text"]), str(block["alias_a"]), str(block["alias_b"])
+                        )
+                        part = self._call_generate(
+                            sent_prompt, seed=seed + pos * 31 + attempt * 7 + s_idx
+                        ).strip()
+                        if part and part[-1] not in ".!?":
+                            part += "."
+                        rewritten_parts.append(part)
+                    cand_text = " ".join(p for p in rewritten_parts if p)
+                else:
+                    cand_text = self._call_generate(prompt, seed=seed + pos * 31 + attempt)
                 chk = mechanical_filter_text(
                     text=cand_text,
                     alias_a=str(block["alias_a"]),
                     alias_b=str(block["alias_b"]),
                     stratum=eff_stratum,
                 )
-                if chk["passed"]:
+                reasons = list(chk["reasons"])
+                if self.reject_verbatim_copy and _normalize_for_copy_check(cand_text) == _normalize_for_copy_check(str(block["base_text"])):
+                    reasons.append("verbatim_copy_of_base")
+                if not reasons:
                     chosen_text = cand_text.strip()
                     used_base = False
                     break
                 total_rejections += 1
-                rejection_reasons.update(chk["reasons"])
+                rejection_reasons.update(reasons)
 
             if used_base:
                 fallback_to_base += 1
@@ -394,16 +648,23 @@ class OllamaParaphraser:
             rec["used_base_fallback"] = used_base
             outputs.append(rec)
 
+        verbatim_copy_count = sum(
+            1
+            for b in outputs
+            if _normalize_for_copy_check(str(b["text"])) == _normalize_for_copy_check(str(b["base_text"]))
+        )
         return {
             "blocks": outputs,
             "telemetry": {
                 "model": self.model,
                 "temperature": self.temperature,
+                "reject_verbatim_copy": self.reject_verbatim_copy,
                 "block_count": len(blocks),
                 "total_attempts": total_attempts,
                 "mechanical_rejections": total_rejections,
                 "mechanical_rejection_rate": total_rejections / total_attempts if total_attempts else 0.0,
                 "fallback_to_base_count": fallback_to_base,
+                "verbatim_copy_count": verbatim_copy_count,
                 "rejection_reasons": dict(rejection_reasons),
             },
             "diversity": compute_corpus_diversity([b["text"] for b in outputs]),

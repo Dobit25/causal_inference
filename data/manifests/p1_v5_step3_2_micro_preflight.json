@@ -1,0 +1,1364 @@
+{
+  "base_diversity": {
+    "distinct_1": 0.3249607535321821,
+    "distinct_2": 0.6386554621848739,
+    "distinct_3": 0.755877034358047,
+    "self_bleu_4": 0.5131770319472889,
+    "text_count": 42
+  },
+  "block_count": 42,
+  "blocks": [
+    {
+      "alias_a": "Maren",
+      "alias_b": "Davor",
+      "base_text": "Observed shifts in Davor are associated with Maren solely through an indirect upstream pathway.",
+      "block_id": "DEV_0000|cellA|X000__X001",
+      "canonical_pair": [
+        "X000",
+        "X001"
+      ],
+      "cell": "A",
+      "construction_label": "ASSOCIATION_OR_INDIRECT",
+      "injection_class": null,
+      "pair_id": "X000__X001",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0000",
+      "sentences": [
+        {
+          "sentence_id": "B001_S1",
+          "text": "Observed shifts in Davor are associated with Maren solely through an indirect upstream pathway."
+        }
+      ],
+      "stratum": "association_indirect",
+      "text": "Observed changes in Davor correlate with Maren through an indirect upstream factor.",
+      "true_directed_edge": [
+        "X001",
+        "X000"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Davor",
+      "alias_b": "Perrin",
+      "base_text": "Study I suggests Davor drives Perrin. In contrast, Study II records incompatible findings that dispute any link between Davor and Perrin.",
+      "block_id": "DEV_0000|cellA|X001__X008",
+      "canonical_pair": [
+        "X001",
+        "X008"
+      ],
+      "cell": "A",
+      "construction_label": "CONFLICT_OR_ABSENT",
+      "injection_class": null,
+      "pair_id": "X001__X008",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0000",
+      "sentences": [
+        {
+          "sentence_id": "B002_S1",
+          "text": "Study I suggests Davor drives Perrin."
+        },
+        {
+          "sentence_id": "B002_S2",
+          "text": "In contrast, Study II records incompatible findings that dispute any link between Davor and Perrin."
+        }
+      ],
+      "stratum": "internal_conflict",
+      "text": "Study I proposes that Davor influences Perrin, whereas Study II offers contradictory evidence that questions any connection between Davor and Perrin, leaving the disagreement unresolved.",
+      "true_directed_edge": [
+        "X001",
+        "X008"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Isora",
+      "alias_b": "Elowen",
+      "base_text": "Changes in Elowen merely precede fluctuations in Isora via an indirect mediated route.",
+      "block_id": "DEV_0000|cellA|X003__X006",
+      "canonical_pair": [
+        "X003",
+        "X006"
+      ],
+      "cell": "A",
+      "construction_label": "ASSOCIATION_OR_INDIRECT",
+      "injection_class": null,
+      "pair_id": "X003__X006",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0000",
+      "sentences": [
+        {
+          "sentence_id": "B003_S1",
+          "text": "Changes in Elowen merely precede fluctuations in Isora via an indirect mediated route."
+        }
+      ],
+      "stratum": "association_indirect",
+      "text": "Fluctuations in Isora tend to follow changes in Elowen through an indirect path.",
+      "true_directed_edge": [
+        "X006",
+        "X003"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Davor",
+      "alias_b": "Talin",
+      "base_text": "Controlled ablation shows Talin does not modulate Davor, refuting the proposed direct path.",
+      "block_id": "DEV_0000|cellA|X001__X007",
+      "canonical_pair": [
+        "X001",
+        "X007"
+      ],
+      "cell": "A",
+      "construction_label": "NEGATED",
+      "injection_class": null,
+      "pair_id": "X001__X007",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0000",
+      "sentences": [
+        {
+          "sentence_id": "B004_S1",
+          "text": "Controlled ablation shows Talin does not modulate Davor, refuting the proposed direct path."
+        }
+      ],
+      "stratum": "negation_retraction",
+      "text": "Ablation tests confirm that Talin does not influence Davor, thereby rejecting the proposed direct causal relationship.",
+      "true_directed_edge": [
+        "X007",
+        "X001"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Halon",
+      "alias_b": "Talin",
+      "base_text": "Field telemetry shows Talin and Halon co-occur consistently due to a shared common cause.",
+      "block_id": "DEV_0000|cellA|X005__X007",
+      "canonical_pair": [
+        "X005",
+        "X007"
+      ],
+      "cell": "A",
+      "construction_label": "ASSOCIATION_OR_INDIRECT",
+      "injection_class": null,
+      "pair_id": "X005__X007",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0000",
+      "sentences": [
+        {
+          "sentence_id": "B005_S1",
+          "text": "Field telemetry shows Talin and Halon co-occur consistently due to a shared common cause."
+        }
+      ],
+      "stratum": "association_indirect",
+      "text": "Observed logs indicate that Talin and Halon co-occur reliably through a shared upstream factor.",
+      "true_directed_edge": [
+        "X007",
+        "X005"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Halon",
+      "alias_b": "Perrin",
+      "base_text": "Bench audits identify Perrin as the initiating factor. Repeated runs establish that this initiating factor directly regulates Halon.",
+      "block_id": "DEV_0000|cellA|X005__X008",
+      "canonical_pair": [
+        "X005",
+        "X008"
+      ],
+      "cell": "A",
+      "construction_label": "B_TO_A_DIRECT",
+      "injection_class": null,
+      "pair_id": "X005__X008",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0000",
+      "sentences": [
+        {
+          "sentence_id": "B006_S1",
+          "text": "Bench audits identify Perrin as the initiating factor."
+        },
+        {
+          "sentence_id": "B006_S2",
+          "text": "Repeated runs establish that this initiating factor directly regulates Halon."
+        }
+      ],
+      "stratum": "multisentence",
+      "text": "Laboratory reviews pinpoint Perrin as the initial driver. Repetitive trials confirm that this initial driver directly controls Halon.",
+      "true_directed_edge": [
+        "X008",
+        "X005"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Elowen",
+      "alias_b": "Perrin",
+      "base_text": "Statistical logs indicate Perrin follows variation in Elowen through an indirect association driven by shared context.",
+      "block_id": "DEV_0020|cellA|X000__X001",
+      "canonical_pair": [
+        "X000",
+        "X001"
+      ],
+      "cell": "A",
+      "construction_label": "ASSOCIATION_OR_INDIRECT",
+      "injection_class": null,
+      "pair_id": "X000__X001",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0020",
+      "sentences": [
+        {
+          "sentence_id": "B001_S1",
+          "text": "Statistical logs indicate Perrin follows variation in Elowen through an indirect association driven by shared context."
+        }
+      ],
+      "stratum": "association_indirect",
+      "text": "Statistical logs suggest that Perrin's patterns are correlated with Elowen's, influenced by shared contextual factors.",
+      "true_directed_edge": [
+        "X000",
+        "X001"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Elowen",
+      "alias_b": "Nolan",
+      "base_text": "Time-series logs highlight Elowen as the leading variable. Further evidence shows that this leading variable directly alters Nolan.",
+      "block_id": "DEV_0020|cellA|X000__X009",
+      "canonical_pair": [
+        "X000",
+        "X009"
+      ],
+      "cell": "A",
+      "construction_label": "A_TO_B_DIRECT",
+      "injection_class": null,
+      "pair_id": "X000__X009",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0020",
+      "sentences": [
+        {
+          "sentence_id": "B002_S1",
+          "text": "Time-series logs highlight Elowen as the leading variable."
+        },
+        {
+          "sentence_id": "B002_S2",
+          "text": "Further evidence shows that this leading variable directly alters Nolan."
+        }
+      ],
+      "stratum": "multisentence",
+      "text": "Time-series records underscore Elowen as the pivotal variable. Further evidence demonstrates that this pivotal variable directly influences Nolan.",
+      "true_directed_edge": [
+        "X000",
+        "X009"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Elowen",
+      "alias_b": "Bramin",
+      "base_text": "Replication analysis rules out any direct link from Elowen to Bramin; Elowen fails to activate Bramin.",
+      "block_id": "DEV_0020|cellA|X000__X010",
+      "canonical_pair": [
+        "X000",
+        "X010"
+      ],
+      "cell": "A",
+      "construction_label": "NEGATED",
+      "injection_class": null,
+      "pair_id": "X000__X010",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0020",
+      "sentences": [
+        {
+          "sentence_id": "B003_S1",
+          "text": "Replication analysis rules out any direct link from Elowen to Bramin; Elowen fails to activate Bramin."
+        }
+      ],
+      "stratum": "negation_retraction",
+      "text": "Replication analysis excludes a direct connection between Elowen and Bramin, indicating that Elowen does not trigger Bramin.",
+      "true_directed_edge": [
+        "X000",
+        "X010"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Maren",
+      "alias_b": "Aethel",
+      "base_text": "Early modeling examines whether Maren might trigger shifts in Aethel, leaving the hypothesis tentative.",
+      "block_id": "DEV_0020|cellA|X003__X007",
+      "canonical_pair": [
+        "X003",
+        "X007"
+      ],
+      "cell": "A",
+      "construction_label": "HYPOTHETICAL_UNCERTAIN",
+      "injection_class": null,
+      "pair_id": "X003__X007",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0020",
+      "sentences": [
+        {
+          "sentence_id": "B004_S1",
+          "text": "Early modeling examines whether Maren might trigger shifts in Aethel, leaving the hypothesis tentative."
+        }
+      ],
+      "stratum": "hypothesis",
+      "text": "Initial analyses pose the question of whether Maren could induce shifts in Aethel, maintaining the hypothesis in a tentative state.",
+      "true_directed_edge": [
+        "X003",
+        "X007"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Perrin",
+      "alias_b": "Davor",
+      "base_text": "Field telemetry shows Davor and Perrin co-occur consistently due to a shared common cause.",
+      "block_id": "DEV_0020|cellA|X001__X004",
+      "canonical_pair": [
+        "X001",
+        "X004"
+      ],
+      "cell": "A",
+      "construction_label": "ASSOCIATION_OR_INDIRECT",
+      "injection_class": null,
+      "pair_id": "X001__X004",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0020",
+      "sentences": [
+        {
+          "sentence_id": "B005_S1",
+          "text": "Field telemetry shows Davor and Perrin co-occur consistently due to a shared common cause."
+        }
+      ],
+      "stratum": "association_indirect",
+      "text": "Observed logs indicate that Davor and Perrin co-occur reliably via a shared upstream confounder.",
+      "true_directed_edge": [
+        "X004",
+        "X001"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Soren",
+      "alias_b": "Davor",
+      "base_text": "Analysts hypothesize that Davor might influence Soren, though this remains unconfirmed.",
+      "block_id": "DEV_0020|cellA|X002__X004",
+      "canonical_pair": [
+        "X002",
+        "X004"
+      ],
+      "cell": "A",
+      "construction_label": "HYPOTHETICAL_UNCERTAIN",
+      "injection_class": null,
+      "pair_id": "X002__X004",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0020",
+      "sentences": [
+        {
+          "sentence_id": "B006_S1",
+          "text": "Analysts hypothesize that Davor might influence Soren, though this remains unconfirmed."
+        }
+      ],
+      "stratum": "hypothesis",
+      "text": "Researchers speculate that Davor could affect Soren, although empirical confirmation is still lacking.",
+      "true_directed_edge": [
+        "X004",
+        "X002"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Davor",
+      "alias_b": "Bramin",
+      "base_text": "A revised audit rejects the claim that Davor governs Bramin, confirming no direct influence exists.",
+      "block_id": "DEV_0020|cellA|X004__X010",
+      "canonical_pair": [
+        "X004",
+        "X010"
+      ],
+      "cell": "A",
+      "construction_label": "NEGATED",
+      "injection_class": null,
+      "pair_id": "X004__X010",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0020",
+      "sentences": [
+        {
+          "sentence_id": "B007_S1",
+          "text": "A revised audit rejects the claim that Davor governs Bramin, confirming no direct influence exists."
+        }
+      ],
+      "stratum": "negation_retraction",
+      "text": "A revised audit refutes the notion that Davor directly influences Bramin, confirming their actions are not causally linked.",
+      "true_directed_edge": [
+        "X004",
+        "X010"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Elowen",
+      "alias_b": "Garrick",
+      "base_text": "Statistical logs indicate Elowen follows variation in Garrick through an indirect association driven by shared context.",
+      "block_id": "DEV_0020|cellA|X000__X006",
+      "canonical_pair": [
+        "X000",
+        "X006"
+      ],
+      "cell": "A",
+      "construction_label": "ASSOCIATION_OR_INDIRECT",
+      "injection_class": null,
+      "pair_id": "X000__X006",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0020",
+      "sentences": [
+        {
+          "sentence_id": "B008_S1",
+          "text": "Statistical logs indicate Elowen follows variation in Garrick through an indirect association driven by shared context."
+        }
+      ],
+      "stratum": "association_indirect",
+      "text": "Statistical logs suggest that Elowen varies in tandem with Garrick due to an indirect association rooted in shared contextual factors.",
+      "true_directed_edge": [
+        "X006",
+        "X000"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Falen",
+      "alias_b": "Nolan",
+      "base_text": "Experimental intervention on Falen directly regulates Nolan.",
+      "block_id": "DEV_0040|cellA|X000__X012",
+      "canonical_pair": [
+        "X000",
+        "X012"
+      ],
+      "cell": "A",
+      "construction_label": "A_TO_B_DIRECT",
+      "injection_class": null,
+      "pair_id": "X000__X012",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0040",
+      "sentences": [
+        {
+          "sentence_id": "B001_S1",
+          "text": "Experimental intervention on Falen directly regulates Nolan."
+        }
+      ],
+      "stratum": "direct_paraphrase_passive",
+      "text": "Direct manipulation of Falen leads to corresponding changes in Nolan.",
+      "true_directed_edge": [
+        "X000",
+        "X012"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Soren",
+      "alias_b": "Rolen",
+      "base_text": "Initial briefings state Soren activates Rolen. Subsequent reviews present contradictory records on Soren and Rolen, leaving a sharp dispute.",
+      "block_id": "DEV_0040|cellA|X001__X006",
+      "canonical_pair": [
+        "X001",
+        "X006"
+      ],
+      "cell": "A",
+      "construction_label": "CONFLICT_OR_ABSENT",
+      "injection_class": null,
+      "pair_id": "X001__X006",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0040",
+      "sentences": [
+        {
+          "sentence_id": "B002_S1",
+          "text": "Initial briefings state Soren activates Rolen."
+        },
+        {
+          "sentence_id": "B002_S2",
+          "text": "Subsequent reviews present contradictory records on Soren and Rolen, leaving a sharp dispute."
+        }
+      ],
+      "stratum": "internal_conflict",
+      "text": "Initial briefings assert that Soren activates Rolen. However, subsequent reviews offer conflicting records that dispute this claim, leaving the disagreement unresolved.",
+      "true_directed_edge": [
+        "X001",
+        "X006"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Soren",
+      "alias_b": "Aethel",
+      "base_text": "Early modeling examines whether Aethel might trigger shifts in Soren, leaving the hypothesis tentative.",
+      "block_id": "DEV_0040|cellA|X001__X003",
+      "canonical_pair": [
+        "X001",
+        "X003"
+      ],
+      "cell": "A",
+      "construction_label": "HYPOTHETICAL_UNCERTAIN",
+      "injection_class": null,
+      "pair_id": "X001__X003",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0040",
+      "sentences": [
+        {
+          "sentence_id": "B003_S1",
+          "text": "Early modeling examines whether Aethel might trigger shifts in Soren, leaving the hypothesis tentative."
+        }
+      ],
+      "stratum": "hypothesis",
+      "text": "Initial analyses ponder whether Aethel could induce shifts in Soren, maintaining the hypothesis in a tentative state.",
+      "true_directed_edge": [
+        "X003",
+        "X001"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Aethel",
+      "alias_b": "Rolen",
+      "base_text": "Corrected records state that Aethel never directly alters Rolen, retracting the prior assertion.",
+      "block_id": "DEV_0040|cellA|X003__X006",
+      "canonical_pair": [
+        "X003",
+        "X006"
+      ],
+      "cell": "A",
+      "construction_label": "NEGATED",
+      "injection_class": null,
+      "pair_id": "X003__X006",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0040",
+      "sentences": [
+        {
+          "sentence_id": "B004_S1",
+          "text": "Corrected records state that Aethel never directly alters Rolen, retracting the prior assertion."
+        }
+      ],
+      "stratum": "negation_retraction",
+      "text": "Corrected records now state that Aethel never directly influences Rolen, retracting the previous claim.",
+      "true_directed_edge": [
+        "X003",
+        "X006"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Liora",
+      "alias_b": "Elowen",
+      "base_text": "Initial briefings state Liora activates Elowen. Subsequent reviews present contradictory records on Liora and Elowen, leaving a sharp dispute.",
+      "block_id": "DEV_0040|cellA|X008__X009",
+      "canonical_pair": [
+        "X008",
+        "X009"
+      ],
+      "cell": "A",
+      "construction_label": "CONFLICT_OR_ABSENT",
+      "injection_class": null,
+      "pair_id": "X008__X009",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0040",
+      "sentences": [
+        {
+          "sentence_id": "B005_S1",
+          "text": "Initial briefings state Liora activates Elowen."
+        },
+        {
+          "sentence_id": "B005_S2",
+          "text": "Subsequent reviews present contradictory records on Liora and Elowen, leaving a sharp dispute."
+        }
+      ],
+      "stratum": "internal_conflict",
+      "text": "Initial briefings assert that Liora activates Elowen. However, subsequent reviews offer conflicting records that dispute this connection, leaving a clear disagreement unresolved.",
+      "true_directed_edge": [
+        "X008",
+        "X009"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Maren",
+      "alias_b": "Elowen",
+      "base_text": "Observed shifts in Elowen are associated with Maren solely through an indirect upstream pathway.",
+      "block_id": "DEV_0040|cellA|X005__X009",
+      "canonical_pair": [
+        "X005",
+        "X009"
+      ],
+      "cell": "A",
+      "construction_label": "ASSOCIATION_OR_INDIRECT",
+      "injection_class": null,
+      "pair_id": "X005__X009",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0040",
+      "sentences": [
+        {
+          "sentence_id": "B006_S1",
+          "text": "Observed shifts in Elowen are associated with Maren solely through an indirect upstream pathway."
+        }
+      ],
+      "stratum": "association_indirect",
+      "text": "Observed changes in Elowen correlate with Maren via an indirect upstream mechanism.",
+      "true_directed_edge": [
+        "X009",
+        "X005"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Quen",
+      "alias_b": "Jorik",
+      "base_text": "Diagnostic traces pinpoint Jorik as the active source. Empirical observations demonstrate that this source directly triggers changes in Quen.",
+      "block_id": "DEV_0040|cellA|X004__X010",
+      "canonical_pair": [
+        "X004",
+        "X010"
+      ],
+      "cell": "A",
+      "construction_label": "B_TO_A_DIRECT",
+      "injection_class": null,
+      "pair_id": "X004__X010",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0040",
+      "sentences": [
+        {
+          "sentence_id": "B007_S1",
+          "text": "Diagnostic traces pinpoint Jorik as the active source."
+        },
+        {
+          "sentence_id": "B007_S2",
+          "text": "Empirical observations demonstrate that this source directly triggers changes in Quen."
+        }
+      ],
+      "stratum": "multisentence",
+      "text": "Diagnostic analyses identify Jorik as the operative origin. Empirical observations show that this source directly initiates changes in Quen.",
+      "true_directed_edge": [
+        "X010",
+        "X004"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Jorik",
+      "alias_b": "Bramin",
+      "base_text": "Independent verification finds that Bramin operates without direct control from Jorik and is not driven by Jorik.",
+      "block_id": "DEV_0040|cellA|X010__X011",
+      "canonical_pair": [
+        "X010",
+        "X011"
+      ],
+      "cell": "A",
+      "construction_label": "NEGATED",
+      "injection_class": null,
+      "pair_id": "X010__X011",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0040",
+      "sentences": [
+        {
+          "sentence_id": "B008_S1",
+          "text": "Independent verification finds that Bramin operates without direct control from Jorik and is not driven by Jorik."
+        }
+      ],
+      "stratum": "negation_retraction",
+      "text": "Independent verification confirms that Bramin functions independently of Jorik and is not influenced by it.",
+      "true_directed_edge": [
+        "X010",
+        "X011"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Falen",
+      "alias_b": "Bramin",
+      "base_text": "Early modeling examines whether Bramin might trigger shifts in Falen, leaving the hypothesis tentative.",
+      "block_id": "DEV_0040|cellA|X000__X011",
+      "canonical_pair": [
+        "X000",
+        "X011"
+      ],
+      "cell": "A",
+      "construction_label": "HYPOTHETICAL_UNCERTAIN",
+      "injection_class": null,
+      "pair_id": "X000__X011",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0040",
+      "sentences": [
+        {
+          "sentence_id": "B009_S1",
+          "text": "Early modeling examines whether Bramin might trigger shifts in Falen, leaving the hypothesis tentative."
+        }
+      ],
+      "stratum": "hypothesis",
+      "text": "Initial analyses pose the question of whether Bramin could induce changes in Falen, maintaining the hypothesis in a tentative state.",
+      "true_directed_edge": [
+        "X011",
+        "X000"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Orin",
+      "alias_b": "Bramin",
+      "base_text": "Study I suggests Bramin drives Orin. In contrast, Study II records incompatible findings that dispute any link between Bramin and Orin.",
+      "block_id": "DEV_0040|cellA|X002__X011",
+      "canonical_pair": [
+        "X002",
+        "X011"
+      ],
+      "cell": "A",
+      "construction_label": "CONFLICT_OR_ABSENT",
+      "injection_class": null,
+      "pair_id": "X002__X011",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0040",
+      "sentences": [
+        {
+          "sentence_id": "B010_S1",
+          "text": "Study I suggests Bramin drives Orin."
+        },
+        {
+          "sentence_id": "B010_S2",
+          "text": "In contrast, Study II records incompatible findings that dispute any link between Bramin and Orin."
+        }
+      ],
+      "stratum": "internal_conflict",
+      "text": "Study I proposes that Bramin influences Orin, whereas Study II offers conflicting evidence that questions this connection, leaving the disagreement unresolved.",
+      "true_directed_edge": [
+        "X011",
+        "X002"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Talin",
+      "alias_b": "Halon",
+      "base_text": "Changes in Halon are directly induced by upstream shifts in Talin.",
+      "block_id": "DEV_0040|cellA|X013__X014",
+      "canonical_pair": [
+        "X013",
+        "X014"
+      ],
+      "cell": "A",
+      "construction_label": "A_TO_B_DIRECT",
+      "injection_class": null,
+      "pair_id": "X013__X014",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0040",
+      "sentences": [
+        {
+          "sentence_id": "B011_S1",
+          "text": "Changes in Halon are directly induced by upstream shifts in Talin."
+        }
+      ],
+      "stratum": "direct_paraphrase_passive",
+      "text": "Upstream shifts in Talin directly cause changes in Halon.",
+      "true_directed_edge": [
+        "X013",
+        "X014"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Maren",
+      "alias_b": "Kaelen",
+      "base_text": "Analysts hypothesize that Kaelen might influence Maren, though this remains unconfirmed.",
+      "block_id": "DEV_0040|cellA|X005__X015",
+      "canonical_pair": [
+        "X005",
+        "X015"
+      ],
+      "cell": "A",
+      "construction_label": "HYPOTHETICAL_UNCERTAIN",
+      "injection_class": null,
+      "pair_id": "X005__X015",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0040",
+      "sentences": [
+        {
+          "sentence_id": "B012_S1",
+          "text": "Analysts hypothesize that Kaelen might influence Maren, though this remains unconfirmed."
+        }
+      ],
+      "stratum": "hypothesis",
+      "text": "Researchers speculate that Kaelen could affect Maren, although empirical confirmation is still lacking.",
+      "true_directed_edge": [
+        "X015",
+        "X005"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Quen",
+      "alias_b": "Maren",
+      "base_text": "Statistical logs indicate Maren follows variation in Quen through an indirect association driven by shared context.",
+      "block_id": "DEV_0060|cellA|X000__X002",
+      "canonical_pair": [
+        "X000",
+        "X002"
+      ],
+      "cell": "A",
+      "construction_label": "ASSOCIATION_OR_INDIRECT",
+      "injection_class": null,
+      "pair_id": "X000__X002",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0060",
+      "sentences": [
+        {
+          "sentence_id": "B001_S1",
+          "text": "Statistical logs indicate Maren follows variation in Quen through an indirect association driven by shared context."
+        }
+      ],
+      "stratum": "association_indirect",
+      "text": "Statistical logs suggest that Maren's behavior correlates with Quen's variation due to shared contextual factors.",
+      "true_directed_edge": [
+        "X000",
+        "X002"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Kaelen",
+      "alias_b": "Elowen",
+      "base_text": "Adjusting Kaelen directly alters the behavior of Elowen.",
+      "block_id": "DEV_0060|cellA|X003__X014",
+      "canonical_pair": [
+        "X003",
+        "X014"
+      ],
+      "cell": "A",
+      "construction_label": "A_TO_B_DIRECT",
+      "injection_class": null,
+      "pair_id": "X003__X014",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0060",
+      "sentences": [
+        {
+          "sentence_id": "B002_S1",
+          "text": "Adjusting Kaelen directly alters the behavior of Elowen."
+        }
+      ],
+      "stratum": "direct_paraphrase_passive",
+      "text": "Intervening on Kaelen directly influences Elowen's behavior.",
+      "true_directed_edge": [
+        "X003",
+        "X014"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Kaelen",
+      "alias_b": "Perrin",
+      "base_text": "Empirical records establish that Kaelen directly governs Perrin.",
+      "block_id": "DEV_0060|cellA|X003__X015",
+      "canonical_pair": [
+        "X003",
+        "X015"
+      ],
+      "cell": "A",
+      "construction_label": "A_TO_B_DIRECT",
+      "injection_class": null,
+      "pair_id": "X003__X015",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0060",
+      "sentences": [
+        {
+          "sentence_id": "B003_S1",
+          "text": "Empirical records establish that Kaelen directly governs Perrin."
+        }
+      ],
+      "stratum": "direct_paraphrase_passive",
+      "text": "Empirical evidence demonstrates that Kaelen's actions directly influence Perrin's behavior.",
+      "true_directed_edge": [
+        "X003",
+        "X015"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Orin",
+      "alias_b": "Soren",
+      "base_text": "Statistical logs indicate Orin follows variation in Soren through an indirect association driven by shared context.",
+      "block_id": "DEV_0060|cellA|X005__X007",
+      "canonical_pair": [
+        "X005",
+        "X007"
+      ],
+      "cell": "A",
+      "construction_label": "ASSOCIATION_OR_INDIRECT",
+      "injection_class": null,
+      "pair_id": "X005__X007",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0060",
+      "sentences": [
+        {
+          "sentence_id": "B004_S1",
+          "text": "Statistical logs indicate Orin follows variation in Soren through an indirect association driven by shared context."
+        }
+      ],
+      "stratum": "association_indirect",
+      "text": "Statistical logs suggest that Orin's behavior is correlated with Soren's variation, driven by shared contextual factors.",
+      "true_directed_edge": [
+        "X007",
+        "X005"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Soren",
+      "alias_b": "Aethel",
+      "base_text": "One audit concludes Soren shifts Aethel. Another audit disagrees completely and offers opposing evidence regarding Soren and Aethel.",
+      "block_id": "DEV_0060|cellA|X007__X009",
+      "canonical_pair": [
+        "X007",
+        "X009"
+      ],
+      "cell": "A",
+      "construction_label": "CONFLICT_OR_ABSENT",
+      "injection_class": null,
+      "pair_id": "X007__X009",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0060",
+      "sentences": [
+        {
+          "sentence_id": "B005_S1",
+          "text": "One audit concludes Soren shifts Aethel."
+        },
+        {
+          "sentence_id": "B005_S2",
+          "text": "Another audit disagrees completely and offers opposing evidence regarding Soren and Aethel."
+        }
+      ],
+      "stratum": "internal_conflict",
+      "text": "One audit suggests that Soren influences Aethel, while another audit presents opposing findings that completely disagree, leaving the contradiction unresolved.",
+      "true_directed_edge": [
+        "X007",
+        "X009"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Soren",
+      "alias_b": "Falen",
+      "base_text": "Bench audits identify Soren as the initiating factor. Repeated runs establish that this initiating factor directly regulates Falen.",
+      "block_id": "DEV_0060|cellA|X007__X010",
+      "canonical_pair": [
+        "X007",
+        "X010"
+      ],
+      "cell": "A",
+      "construction_label": "A_TO_B_DIRECT",
+      "injection_class": null,
+      "pair_id": "X007__X010",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0060",
+      "sentences": [
+        {
+          "sentence_id": "B006_S1",
+          "text": "Bench audits identify Soren as the initiating factor."
+        },
+        {
+          "sentence_id": "B006_S2",
+          "text": "Repeated runs establish that this initiating factor directly regulates Falen."
+        }
+      ],
+      "stratum": "multisentence",
+      "text": "Laboratory reviews pinpoint Soren as the initial driver. Repetitive tests confirm that this initial driver directly controls Falen.",
+      "true_directed_edge": [
+        "X007",
+        "X010"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Soren",
+      "alias_b": "Nolan",
+      "base_text": "Independent verification finds that Nolan operates without direct control from Soren and is not driven by Soren.",
+      "block_id": "DEV_0060|cellA|X007__X012",
+      "canonical_pair": [
+        "X007",
+        "X012"
+      ],
+      "cell": "A",
+      "construction_label": "NEGATED",
+      "injection_class": null,
+      "pair_id": "X007__X012",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0060",
+      "sentences": [
+        {
+          "sentence_id": "B007_S1",
+          "text": "Independent verification finds that Nolan operates without direct control from Soren and is not driven by Soren."
+        }
+      ],
+      "stratum": "negation_retraction",
+      "text": "Independent verification confirms that Nolan functions independently of Soren, showing no direct influence from Soren on Nolan.",
+      "true_directed_edge": [
+        "X007",
+        "X012"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Kaelen",
+      "alias_b": "Rolen",
+      "base_text": "Statistical logs indicate Kaelen follows variation in Rolen through an indirect association driven by shared context.",
+      "block_id": "DEV_0060|cellA|X003__X008",
+      "canonical_pair": [
+        "X003",
+        "X008"
+      ],
+      "cell": "A",
+      "construction_label": "ASSOCIATION_OR_INDIRECT",
+      "injection_class": null,
+      "pair_id": "X003__X008",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0060",
+      "sentences": [
+        {
+          "sentence_id": "B008_S1",
+          "text": "Statistical logs indicate Kaelen follows variation in Rolen through an indirect association driven by shared context."
+        }
+      ],
+      "stratum": "association_indirect",
+      "text": "Statistical logs suggest that Kaelen's patterns are correlated with Rolen's, influenced by shared contextual factors.",
+      "true_directed_edge": [
+        "X008",
+        "X003"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Halon",
+      "alias_b": "Aethel",
+      "base_text": "A tentative proposal suggests Aethel may modulate Halon, pending confirmation of whether the link holds.",
+      "block_id": "DEV_0060|cellA|X004__X009",
+      "canonical_pair": [
+        "X004",
+        "X009"
+      ],
+      "cell": "A",
+      "construction_label": "HYPOTHETICAL_UNCERTAIN",
+      "injection_class": null,
+      "pair_id": "X004__X009",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0060",
+      "sentences": [
+        {
+          "sentence_id": "B009_S1",
+          "text": "A tentative proposal suggests Aethel may modulate Halon, pending confirmation of whether the link holds."
+        }
+      ],
+      "stratum": "hypothesis",
+      "text": "A speculative idea proposes that Aethel might influence Halon, though the connection remains unverified.",
+      "true_directed_edge": [
+        "X009",
+        "X004"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Bramin",
+      "alias_b": "Nolan",
+      "base_text": "Survey summaries note that Nolan is indirectly linked to Bramin and correlates only via a latent confounder.",
+      "block_id": "DEV_0060|cellA|X001__X012",
+      "canonical_pair": [
+        "X001",
+        "X012"
+      ],
+      "cell": "A",
+      "construction_label": "ASSOCIATION_OR_INDIRECT",
+      "injection_class": null,
+      "pair_id": "X001__X012",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0060",
+      "sentences": [
+        {
+          "sentence_id": "B010_S1",
+          "text": "Survey summaries note that Nolan is indirectly linked to Bramin and correlates only via a latent confounder."
+        }
+      ],
+      "stratum": "association_indirect",
+      "text": "Survey summaries indicate that Nolan and Bramin are indirectly related and their correlation is mediated by a latent confounder.",
+      "true_directed_edge": [
+        "X012",
+        "X001"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Davor",
+      "alias_b": "Nolan",
+      "base_text": "A revised audit rejects the claim that Nolan governs Davor, confirming no direct influence exists.",
+      "block_id": "DEV_0060|cellA|X011__X012",
+      "canonical_pair": [
+        "X011",
+        "X012"
+      ],
+      "cell": "A",
+      "construction_label": "NEGATED",
+      "injection_class": null,
+      "pair_id": "X011__X012",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0060",
+      "sentences": [
+        {
+          "sentence_id": "B011_S1",
+          "text": "A revised audit rejects the claim that Nolan governs Davor, confirming no direct influence exists."
+        }
+      ],
+      "stratum": "negation_retraction",
+      "text": "A revised audit disproves the notion that Nolan directly controls Davor, confirming there is no direct influence.",
+      "true_directed_edge": [
+        "X012",
+        "X011"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Halon",
+      "alias_b": "Isora",
+      "base_text": "Research memos treat a link from Isora to Halon as unconfirmed, noting Isora could possibly alter Halon.",
+      "block_id": "DEV_0060|cellA|X004__X017",
+      "canonical_pair": [
+        "X004",
+        "X017"
+      ],
+      "cell": "A",
+      "construction_label": "HYPOTHETICAL_UNCERTAIN",
+      "injection_class": null,
+      "pair_id": "X004__X017",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0060",
+      "sentences": [
+        {
+          "sentence_id": "B012_S1",
+          "text": "Research memos treat a link from Isora to Halon as unconfirmed, noting Isora could possibly alter Halon."
+        }
+      ],
+      "stratum": "hypothesis",
+      "text": "Research memos suggest that Isora might influence Halon, though this connection remains unconfirmed.",
+      "true_directed_edge": [
+        "X017",
+        "X004"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Maren",
+      "alias_b": "Liora",
+      "base_text": "Initial monitoring traces signal origin back to Liora. Controlled trials verify that this signal directly drives Maren.",
+      "block_id": "DEV_0060|cellA|X002__X018",
+      "canonical_pair": [
+        "X002",
+        "X018"
+      ],
+      "cell": "A",
+      "construction_label": "B_TO_A_DIRECT",
+      "injection_class": null,
+      "pair_id": "X002__X018",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0060",
+      "sentences": [
+        {
+          "sentence_id": "B013_S1",
+          "text": "Initial monitoring traces signal origin back to Liora."
+        },
+        {
+          "sentence_id": "B013_S2",
+          "text": "Controlled trials verify that this signal directly drives Maren."
+        }
+      ],
+      "stratum": "multisentence",
+      "text": "Initial assessments trace the signal's origin to Liora. Controlled experiments confirm that this signal directly initiates Maren's response.",
+      "true_directed_edge": [
+        "X018",
+        "X002"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Talin",
+      "alias_b": "Liora",
+      "base_text": "Early modeling examines whether Liora might trigger shifts in Talin, leaving the hypothesis tentative.",
+      "block_id": "DEV_0060|cellA|X013__X018",
+      "canonical_pair": [
+        "X013",
+        "X018"
+      ],
+      "cell": "A",
+      "construction_label": "HYPOTHETICAL_UNCERTAIN",
+      "injection_class": null,
+      "pair_id": "X013__X018",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0060",
+      "sentences": [
+        {
+          "sentence_id": "B014_S1",
+          "text": "Early modeling examines whether Liora might trigger shifts in Talin, leaving the hypothesis tentative."
+        }
+      ],
+      "stratum": "hypothesis",
+      "text": "Initial analyses ponder whether Liora could induce changes in Talin, treating the hypothesis as unconfirmed.",
+      "true_directed_edge": [
+        "X018",
+        "X013"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Garrick",
+      "alias_b": "Liora",
+      "base_text": "Analysts hypothesize that Liora might influence Garrick, though this remains unconfirmed.",
+      "block_id": "DEV_0060|cellA|X016__X018",
+      "canonical_pair": [
+        "X016",
+        "X018"
+      ],
+      "cell": "A",
+      "construction_label": "HYPOTHETICAL_UNCERTAIN",
+      "injection_class": null,
+      "pair_id": "X016__X018",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0060",
+      "sentences": [
+        {
+          "sentence_id": "B015_S1",
+          "text": "Analysts hypothesize that Liora might influence Garrick, though this remains unconfirmed."
+        }
+      ],
+      "stratum": "hypothesis",
+      "text": "Researchers speculate that Liora could impact Garrick, although empirical confirmation is still pending.",
+      "true_directed_edge": [
+        "X018",
+        "X016"
+      ],
+      "used_base_fallback": false
+    },
+    {
+      "alias_a": "Talin",
+      "alias_b": "Caelor",
+      "base_text": "Time-series logs highlight Caelor as the leading variable. Further evidence shows that this leading variable directly alters Talin.",
+      "block_id": "DEV_0060|cellA|X013__X019",
+      "canonical_pair": [
+        "X013",
+        "X019"
+      ],
+      "cell": "A",
+      "construction_label": "B_TO_A_DIRECT",
+      "injection_class": null,
+      "pair_id": "X013__X019",
+      "paraphrase_attempts": 1,
+      "scene_id": "DEV_0060",
+      "sentences": [
+        {
+          "sentence_id": "B016_S1",
+          "text": "Time-series logs highlight Caelor as the leading variable."
+        },
+        {
+          "sentence_id": "B016_S2",
+          "text": "Further evidence shows that this leading variable directly alters Talin."
+        }
+      ],
+      "stratum": "multisentence",
+      "text": "Time-series records emphasize Caelor as the predominant variable. Additional data confirms that this pivotal variable directly influences Talin.",
+      "true_directed_edge": [
+        "X019",
+        "X013"
+      ],
+      "used_base_fallback": false
+    }
+  ],
+  "cohort": "DEV",
+  "paraphrase_diversity": {
+    "distinct_1": 0.3511111111111111,
+    "distinct_2": 0.6808846761453397,
+    "distinct_3": 0.8291032148900169,
+    "self_bleu_4": 0.41651683199168993,
+    "text_count": 42
+  },
+  "rule_baseline_by_stratum": {
+    "association_indirect": {
+      "correct_dir": 0,
+      "directed": 0,
+      "n": 11,
+      "no_ev": 11,
+      "uncertain": 0
+    },
+    "direct_paraphrase_passive": {
+      "correct_dir": 1,
+      "directed": 1,
+      "n": 4,
+      "no_ev": 3,
+      "uncertain": 0
+    },
+    "hypothesis": {
+      "correct_dir": 0,
+      "directed": 0,
+      "n": 9,
+      "no_ev": 9,
+      "uncertain": 0
+    },
+    "internal_conflict": {
+      "correct_dir": 0,
+      "directed": 0,
+      "n": 5,
+      "no_ev": 0,
+      "uncertain": 5
+    },
+    "multisentence": {
+      "correct_dir": 0,
+      "directed": 0,
+      "n": 6,
+      "no_ev": 6,
+      "uncertain": 0
+    },
+    "negation_retraction": {
+      "correct_dir": 0,
+      "directed": 0,
+      "n": 7,
+      "no_ev": 7,
+      "uncertain": 0
+    }
+  },
+  "sampled_scene_count": 4,
+  "sampled_scene_ids": [
+    "DEV_0000",
+    "DEV_0020",
+    "DEV_0040",
+    "DEV_0060"
+  ],
+  "stratum_counts": {
+    "association_indirect": 11,
+    "direct_paraphrase_passive": 4,
+    "hypothesis": 9,
+    "internal_conflict": 5,
+    "multisentence": 6,
+    "negation_retraction": 7
+  },
+  "telemetry": {
+    "accepted_count": 42,
+    "accepted_rate": 1.0,
+    "block_count": 42,
+    "fallback_to_base_count": 0,
+    "first_attempt_pass_count": 42,
+    "first_attempt_pass_rate": 1.0,
+    "mechanical_rejection_rate": 0.0,
+    "mechanical_rejections": 0,
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "num_ctx": 2048,
+    "reject_verbatim_copy": true,
+    "rejection_reasons": {},
+    "temperature": 0.45,
+    "total_attempts": 42,
+    "verbatim_copy_count": 0
+  },
+  "timing": {
+    "elapsed_s": 59.21851649999917,
+    "projected_full_dev_blocks": 816,
+    "projected_full_dev_minutes": 19.175519628571163,
+    "sec_per_block": 1.4099646785714088
+  }
+}
