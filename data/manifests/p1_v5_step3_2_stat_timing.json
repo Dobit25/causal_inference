@@ -1,0 +1,100 @@
+{
+  "bootstrap_sample_per_scene": 20,
+  "c2_hour_threshold": 16.0,
+  "concurrency": 2,
+  "mean_timings_s": {
+    "bootstrap_boss_s": 2.3356810999976005,
+    "constrained_boss_s": 0.08187550000002375,
+    "fges_s": 0.27048283333472983,
+    "mmpc_s": 0.6989074333323515,
+    "non_boot_total_s": 1.8553180333328783,
+    "pc_s": 0.14503006666442766,
+    "sec_per_boot_fit": 0.11678405499988002,
+    "single_boss_s": 0.6590222000013455
+  },
+  "n_rows": 1000,
+  "projections_120_scenes": {
+    "B_100": {
+      "bootstrap_b": 100,
+      "projected_120_boot_c2_hours": 0.1946400916664667,
+      "projected_120_boot_worker_hours": 0.3892801833329334,
+      "projected_120_total_c2_hours": 0.22556205888868136,
+      "projected_120_total_worker_hours": 0.4511241177773627,
+      "projected_scene_total_s": 13.533723533320881
+    },
+    "B_200": {
+      "bootstrap_b": 200,
+      "projected_120_boot_c2_hours": 0.3892801833329334,
+      "projected_120_boot_worker_hours": 0.7785603666658668,
+      "projected_120_total_c2_hours": 0.42020215055514804,
+      "projected_120_total_worker_hours": 0.8404043011102961,
+      "projected_scene_total_s": 25.212129033308884
+    }
+  },
+  "protocol_rule": "Select B=100 if 120-scene concurrency-2 projection at B=200 exceeds 16.0h, else B=200.",
+  "scene_count": 3,
+  "scenes": [
+    {
+      "constrained_boss_edges": 25,
+      "n_rows": 1000,
+      "node_count": 20,
+      "noise_family": "student_t_df5",
+      "scene_id": "TIMING_0050",
+      "single_boss_edges": 28,
+      "timings_s": {
+        "bootstrap_boss_s": 2.3765869999988354,
+        "constrained_boss_s": 0.08431189999828348,
+        "fges_s": 0.5558087999961572,
+        "mmpc_s": 1.0296694999997271,
+        "non_boot_total_s": 3.7490669999970123,
+        "pc_s": 0.3062123999989126,
+        "sec_per_boot_fit": 0.11882934999994177,
+        "single_boss_s": 1.773064400003932
+      },
+      "true_edge_count": 25,
+      "union_edges": 28
+    },
+    {
+      "constrained_boss_edges": 25,
+      "n_rows": 1000,
+      "node_count": 20,
+      "noise_family": "laplace",
+      "scene_id": "TIMING_0053",
+      "single_boss_edges": 25,
+      "timings_s": {
+        "bootstrap_boss_s": 2.0627299999978277,
+        "constrained_boss_s": 0.07216560000233585,
+        "fges_s": 0.14245450000453275,
+        "mmpc_s": 0.5996784000017215,
+        "non_boot_total_s": 0.9795317000098294,
+        "pc_s": 0.06485049999901094,
+        "sec_per_boot_fit": 0.10313649999989138,
+        "single_boss_s": 0.10038270000222838
+      },
+      "true_edge_count": 25,
+      "union_edges": 25
+    },
+    {
+      "constrained_boss_edges": 25,
+      "n_rows": 1000,
+      "node_count": 20,
+      "noise_family": "laplace",
+      "scene_id": "TIMING_0054",
+      "single_boss_edges": 26,
+      "timings_s": {
+        "bootstrap_boss_s": 2.5677262999961386,
+        "constrained_boss_s": 0.08914899999945192,
+        "fges_s": 0.11318520000349963,
+        "mmpc_s": 0.4673743999956059,
+        "non_boot_total_s": 0.8373553999917931,
+        "pc_s": 0.0640272999953595,
+        "sec_per_boot_fit": 0.12838631499980693,
+        "single_boss_s": 0.10361949999787612
+      },
+      "true_edge_count": 25,
+      "union_edges": 26
+    }
+  ],
+  "selected_bootstrap_b": 200,
+  "total_scenes_target": 120
+}
