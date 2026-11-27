@@ -1,0 +1,34 @@
+{
+  "bootstrap_b": 200,
+  "cohort": "DEV",
+  "jsonl_path": "D:\\Coding\\Project\\causal_inference\\data\\manifests\\p1_v5_dev_statistical_parents\\dev_stat_parents.jsonl",
+  "jsonl_sha256": "e6b40b4d8c0a23ef1675fd89e137b2c5797e0070edda034bd6f347a748bec0c5",
+  "mean_skeleton_sizes": {
+    "constrained_boss": 16.375,
+    "single_boss": 17.7,
+    "single_boss_undirected": 9.05,
+    "true_directed": 16.85,
+    "union_skeleton": 17.75
+  },
+  "mean_timings_s": {
+    "bootstrap_boss_s": 31.15495112000026,
+    "constrained_boss_s": 0.12206699250018574,
+    "fges_s": 0.16515891749986622,
+    "mmpc_s": 0.5192125050001778,
+    "pc_s": 0.12995749000056095,
+    "single_boss_s": 0.1789607549995708
+  },
+  "n_rows": 1000,
+  "s_ij_saturation_diagnostic": {
+    "max_tie_group_fraction": 0.8867403314917127,
+    "mean_per_scene_max_tie_fraction": 0.9096509821877469,
+    "most_common_s_ij_value": 1.0,
+    "s_ij_eq_1_count": 321,
+    "s_ij_eq_1_fraction": 0.8867403314917127,
+    "total_single_boss_undirected_edges": 362,
+    "warning_threshold": 0.3,
+    "warning_triggered": true
+  },
+  "scene_count": 40,
+  "wall_elapsed_s": 1293.8588034999993
+}

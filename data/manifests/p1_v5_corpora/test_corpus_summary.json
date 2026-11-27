@@ -1,0 +1,135 @@
+{
+  "audit_r1": {
+    "audited_fraction_of_cell_a": 0.17524509803921567,
+    "blind_count": 150,
+    "blind_path": "D:\\Coding\\Project\\causal_inference\\data\\manifests\\p1_v5_corpora\\test_human_audit_r1_blind_150.json",
+    "blind_sha256": "5cf185c42a7693391b23511d38de7f4069d99162feec7135987770324ea0180d",
+    "key_path": "D:\\Coding\\Project\\causal_inference\\data\\manifests\\p1_v5_corpora\\test_human_audit_r1_key_150.json",
+    "key_sha256": "0695fb9012063eb26200b9c9057e42b52ca8d492cc8bbc938b718be69d067d40",
+    "seed": "P1V5_AUDIT_SAMPLE_SEED_20261121"
+  },
+  "cell_a_allocation": {
+    "by_node_stratum": {
+      "11_13": {
+        "absent": 119,
+        "association_indirect": 30,
+        "direct_paraphrase_passive": 30,
+        "hypothesis": 30,
+        "internal_conflict": 30,
+        "multisentence": 30,
+        "negation_retraction": 30
+      },
+      "14_16": {
+        "absent": 151,
+        "association_indirect": 38,
+        "direct_paraphrase_passive": 38,
+        "hypothesis": 38,
+        "internal_conflict": 38,
+        "multisentence": 38,
+        "negation_retraction": 38
+      },
+      "17_20": {
+        "absent": 184,
+        "association_indirect": 46,
+        "direct_paraphrase_passive": 46,
+        "hypothesis": 46,
+        "internal_conflict": 46,
+        "multisentence": 46,
+        "negation_retraction": 46
+      },
+      "8_10": {
+        "absent": 87,
+        "association_indirect": 22,
+        "direct_paraphrase_passive": 22,
+        "hypothesis": 22,
+        "internal_conflict": 22,
+        "multisentence": 22,
+        "negation_retraction": 22
+      }
+    },
+    "pooled_counts": {
+      "absent": 541,
+      "association_indirect": 136,
+      "direct_paraphrase_passive": 136,
+      "hypothesis": 136,
+      "internal_conflict": 136,
+      "multisentence": 136,
+      "negation_retraction": 136
+    },
+    "supported_edges": 272,
+    "supported_fraction": 0.20044215180545322,
+    "text_bearing_edges": 816,
+    "text_coverage_fraction": 0.6013264554163597,
+    "total_reference_edges": 1357
+  },
+  "cell_a_base_diversity": {
+    "distinct_1": 0.021141649048625793,
+    "distinct_2": 0.13969691691342973,
+    "distinct_3": 0.27920495030939435,
+    "self_bleu_4": 0.8924552282093261,
+    "text_count": 816
+  },
+  "cell_a_paraphrase_diversity": {
+    "distinct_1": 0.031973703869714626,
+    "distinct_2": 0.16260938743038983,
+    "distinct_3": 0.31844478475412624,
+    "self_bleu_4": 0.8563861323893392,
+    "text_count": 816
+  },
+  "cell_a_telemetry": {
+    "accepted_count": 816,
+    "accepted_rate": 1.0,
+    "block_count": 816,
+    "fallback_to_base_count": 0,
+    "first_attempt_pass_count": 807,
+    "first_attempt_pass_rate": 0.9889705882352942,
+    "mechanical_rejection_rate": 0.01090909090909091,
+    "mechanical_rejections": 9,
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "num_ctx": 2048,
+    "reject_verbatim_copy": true,
+    "rejection_reasons": {
+      "missing_alias_b:Kaelen": 1,
+      "missing_direct_causal_cue": 3,
+      "missing_negation_cue": 5
+    },
+    "temperature": 0.45,
+    "total_attempts": 825,
+    "verbatim_copy_count": 0
+  },
+  "cell_b_eligible_counts": {
+    "GT-i": 77,
+    "GT-ii": 70,
+    "GT-iii": 80
+  },
+  "cell_b_injected_telemetry": {
+    "accepted_count": 226,
+    "accepted_rate": 0.9955947136563876,
+    "block_count": 227,
+    "fallback_to_base_count": 1,
+    "first_attempt_pass_count": 223,
+    "first_attempt_pass_rate": 0.9823788546255506,
+    "mechanical_rejection_rate": 0.030042918454935622,
+    "mechanical_rejections": 7,
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "num_ctx": 2048,
+    "reject_verbatim_copy": true,
+    "rejection_reasons": {
+      "missing_direct_causal_cue": 7
+    },
+    "temperature": 0.45,
+    "total_attempts": 233,
+    "verbatim_copy_count": 1
+  },
+  "cohort": "TEST",
+  "files": {
+    "test_cell_a_blocks": "D:\\Coding\\Project\\causal_inference\\data\\manifests\\p1_v5_corpora\\test_cell_a_blocks.jsonl",
+    "test_cell_a_blocks_sha256": "b5fb16ff56db712d9f75709b41f5c259079934ed51c32fb816f4e3086bbbd8dd",
+    "test_cell_b_blocks": "D:\\Coding\\Project\\causal_inference\\data\\manifests\\p1_v5_corpora\\test_cell_b_blocks.jsonl",
+    "test_cell_b_blocks_sha256": "a69f68b600a442dee9604542459a98003f58cb9a488a92f61eb8983e9c660269",
+    "test_cell_b_injected_blocks": "D:\\Coding\\Project\\causal_inference\\data\\manifests\\p1_v5_corpora\\test_cell_b_injected_blocks.jsonl",
+    "test_cell_b_injected_blocks_sha256": "b378c78e4380ac602d8919a1afb3f6263aae95f45d78bce7754981963e199070"
+  },
+  "ollama_version": "0.40.18",
+  "scene_count": 80
+}

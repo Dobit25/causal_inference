@@ -1,0 +1,144 @@
+{
+  "base_diversity": {
+    "distinct_1": 0.04274909569220651,
+    "distinct_2": 0.2142353770260747,
+    "distinct_3": 0.37058823529411766,
+    "self_bleu_4": 0.8257572417033784,
+    "text_count": 406
+  },
+  "cell_a_allocation": {
+    "by_node_stratum": {
+      "11_13": {
+        "absent": 59,
+        "association_indirect": 15,
+        "direct_paraphrase_passive": 15,
+        "hypothesis": 15,
+        "internal_conflict": 15,
+        "multisentence": 15,
+        "negation_retraction": 15
+      },
+      "14_16": {
+        "absent": 75,
+        "association_indirect": 19,
+        "direct_paraphrase_passive": 19,
+        "hypothesis": 19,
+        "internal_conflict": 19,
+        "multisentence": 19,
+        "negation_retraction": 19
+      },
+      "17_20": {
+        "absent": 91,
+        "association_indirect": 22,
+        "direct_paraphrase_passive": 23,
+        "hypothesis": 23,
+        "internal_conflict": 22,
+        "multisentence": 23,
+        "negation_retraction": 23
+      },
+      "8_10": {
+        "absent": 43,
+        "association_indirect": 11,
+        "direct_paraphrase_passive": 11,
+        "hypothesis": 11,
+        "internal_conflict": 11,
+        "multisentence": 11,
+        "negation_retraction": 11
+      }
+    },
+    "pooled_counts": {
+      "absent": 268,
+      "association_indirect": 67,
+      "direct_paraphrase_passive": 68,
+      "hypothesis": 68,
+      "internal_conflict": 67,
+      "multisentence": 68,
+      "negation_retraction": 68
+    },
+    "supported_edges": 136,
+    "supported_fraction": 0.20178041543026706,
+    "text_bearing_edges": 406,
+    "text_coverage_fraction": 0.6023738872403561,
+    "total_reference_edges": 674
+  },
+  "cohort": "DEV",
+  "files": {
+    "dev_cell_a_blocks": "D:\\Coding\\Project\\causal_inference\\data\\manifests\\p1_v5_corpora\\dev_cell_a_blocks.jsonl",
+    "dev_cell_a_blocks_sha256": "3a4b46989c70f94db953a44e3cc012c428b321f7c0b1a788ffce0487efdecf30"
+  },
+  "ollama_version": "0.40.18",
+  "paraphrase_diversity": {
+    "distinct_1": 0.06019007391763464,
+    "distinct_2": 0.24730837216776475,
+    "distinct_3": 0.4246175004297748,
+    "self_bleu_4": 0.791998098373678,
+    "text_count": 406
+  },
+  "rule_baseline_diagnostic": {
+    "association_indirect": {
+      "correct_dir": 0,
+      "directed": 0,
+      "n": 67,
+      "no_ev": 67,
+      "uncertain": 0
+    },
+    "direct_paraphrase_passive": {
+      "correct_dir": 34,
+      "directed": 34,
+      "n": 68,
+      "no_ev": 34,
+      "uncertain": 0
+    },
+    "hypothesis": {
+      "correct_dir": 0,
+      "directed": 0,
+      "n": 68,
+      "no_ev": 68,
+      "uncertain": 0
+    },
+    "internal_conflict": {
+      "correct_dir": 0,
+      "directed": 0,
+      "n": 67,
+      "no_ev": 0,
+      "uncertain": 67
+    },
+    "multisentence": {
+      "correct_dir": 0,
+      "directed": 0,
+      "n": 68,
+      "no_ev": 68,
+      "uncertain": 0
+    },
+    "negation_retraction": {
+      "correct_dir": 0,
+      "directed": 0,
+      "n": 68,
+      "no_ev": 63,
+      "uncertain": 5
+    }
+  },
+  "scene_count": 40,
+  "telemetry": {
+    "accepted_count": 406,
+    "accepted_rate": 1.0,
+    "block_count": 406,
+    "fallback_to_base_count": 0,
+    "first_attempt_pass_count": 400,
+    "first_attempt_pass_rate": 0.9852216748768473,
+    "mechanical_rejection_rate": 0.014563106796116505,
+    "mechanical_rejections": 6,
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "num_ctx": 2048,
+    "reject_verbatim_copy": true,
+    "rejection_reasons": {
+      "missing_alias_a:Nolan": 1,
+      "missing_association_indirect_cue": 1,
+      "missing_direct_causal_cue": 1,
+      "missing_negation_cue": 3
+    },
+    "temperature": 0.45,
+    "total_attempts": 412,
+    "verbatim_copy_count": 0
+  },
+  "wall_elapsed_s": 440.9824316000013
+}

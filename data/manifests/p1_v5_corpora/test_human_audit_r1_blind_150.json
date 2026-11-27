@@ -1,0 +1,1052 @@
+[
+  {
+    "audit_index": 1,
+    "block_id": "TEST_0066|cellB|X008__X013",
+    "alias_a": "Rolen",
+    "alias_b": "Caelor",
+    "text": "Changes in Rolen directly influence Caelor's behavior."
+  },
+  {
+    "audit_index": 2,
+    "block_id": "TEST_0049|cellA|X008__X011",
+    "alias_a": "Aethel",
+    "alias_b": "Kaelen",
+    "text": "Upstream shifts in Kaelen directly cause changes in Aethel."
+  },
+  {
+    "audit_index": 3,
+    "block_id": "TEST_0001|cellA|X005__X009",
+    "alias_a": "Perrin",
+    "alias_b": "Bramin",
+    "text": "Replication analysis excludes any direct connection between Bramin and Perrin, indicating that Bramin does not trigger Perrin."
+  },
+  {
+    "audit_index": 4,
+    "block_id": "TEST_0068|cellA|X009__X014",
+    "alias_a": "Davor",
+    "alias_b": "Kaelen",
+    "text": "Researchers speculate that Kaelen could affect Davor, although empirical confirmation is still lacking."
+  },
+  {
+    "audit_index": 5,
+    "block_id": "TEST_0078|cellA|X002__X009",
+    "alias_a": "Jorik",
+    "alias_b": "Aethel",
+    "text": "An updated audit rejects the notion that Aethel controls Jorik, establishing that no direct influence is present."
+  },
+  {
+    "audit_index": 6,
+    "block_id": "TEST_0073|cellA|X003__X004",
+    "alias_a": "Perrin",
+    "alias_b": "Nolan",
+    "text": "Upstream shifts in Nolan directly cause changes in Perrin."
+  },
+  {
+    "audit_index": 7,
+    "block_id": "TEST_0044|cellA|X003__X006",
+    "alias_a": "Caelor",
+    "alias_b": "Maren",
+    "text": "Observed changes in Caelor correlate with Maren through an indirect upstream mechanism."
+  },
+  {
+    "audit_index": 8,
+    "block_id": "TEST_0038|cellA|X005__X009",
+    "alias_a": "Talin",
+    "alias_b": "Nolan",
+    "text": "Independent verification confirms that Nolan functions independently of Talin and is not influenced by it."
+  },
+  {
+    "audit_index": 9,
+    "block_id": "TEST_0037|cellA|X000__X001",
+    "alias_a": "Soren",
+    "alias_b": "Isora",
+    "text": "Recorded values of Isora correlate with Soren because both are influenced indirectly by a shared unmeasured factor."
+  },
+  {
+    "audit_index": 10,
+    "block_id": "TEST_0041|cellA|X009__X013",
+    "alias_a": "Talin",
+    "alias_b": "Orin",
+    "text": "Follow-up testing rules out any direct causal effect of Orin on Talin, confirming that Orin does not influence Talin."
+  },
+  {
+    "audit_index": 11,
+    "block_id": "TEST_0025|cellA|X001__X009",
+    "alias_a": "Caelor",
+    "alias_b": "Jorik",
+    "text": "Statistical logs suggest that Jorik's behavior correlates with Caelor's variation through an indirect association rooted in shared contextual factors."
+  },
+  {
+    "audit_index": 12,
+    "block_id": "TEST_0075|cellA|X004__X016",
+    "alias_a": "Soren",
+    "alias_b": "Isora",
+    "text": "Tests of perturbation identify Isora as the key intervention point. Subsequent readouts demonstrate that the intervention directly controls Soren."
+  },
+  {
+    "audit_index": 13,
+    "block_id": "TEST_0052|cellA|X002__X008",
+    "alias_a": "Soren",
+    "alias_b": "Bramin",
+    "text": "A speculative idea exists that Soren could potentially influence Bramin, though the connection remains to be verified."
+  },
+  {
+    "audit_index": 14,
+    "block_id": "TEST_0069|cellA|X001__X018",
+    "alias_a": "Davor",
+    "alias_b": "Caelor",
+    "text": "Team Alpha asserts that Davor controls Caelor, while Team Beta offers contradictory observations that dispute this claim, leaving the disagreement unresolved."
+  },
+  {
+    "audit_index": 15,
+    "block_id": "TEST_0039|cellA|X005__X008",
+    "alias_a": "Davor",
+    "alias_b": "Caelor",
+    "text": "Independent verification confirms that Caelor functions independently of Davor, showing no direct control or influence from Davor."
+  },
+  {
+    "audit_index": 16,
+    "block_id": "TEST_0052|cellA|X006__X011",
+    "alias_a": "Rolen",
+    "alias_b": "Jorik",
+    "text": "Fluctuations in Rolen tend to follow changes in Jorik through an indirect and mediated pathway."
+  },
+  {
+    "audit_index": 17,
+    "block_id": "TEST_0062|cellA|X003__X018",
+    "alias_a": "Isora",
+    "alias_b": "Maren",
+    "text": "Isora exerts a direct causal influence on Maren."
+  },
+  {
+    "audit_index": 18,
+    "block_id": "TEST_0050|cellA|X009__X011",
+    "alias_a": "Davor",
+    "alias_b": "Quen",
+    "text": "A preliminary hypothesis suggests that Davor might influence Quen, though the connection remains to be verified."
+  },
+  {
+    "audit_index": 19,
+    "block_id": "TEST_0050|cellA|X002__X014",
+    "alias_a": "Caelor",
+    "alias_b": "Talin",
+    "text": "Initial observations trace the signal's origin to Talin. Controlled experiments confirm that this signal directly initiates Caelor's response."
+  },
+  {
+    "audit_index": 20,
+    "block_id": "TEST_0033|cellA|X006__X010",
+    "alias_a": "Bramin",
+    "alias_b": "Elowen",
+    "text": "Survey reports suggest that Bramin and Elowen are linked indirectly and their correlation is mediated through a latent confounding factor."
+  },
+  {
+    "audit_index": 21,
+    "block_id": "TEST_0043|cellA|X004__X005",
+    "alias_a": "Kaelen",
+    "alias_b": "Rolen",
+    "text": "Initial analyses explore the possibility that Kaelen could induce changes in Rolen, viewing this hypothesis as currently unconfirmed."
+  },
+  {
+    "audit_index": 22,
+    "block_id": "TEST_0040|cellA|X006__X012",
+    "alias_a": "Elowen",
+    "alias_b": "Caelor",
+    "text": "Researchers speculate that Caelor could impact Elowen, although empirical confirmation is still lacking."
+  },
+  {
+    "audit_index": 23,
+    "block_id": "TEST_0053|cellA|X003__X005",
+    "alias_a": "Falen",
+    "alias_b": "Caelor",
+    "text": "Follow-up testing rules out any direct causal effect of Caelor on Falen, confirming that Caelor does not influence Falen."
+  },
+  {
+    "audit_index": 24,
+    "block_id": "TEST_0017|cellA|X002__X005",
+    "alias_a": "Aethel",
+    "alias_b": "Caelor",
+    "text": "Time-series records emphasize Aethel as the predominant variable. Additional data confirms that this pivotal variable directly influences Caelor."
+  },
+  {
+    "audit_index": 25,
+    "block_id": "TEST_0053|cellA|X003__X013",
+    "alias_a": "Falen",
+    "alias_b": "Bramin",
+    "text": "Statistical logs suggest that Bramin's behavior correlates with Falen's variation due to shared contextual factors."
+  },
+  {
+    "audit_index": 26,
+    "block_id": "TEST_0008|cellA|X002__X006",
+    "alias_a": "Soren",
+    "alias_b": "Aethel",
+    "text": "Independent verification confirms that Soren functions independently of Aethel and is not influenced by Aethel."
+  },
+  {
+    "audit_index": 27,
+    "block_id": "TEST_0042|cellA|X006__X012",
+    "alias_a": "Perrin",
+    "alias_b": "Bramin",
+    "text": "Perturbation studies focus on Perrin as the key point of intervention. Subsequent readouts demonstrate that the intervention directly controls Bramin."
+  },
+  {
+    "audit_index": 28,
+    "block_id": "TEST_0077|cellA|X000__X009",
+    "alias_a": "Elowen",
+    "alias_b": "Liora",
+    "text": "A revised audit dismisses the notion that Liora directly influences Elowen, confirming there is no direct influence."
+  },
+  {
+    "audit_index": 29,
+    "block_id": "TEST_0001|cellA|X004__X009",
+    "alias_a": "Nolan",
+    "alias_b": "Bramin",
+    "text": "Replication analysis excludes a direct connection between Nolan and Bramin, indicating that Nolan does not trigger Bramin."
+  },
+  {
+    "audit_index": 30,
+    "block_id": "TEST_0054|cellA|X000__X007",
+    "alias_a": "Caelor",
+    "alias_b": "Kaelen",
+    "text": "Independent verification confirms that Kaelen functions independently of Caelor and is not influenced by it."
+  },
+  {
+    "audit_index": 31,
+    "block_id": "TEST_0041|cellA|X005__X012",
+    "alias_a": "Maren",
+    "alias_b": "Davor",
+    "text": "Replication analysis excludes a direct connection between Maren and Davor, indicating that Maren does not trigger Davor."
+  },
+  {
+    "audit_index": 32,
+    "block_id": "TEST_0060|cellA|X001__X019",
+    "alias_a": "Kaelen",
+    "alias_b": "Halon",
+    "text": "Recorded values of Kaelen correlate with Halon because both are influenced indirectly by a shared unmeasured factor."
+  },
+  {
+    "audit_index": 33,
+    "block_id": "TEST_0040|cellA|X003__X006",
+    "alias_a": "Isora",
+    "alias_b": "Elowen",
+    "text": "Exploratory assessments suggest that Elowen might control Isora, although this hypothesis has yet to be verified."
+  },
+  {
+    "audit_index": 34,
+    "block_id": "TEST_0044|cellA|X000__X002",
+    "alias_a": "Garrick",
+    "alias_b": "Liora",
+    "text": "Observed changes in Garrick correlate with Liora via an indirect upstream factor."
+  },
+  {
+    "audit_index": 35,
+    "block_id": "TEST_0073|cellA|X010__X014",
+    "alias_a": "Aethel",
+    "alias_b": "Liora",
+    "text": "Tests of perturbation identify Liora as the key point of intervention. Subsequent readouts demonstrate that the intervention directly controls Aethel."
+  },
+  {
+    "audit_index": 36,
+    "block_id": "TEST_0040|cellA|X005__X011",
+    "alias_a": "Maren",
+    "alias_b": "Halon",
+    "text": "Independent verification confirms that Halon functions independently of Maren and is not influenced by it."
+  },
+  {
+    "audit_index": 37,
+    "block_id": "TEST_0015|cellA|X005__X006",
+    "alias_a": "Caelor",
+    "alias_b": "Nolan",
+    "text": "Initial explorations suggest that Caelor could potentially influence Nolan, although this hypothesis has yet to be verified."
+  },
+  {
+    "audit_index": 38,
+    "block_id": "TEST_0015|cellA|X004__X008",
+    "alias_a": "Garrick",
+    "alias_b": "Soren",
+    "text": "Corrected records indicate that Soren does not directly influence Garrick, reversing the previous claim."
+  },
+  {
+    "audit_index": 39,
+    "block_id": "TEST_0002|cellA|X004__X005",
+    "alias_a": "Maren",
+    "alias_b": "Soren",
+    "text": "Exploratory analyses suggest that Soren might influence Maren, although this hypothesis has yet to be verified."
+  },
+  {
+    "audit_index": 40,
+    "block_id": "TEST_0058|cellA|X001__X010",
+    "alias_a": "Falen",
+    "alias_b": "Nolan",
+    "text": "Independent verification confirms that Falen functions independently of Nolan and is not influenced by Nolan."
+  },
+  {
+    "audit_index": 41,
+    "block_id": "TEST_0002|cellA|X002__X009",
+    "alias_a": "Rolen",
+    "alias_b": "Isora",
+    "text": "Follow-up testing rules out any direct causal effect of Rolen on Isora, confirming that Rolen does not influence Isora."
+  },
+  {
+    "audit_index": 42,
+    "block_id": "TEST_0078|cellA|X005__X014",
+    "alias_a": "Garrick",
+    "alias_b": "Falen",
+    "text": "Independent verification confirms that Garrick functions independently of Falen and is not influenced by it."
+  },
+  {
+    "audit_index": 43,
+    "block_id": "TEST_0075|cellA|X006__X015",
+    "alias_a": "Jorik",
+    "alias_b": "Orin",
+    "text": "Changes in Jorik tend to precede variations in Orin through an indirect and mediated pathway."
+  },
+  {
+    "audit_index": 44,
+    "block_id": "TEST_0060|cellA|X004__X016",
+    "alias_a": "Maren",
+    "alias_b": "Talin",
+    "text": "Survey summaries indicate that Talin correlates with Maren only through a latent confounding factor."
+  },
+  {
+    "audit_index": 45,
+    "block_id": "TEST_0031|cellA|X008__X011",
+    "alias_a": "Elowen",
+    "alias_b": "Isora",
+    "text": "Statistical logs suggest that Isora's patterns are correlated with Elowen's, influenced by shared contextual factors."
+  },
+  {
+    "audit_index": 46,
+    "block_id": "TEST_0057|cellA|X001__X010",
+    "alias_a": "Kaelen",
+    "alias_b": "Aethel",
+    "text": "Researchers speculate that Aethel could impact Kaelen, although empirical confirmation is still pending."
+  },
+  {
+    "audit_index": 47,
+    "block_id": "TEST_0063|cellA|X005__X010",
+    "alias_a": "Soren",
+    "alias_b": "Nolan",
+    "text": "Study I argues that Soren influences Nolan, whereas Study II presents contradictory evidence that questions this connection, leaving the disagreement unresolved."
+  },
+  {
+    "audit_index": 48,
+    "block_id": "TEST_0067|cellA|X004__X013",
+    "alias_a": "Quen",
+    "alias_b": "Isora",
+    "text": "Researchers speculate that Isora could impact Quen, although empirical confirmation is still lacking."
+  },
+  {
+    "audit_index": 49,
+    "block_id": "TEST_0077|cellA|X004__X011",
+    "alias_a": "Davor",
+    "alias_b": "Halon",
+    "text": "Statistical logs suggest that Davor's patterns are linked to variations in Halon through an indirect association influenced by shared contextual factors."
+  },
+  {
+    "audit_index": 50,
+    "block_id": "TEST_0048|cellA|X003__X010",
+    "alias_a": "Liora",
+    "alias_b": "Talin",
+    "text": "Independent verification confirms that Liora functions independently of Talin and is not influenced by it."
+  },
+  {
+    "audit_index": 51,
+    "block_id": "TEST_0033|cellB|X005__X010",
+    "alias_a": "Quen",
+    "alias_b": "Elowen",
+    "text": "Empirical evidence demonstrates that Elowen's influence directly shapes Quen's behavior."
+  },
+  {
+    "audit_index": 52,
+    "block_id": "TEST_0001|cellA|X000__X004",
+    "alias_a": "Davor",
+    "alias_b": "Nolan",
+    "text": "Research memos suggest that Davor might influence Nolan, though this connection remains unconfirmed."
+  },
+  {
+    "audit_index": 53,
+    "block_id": "TEST_0060|cellA|X015__X019",
+    "alias_a": "Orin",
+    "alias_b": "Halon",
+    "text": "Initial briefings indicate that Orin triggers Halon. However, subsequent reviews provide conflicting accounts that dispute this connection, leaving the disagreement unresolved."
+  },
+  {
+    "audit_index": 54,
+    "block_id": "TEST_0061|cellA|X001__X012",
+    "alias_a": "Jorik",
+    "alias_b": "Soren",
+    "text": "Empirical evidence demonstrates that Soren directly influences Jorik's behavior."
+  },
+  {
+    "audit_index": 55,
+    "block_id": "TEST_0044|cellA|X005__X010",
+    "alias_a": "Kaelen",
+    "alias_b": "Nolan",
+    "text": "Observed changes in Kaelen correlate with Nolan's behavior due to an indirect upstream factor."
+  },
+  {
+    "audit_index": 56,
+    "block_id": "TEST_0075|cellA|X005__X008",
+    "alias_a": "Davor",
+    "alias_b": "Aethel",
+    "text": "Initial observations suggest that Davor might influence Aethel, though the underlying mechanism remains unverified."
+  },
+  {
+    "audit_index": 57,
+    "block_id": "TEST_0055|cellA|X002__X004",
+    "alias_a": "Talin",
+    "alias_b": "Caelor",
+    "text": "Initial analyses pose the question of whether Talin could induce shifts in Caelor, maintaining the hypothesis in a tentative state."
+  },
+  {
+    "audit_index": 58,
+    "block_id": "TEST_0065|cellA|X000__X014",
+    "alias_a": "Talin",
+    "alias_b": "Perrin",
+    "text": "Researchers speculate that Talin could impact Perrin, although empirical confirmation is still lacking."
+  },
+  {
+    "audit_index": 59,
+    "block_id": "TEST_0001|cellA|X000__X003",
+    "alias_a": "Davor",
+    "alias_b": "Kaelen",
+    "text": "A speculative suggestion exists that Kaelen might influence Davor, though the connection remains unverified."
+  },
+  {
+    "audit_index": 60,
+    "block_id": "TEST_0072|cellA|X007__X008",
+    "alias_a": "Liora",
+    "alias_b": "Orin",
+    "text": "Statistical logs suggest that Liora's patterns are linked to Orin's through an indirect association influenced by shared contextual factors."
+  },
+  {
+    "audit_index": 61,
+    "block_id": "TEST_0067|cellA|X007__X009",
+    "alias_a": "Elowen",
+    "alias_b": "Davor",
+    "text": "Recorded levels of Elowen correlate with Davor because both are influenced indirectly by a shared unmeasured factor."
+  },
+  {
+    "audit_index": 62,
+    "block_id": "TEST_0027|cellA|X004__X008",
+    "alias_a": "Orin",
+    "alias_b": "Talin",
+    "text": "Research memos suggest that a connection between Talin and Orin remains unconfirmed, with the possibility that Talin might influence Orin still being explored."
+  },
+  {
+    "audit_index": 63,
+    "block_id": "TEST_0043|cellA|X001__X011",
+    "alias_a": "Soren",
+    "alias_b": "Quen",
+    "text": "Measurable shifts in Soren are directly caused by Quen."
+  },
+  {
+    "audit_index": 64,
+    "block_id": "TEST_0000|cellA|X003__X004",
+    "alias_a": "Liora",
+    "alias_b": "Bramin",
+    "text": "Researchers speculate that Bramin could impact Liora, although empirical confirmation is still pending."
+  },
+  {
+    "audit_index": 65,
+    "block_id": "TEST_0074|cellA|X004__X019",
+    "alias_a": "Perrin",
+    "alias_b": "Maren",
+    "text": "Independent verification confirms that Perrin functions independently of Maren and is not influenced by Maren."
+  },
+  {
+    "audit_index": 66,
+    "block_id": "TEST_0076|cellA|X002__X008",
+    "alias_a": "Orin",
+    "alias_b": "Nolan",
+    "text": "Exploratory reviews suggest that Orin might control Nolan, although this hypothesis has yet to be tested."
+  },
+  {
+    "audit_index": 67,
+    "block_id": "TEST_0073|cellA|X002__X016",
+    "alias_a": "Bramin",
+    "alias_b": "Davor",
+    "text": "Corrected records indicate that Bramin does not directly influence Davor, reversing the previous claim."
+  },
+  {
+    "audit_index": 68,
+    "block_id": "TEST_0062|cellA|X013__X019",
+    "alias_a": "Quen",
+    "alias_b": "Bramin",
+    "text": "Observed logs indicate that Bramin and Quen co-occur reliably via a shared upstream factor."
+  },
+  {
+    "audit_index": 69,
+    "block_id": "TEST_0072|cellA|X008__X015",
+    "alias_a": "Orin",
+    "alias_b": "Halon",
+    "text": "Tests perturb Halon to identify it as the key intervention point. Subsequent readings demonstrate that the intervention directly controls Orin."
+  },
+  {
+    "audit_index": 70,
+    "block_id": "TEST_0030|cellA|X001__X011",
+    "alias_a": "Maren",
+    "alias_b": "Bramin",
+    "text": "Initial briefings suggest that Bramin activates Maren. However, subsequent reviews offer conflicting reports on the relationship between Bramin and Maren, leaving a clear disagreement unresolved."
+  },
+  {
+    "audit_index": 71,
+    "block_id": "TEST_0020|cellA|X001__X004",
+    "alias_a": "Jorik",
+    "alias_b": "Falen",
+    "text": "Initial observations suggest that Falen might influence Jorik, though the underlying mechanism remains untested."
+  },
+  {
+    "audit_index": 72,
+    "block_id": "TEST_0042|cellA|X006__X011",
+    "alias_a": "Perrin",
+    "alias_b": "Isora",
+    "text": "Diagnostic analyses identify Perrin as the operative origin. Empirical observations show that this source directly induces alterations in Isora."
+  },
+  {
+    "audit_index": 73,
+    "block_id": "TEST_0067|cellB|X000__X010",
+    "alias_a": "Bramin",
+    "alias_b": "Falen",
+    "text": "Direct manipulation of Bramin leads to regulated changes in Falen."
+  },
+  {
+    "audit_index": 74,
+    "block_id": "TEST_0059|cellA|X004__X010",
+    "alias_a": "Talin",
+    "alias_b": "Rolen",
+    "text": "Research memos suggest that Rolen might influence Talin, though this remains speculative."
+  },
+  {
+    "audit_index": 75,
+    "block_id": "TEST_0067|cellA|X009__X016",
+    "alias_a": "Davor",
+    "alias_b": "Soren",
+    "text": "Upstream shifts in Davor directly cause changes in Soren."
+  },
+  {
+    "audit_index": 76,
+    "block_id": "TEST_0076|cellA|X003__X016",
+    "alias_a": "Quen",
+    "alias_b": "Bramin",
+    "text": "Team Alpha asserts that Quen controls Bramin. However, Team Beta provides conflicting observations that dispute this claim, leaving the disagreement unresolved."
+  },
+  {
+    "audit_index": 77,
+    "block_id": "TEST_0068|cellA|X008__X018",
+    "alias_a": "Halon",
+    "alias_b": "Liora",
+    "text": "Exploratory reviews suggest that Liora might control Halon, although this hypothesis has yet to be tested."
+  },
+  {
+    "audit_index": 78,
+    "block_id": "TEST_0006|cellA|X000__X006",
+    "alias_a": "Soren",
+    "alias_b": "Davor",
+    "text": "Initial notes suggest that Davor might influence Soren, though the underlying mechanism remains untested."
+  },
+  {
+    "audit_index": 79,
+    "block_id": "TEST_0021|cellA|X006__X012",
+    "alias_a": "Nolan",
+    "alias_b": "Garrick",
+    "text": "Corrected records indicate that Garrick does not directly influence Nolan, reversing the previous claim."
+  },
+  {
+    "audit_index": 80,
+    "block_id": "TEST_0049|cellA|X007__X015",
+    "alias_a": "Caelor",
+    "alias_b": "Talin",
+    "text": "Independent verification confirms that Talin functions independently of Caelor and is not influenced by it."
+  },
+  {
+    "audit_index": 81,
+    "block_id": "TEST_0019|cellA|X005__X007",
+    "alias_a": "Falen",
+    "alias_b": "Kaelen",
+    "text": "Team Alpha asserts that Falen controls Kaelen, whereas Team Beta presents opposing observations that dispute this claim, leaving the disagreement unresolved."
+  },
+  {
+    "audit_index": 82,
+    "block_id": "TEST_0040|cellA|X005__X006",
+    "alias_a": "Maren",
+    "alias_b": "Elowen",
+    "text": "A revised audit disproves the notion that Maren controls Elowen, confirming there is no direct influence."
+  },
+  {
+    "audit_index": 83,
+    "block_id": "TEST_0056|cellA|X001__X003",
+    "alias_a": "Isora",
+    "alias_b": "Halon",
+    "text": "Initial analyses explore the possibility that Halon could induce shifts in Isora, treating this as a tentative hypothesis."
+  },
+  {
+    "audit_index": 84,
+    "block_id": "TEST_0022|cellA|X002__X004",
+    "alias_a": "Talin",
+    "alias_b": "Orin",
+    "text": "A speculative hypothesis posits that Orin might influence Talin, though the connection remains unverified."
+  },
+  {
+    "audit_index": 85,
+    "block_id": "TEST_0053|cellA|X006__X007",
+    "alias_a": "Rolen",
+    "alias_b": "Quen",
+    "text": "One audit asserts that Rolen shifts Quen, while another completely disagrees and presents opposing evidence concerning their relationship, leaving the disagreement unresolved."
+  },
+  {
+    "audit_index": 86,
+    "block_id": "TEST_0076|cellA|X010__X015",
+    "alias_a": "Jorik",
+    "alias_b": "Isora",
+    "text": "Initial assessments trace the signal's origin to Isora. Controlled experiments confirm that this signal directly initiates Jorik's response."
+  },
+  {
+    "audit_index": 87,
+    "block_id": "TEST_0049|cellA|X011__X012",
+    "alias_a": "Kaelen",
+    "alias_b": "Orin",
+    "text": "Primary lab records indicate that Kaelen influences Orin. Yet, secondary teams offer conflicting data that dispute this connection, leaving the issue unresolved."
+  },
+  {
+    "audit_index": 88,
+    "block_id": "TEST_0074|cellA|X000__X003",
+    "alias_a": "Quen",
+    "alias_b": "Aethel",
+    "text": "An updated audit refutes the notion that Aethel controls Quen, confirming there is no direct influence."
+  },
+  {
+    "audit_index": 89,
+    "block_id": "TEST_0044|cellA|X011__X013",
+    "alias_a": "Bramin",
+    "alias_b": "Quen",
+    "text": "Survey summaries indicate that Quen and Bramin are linked indirectly and their correlation is mediated through a latent confounder."
+  },
+  {
+    "audit_index": 90,
+    "block_id": "TEST_0070|cellA|X002__X018",
+    "alias_a": "Caelor",
+    "alias_b": "Jorik",
+    "text": "Statistical logs suggest that Jorik's behavior correlates with Caelor's variation through an indirect association rooted in shared contextual factors."
+  },
+  {
+    "audit_index": 91,
+    "block_id": "TEST_0048|cellA|X006__X010",
+    "alias_a": "Aethel",
+    "alias_b": "Talin",
+    "text": "Changes in Talin are frequently observed to occur prior to variations in Aethel through an indirect and mediated pathway."
+  },
+  {
+    "audit_index": 92,
+    "block_id": "TEST_0063|cellA|X000__X011",
+    "alias_a": "Maren",
+    "alias_b": "Davor",
+    "text": "A revised audit disproves the notion that Maren directly influences Davor, confirming there is no direct influence."
+  },
+  {
+    "audit_index": 93,
+    "block_id": "TEST_0060|cellA|X016__X019",
+    "alias_a": "Talin",
+    "alias_b": "Halon",
+    "text": "Statistical logs suggest that Halon's levels vary in tandem with Talin's due to an indirect association rooted in shared contextual factors."
+  },
+  {
+    "audit_index": 94,
+    "block_id": "TEST_0077|cellB|X012__X016",
+    "alias_a": "Caelor",
+    "alias_b": "Soren",
+    "text": "Intervening on Caelor directly leads to changes in Soren's behavior."
+  },
+  {
+    "audit_index": 95,
+    "block_id": "TEST_0049|cellA|X004__X011",
+    "alias_a": "Davor",
+    "alias_b": "Kaelen",
+    "text": "Time-series records emphasize Davor as the pivotal variable. Additional data indicates that this pivotal variable directly influences Kaelen."
+  },
+  {
+    "audit_index": 96,
+    "block_id": "TEST_0046|cellA|X000__X007",
+    "alias_a": "Elowen",
+    "alias_b": "Halon",
+    "text": "Diagnostic analyses identify Halon as the active origin. Empirical observations show that this source directly induces alterations in Elowen."
+  },
+  {
+    "audit_index": 97,
+    "block_id": "TEST_0057|cellA|X012__X013",
+    "alias_a": "Perrin",
+    "alias_b": "Caelor",
+    "text": "Empirical records show that Perrin directly influences Caelor's behavior."
+  },
+  {
+    "audit_index": 98,
+    "block_id": "TEST_0020|cellA|X004__X009",
+    "alias_a": "Falen",
+    "alias_b": "Isora",
+    "text": "Corrected records now state that Isora never directly influences Falen, reversing the previous claim."
+  },
+  {
+    "audit_index": 99,
+    "block_id": "TEST_0001|cellA|X004__X006",
+    "alias_a": "Nolan",
+    "alias_b": "Soren",
+    "text": "Observed logs indicate that Nolan and Soren co-occur reliably via a shared upstream factor."
+  },
+  {
+    "audit_index": 100,
+    "block_id": "TEST_0064|cellA|X006__X015",
+    "alias_a": "Orin",
+    "alias_b": "Davor",
+    "text": "Survey summaries indicate that Orin and Davor are indirectly related, correlating only through a latent confounding factor."
+  },
+  {
+    "audit_index": 101,
+    "block_id": "TEST_0076|cellA|X001__X002",
+    "alias_a": "Elowen",
+    "alias_b": "Orin",
+    "text": "Ablation tests confirm that Orin does not affect Elowen, rejecting the proposed direct causal link."
+  },
+  {
+    "audit_index": 102,
+    "block_id": "TEST_0052|cellA|X001__X002",
+    "alias_a": "Davor",
+    "alias_b": "Soren",
+    "text": "One audit suggests that Soren influences Davor, while another audit presents conflicting evidence that disputes any such connection, leaving the disagreement unresolved."
+  },
+  {
+    "audit_index": 103,
+    "block_id": "TEST_0025|cellA|X003__X004",
+    "alias_a": "Quen",
+    "alias_b": "Isora",
+    "text": "Study I proposes that Isora influences Quen, whereas Study II provides contradictory evidence that questions any connection between Isora and Quen, leaving the disagreement unresolved."
+  },
+  {
+    "audit_index": 104,
+    "block_id": "TEST_0003|cellA|X001__X002",
+    "alias_a": "Maren",
+    "alias_b": "Bramin",
+    "text": "Laboratory assessments pinpoint Bramin as the initial driver. Repetitive trials confirm that this initial driver directly controls Maren."
+  },
+  {
+    "audit_index": 105,
+    "block_id": "TEST_0039|cellA|X003__X011",
+    "alias_a": "Perrin",
+    "alias_b": "Rolen",
+    "text": "Initial analyses pose the question of whether Rolen could induce changes in Perrin, maintaining the hypothesis in a tentative state."
+  },
+  {
+    "audit_index": 106,
+    "block_id": "TEST_0018|cellA|X002__X004",
+    "alias_a": "Talin",
+    "alias_b": "Garrick",
+    "text": "Exploratory reviews suggest that Garrick might influence Talin, though this hypothesis has yet to be tested."
+  },
+  {
+    "audit_index": 107,
+    "block_id": "TEST_0065|cellA|X000__X010",
+    "alias_a": "Talin",
+    "alias_b": "Liora",
+    "text": "A revised audit refutes the notion that Liora directly influences Talin, confirming there is no direct influence between the two."
+  },
+  {
+    "audit_index": 108,
+    "block_id": "TEST_0064|cellA|X004__X013",
+    "alias_a": "Falen",
+    "alias_b": "Maren",
+    "text": "An updated audit refutes the notion that Maren directly influences Falen, confirming their actions are not causally linked."
+  },
+  {
+    "audit_index": 109,
+    "block_id": "TEST_0061|cellA|X002__X013",
+    "alias_a": "Maren",
+    "alias_b": "Bramin",
+    "text": "Direct manipulation of Bramin leads to corresponding changes in Maren."
+  },
+  {
+    "audit_index": 110,
+    "block_id": "TEST_0021|cellA|X001__X005",
+    "alias_a": "Elowen",
+    "alias_b": "Perrin",
+    "text": "Primary lab records indicate that Perrin influences Elowen. Conversely, secondary teams present contradictory findings that dispute any direct connection between Perrin and Elowen, leaving the issue unresolved."
+  },
+  {
+    "audit_index": 111,
+    "block_id": "TEST_0065|cellA|X005__X009",
+    "alias_a": "Kaelen",
+    "alias_b": "Soren",
+    "text": "Observed changes in Kaelen are linked to Soren through an indirect upstream factor."
+  },
+  {
+    "audit_index": 112,
+    "block_id": "TEST_0069|cellA|X001__X014",
+    "alias_a": "Davor",
+    "alias_b": "Falen",
+    "text": "An updated audit refutes the notion that Davor directly influences Falen, confirming there is no direct influence."
+  },
+  {
+    "audit_index": 113,
+    "block_id": "TEST_0023|cellA|X002__X009",
+    "alias_a": "Kaelen",
+    "alias_b": "Aethel",
+    "text": "Observed changes in Kaelen are linked to Aethel through an indirect upstream factor."
+  },
+  {
+    "audit_index": 114,
+    "block_id": "TEST_0076|cellA|X011__X015",
+    "alias_a": "Perrin",
+    "alias_b": "Isora",
+    "text": "Ablation tests confirm that Perrin does not affect Isora, rejecting the proposed direct causal link."
+  },
+  {
+    "audit_index": 115,
+    "block_id": "TEST_0013|cellB|X000__X007",
+    "alias_a": "Soren",
+    "alias_b": "Caelor",
+    "text": "Upstream shifts in Caelor directly trigger changes in Soren."
+  },
+  {
+    "audit_index": 116,
+    "block_id": "TEST_0070|cellA|X009__X017",
+    "alias_a": "Halon",
+    "alias_b": "Maren",
+    "text": "Recorded levels of Halon correlate with Maren because both are influenced indirectly by a shared unmeasured factor."
+  },
+  {
+    "audit_index": 117,
+    "block_id": "TEST_0066|cellA|X003__X018",
+    "alias_a": "Perrin",
+    "alias_b": "Liora",
+    "text": "Researchers speculate that Perrin could impact Liora, although empirical confirmation is still lacking."
+  },
+  {
+    "audit_index": 118,
+    "block_id": "TEST_0020|cellA|X005__X009",
+    "alias_a": "Halon",
+    "alias_b": "Isora",
+    "text": "Study I proposes that Isora influences Halon; however, Study II provides contradictory evidence that questions this connection, leaving the disagreement unresolved."
+  },
+  {
+    "audit_index": 119,
+    "block_id": "TEST_0011|cellA|X000__X009",
+    "alias_a": "Kaelen",
+    "alias_b": "Rolen",
+    "text": "Observed changes in Rolen correlate with Kaelen via an indirect upstream factor."
+  },
+  {
+    "audit_index": 120,
+    "block_id": "TEST_0079|cellB|X008__X012",
+    "alias_a": "Orin",
+    "alias_b": "Isora",
+    "text": "Upstream shifts in Isora directly cause changes in Orin."
+  },
+  {
+    "audit_index": 121,
+    "block_id": "TEST_0044|cellA|X010__X013",
+    "alias_a": "Nolan",
+    "alias_b": "Quen",
+    "text": "Initial analyses pose the question of whether Nolan could induce shifts in Quen, keeping the hypothesis in a tentative state."
+  },
+  {
+    "audit_index": 122,
+    "block_id": "TEST_0023|cellA|X001__X010",
+    "alias_a": "Maren",
+    "alias_b": "Rolen",
+    "text": "Initial notes suggest that Maren might influence Rolen, though the underlying mechanism remains untested."
+  },
+  {
+    "audit_index": 123,
+    "block_id": "TEST_0003|cellA|X003__X004",
+    "alias_a": "Soren",
+    "alias_b": "Jorik",
+    "text": "Team Alpha asserts that Jorik controls Soren, whereas Team Beta offers contradictory findings that dispute any such influence, leaving the disagreement unresolved."
+  },
+  {
+    "audit_index": 124,
+    "block_id": "TEST_0012|cellA|X006__X007",
+    "alias_a": "Elowen",
+    "alias_b": "Kaelen",
+    "text": "Statistical logs suggest that Kaelen's patterns are correlated with Elowen's, influenced by shared contextual factors."
+  },
+  {
+    "audit_index": 125,
+    "block_id": "TEST_0016|cellA|X000__X001",
+    "alias_a": "Garrick",
+    "alias_b": "Halon",
+    "text": "Initial observations trace the signal's source to Halon. Controlled experiments confirm that this signal directly initiates Garrick's response."
+  },
+  {
+    "audit_index": 126,
+    "block_id": "TEST_0036|cellA|X007__X008",
+    "alias_a": "Liora",
+    "alias_b": "Aethel",
+    "text": "Observed changes in Liora correlate with Aethel through an indirect upstream factor."
+  },
+  {
+    "audit_index": 127,
+    "block_id": "TEST_0047|cellA|X002__X005",
+    "alias_a": "Perrin",
+    "alias_b": "Davor",
+    "text": "Follow-up testing rules out any direct causal effect of Davor on Perrin, confirming that Davor does not influence Perrin."
+  },
+  {
+    "audit_index": 128,
+    "block_id": "TEST_0074|cellA|X003__X017",
+    "alias_a": "Aethel",
+    "alias_b": "Garrick",
+    "text": "Replication analysis excludes a direct connection between Aethel and Garrick, indicating that Aethel does not activate Garrick."
+  },
+  {
+    "audit_index": 129,
+    "block_id": "TEST_0057|cellA|X004__X010",
+    "alias_a": "Garrick",
+    "alias_b": "Aethel",
+    "text": "Ablation tests confirm that Aethel does not affect Garrick, thereby rejecting the proposed direct causal link."
+  },
+  {
+    "audit_index": 130,
+    "block_id": "TEST_0045|cellA|X011__X013",
+    "alias_a": "Falen",
+    "alias_b": "Nolan",
+    "text": "Recorded values of Falen correlate with Nolan because both are influenced indirectly through a shared unmeasured factor."
+  },
+  {
+    "audit_index": 131,
+    "block_id": "TEST_0075|cellA|X012__X013",
+    "alias_a": "Perrin",
+    "alias_b": "Maren",
+    "text": "Survey summaries indicate that Perrin and Maren are indirectly related, correlating only through a latent confounding factor."
+  },
+  {
+    "audit_index": 132,
+    "block_id": "TEST_0060|cellA|X008__X018",
+    "alias_a": "Aethel",
+    "alias_b": "Rolen",
+    "text": "Replication analysis conclusively excludes a direct connection from Rolen to Aethel, indicating that Rolen does not trigger Aethel."
+  },
+  {
+    "audit_index": 133,
+    "block_id": "TEST_0036|cellA|X004__X007",
+    "alias_a": "Perrin",
+    "alias_b": "Liora",
+    "text": "Initial explorations suggest that Liora might influence Perrin, though this hypothesis has yet to be verified."
+  },
+  {
+    "audit_index": 134,
+    "block_id": "TEST_0073|cellA|X016__X018",
+    "alias_a": "Davor",
+    "alias_b": "Maren",
+    "text": "Field records pinpoint Davor as the initial driver. Subsequent tests confirm that this initial signal directly influences Maren."
+  },
+  {
+    "audit_index": 135,
+    "block_id": "TEST_0059|cellA|X009__X012",
+    "alias_a": "Caelor",
+    "alias_b": "Garrick",
+    "text": "Statistical logs suggest that Garrick's behavior correlates with Caelor's variation due to shared contextual factors."
+  },
+  {
+    "audit_index": 136,
+    "block_id": "TEST_0039|cellA|X001__X009",
+    "alias_a": "Isora",
+    "alias_b": "Kaelen",
+    "text": "Survey summaries indicate that Isora correlates with Kaelen only through a latent confounding factor."
+  },
+  {
+    "audit_index": 137,
+    "block_id": "TEST_0035|cellA|X000__X001",
+    "alias_a": "Garrick",
+    "alias_b": "Caelor",
+    "text": "Corrected records indicate that Caelor does not directly influence Garrick, contradicting the previous claim."
+  },
+  {
+    "audit_index": 138,
+    "block_id": "TEST_0053|cellA|X010__X012",
+    "alias_a": "Orin",
+    "alias_b": "Garrick",
+    "text": "Recorded values of Orin correlate with Garrick because both are influenced indirectly through a shared unmeasured factor."
+  },
+  {
+    "audit_index": 139,
+    "block_id": "TEST_0038|cellA|X000__X003",
+    "alias_a": "Caelor",
+    "alias_b": "Halon",
+    "text": "A speculative hypothesis proposes that Halon could influence Caelor, with the relationship remaining unverified for now."
+  },
+  {
+    "audit_index": 140,
+    "block_id": "TEST_0067|cellA|X001__X002",
+    "alias_a": "Aethel",
+    "alias_b": "Talin",
+    "text": "Report A suggests that Aethel influences Talin; however, Report B offers conflicting evidence that disputes any direct connection between Aethel and Talin, thus leaving the matter unresolved."
+  },
+  {
+    "audit_index": 141,
+    "block_id": "TEST_0072|cellA|X010__X018",
+    "alias_a": "Quen",
+    "alias_b": "Bramin",
+    "text": "Time-series records emphasize Bramin as the predominant variable. Additional data indicates that this pivotal variable directly influences Quen."
+  },
+  {
+    "audit_index": 142,
+    "block_id": "TEST_0021|cellA|X001__X010",
+    "alias_a": "Elowen",
+    "alias_b": "Rolen",
+    "text": "Observed logs indicate that Elowen and Rolen co-occur consistently via a shared upstream factor."
+  },
+  {
+    "audit_index": 143,
+    "block_id": "TEST_0026|cellA|X003__X005",
+    "alias_a": "Isora",
+    "alias_b": "Caelor",
+    "text": "Diagnostic analyses identify Caelor as the operative origin. Empirical findings show that this source directly induces alterations in Isora."
+  },
+  {
+    "audit_index": 144,
+    "block_id": "TEST_0006|cellA|X002__X006",
+    "alias_a": "Orin",
+    "alias_b": "Davor",
+    "text": "Report A suggests that Davor influences Orin, but Report B offers opposing evidence disputing any direct connection between the two, thus leaving the claim unresolved."
+  },
+  {
+    "audit_index": 145,
+    "block_id": "TEST_0050|cellA|X001__X003",
+    "alias_a": "Elowen",
+    "alias_b": "Bramin",
+    "text": "Initial explorations suggest that Elowen might control Bramin, although this hypothesis has yet to be verified."
+  },
+  {
+    "audit_index": 146,
+    "block_id": "TEST_0053|cellA|X002__X014",
+    "alias_a": "Talin",
+    "alias_b": "Liora",
+    "text": "Researchers speculate that Talin could affect Liora, although empirical confirmation is still lacking."
+  },
+  {
+    "audit_index": 147,
+    "block_id": "TEST_0031|cellA|X003__X010",
+    "alias_a": "Maren",
+    "alias_b": "Rolen",
+    "text": "Statistical logs suggest that Maren's behavior correlates with Rolen's through an indirect association rooted in shared contextual factors."
+  },
+  {
+    "audit_index": 148,
+    "block_id": "TEST_0072|cellB|X004__X019",
+    "alias_a": "Talin",
+    "alias_b": "Jorik",
+    "text": "Upstream shifts in Jorik directly cause changes in Talin."
+  },
+  {
+    "audit_index": 149,
+    "block_id": "TEST_0057|cellA|X001__X008",
+    "alias_a": "Kaelen",
+    "alias_b": "Bramin",
+    "text": "Researchers speculate that Bramin could affect Kaelen, although empirical confirmation is still lacking."
+  },
+  {
+    "audit_index": 150,
+    "block_id": "TEST_0057|cellA|X007__X011",
+    "alias_a": "Isora",
+    "alias_b": "Talin",
+    "text": "Research memos suggest that Isora might influence Talin, though this remains speculative."
+  }
+]
