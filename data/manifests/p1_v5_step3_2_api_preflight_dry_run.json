@@ -1,0 +1,480 @@
+{
+  "mode": "DRY_RUN_ZERO_API",
+  "cohort": "DEV",
+  "openai_target_model": "gpt-5.4-mini-2026-03-17",
+  "openai_reasoning_effort": "medium",
+  "scene_count": 5,
+  "total_calls_planned_per_provider": 10,
+  "scenes": [
+    {
+      "scene_id": "DEV_0002",
+      "stratum_id": "8_10",
+      "node_count": 10,
+      "text_block_count": 6,
+      "union_pair_count": 15,
+      "p1_prompt_chars": 1749,
+      "llm_only_prompt_chars": 1283,
+      "p1_prompt": "You are extracting direct causal directions strictly from the empirical text passage below.\nFor EACH candidate variable pair (P01..PK) listed below:\n- Output 'A_TO_B' ONLY if the passage explicitly supports a direct causal effect from A to B.\n- Output 'B_TO_A' ONLY if the passage explicitly supports a direct causal effect from B to A.\n- Output 'ABSTAIN' if evidence for the pair is negated/retracted, hypothetical/speculative/unconfirmed, purely correlational/indirect/confounded, contradictory/unresolved across sources, or absent.\n- Provide an integer confidence_tier from 1 (lowest) to 5 (highest).\nReturn every candidate pair_id once using the required JSON schema.\n\nPassage:\n- Corrected records now state that Perrin never directly influences Davor, reversing the previous claim.\n- Empirical evidence shows that Garrick directly influences Elowen's behavior.\n- A revised audit disproves the notion that Perrin directly influences Orin, confirming their actions are not causally linked.\n- Upstream shifts in Garrick directly result in changes to Aethel.\n- Direct intervention by Caelor leads to observable changes in Orin.\n- Team Alpha asserts that Elowen governs Caelor, whereas Team Beta presents conflicting observations that dispute this claim, leaving the disagreement unresolved.\n\nCandidate Pairs:\n- P01: A = Aethel, B = Quen\n- P02: A = Caelor, B = Elowen\n- P03: A = Garrick, B = Perrin\n- P04: A = Caelor, B = Orin\n- P05: A = Perrin, B = Davor\n- P06: A = Garrick, B = Elowen\n- P07: A = Garrick, B = Davor\n- P08: A = Garrick, B = Jorik\n- P09: A = Orin, B = Davor\n- P10: A = Jorik, B = Kaelen\n- P11: A = Elowen, B = Kaelen\n- P12: A = Aethel, B = Garrick\n- P13: A = Perrin, B = Orin\n- P14: A = Jorik, B = Davor\n- P15: A = Jorik, B = Perrin\n",
+      "llm_only_prompt": "You are identifying direct causal edges among the named system variables strictly from the text passage below.\nVariables: Aethel, Caelor, Davor, Elowen, Garrick, Jorik, Kaelen, Orin, Perrin, Quen\nRules:\n- Output a directed edge {cause, effect, confidence_tier} ONLY if the passage explicitly supports a direct causal effect.\n- Abstain (omit the pair) if the claim is negated/retracted, hypothetical/unconfirmed, correlational/indirect/confounded, contradictory/unresolved, or absent.\n- Output at most one directed edge per unordered pair (no self-loops or cycles) using exact variable names above.\n- Assign integer confidence_tier from 1 (lowest) to 5 (highest).\n\nPassage:\n- Corrected records now state that Perrin never directly influences Davor, reversing the previous claim.\n- Empirical evidence shows that Garrick directly influences Elowen's behavior.\n- A revised audit disproves the notion that Perrin directly influences Orin, confirming their actions are not causally linked.\n- Upstream shifts in Garrick directly result in changes to Aethel.\n- Direct intervention by Caelor leads to observable changes in Orin.\n- Team Alpha asserts that Elowen governs Caelor, whereas Team Beta presents conflicting observations that dispute this claim, leaving the disagreement unresolved.\n",
+      "p1_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "predictions"
+        ],
+        "properties": {
+          "predictions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "pair_id",
+                "direction",
+                "confidence_tier"
+              ],
+              "properties": {
+                "pair_id": {
+                  "type": "string"
+                },
+                "direction": {
+                  "type": "string",
+                  "enum": [
+                    "A_TO_B",
+                    "B_TO_A",
+                    "ABSTAIN"
+                  ]
+                },
+                "confidence_tier": {
+                  "type": "integer",
+                  "enum": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "llm_only_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "edges"
+        ],
+        "properties": {
+          "edges": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "cause",
+                "effect",
+                "confidence_tier"
+              ],
+              "properties": {
+                "cause": {
+                  "type": "string"
+                },
+                "effect": {
+                  "type": "string"
+                },
+                "confidence_tier": {
+                  "type": "integer",
+                  "enum": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "scene_id": "DEV_0010",
+      "stratum_id": "11_13",
+      "node_count": 12,
+      "text_block_count": 10,
+      "union_pair_count": 16,
+      "p1_prompt_chars": 2111,
+      "llm_only_prompt_chars": 1641,
+      "p1_prompt": "You are extracting direct causal directions strictly from the empirical text passage below.\nFor EACH candidate variable pair (P01..PK) listed below:\n- Output 'A_TO_B' ONLY if the passage explicitly supports a direct causal effect from A to B.\n- Output 'B_TO_A' ONLY if the passage explicitly supports a direct causal effect from B to A.\n- Output 'ABSTAIN' if evidence for the pair is negated/retracted, hypothetical/speculative/unconfirmed, purely correlational/indirect/confounded, contradictory/unresolved across sources, or absent.\n- Provide an integer confidence_tier from 1 (lowest) to 5 (highest).\nReturn every candidate pair_id once using the required JSON schema.\n\nPassage:\n- Upstream shifts in Isora directly lead to changes in Falen.\n- Observed changes in Bramin correlate with Quen through an indirect upstream mechanism.\n- Modifying Liora directly influences Falen's behavior.\n- Team Alpha asserts that Perrin controls Jorik, whereas Team Beta offers conflicting observations that dispute any such control, leaving the disagreement unresolved.\n- Exploratory analyses suggest that Perrin might control Orin, although this hypothesis has yet to be verified.\n- A revised audit refutes the notion that Perrin directly influences Liora, confirming there is no such direct effect.\n- Researchers speculate that Garrick could affect Kaelen, although empirical confirmation is still lacking.\n- Intervening on Orin directly influences Kaelen's behavior.\n- Researchers speculate that Perrin could affect Garrick, although empirical confirmation is still lacking.\n- Empirical records show that Isora directly influences Nolan's behavior.\n\nCandidate Pairs:\n- P01: A = Bramin, B = Quen\n- P02: A = Garrick, B = Kaelen\n- P03: A = Isora, B = Nolan\n- P04: A = Garrick, B = Perrin\n- P05: A = Perrin, B = Orin\n- P06: A = Jorik, B = Perrin\n- P07: A = Falen, B = Isora\n- P08: A = Isora, B = Quen\n- P09: A = Isora, B = Perrin\n- P10: A = Perrin, B = Liora\n- P11: A = Falen, B = Liora\n- P12: A = Bramin, B = Orin\n- P13: A = Kaelen, B = Orin\n- P14: A = Jorik, B = Isora\n- P15: A = Quen, B = Maren\n- P16: A = Liora, B = Maren\n",
+      "llm_only_prompt": "You are identifying direct causal edges among the named system variables strictly from the text passage below.\nVariables: Bramin, Falen, Garrick, Isora, Jorik, Kaelen, Liora, Maren, Nolan, Orin, Perrin, Quen\nRules:\n- Output a directed edge {cause, effect, confidence_tier} ONLY if the passage explicitly supports a direct causal effect.\n- Abstain (omit the pair) if the claim is negated/retracted, hypothetical/unconfirmed, correlational/indirect/confounded, contradictory/unresolved, or absent.\n- Output at most one directed edge per unordered pair (no self-loops or cycles) using exact variable names above.\n- Assign integer confidence_tier from 1 (lowest) to 5 (highest).\n\nPassage:\n- Upstream shifts in Isora directly lead to changes in Falen.\n- Observed changes in Bramin correlate with Quen through an indirect upstream mechanism.\n- Modifying Liora directly influences Falen's behavior.\n- Team Alpha asserts that Perrin controls Jorik, whereas Team Beta offers conflicting observations that dispute any such control, leaving the disagreement unresolved.\n- Exploratory analyses suggest that Perrin might control Orin, although this hypothesis has yet to be verified.\n- A revised audit refutes the notion that Perrin directly influences Liora, confirming there is no such direct effect.\n- Researchers speculate that Garrick could affect Kaelen, although empirical confirmation is still lacking.\n- Intervening on Orin directly influences Kaelen's behavior.\n- Researchers speculate that Perrin could affect Garrick, although empirical confirmation is still lacking.\n- Empirical records show that Isora directly influences Nolan's behavior.\n",
+      "p1_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "predictions"
+        ],
+        "properties": {
+          "predictions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "pair_id",
+                "direction",
+                "confidence_tier"
+              ],
+              "properties": {
+                "pair_id": {
+                  "type": "string"
+                },
+                "direction": {
+                  "type": "string",
+                  "enum": [
+                    "A_TO_B",
+                    "B_TO_A",
+                    "ABSTAIN"
+                  ]
+                },
+                "confidence_tier": {
+                  "type": "integer",
+                  "enum": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "llm_only_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "edges"
+        ],
+        "properties": {
+          "edges": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "cause",
+                "effect",
+                "confidence_tier"
+              ],
+              "properties": {
+                "cause": {
+                  "type": "string"
+                },
+                "effect": {
+                  "type": "string"
+                },
+                "confidence_tier": {
+                  "type": "integer",
+                  "enum": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "scene_id": "DEV_0020",
+      "stratum_id": "14_16",
+      "node_count": 14,
+      "text_block_count": 14,
+      "union_pair_count": 17,
+      "p1_prompt_chars": 3037,
+      "llm_only_prompt_chars": 2545,
+      "p1_prompt": "You are extracting direct causal directions strictly from the empirical text passage below.\nFor EACH candidate variable pair (P01..PK) listed below:\n- Output 'A_TO_B' ONLY if the passage explicitly supports a direct causal effect from A to B.\n- Output 'B_TO_A' ONLY if the passage explicitly supports a direct causal effect from B to A.\n- Output 'ABSTAIN' if evidence for the pair is negated/retracted, hypothetical/speculative/unconfirmed, purely correlational/indirect/confounded, contradictory/unresolved across sources, or absent.\n- Provide an integer confidence_tier from 1 (lowest) to 5 (highest).\nReturn every candidate pair_id once using the required JSON schema.\n\nPassage:\n- Diagnostic analyses identify Soren as the proactive origin. Empirical evidence shows that this source directly induces alterations in Talin.\n- Ablation tests confirm that Perrin does not affect Quen, thereby rejecting the suggested direct causal relationship.\n- Research memos suggest that a connection between Talin and Perrin remains unconfirmed, with the possibility that Talin might influence Perrin still being considered speculative.\n- A speculative hypothesis proposes that Caelor might influence Kaelen, though the connection remains unverified.\n- Initial explorations suggest that Perrin might control Jorik, though this remains unverified.\n- Diagnostic analyses identify Aethel as the operative origin. Empirical evidence shows that this source directly induces alterations in Bramin.\n- Corrected records now state that Aethel does not directly influence Falen, contradicting the previous claim.\n- Primary lab records indicate that Aethel influences Jorik. Yet, secondary teams offer conflicting data that dispute this connection, leaving the issue unresolved.\n- Survey summaries indicate that Aethel is indirectly related to Caelor, with both variables correlating through an underlying unmeasured factor.\n- Team Alpha asserts that Falen controls Perrin, while Team Beta offers opposing observations that dispute this claim, leaving the disagreement unresolved.\n- Research memos suggest that a connection between Bramin and Orin remains unconfirmed, with the possibility that Bramin might influence Orin.\n- Recorded levels of Aethel correlate with Talin because both are influenced indirectly by a shared unmeasured factor.\n- Fluctuations in Aethel often coincide with changes in Soren through an indirect and mediated process.\n- Changes in Aethel tend to occur before fluctuations in Maren through an indirect and mediated pathway.\n\nCandidate Pairs:\n- P01: A = Talin, B = Aethel\n- P02: A = Falen, B = Aethel\n- P03: A = Bramin, B = Jorik\n- P04: A = Talin, B = Perrin\n- P05: A = Quen, B = Perrin\n- P06: A = Falen, B = Perrin\n- P07: A = Aethel, B = Maren\n- P08: A = Aethel, B = Caelor\n- P09: A = Aethel, B = Jorik\n- P10: A = Aethel, B = Isora\n- P11: A = Bramin, B = Orin\n- P12: A = Aethel, B = Soren\n- P13: A = Bramin, B = Aethel\n- P14: A = Davor, B = Soren\n- P15: A = Orin, B = Soren\n- P16: A = Kaelen, B = Caelor\n- P17: A = Perrin, B = Jorik\n",
+      "llm_only_prompt": "You are identifying direct causal edges among the named system variables strictly from the text passage below.\nVariables: Aethel, Bramin, Caelor, Davor, Falen, Isora, Jorik, Kaelen, Maren, Orin, Perrin, Quen, Soren, Talin\nRules:\n- Output a directed edge {cause, effect, confidence_tier} ONLY if the passage explicitly supports a direct causal effect.\n- Abstain (omit the pair) if the claim is negated/retracted, hypothetical/unconfirmed, correlational/indirect/confounded, contradictory/unresolved, or absent.\n- Output at most one directed edge per unordered pair (no self-loops or cycles) using exact variable names above.\n- Assign integer confidence_tier from 1 (lowest) to 5 (highest).\n\nPassage:\n- Diagnostic analyses identify Soren as the proactive origin. Empirical evidence shows that this source directly induces alterations in Talin.\n- Ablation tests confirm that Perrin does not affect Quen, thereby rejecting the suggested direct causal relationship.\n- Research memos suggest that a connection between Talin and Perrin remains unconfirmed, with the possibility that Talin might influence Perrin still being considered speculative.\n- A speculative hypothesis proposes that Caelor might influence Kaelen, though the connection remains unverified.\n- Initial explorations suggest that Perrin might control Jorik, though this remains unverified.\n- Diagnostic analyses identify Aethel as the operative origin. Empirical evidence shows that this source directly induces alterations in Bramin.\n- Corrected records now state that Aethel does not directly influence Falen, contradicting the previous claim.\n- Primary lab records indicate that Aethel influences Jorik. Yet, secondary teams offer conflicting data that dispute this connection, leaving the issue unresolved.\n- Survey summaries indicate that Aethel is indirectly related to Caelor, with both variables correlating through an underlying unmeasured factor.\n- Team Alpha asserts that Falen controls Perrin, while Team Beta offers opposing observations that dispute this claim, leaving the disagreement unresolved.\n- Research memos suggest that a connection between Bramin and Orin remains unconfirmed, with the possibility that Bramin might influence Orin.\n- Recorded levels of Aethel correlate with Talin because both are influenced indirectly by a shared unmeasured factor.\n- Fluctuations in Aethel often coincide with changes in Soren through an indirect and mediated process.\n- Changes in Aethel tend to occur before fluctuations in Maren through an indirect and mediated pathway.\n",
+      "p1_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "predictions"
+        ],
+        "properties": {
+          "predictions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "pair_id",
+                "direction",
+                "confidence_tier"
+              ],
+              "properties": {
+                "pair_id": {
+                  "type": "string"
+                },
+                "direction": {
+                  "type": "string",
+                  "enum": [
+                    "A_TO_B",
+                    "B_TO_A",
+                    "ABSTAIN"
+                  ]
+                },
+                "confidence_tier": {
+                  "type": "integer",
+                  "enum": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "llm_only_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "edges"
+        ],
+        "properties": {
+          "edges": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "cause",
+                "effect",
+                "confidence_tier"
+              ],
+              "properties": {
+                "cause": {
+                  "type": "string"
+                },
+                "effect": {
+                  "type": "string"
+                },
+                "confidence_tier": {
+                  "type": "integer",
+                  "enum": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "scene_id": "DEV_0030",
+      "stratum_id": "17_20",
+      "node_count": 17,
+      "text_block_count": 11,
+      "union_pair_count": 20,
+      "p1_prompt_chars": 2729,
+      "llm_only_prompt_chars": 2184,
+      "p1_prompt": "You are extracting direct causal directions strictly from the empirical text passage below.\nFor EACH candidate variable pair (P01..PK) listed below:\n- Output 'A_TO_B' ONLY if the passage explicitly supports a direct causal effect from A to B.\n- Output 'B_TO_A' ONLY if the passage explicitly supports a direct causal effect from B to A.\n- Output 'ABSTAIN' if evidence for the pair is negated/retracted, hypothetical/speculative/unconfirmed, purely correlational/indirect/confounded, contradictory/unresolved across sources, or absent.\n- Provide an integer confidence_tier from 1 (lowest) to 5 (highest).\nReturn every candidate pair_id once using the required JSON schema.\n\nPassage:\n- One audit asserts that Halon influences Isora, while another audit presents opposing findings that completely disagree, leaving the disagreement unresolved.\n- Survey summaries indicate that Liora's presence is correlated with Talin's, mediated through a latent confounding factor.\n- Replication analysis excludes a direct connection between Talin and Nolan, indicating that Talin does not trigger Nolan.\n- Diagnostic analyses identify Liora as the operational origin. Empirical evidence shows that this source directly initiates changes in Rolen.\n- Upstream shifts in Falen directly cause changes in Kaelen.\n- Diagnostic analyses identify Liora as the active origin. Empirical observations show that this source directly induces changes in Maren.\n- Team Alpha asserts that Falen oversees Liora, while Team Beta offers conflicting observations that dispute this claim, leaving the disagreement unresolved.\n- Report A suggests that Halon influences Bramin, but Report B offers conflicting evidence that disputes this link, thus leaving the claim unresolved.\n- Study I posits that Halon influences Kaelen, whereas Study II offers conflicting data that challenges this connection, leaving the disagreement unresolved.\n- Exploratory reviews suggest that Garrick could potentially influence Quen, although this hypothesis has yet to be tested.\n- Survey summaries indicate that Elowen and Quen show indirect connections, correlating only through a latent confounder.\n\nCandidate Pairs:\n- P01: A = Soren, B = Talin\n- P02: A = Rolen, B = Halon\n- P03: A = Jorik, B = Falen\n- P04: A = Davor, B = Rolen\n- P05: A = Quen, B = Garrick\n- P06: A = Liora, B = Rolen\n- P07: A = Garrick, B = Isora\n- P08: A = Maren, B = Liora\n- P09: A = Liora, B = Falen\n- P10: A = Davor, B = Perrin\n- P11: A = Nolan, B = Talin\n- P12: A = Kaelen, B = Falen\n- P13: A = Isora, B = Halon\n- P14: A = Quen, B = Nolan\n- P15: A = Elowen, B = Soren\n- P16: A = Bramin, B = Halon\n- P17: A = Quen, B = Elowen\n- P18: A = Kaelen, B = Halon\n- P19: A = Liora, B = Talin\n- P20: A = Davor, B = Jorik\n",
+      "llm_only_prompt": "You are identifying direct causal edges among the named system variables strictly from the text passage below.\nVariables: Bramin, Davor, Elowen, Falen, Garrick, Halon, Isora, Jorik, Kaelen, Liora, Maren, Nolan, Perrin, Quen, Rolen, Soren, Talin\nRules:\n- Output a directed edge {cause, effect, confidence_tier} ONLY if the passage explicitly supports a direct causal effect.\n- Abstain (omit the pair) if the claim is negated/retracted, hypothetical/unconfirmed, correlational/indirect/confounded, contradictory/unresolved, or absent.\n- Output at most one directed edge per unordered pair (no self-loops or cycles) using exact variable names above.\n- Assign integer confidence_tier from 1 (lowest) to 5 (highest).\n\nPassage:\n- One audit asserts that Halon influences Isora, while another audit presents opposing findings that completely disagree, leaving the disagreement unresolved.\n- Survey summaries indicate that Liora's presence is correlated with Talin's, mediated through a latent confounding factor.\n- Replication analysis excludes a direct connection between Talin and Nolan, indicating that Talin does not trigger Nolan.\n- Diagnostic analyses identify Liora as the operational origin. Empirical evidence shows that this source directly initiates changes in Rolen.\n- Upstream shifts in Falen directly cause changes in Kaelen.\n- Diagnostic analyses identify Liora as the active origin. Empirical observations show that this source directly induces changes in Maren.\n- Team Alpha asserts that Falen oversees Liora, while Team Beta offers conflicting observations that dispute this claim, leaving the disagreement unresolved.\n- Report A suggests that Halon influences Bramin, but Report B offers conflicting evidence that disputes this link, thus leaving the claim unresolved.\n- Study I posits that Halon influences Kaelen, whereas Study II offers conflicting data that challenges this connection, leaving the disagreement unresolved.\n- Exploratory reviews suggest that Garrick could potentially influence Quen, although this hypothesis has yet to be tested.\n- Survey summaries indicate that Elowen and Quen show indirect connections, correlating only through a latent confounder.\n",
+      "p1_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "predictions"
+        ],
+        "properties": {
+          "predictions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "pair_id",
+                "direction",
+                "confidence_tier"
+              ],
+              "properties": {
+                "pair_id": {
+                  "type": "string"
+                },
+                "direction": {
+                  "type": "string",
+                  "enum": [
+                    "A_TO_B",
+                    "B_TO_A",
+                    "ABSTAIN"
+                  ]
+                },
+                "confidence_tier": {
+                  "type": "integer",
+                  "enum": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "llm_only_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "edges"
+        ],
+        "properties": {
+          "edges": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "cause",
+                "effect",
+                "confidence_tier"
+              ],
+              "properties": {
+                "cause": {
+                  "type": "string"
+                },
+                "effect": {
+                  "type": "string"
+                },
+                "confidence_tier": {
+                  "type": "integer",
+                  "enum": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "scene_id": "DEV_0004",
+      "stratum_id": "8_10",
+      "node_count": 10,
+      "text_block_count": 6,
+      "union_pair_count": 13,
+      "p1_prompt_chars": 1877,
+      "llm_only_prompt_chars": 1474,
+      "p1_prompt": "You are extracting direct causal directions strictly from the empirical text passage below.\nFor EACH candidate variable pair (P01..PK) listed below:\n- Output 'A_TO_B' ONLY if the passage explicitly supports a direct causal effect from A to B.\n- Output 'B_TO_A' ONLY if the passage explicitly supports a direct causal effect from B to A.\n- Output 'ABSTAIN' if evidence for the pair is negated/retracted, hypothetical/speculative/unconfirmed, purely correlational/indirect/confounded, contradictory/unresolved across sources, or absent.\n- Provide an integer confidence_tier from 1 (lowest) to 5 (highest).\nReturn every candidate pair_id once using the required JSON schema.\n\nPassage:\n- One audit asserts that Aethel influences Talin, whereas another audit presents contrary findings that dispute any such connection between Aethel and Talin, leaving the disagreement unresolved.\n- Team Alpha asserts that Caelor controls Orin, whereas Team Beta provides contradictory evidence on their relationship, leaving the discrepancy unresolved.\n- Measurable shifts in Talin are directly caused by Caelor.\n- Research memos suggest that Aethel might influence Elowen, though this remains unconfirmed.\n- Study I proposes that Elowen influences Garrick, whereas Study II offers conflicting evidence that questions any direct connection between Elowen and Garrick, leaving the discrepancy unresolved.\n- Observed logs indicate that Aethel and Falen co-occur consistently via a shared upstream factor.\n\nCandidate Pairs:\n- P01: A = Soren, B = Halon\n- P02: A = Talin, B = Davor\n- P03: A = Orin, B = Caelor\n- P04: A = Orin, B = Talin\n- P05: A = Aethel, B = Caelor\n- P06: A = Aethel, B = Talin\n- P07: A = Orin, B = Elowen\n- P08: A = Aethel, B = Falen\n- P09: A = Garrick, B = Elowen\n- P10: A = Aethel, B = Elowen\n- P11: A = Caelor, B = Halon\n- P12: A = Talin, B = Caelor\n- P13: A = Caelor, B = Soren\n",
+      "llm_only_prompt": "You are identifying direct causal edges among the named system variables strictly from the text passage below.\nVariables: Aethel, Caelor, Davor, Elowen, Falen, Garrick, Halon, Orin, Soren, Talin\nRules:\n- Output a directed edge {cause, effect, confidence_tier} ONLY if the passage explicitly supports a direct causal effect.\n- Abstain (omit the pair) if the claim is negated/retracted, hypothetical/unconfirmed, correlational/indirect/confounded, contradictory/unresolved, or absent.\n- Output at most one directed edge per unordered pair (no self-loops or cycles) using exact variable names above.\n- Assign integer confidence_tier from 1 (lowest) to 5 (highest).\n\nPassage:\n- One audit asserts that Aethel influences Talin, whereas another audit presents contrary findings that dispute any such connection between Aethel and Talin, leaving the disagreement unresolved.\n- Team Alpha asserts that Caelor controls Orin, whereas Team Beta provides contradictory evidence on their relationship, leaving the discrepancy unresolved.\n- Measurable shifts in Talin are directly caused by Caelor.\n- Research memos suggest that Aethel might influence Elowen, though this remains unconfirmed.\n- Study I proposes that Elowen influences Garrick, whereas Study II offers conflicting evidence that questions any direct connection between Elowen and Garrick, leaving the discrepancy unresolved.\n- Observed logs indicate that Aethel and Falen co-occur consistently via a shared upstream factor.\n",
+      "p1_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "predictions"
+        ],
+        "properties": {
+          "predictions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "pair_id",
+                "direction",
+                "confidence_tier"
+              ],
+              "properties": {
+                "pair_id": {
+                  "type": "string"
+                },
+                "direction": {
+                  "type": "string",
+                  "enum": [
+                    "A_TO_B",
+                    "B_TO_A",
+                    "ABSTAIN"
+                  ]
+                },
+                "confidence_tier": {
+                  "type": "integer",
+                  "enum": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "llm_only_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "edges"
+        ],
+        "properties": {
+          "edges": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "cause",
+                "effect",
+                "confidence_tier"
+              ],
+              "properties": {
+                "cause": {
+                  "type": "string"
+                },
+                "effect": {
+                  "type": "string"
+                },
+                "confidence_tier": {
+                  "type": "integer",
+                  "enum": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "provider": "openai",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "provider_route": null,
+  "zdr": null,
+  "data_collection": null,
+  "calls": [
+    {
+      "scene_id": "DEV_0002",
+      "node_count": 10,
+      "method": "P1",
+      "provider": "openai",
+      "model_requested": "gpt-5.4-mini-2026-03-17",
+      "model_returned": "gpt-5.4-mini-2026-03-17",
+      "provider_used": null,
+      "status": "completed",
+      "request_id": "req_2c396dfb5d3b41c3bf50b9dafc443211",
+      "tier1_valid": true,
+      "tier1_errors": [],
+      "candidate_count": 3,
+      "usage": {
+        "input_tokens": 584,
+        "output_tokens": 1098,
+        "total_tokens": 1682,
+        "reasoning_tokens": 806
+      },
+      "cost_usd": 0.005379,
+      "raw_text": "{\"predictions\":[{\"pair_id\":\"P01\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P02\",\"direction\":\"ABSTAIN\",\"confidence_tier\":3},{\"pair_id\":\"P03\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P04\",\"direction\":\"A_TO_B\",\"confidence_tier\":5},{\"pair_id\":\"P05\",\"direction\":\"ABSTAIN\",\"confidence_tier\":5},{\"pair_id\":\"P06\",\"direction\":\"A_TO_B\",\"confidence_tier\":5},{\"pair_id\":\"P07\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P08\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P09\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P10\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P11\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P12\",\"direction\":\"B_TO_A\",\"confidence_tier\":5},{\"pair_id\":\"P13\",\"direction\":\"ABSTAIN\",\"confidence_tier\":5},{\"pair_id\":\"P14\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P15\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1}]}"
+    },
+    {
+      "scene_id": "DEV_0002",
+      "node_count": 10,
+      "method": "LLM-only",
+      "provider": "openai",
+      "model_requested": "gpt-5.4-mini-2026-03-17",
+      "model_returned": "gpt-5.4-mini-2026-03-17",
+      "provider_used": null,
+      "status": "completed",
+      "request_id": "req_0c333fc2941a49279e8f4a34bf48a025",
+      "tier1_valid": true,
+      "tier1_errors": [],
+      "candidate_count": 3,
+      "usage": {
+        "input_tokens": 359,
+        "output_tokens": 203,
+        "total_tokens": 562,
+        "reasoning_tokens": 129
+      },
+      "cost_usd": 0.00118275,
+      "raw_text": "{\"edges\":[{\"cause\":\"Garrick\",\"effect\":\"Elowen\",\"confidence_tier\":5},{\"cause\":\"Garrick\",\"effect\":\"Aethel\",\"confidence_tier\":5},{\"cause\":\"Caelor\",\"effect\":\"Orin\",\"confidence_tier\":5}]}"
+    },
+    {
+      "scene_id": "DEV_0010",
+      "node_count": 12,
+      "method": "P1",
+      "provider": "openai",
+      "model_requested": "gpt-5.4-mini-2026-03-17",
+      "model_returned": "gpt-5.4-mini-2026-03-17",
+      "provider_used": null,
+      "status": "completed",
+      "request_id": "req_7e2071ad72574e38a6720f94a149c018",
+      "tier1_valid": true,
+      "tier1_errors": [],
+      "candidate_count": 4,
+      "usage": {
+        "input_tokens": 654,
+        "output_tokens": 1453,
+        "total_tokens": 2107,
+        "reasoning_tokens": 1143
+      },
+      "cost_usd": 0.007029,
+      "raw_text": "{\"predictions\":[{\"pair_id\":\"P01\",\"direction\":\"ABSTAIN\",\"confidence_tier\":4},{\"pair_id\":\"P02\",\"direction\":\"ABSTAIN\",\"confidence_tier\":4},{\"pair_id\":\"P03\",\"direction\":\"A_TO_B\",\"confidence_tier\":5},{\"pair_id\":\"P04\",\"direction\":\"ABSTAIN\",\"confidence_tier\":4},{\"pair_id\":\"P05\",\"direction\":\"ABSTAIN\",\"confidence_tier\":4},{\"pair_id\":\"P06\",\"direction\":\"ABSTAIN\",\"confidence_tier\":4},{\"pair_id\":\"P07\",\"direction\":\"B_TO_A\",\"confidence_tier\":5},{\"pair_id\":\"P08\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P09\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P10\",\"direction\":\"ABSTAIN\",\"confidence_tier\":5},{\"pair_id\":\"P11\",\"direction\":\"B_TO_A\",\"confidence_tier\":5},{\"pair_id\":\"P12\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P13\",\"direction\":\"B_TO_A\",\"confidence_tier\":5},{\"pair_id\":\"P14\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P15\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P16\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1}]}"
+    },
+    {
+      "scene_id": "DEV_0010",
+      "node_count": 12,
+      "method": "LLM-only",
+      "provider": "openai",
+      "model_requested": "gpt-5.4-mini-2026-03-17",
+      "model_returned": "gpt-5.4-mini-2026-03-17",
+      "provider_used": null,
+      "status": "completed",
+      "request_id": "req_b9700f940a89435381eaf0185a56e379",
+      "tier1_valid": true,
+      "tier1_errors": [],
+      "candidate_count": 4,
+      "usage": {
+        "input_tokens": 426,
+        "output_tokens": 326,
+        "total_tokens": 752,
+        "reasoning_tokens": 240
+      },
+      "cost_usd": 0.0017865,
+      "raw_text": "{\"edges\":[{\"cause\":\"Isora\",\"effect\":\"Falen\",\"confidence_tier\":5},{\"cause\":\"Liora\",\"effect\":\"Falen\",\"confidence_tier\":5},{\"cause\":\"Orin\",\"effect\":\"Kaelen\",\"confidence_tier\":5},{\"cause\":\"Isora\",\"effect\":\"Nolan\",\"confidence_tier\":5}]}"
+    },
+    {
+      "scene_id": "DEV_0020",
+      "node_count": 14,
+      "method": "P1",
+      "provider": "openai",
+      "model_requested": "gpt-5.4-mini-2026-03-17",
+      "model_returned": "gpt-5.4-mini-2026-03-17",
+      "provider_used": null,
+      "status": "completed",
+      "request_id": "req_fe3fc77f21e94d1f9d127d827a4284cc",
+      "tier1_valid": true,
+      "tier1_errors": [],
+      "candidate_count": 1,
+      "usage": {
+        "input_tokens": 847,
+        "output_tokens": 1362,
+        "total_tokens": 2209,
+        "reasoning_tokens": 1034
+      },
+      "cost_usd": 0.00676425,
+      "raw_text": "{\"predictions\":[{\"pair_id\":\"P01\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P02\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P03\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P04\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P05\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P06\",\"direction\":\"ABSTAIN\",\"confidence_tier\":2},{\"pair_id\":\"P07\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P08\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P09\",\"direction\":\"ABSTAIN\",\"confidence_tier\":2},{\"pair_id\":\"P10\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P11\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P12\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P13\",\"direction\":\"B_TO_A\",\"confidence_tier\":5},{\"pair_id\":\"P14\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P15\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P16\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P17\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1}]}"
+    },
+    {
+      "scene_id": "DEV_0020",
+      "node_count": 14,
+      "method": "LLM-only",
+      "provider": "openai",
+      "model_requested": "gpt-5.4-mini-2026-03-17",
+      "model_returned": "gpt-5.4-mini-2026-03-17",
+      "provider_used": null,
+      "status": "completed",
+      "request_id": "req_47d5e2b24e4a453eab9744457dd40d65",
+      "tier1_valid": true,
+      "tier1_errors": [],
+      "candidate_count": 2,
+      "usage": {
+        "input_tokens": 603,
+        "output_tokens": 382,
+        "total_tokens": 985,
+        "reasoning_tokens": 327
+      },
+      "cost_usd": 0.00217125,
+      "raw_text": "{\"edges\":[{\"cause\":\"Soren\",\"effect\":\"Talin\",\"confidence_tier\":5},{\"cause\":\"Aethel\",\"effect\":\"Bramin\",\"confidence_tier\":5}]}"
+    },
+    {
+      "scene_id": "DEV_0030",
+      "node_count": 17,
+      "method": "P1",
+      "provider": "openai",
+      "model_requested": "gpt-5.4-mini-2026-03-17",
+      "model_returned": "gpt-5.4-mini-2026-03-17",
+      "provider_used": null,
+      "status": "completed",
+      "request_id": "req_63ee7981149e4bdcb2ca343030a47116",
+      "tier1_valid": true,
+      "tier1_errors": [],
+      "candidate_count": 3,
+      "usage": {
+        "input_tokens": 797,
+        "output_tokens": 1703,
+        "total_tokens": 2500,
+        "reasoning_tokens": 1321
+      },
+      "cost_usd": 0.00826125,
+      "raw_text": "{\"predictions\":[{\"pair_id\":\"P01\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P02\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P03\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P04\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P05\",\"direction\":\"ABSTAIN\",\"confidence_tier\":4},{\"pair_id\":\"P06\",\"direction\":\"A_TO_B\",\"confidence_tier\":5},{\"pair_id\":\"P07\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P08\",\"direction\":\"B_TO_A\",\"confidence_tier\":5},{\"pair_id\":\"P09\",\"direction\":\"ABSTAIN\",\"confidence_tier\":4},{\"pair_id\":\"P10\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P11\",\"direction\":\"ABSTAIN\",\"confidence_tier\":4},{\"pair_id\":\"P12\",\"direction\":\"B_TO_A\",\"confidence_tier\":5},{\"pair_id\":\"P13\",\"direction\":\"ABSTAIN\",\"confidence_tier\":4},{\"pair_id\":\"P14\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P15\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P16\",\"direction\":\"ABSTAIN\",\"confidence_tier\":4},{\"pair_id\":\"P17\",\"direction\":\"ABSTAIN\",\"confidence_tier\":4},{\"pair_id\":\"P18\",\"direction\":\"ABSTAIN\",\"confidence_tier\":4},{\"pair_id\":\"P19\",\"direction\":\"ABSTAIN\",\"confidence_tier\":4},{\"pair_id\":\"P20\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1}]}"
+    },
+    {
+      "scene_id": "DEV_0030",
+      "node_count": 17,
+      "method": "LLM-only",
+      "provider": "openai",
+      "model_requested": "gpt-5.4-mini-2026-03-17",
+      "model_returned": "gpt-5.4-mini-2026-03-17",
+      "provider_used": null,
+      "status": "completed",
+      "request_id": "req_ac07429c470e4250b095abf7f165c3bf",
+      "tier1_valid": true,
+      "tier1_errors": [],
+      "candidate_count": 3,
+      "usage": {
+        "input_tokens": 528,
+        "output_tokens": 408,
+        "total_tokens": 936,
+        "reasoning_tokens": 338
+      },
+      "cost_usd": 0.002232,
+      "raw_text": "{\"edges\":[{\"cause\":\"Liora\",\"effect\":\"Rolen\",\"confidence_tier\":5},{\"cause\":\"Falen\",\"effect\":\"Kaelen\",\"confidence_tier\":5},{\"cause\":\"Liora\",\"effect\":\"Maren\",\"confidence_tier\":5}]}"
+    },
+    {
+      "scene_id": "DEV_0004",
+      "node_count": 10,
+      "method": "P1",
+      "provider": "openai",
+      "model_requested": "gpt-5.4-mini-2026-03-17",
+      "model_returned": "gpt-5.4-mini-2026-03-17",
+      "provider_used": null,
+      "status": "completed",
+      "request_id": "req_0bf4647b3ff44fa9bbc2cd73a4c82b53",
+      "tier1_valid": true,
+      "tier1_errors": [],
+      "candidate_count": 1,
+      "usage": {
+        "input_tokens": 591,
+        "output_tokens": 697,
+        "total_tokens": 1288,
+        "reasoning_tokens": 441
+      },
+      "cost_usd": 0.00357975,
+      "raw_text": "{\"predictions\":[{\"pair_id\":\"P01\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P02\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P03\",\"direction\":\"ABSTAIN\",\"confidence_tier\":2},{\"pair_id\":\"P04\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P05\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P06\",\"direction\":\"ABSTAIN\",\"confidence_tier\":2},{\"pair_id\":\"P07\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P08\",\"direction\":\"ABSTAIN\",\"confidence_tier\":2},{\"pair_id\":\"P09\",\"direction\":\"ABSTAIN\",\"confidence_tier\":2},{\"pair_id\":\"P10\",\"direction\":\"ABSTAIN\",\"confidence_tier\":2},{\"pair_id\":\"P11\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1},{\"pair_id\":\"P12\",\"direction\":\"B_TO_A\",\"confidence_tier\":5},{\"pair_id\":\"P13\",\"direction\":\"ABSTAIN\",\"confidence_tier\":1}]}"
+    },
+    {
+      "scene_id": "DEV_0004",
+      "node_count": 10,
+      "method": "LLM-only",
+      "provider": "openai",
+      "model_requested": "gpt-5.4-mini-2026-03-17",
+      "model_returned": "gpt-5.4-mini-2026-03-17",
+      "provider_used": null,
+      "status": "completed",
+      "request_id": "req_1f934dfd13e5469081274c618dd2ad37",
+      "tier1_valid": true,
+      "tier1_errors": [],
+      "candidate_count": 1,
+      "usage": {
+        "input_tokens": 395,
+        "output_tokens": 219,
+        "total_tokens": 614,
+        "reasoning_tokens": 181
+      },
+      "cost_usd": 0.00128175,
+      "raw_text": "{\"edges\":[{\"cause\":\"Caelor\",\"effect\":\"Talin\",\"confidence_tier\":5}]}"
+    }
+  ],
+  "total_cost_usd": 0.039667499999999994,
+  "openai_projection": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "reasoning_effort": "medium",
+    "rate_card_usd_per_1m": {
+      "input": 0.75,
+      "output": 4.5
+    },
+    "by_method": {
+      "P1": {
+        "count": 5.0,
+        "mean_input_tokens": 694.6,
+        "mean_output_tokens": 1262.6,
+        "mean_reasoning_tokens": 949.0,
+        "mean_total_tokens": 1957.2,
+        "mean_cost_usd": 0.00620265
+      },
+      "LLM-only": {
+        "count": 5.0,
+        "mean_input_tokens": 462.2,
+        "mean_output_tokens": 307.6,
+        "mean_reasoning_tokens": 243.0,
+        "mean_total_tokens": 769.8,
+        "mean_cost_usd": 0.0017308499999999997
+      }
+    },
+    "projections": {
+      "dev_40_x_3": {
+        "calls": 240,
+        "projected_tokens": 327240.0,
+        "projected_cost_usd": 0.95202,
+        "fits_daily_free_cap": true
+      },
+      "test_80_x_2_m1": {
+        "calls": 320,
+        "projected_tokens": 436320.0,
+        "projected_cost_usd": 1.2693599999999998,
+        "fits_1_day_free_cap": true,
+        "fits_reserve_18_usd": true
+      },
+      "test_80_x_2_m2": {
+        "calls": 640,
+        "projected_tokens": 872640.0,
+        "projected_cost_usd": 2.5387199999999996,
+        "fits_1_day_free_cap": true,
+        "fits_reserve_18_usd": true
+      },
+      "test_80_x_2_m3": {
+        "calls": 960,
+        "projected_tokens": 1308960.0,
+        "projected_cost_usd": 3.80808,
+        "fits_1_day_free_cap": true,
+        "fits_reserve_18_usd": true
+      }
+    }
+  }
+}
