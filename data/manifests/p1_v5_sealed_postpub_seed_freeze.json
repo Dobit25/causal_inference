@@ -1,0 +1,69 @@
+{
+  "avg_degree": 2.5,
+  "canonical_topology_sha256": "32081931f278a59af9da6b56559ceeb3b027513fb80a58cccad2a79d032b4e1f",
+  "cell_a_summary": {
+    "by_node_stratum": {
+      "11_13": {
+        "absent": 119,
+        "association_indirect": 30,
+        "direct_paraphrase_passive": 30,
+        "hypothesis": 30,
+        "internal_conflict": 30,
+        "multisentence": 30,
+        "negation_retraction": 30
+      },
+      "14_16": {
+        "absent": 151,
+        "association_indirect": 38,
+        "direct_paraphrase_passive": 38,
+        "hypothesis": 38,
+        "internal_conflict": 38,
+        "multisentence": 38,
+        "negation_retraction": 38
+      },
+      "17_20": {
+        "absent": 184,
+        "association_indirect": 46,
+        "direct_paraphrase_passive": 46,
+        "hypothesis": 46,
+        "internal_conflict": 46,
+        "multisentence": 46,
+        "negation_retraction": 46
+      },
+      "8_10": {
+        "absent": 87,
+        "association_indirect": 22,
+        "direct_paraphrase_passive": 22,
+        "hypothesis": 22,
+        "internal_conflict": 22,
+        "multisentence": 22,
+        "negation_retraction": 22
+      }
+    },
+    "pooled_counts": {
+      "absent": 541,
+      "association_indirect": 136,
+      "direct_paraphrase_passive": 136,
+      "hypothesis": 136,
+      "internal_conflict": 136,
+      "multisentence": 136,
+      "negation_retraction": 136
+    },
+    "supported_edges": 272,
+    "supported_fraction": 0.20044215180545322,
+    "text_bearing_edges": 816,
+    "text_coverage_fraction": 0.6013264554163597,
+    "total_reference_edges": 1357
+  },
+  "cell_b_eligible_counts": {
+    "GT-i": 80,
+    "GT-ii": 70,
+    "GT-iii": 80
+  },
+  "cohort": "SEALED_POSTPUB",
+  "disjoint_from_dev_and_test": true,
+  "never_transmitted_to_external_api": true,
+  "scene_count": 80,
+  "scenes_per_stratum": 20,
+  "seed_namespace": "P1V5_POSTPUB_SEALED_SEED_20261209"
+}
