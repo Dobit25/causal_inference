@@ -1,0 +1,38 @@
+{
+  "amendment_stage": "POST_DEV_PRE_TEST",
+  "downloaded_verification_dir": "D:\\Downloads\\OSF_downloads\\0912",
+  "git_amendment_commit": "e595fc635d5911c7d9eaf5ca1990ded57290bb86",
+  "git_runners_commit": "b990ef9eaa6f6d4b10092f848085f06b8a434cdc",
+  "git_tag_name": "p1v5-v5.6-postdev-amendment",
+  "osf_datacite_file_url": "https://osf.io/8qe97",
+  "osf_datacite_sha256": "9b144628ec06b13542c993de798cfd1ae1059133f36ae60eae2105b597db3862",
+  "osf_registration_doi": "10.17605/OSF.IO/G5FXJ",
+  "osf_registration_url": "https://osf.io/g5fxj/",
+  "registered_date": "2026-12-09",
+  "verified_files": [
+    {
+      "byte_match": true,
+      "bytes": 15191,
+      "path": "reports/paper/p1_v5_osf_post_dev_amendment.md",
+      "sha256": "609cdc455c69db48eb94b84f03dc41ef478695fb2b1ac7690a425eae6aaa7f0f"
+    },
+    {
+      "byte_match": true,
+      "bytes": 5850,
+      "path": "data/manifests/p1_v5_post_dev_amendment_freeze.json",
+      "sha256": "a6c0d8e51fb62d35738e42e6ce044350ac7a6f08f2d9c35b51699a1fdeae9cbe"
+    },
+    {
+      "byte_match": true,
+      "bytes": 3017,
+      "path": "data/manifests/p1_v5_post_dev_amendment_freeze.sha256",
+      "sha256": "c8a4038d0c9e9df6484594bf4ebfd68511e42f92c14d65b900197c6db592736f"
+    },
+    {
+      "byte_match": true,
+      "bytes": 1978,
+      "path": "data/manifests/p1_v5_sealed_postpub_seed_freeze.json",
+      "sha256": "842ad19405577404719ae850546e4f5d700913763129256ddc508e281066a1f0"
+    }
+  ]
+}
