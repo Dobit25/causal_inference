@@ -187,6 +187,7 @@ def _run_llm_as_prior_fits(
                     fit_cache[dedup_key] = {
                         "directed": sorted([list(e) for e in cpdag.directed]),
                         "undirected": sorted([list(p) for p in cpdag.undirected]),
+                        "omitted_required_edges": sorted([list(e) for e in req_edges if e not in cpdag.directed]),
                         "elapsed_s": elapsed,
                     }
                 rec = {
@@ -202,8 +203,13 @@ def _run_llm_as_prior_fits(
     return {
         "m_star": m_star,
         "scenes": len(stats),
+        "total_rows": len(existing),
         "unique_cohort_thresholds": list(unique_labels),
         "new_boss_fits_executed": total_boss_runs,
+        "total_omitted_required_edges": {
+            "unique_fits": sum(len(v["omitted_required_edges"]) for v in fit_cache.values()),
+            "all_rows": sum(len(r.get("omitted_required_edges", [])) for r in existing.values()),
+        },
         "out_jsonl": str(out_jsonl_path),
         "out_sha256": sha256_file(out_jsonl_path),
     }
@@ -337,3 +343,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

@@ -515,8 +515,10 @@ class TetradP1V5Runner:
         searcher.setKnowledge(knowledge)
         graph = self._parse_cpdag(scene.dag.nodes, searcher.search(ds, self._boss_params()))
         for u, v in req:
-            if (u, v) not in graph.directed:
-                raise RuntimeError(f"Prior-BOSS omitted required edge {(u, v)}")
+            if (v, u) in graph.directed:
+                raise RuntimeError(f"Prior-BOSS reversed required edge {(u, v)}")
+            if _canon_pair(u, v) in graph.undirected:
+                raise RuntimeError(f"Prior-BOSS left required edge undirected {(u, v)}")
         return graph, time.perf_counter() - t0
 
 

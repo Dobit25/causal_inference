@@ -1,0 +1,4762 @@
+{
+  "cell_A": {
+    "compelled_confirmed": 33,
+    "per_scene": {
+      "TEST_0000": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "PROCESSING_UNCERTAIN",
+          "X002__X004": "PROCESSING_UNCERTAIN",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0001": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "PROCESSING_UNCERTAIN",
+          "X005__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X009": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0002": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0003": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "PROCESSING_UNCERTAIN",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "PROCESSING_UNCERTAIN",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0004": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X004",
+            "X001"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "DIRECTED",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0005": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X000",
+            "X003"
+          ]
+        ],
+        "published_count": 1,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X003": "DIRECTED",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "PROCESSING_UNCERTAIN",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0006": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "PROCESSING_UNCERTAIN",
+          "X002__X006": "PROCESSING_UNCERTAIN",
+          "X002__X008": "PROCESSING_UNCERTAIN",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0007": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "PROCESSING_UNCERTAIN",
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X008": "DIRECTED",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0008": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X006",
+            "X007"
+          ]
+        ],
+        "published_count": 1,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "PROCESSING_UNCERTAIN",
+          "X001__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "DIRECTED",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0009": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0010": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X008",
+            "X003"
+          ],
+          [
+            "X008",
+            "X004"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "PROCESSING_UNCERTAIN",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "PROCESSING_UNCERTAIN",
+          "X003__X008": "DIRECTED",
+          "X004__X005": "PROCESSING_UNCERTAIN",
+          "X004__X008": "DIRECTED",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0011": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0012": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X007",
+            "X004"
+          ]
+        ],
+        "published_count": 1,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X007": "DIRECTED",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0013": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "PROCESSING_UNCERTAIN",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0014": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "PROCESSING_UNCERTAIN",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0015": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X005",
+            "X001"
+          ]
+        ],
+        "published_count": 1,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "DIRECTED",
+          "X001__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "PROCESSING_UNCERTAIN",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "PROCESSING_UNCERTAIN"
+        }
+      },
+      "TEST_0016": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "PROCESSING_UNCERTAIN",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "PROCESSING_UNCERTAIN",
+          "X002__X007": "PROCESSING_UNCERTAIN",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0017": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X004": "PROCESSING_UNCERTAIN",
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0018": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "PROCESSING_UNCERTAIN",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0019": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X005": "PROCESSING_UNCERTAIN",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "PROCESSING_UNCERTAIN",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0020": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X003",
+            "X010"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "PROCESSING_UNCERTAIN",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X010": "DIRECTED",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X009": "PROCESSING_UNCERTAIN",
+          "X008__X010": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0021": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X000",
+            "X004"
+          ]
+        ],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X011",
+            "X005"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X004": "DIRECTED",
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "PROCESSING_UNCERTAIN",
+          "X001__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X007": "PROCESSING_UNCERTAIN",
+          "X005__X011": "DIRECTED",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X011": "PROCESSING_UNCERTAIN"
+        }
+      },
+      "TEST_0022": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X010": "PROCESSING_UNCERTAIN",
+          "X009__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X012": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0023": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X001",
+            "X003"
+          ]
+        ],
+        "published_count": 1,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "PROCESSING_UNCERTAIN",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "DIRECTED",
+          "X001__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "PROCESSING_UNCERTAIN",
+          "X010__X011": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0024": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X012",
+            "X001"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X012": "DIRECTED",
+          "X002__X009": "PROCESSING_UNCERTAIN",
+          "X002__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X010": "PROCESSING_UNCERTAIN",
+          "X008__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X012": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0025": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "PROCESSING_UNCERTAIN",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0026": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X003",
+            "X007"
+          ]
+        ],
+        "published_count": 1,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "PROCESSING_UNCERTAIN",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "PROCESSING_UNCERTAIN",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "DIRECTED",
+          "X004__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X010": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0027": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "PROCESSING_UNCERTAIN",
+          "X001__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0028": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "PROCESSING_UNCERTAIN",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X011": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0029": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "PROCESSING_UNCERTAIN",
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "PROCESSING_UNCERTAIN",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X010": "PROCESSING_UNCERTAIN",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X010": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0030": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "PROCESSING_UNCERTAIN",
+          "X001__X011": "PROCESSING_UNCERTAIN",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X010": "PROCESSING_UNCERTAIN"
+        }
+      },
+      "TEST_0031": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X010": "PROCESSING_UNCERTAIN",
+          "X008__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X011": "PROCESSING_UNCERTAIN"
+        }
+      },
+      "TEST_0032": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X010": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0033": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "PROCESSING_UNCERTAIN",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X011": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0034": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X011": "PROCESSING_UNCERTAIN",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X008": "PROCESSING_UNCERTAIN",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X011": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0035": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X005",
+            "X006"
+          ],
+          [
+            "X008",
+            "X010"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X001": "PROCESSING_UNCERTAIN",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "PROCESSING_UNCERTAIN",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "PROCESSING_UNCERTAIN",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "DIRECTED",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X010": "DIRECTED",
+          "X009__X011": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0036": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X007",
+            "X010"
+          ]
+        ],
+        "published_count": 1,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "PROCESSING_UNCERTAIN",
+          "X003__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X010": "DIRECTED",
+          "X009__X010": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0037": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X009",
+            "X001"
+          ]
+        ],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X007",
+            "X009"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "DIRECTED",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "DIRECTED"
+        }
+      },
+      "TEST_0038": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X006",
+            "X004"
+          ]
+        ],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X003",
+            "X005"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "DIRECTED",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "DIRECTED",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X010": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0039": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X000",
+            "X002"
+          ]
+        ],
+        "published_count": 1,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "DIRECTED",
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "PROCESSING_UNCERTAIN",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X011": "PROCESSING_UNCERTAIN",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X010": "PROCESSING_UNCERTAIN",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X010": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0040": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X013": "PROCESSING_UNCERTAIN",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X011": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0041": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X014__X015": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0042": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X012",
+            "X001"
+          ]
+        ],
+        "published_count": 1,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X012": "DIRECTED",
+          "X001__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "PROCESSING_UNCERTAIN",
+          "X005__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "PROCESSING_UNCERTAIN",
+          "X010__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X013": "PROCESSING_UNCERTAIN"
+        }
+      },
+      "TEST_0043": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X011",
+            "X001"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X011": "DIRECTED",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "PROCESSING_UNCERTAIN",
+          "X002__X009": "PROCESSING_UNCERTAIN",
+          "X002__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "PROCESSING_UNCERTAIN",
+          "X003__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X014": "PROCESSING_UNCERTAIN",
+          "X010__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X013": "PROCESSING_UNCERTAIN"
+        }
+      },
+      "TEST_0044": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X001",
+            "X007"
+          ],
+          [
+            "X013",
+            "X008"
+          ]
+        ],
+        "published_count": 2,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "DIRECTED",
+          "X001__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X013": "DIRECTED",
+          "X010__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X014": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0045": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X012",
+            "X014"
+          ]
+        ],
+        "published_count": 1,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X014": "DIRECTED"
+        }
+      },
+      "TEST_0046": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X001",
+            "X007"
+          ],
+          [
+            "X007",
+            "X005"
+          ]
+        ],
+        "published_count": 3,
+        "published_undirected": [
+          [
+            "X002",
+            "X012"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "DIRECTED",
+          "X001__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "PROCESSING_UNCERTAIN",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X012": "DIRECTED",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "DIRECTED",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0047": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X008",
+            "X011"
+          ],
+          [
+            "X010",
+            "X006"
+          ]
+        ],
+        "published_count": 2,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X010": "PROCESSING_UNCERTAIN",
+          "X004__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "PROCESSING_UNCERTAIN",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X010": "DIRECTED",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X011": "DIRECTED"
+        }
+      },
+      "TEST_0048": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X012",
+            "X003"
+          ]
+        ],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X009",
+            "X010"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "PROCESSING_UNCERTAIN",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X012": "DIRECTED",
+          "X003__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X010": "DIRECTED",
+          "X009__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X015": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0049": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "PROCESSING_UNCERTAIN",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X012": "PROCESSING_UNCERTAIN",
+          "X013__X014": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0050": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X001",
+            "X004"
+          ],
+          [
+            "X014",
+            "X005"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "DIRECTED",
+          "X001__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "PROCESSING_UNCERTAIN",
+          "X002__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X014": "DIRECTED",
+          "X007__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X014": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0051": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X008",
+            "X014"
+          ]
+        ],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X012",
+            "X015"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X012": "PROCESSING_UNCERTAIN",
+          "X006__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X011": "PROCESSING_UNCERTAIN",
+          "X008__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X013": "PROCESSING_UNCERTAIN",
+          "X008__X014": "DIRECTED",
+          "X009__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X015": "DIRECTED",
+          "X013__X015": "PROCESSING_UNCERTAIN"
+        }
+      },
+      "TEST_0052": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X010",
+            "X003"
+          ]
+        ],
+        "published_count": 1,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X013": "PROCESSING_UNCERTAIN",
+          "X001__X002": "PROCESSING_UNCERTAIN",
+          "X001__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X011": "PROCESSING_UNCERTAIN",
+          "X003__X006": "PROCESSING_UNCERTAIN",
+          "X003__X010": "DIRECTED",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X013": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0053": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "PROCESSING_UNCERTAIN",
+          "X006__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X014": "PROCESSING_UNCERTAIN",
+          "X009__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X014": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0054": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X013",
+            "X011"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X011": "PROCESSING_UNCERTAIN",
+          "X002__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X013": "DIRECTED"
+        }
+      },
+      "TEST_0055": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X005",
+            "X013"
+          ],
+          [
+            "X007",
+            "X014"
+          ]
+        ],
+        "published_count": 2,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "PROCESSING_UNCERTAIN",
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "PROCESSING_UNCERTAIN",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "PROCESSING_UNCERTAIN",
+          "X004__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X013": "DIRECTED",
+          "X005__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X014": "DIRECTED",
+          "X009__X012": "PROCESSING_UNCERTAIN",
+          "X009__X014": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0056": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "PROCESSING_UNCERTAIN",
+          "X003__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X013": "PROCESSING_UNCERTAIN",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X013": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0057": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X012",
+            "X013"
+          ]
+        ],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X012",
+            "X008"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X011": "PROCESSING_UNCERTAIN",
+          "X001__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "PROCESSING_UNCERTAIN",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X010": "PROCESSING_UNCERTAIN",
+          "X004__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X012": "DIRECTED",
+          "X008__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X013": "DIRECTED"
+        }
+      },
+      "TEST_0058": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "PROCESSING_UNCERTAIN",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "PROCESSING_UNCERTAIN",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X014": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0059": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X010": "PROCESSING_UNCERTAIN",
+          "X008__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X012": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0060": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "PROCESSING_UNCERTAIN",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X017": "PROCESSING_UNCERTAIN",
+          "X013__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X019": "PROCESSING_UNCERTAIN",
+          "X016__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X016__X019": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0061": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X012": "DIRECTED",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "PROCESSING_UNCERTAIN",
+          "X009__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X014__X016": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0062": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X001",
+            "X004"
+          ],
+          [
+            "X011",
+            "X010"
+          ],
+          [
+            "X012",
+            "X004"
+          ],
+          [
+            "X012",
+            "X008"
+          ]
+        ],
+        "published_count": 4,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "DIRECTED",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X011": "DIRECTED",
+          "X001__X015": "PROCESSING_UNCERTAIN",
+          "X002__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X012": "DIRECTED",
+          "X005__X009": "PROCESSING_UNCERTAIN",
+          "X005__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X012": "DIRECTED",
+          "X009__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X011": "DIRECTED",
+          "X010__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X016__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X017__X019": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0063": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X017": "PROCESSING_UNCERTAIN",
+          "X005__X010": "PROCESSING_UNCERTAIN",
+          "X005__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X016__X017": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0064": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X015",
+            "X010"
+          ]
+        ],
+        "published_count": 1,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X014": "PROCESSING_UNCERTAIN",
+          "X010__X015": "DIRECTED",
+          "X011__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X016": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0065": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X012": "PROCESSING_UNCERTAIN",
+          "X000__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "PROCESSING_UNCERTAIN",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X013": "PROCESSING_UNCERTAIN",
+          "X011__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X016": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0066": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X013": "PROCESSING_UNCERTAIN",
+          "X003__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X012": "PROCESSING_UNCERTAIN",
+          "X005__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X018": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0067": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "PROCESSING_UNCERTAIN",
+          "X001__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X014": "PROCESSING_UNCERTAIN",
+          "X006__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X017": "PROCESSING_UNCERTAIN",
+          "X009__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X014__X017": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0068": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X001",
+            "X005"
+          ]
+        ],
+        "published_count": 1,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X003": "PROCESSING_UNCERTAIN",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "DIRECTED",
+          "X001__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X014__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X016": "PROCESSING_UNCERTAIN"
+        }
+      },
+      "TEST_0069": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X017": "PROCESSING_UNCERTAIN",
+          "X001__X018": "PROCESSING_UNCERTAIN",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X014__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X016__X017": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0070": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X004": "PROCESSING_UNCERTAIN",
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X017": "PROCESSING_UNCERTAIN",
+          "X007__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X014__X017": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0071": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X002",
+            "X013"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X013": "DIRECTED",
+          "X002__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X010": "PROCESSING_UNCERTAIN",
+          "X003__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "PROCESSING_UNCERTAIN",
+          "X006__X015": "PROCESSING_UNCERTAIN",
+          "X007__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X014__X017": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0072": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X004",
+            "X005"
+          ]
+        ],
+        "published_count": 1,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "DIRECTED",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X019": "PROCESSING_UNCERTAIN",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X013": "PROCESSING_UNCERTAIN",
+          "X012__X015": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0073": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X003": "PROCESSING_UNCERTAIN",
+          "X000__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "PROCESSING_UNCERTAIN",
+          "X005__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X017": "PROCESSING_UNCERTAIN",
+          "X010__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X014__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X016__X018": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0074": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X014": "PROCESSING_UNCERTAIN",
+          "X015__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X019": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0075": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "PROCESSING_UNCERTAIN",
+          "X001__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X016": "PROCESSING_UNCERTAIN",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X016": "PROCESSING_UNCERTAIN",
+          "X007__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X013": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0076": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X016": "PROCESSING_UNCERTAIN",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X014": "PROCESSING_UNCERTAIN",
+          "X010__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X016": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0077": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X012": "PROCESSING_UNCERTAIN",
+          "X002__X004": "PROCESSING_UNCERTAIN",
+          "X003__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X011": "PROCESSING_UNCERTAIN",
+          "X009__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X014__X016": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0078": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X002",
+            "X011"
+          ]
+        ],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X009",
+            "X000"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X009": "DIRECTED",
+          "X000__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X011": "DIRECTED",
+          "X003__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X014": "PROCESSING_UNCERTAIN",
+          "X013__X015": "PROCESSING_UNCERTAIN",
+          "X013__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X014__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X016__X017": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0079": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "PROCESSING_UNCERTAIN",
+          "X000__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "PROCESSING_UNCERTAIN",
+          "X007__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X012": "PROCESSING_UNCERTAIN",
+          "X009__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X013": "PROCESSING_UNCERTAIN"
+        }
+      }
+    },
+    "total_errors": 0,
+    "total_published": 53,
+    "undirected_accepted": 20
+  },
+  "cell_B": {
+    "compelled_confirmed": 27,
+    "per_scene": {
+      "TEST_0000": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "PROCESSING_UNCERTAIN",
+          "X002__X004": "PROCESSING_UNCERTAIN",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0001": {
+        "errors": 1,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X009",
+            "X004"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X003": "DIRECTED",
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "DIRECTED",
+          "X005__X008": "PROCESSING_UNCERTAIN",
+          "X005__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X009": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0002": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X004": "DIRECTED",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "DIRECTED",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0003": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "DIRECTED",
+          "X001__X002": "DIRECTED",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "DIRECTED",
+          "X003__X004": "PROCESSING_UNCERTAIN",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0004": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "DIRECTED",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0005": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X003": "DIRECTED",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "DIRECTED",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0006": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "PROCESSING_UNCERTAIN",
+          "X002__X006": "PROCESSING_UNCERTAIN",
+          "X002__X008": "DIRECTED",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0007": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "PROCESSING_UNCERTAIN",
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0008": {
+        "errors": 2,
+        "published_compelled": [
+          [
+            "X006",
+            "X007"
+          ]
+        ],
+        "published_count": 3,
+        "published_undirected": [
+          [
+            "X001",
+            "X004"
+          ],
+          [
+            "X004",
+            "X009"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "DIRECTED",
+          "X001__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "DIRECTED",
+          "X002__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "DIRECTED",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "DIRECTED",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0009": {
+        "errors": 1,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X003",
+            "X000"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X003": "DIRECTED",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0010": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X008",
+            "X003"
+          ],
+          [
+            "X008",
+            "X004"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "DIRECTED",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "PROCESSING_UNCERTAIN",
+          "X003__X008": "DIRECTED",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "DIRECTED",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0011": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0012": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0013": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "PROCESSING_UNCERTAIN",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0014": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "DIRECTED",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0015": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "PROCESSING_UNCERTAIN"
+        }
+      },
+      "TEST_0016": {
+        "errors": 1,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X001",
+            "X007"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "PROCESSING_UNCERTAIN",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "DIRECTED",
+          "X002__X003": "PROCESSING_UNCERTAIN",
+          "X002__X007": "DIRECTED",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0017": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X004": "PROCESSING_UNCERTAIN",
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0018": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "DIRECTED",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0019": {
+        "errors": 1,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X000",
+            "X005"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X005": "DIRECTED",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0020": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X003",
+            "X010"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "PROCESSING_UNCERTAIN",
+          "X001__X004": "DIRECTED",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X010": "DIRECTED",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X009": "DIRECTED",
+          "X008__X010": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0021": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X011",
+            "X005"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "PROCESSING_UNCERTAIN",
+          "X001__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "DIRECTED",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X011": "PROCESSING_UNCERTAIN"
+        }
+      },
+      "TEST_0022": {
+        "errors": 2,
+        "published_compelled": [
+          [
+            "X010",
+            "X007"
+          ]
+        ],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X004",
+            "X010"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X010": "DIRECTED",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X010": "DIRECTED",
+          "X009__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X012": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0023": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "PROCESSING_UNCERTAIN",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "DIRECTED",
+          "X001__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "PROCESSING_UNCERTAIN",
+          "X010__X011": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0024": {
+        "errors": 1,
+        "published_compelled": [],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X011",
+            "X006"
+          ],
+          [
+            "X012",
+            "X001"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X012": "DIRECTED",
+          "X002__X009": "PROCESSING_UNCERTAIN",
+          "X002__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X011": "DIRECTED",
+          "X007__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X010": "DIRECTED",
+          "X008__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X012": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0025": {
+        "errors": 1,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X009",
+            "X001"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "DIRECTED",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "PROCESSING_UNCERTAIN",
+          "X004__X005": "DIRECTED",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0026": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X003",
+            "X007"
+          ]
+        ],
+        "published_count": 1,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "PROCESSING_UNCERTAIN",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "DIRECTED",
+          "X004__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X010": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0027": {
+        "errors": 2,
+        "published_compelled": [],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X001",
+            "X007"
+          ],
+          [
+            "X009",
+            "X000"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "DIRECTED",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "DIRECTED",
+          "X001__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0028": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "DIRECTED",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X011": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0029": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "PROCESSING_UNCERTAIN",
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X005": "DIRECTED",
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "DIRECTED",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X010": "PROCESSING_UNCERTAIN",
+          "X005__X006": "DIRECTED",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X010": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0030": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "PROCESSING_UNCERTAIN",
+          "X001__X011": "PROCESSING_UNCERTAIN",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "DIRECTED",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X010": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0031": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X010": "DIRECTED",
+          "X003__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "DIRECTED",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X010": "PROCESSING_UNCERTAIN",
+          "X008__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X011": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0032": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "DIRECTED",
+          "X001__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X010": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0033": {
+        "errors": 1,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X006",
+            "X004"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "DIRECTED",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X011": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0034": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X011": "PROCESSING_UNCERTAIN",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X008": "PROCESSING_UNCERTAIN",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X011": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0035": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X005",
+            "X006"
+          ],
+          [
+            "X008",
+            "X010"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "PROCESSING_UNCERTAIN",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "DIRECTED",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X010": "DIRECTED",
+          "X009__X011": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0036": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X007",
+            "X010"
+          ]
+        ],
+        "published_count": 1,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "DIRECTED",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "PROCESSING_UNCERTAIN",
+          "X003__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "DIRECTED",
+          "X007__X010": "DIRECTED",
+          "X009__X010": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0037": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X009",
+            "X001"
+          ]
+        ],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X007",
+            "X009"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "DIRECTED",
+          "X001__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "DIRECTED",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "DIRECTED"
+        }
+      },
+      "TEST_0038": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X006",
+            "X004"
+          ]
+        ],
+        "published_count": 1,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "DIRECTED",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X010": "DIRECTED",
+          "X008__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X010": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0039": {
+        "errors": 1,
+        "published_compelled": [
+          [
+            "X000",
+            "X002"
+          ]
+        ],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X004",
+            "X011"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X002": "DIRECTED",
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "PROCESSING_UNCERTAIN",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X011": "DIRECTED",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X010": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0040": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "DIRECTED",
+          "X002__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X013": "PROCESSING_UNCERTAIN",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X011": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0041": {
+        "errors": 1,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X008",
+            "X013"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X013": "DIRECTED",
+          "X009__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X014__X015": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0042": {
+        "errors": 1,
+        "published_compelled": [
+          [
+            "X012",
+            "X001"
+          ]
+        ],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X004",
+            "X009"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X012": "DIRECTED",
+          "X001__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "DIRECTED",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "PROCESSING_UNCERTAIN",
+          "X005__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "PROCESSING_UNCERTAIN",
+          "X010__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X013": "PROCESSING_UNCERTAIN"
+        }
+      },
+      "TEST_0043": {
+        "errors": 1,
+        "published_compelled": [],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X000",
+            "X014"
+          ],
+          [
+            "X011",
+            "X001"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X014": "DIRECTED",
+          "X001__X011": "DIRECTED",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "PROCESSING_UNCERTAIN",
+          "X002__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "PROCESSING_UNCERTAIN",
+          "X003__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X014": "PROCESSING_UNCERTAIN",
+          "X010__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X013": "PROCESSING_UNCERTAIN"
+        }
+      },
+      "TEST_0044": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X001",
+            "X007"
+          ],
+          [
+            "X013",
+            "X008"
+          ]
+        ],
+        "published_count": 2,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X014": "DIRECTED",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "DIRECTED",
+          "X001__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X013": "DIRECTED",
+          "X010__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X014": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0045": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X012",
+            "X014"
+          ]
+        ],
+        "published_count": 1,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X014": "DIRECTED"
+        }
+      },
+      "TEST_0046": {
+        "errors": 2,
+        "published_compelled": [
+          [
+            "X001",
+            "X007"
+          ],
+          [
+            "X007",
+            "X005"
+          ]
+        ],
+        "published_count": 5,
+        "published_undirected": [
+          [
+            "X002",
+            "X012"
+          ],
+          [
+            "X003",
+            "X002"
+          ],
+          [
+            "X011",
+            "X003"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "DIRECTED",
+          "X001__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "DIRECTED",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X012": "DIRECTED",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X011": "DIRECTED",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "DIRECTED",
+          "X007__X008": "DIRECTED",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0047": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X010",
+            "X006"
+          ]
+        ],
+        "published_count": 1,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "PROCESSING_UNCERTAIN",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X010": "DIRECTED",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X011": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0048": {
+        "errors": 2,
+        "published_compelled": [
+          [
+            "X012",
+            "X003"
+          ]
+        ],
+        "published_count": 4,
+        "published_undirected": [
+          [
+            "X005",
+            "X013"
+          ],
+          [
+            "X009",
+            "X010"
+          ],
+          [
+            "X014",
+            "X005"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "PROCESSING_UNCERTAIN",
+          "X002__X008": "DIRECTED",
+          "X002__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X012": "DIRECTED",
+          "X003__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X013": "DIRECTED",
+          "X005__X014": "DIRECTED",
+          "X006__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X010": "DIRECTED",
+          "X009__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X015": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0049": {
+        "errors": 1,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X012",
+            "X011"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "PROCESSING_UNCERTAIN",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X012": "DIRECTED",
+          "X013__X014": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0050": {
+        "errors": 1,
+        "published_compelled": [],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X004",
+            "X001"
+          ],
+          [
+            "X014",
+            "X005"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "DIRECTED",
+          "X001__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "PROCESSING_UNCERTAIN",
+          "X002__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X014": "DIRECTED",
+          "X007__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X014": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0051": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X008",
+            "X014"
+          ]
+        ],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X012",
+            "X015"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X012": "PROCESSING_UNCERTAIN",
+          "X006__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X011": "PROCESSING_UNCERTAIN",
+          "X008__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X013": "PROCESSING_UNCERTAIN",
+          "X008__X014": "DIRECTED",
+          "X009__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X015": "DIRECTED",
+          "X013__X015": "PROCESSING_UNCERTAIN"
+        }
+      },
+      "TEST_0052": {
+        "errors": 1,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X002",
+            "X011"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "PROCESSING_UNCERTAIN",
+          "X001__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X011": "DIRECTED",
+          "X003__X006": "PROCESSING_UNCERTAIN",
+          "X003__X010": "DIRECTED",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X013": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0053": {
+        "errors": 1,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X013",
+            "X003"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X013": "DIRECTED",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "PROCESSING_UNCERTAIN",
+          "X006__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X014": "PROCESSING_UNCERTAIN",
+          "X009__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X014": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0054": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X011": "PROCESSING_UNCERTAIN",
+          "X002__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X013": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0055": {
+        "errors": 1,
+        "published_compelled": [
+          [
+            "X005",
+            "X013"
+          ],
+          [
+            "X007",
+            "X014"
+          ]
+        ],
+        "published_count": 3,
+        "published_undirected": [
+          [
+            "X009",
+            "X004"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X007": "PROCESSING_UNCERTAIN",
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "PROCESSING_UNCERTAIN",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "DIRECTED",
+          "X004__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X013": "DIRECTED",
+          "X005__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X014": "DIRECTED",
+          "X009__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X014": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0056": {
+        "errors": 1,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X011",
+            "X003"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "PROCESSING_UNCERTAIN",
+          "X003__X011": "DIRECTED",
+          "X003__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X013": "PROCESSING_UNCERTAIN",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X013": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0057": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X012",
+            "X013"
+          ]
+        ],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X012",
+            "X008"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X011": "PROCESSING_UNCERTAIN",
+          "X001__X008": "DIRECTED",
+          "X001__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "PROCESSING_UNCERTAIN",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X010": "PROCESSING_UNCERTAIN",
+          "X004__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X012": "DIRECTED",
+          "X008__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X013": "DIRECTED"
+        }
+      },
+      "TEST_0058": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "PROCESSING_UNCERTAIN",
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X014": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0059": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "DIRECTED",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X010": "PROCESSING_UNCERTAIN",
+          "X008__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X012": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0060": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X017": "PROCESSING_UNCERTAIN",
+          "X013__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X019": "PROCESSING_UNCERTAIN",
+          "X016__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X016__X019": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0061": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X012": "DIRECTED",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "PROCESSING_UNCERTAIN",
+          "X009__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X014__X016": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0062": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X001",
+            "X004"
+          ],
+          [
+            "X011",
+            "X010"
+          ],
+          [
+            "X012",
+            "X004"
+          ],
+          [
+            "X012",
+            "X008"
+          ]
+        ],
+        "published_count": 4,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "DIRECTED",
+          "X001__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X011": "DIRECTED",
+          "X001__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X012": "DIRECTED",
+          "X005__X009": "PROCESSING_UNCERTAIN",
+          "X005__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X012": "DIRECTED",
+          "X009__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X011": "DIRECTED",
+          "X010__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X016__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X017__X019": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0063": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X017": "PROCESSING_UNCERTAIN",
+          "X005__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X016__X017": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0064": {
+        "errors": 1,
+        "published_compelled": [
+          [
+            "X015",
+            "X010"
+          ]
+        ],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X014",
+            "X002"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X014": "DIRECTED",
+          "X002__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X015": "DIRECTED",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X015": "DIRECTED",
+          "X011__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X016": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0065": {
+        "errors": 2,
+        "published_compelled": [],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X000",
+            "X010"
+          ],
+          [
+            "X008",
+            "X000"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X008": "DIRECTED",
+          "X000__X010": "DIRECTED",
+          "X000__X012": "PROCESSING_UNCERTAIN",
+          "X000__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "PROCESSING_UNCERTAIN",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X013": "PROCESSING_UNCERTAIN",
+          "X011__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X016": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0066": {
+        "errors": 1,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X008",
+            "X013"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X013": "DIRECTED",
+          "X002__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X013": "PROCESSING_UNCERTAIN",
+          "X003__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X012": "PROCESSING_UNCERTAIN",
+          "X005__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X013": "DIRECTED",
+          "X008__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X018": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0067": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "PROCESSING_UNCERTAIN",
+          "X001__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X014": "PROCESSING_UNCERTAIN",
+          "X006__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X014__X017": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0068": {
+        "errors": 0,
+        "published_compelled": [
+          [
+            "X001",
+            "X005"
+          ]
+        ],
+        "published_count": 1,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X003": "PROCESSING_UNCERTAIN",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X005": "DIRECTED",
+          "X001__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X014__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X016": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0069": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X015": "DIRECTED",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X018": "PROCESSING_UNCERTAIN",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X014__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X016__X017": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0070": {
+        "errors": 1,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X018",
+            "X002"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X004": "PROCESSING_UNCERTAIN",
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X018": "DIRECTED",
+          "X003__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X009": "DIRECTED",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X017": "PROCESSING_UNCERTAIN",
+          "X007__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X014__X017": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0071": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X002",
+            "X013"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X013": "DIRECTED",
+          "X002__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "PROCESSING_UNCERTAIN",
+          "X006__X015": "PROCESSING_UNCERTAIN",
+          "X007__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X014__X017": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0072": {
+        "errors": 1,
+        "published_compelled": [
+          [
+            "X004",
+            "X005"
+          ]
+        ],
+        "published_count": 2,
+        "published_undirected": [
+          [
+            "X008",
+            "X015"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X005": "DIRECTED",
+          "X004__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X015": "DIRECTED",
+          "X010__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X013": "PROCESSING_UNCERTAIN",
+          "X012__X015": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0073": {
+        "errors": 1,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X011",
+            "X016"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X003": "DIRECTED",
+          "X000__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "PROCESSING_UNCERTAIN",
+          "X005__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X017": "PROCESSING_UNCERTAIN",
+          "X010__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X016": "DIRECTED",
+          "X014__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X016__X018": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0074": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X018": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X019": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X019": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0075": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "PROCESSING_UNCERTAIN",
+          "X001__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X016": "PROCESSING_UNCERTAIN",
+          "X003__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X008": "DIRECTED",
+          "X005__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X016": "PROCESSING_UNCERTAIN",
+          "X007__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X013": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0076": {
+        "errors": 1,
+        "published_compelled": [],
+        "published_count": 1,
+        "published_undirected": [
+          [
+            "X017",
+            "X002"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X017": "DIRECTED",
+          "X003__X016": "PROCESSING_UNCERTAIN",
+          "X004__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X016": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0077": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X001": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X011": "PROCESSING_UNCERTAIN",
+          "X009__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X010__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X011__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X012__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X013__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X014__X016": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0078": {
+        "errors": 2,
+        "published_compelled": [
+          [
+            "X002",
+            "X011"
+          ]
+        ],
+        "published_count": 4,
+        "published_undirected": [
+          [
+            "X002",
+            "X009"
+          ],
+          [
+            "X003",
+            "X008"
+          ],
+          [
+            "X009",
+            "X000"
+          ]
+        ],
+        "raw_statuses": {
+          "X000__X009": "DIRECTED",
+          "X000__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X002": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X009": "DIRECTED",
+          "X002__X011": "DIRECTED",
+          "X003__X008": "DIRECTED",
+          "X003__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X005__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X010": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X014": "PROCESSING_UNCERTAIN",
+          "X013__X015": "PROCESSING_UNCERTAIN",
+          "X013__X017": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X014__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X015__X016": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X016__X017": "NO_DIRECT_DIRECTION_EVIDENCE"
+        }
+      },
+      "TEST_0079": {
+        "errors": 0,
+        "published_compelled": [],
+        "published_count": 0,
+        "published_undirected": [],
+        "raw_statuses": {
+          "X000__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X000__X010": "DIRECTED",
+          "X000__X014": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X003": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X001__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X004": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X002__X005": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X003__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X006": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X004__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X006__X007": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X007__X008": "PROCESSING_UNCERTAIN",
+          "X007__X015": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X009": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X008__X012": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X011": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X013": "NO_DIRECT_DIRECTION_EVIDENCE",
+          "X009__X016": "DIRECTED",
+          "X012__X013": "PROCESSING_UNCERTAIN"
+        }
+      }
+    },
+    "total_errors": 37,
+    "total_published": 79,
+    "undirected_accepted": 52
+  }
+}

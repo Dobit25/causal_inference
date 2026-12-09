@@ -1,0 +1,16 @@
+{
+  "model": "gpt-5.4-mini-2026-03-17",
+  "phases": {
+    "oracle": {
+      "calls": 160,
+      "cost_usd": 0.9308902499999999,
+      "sha256": "fab76788579fd4f47b678ea29214ed204fedff6d34ea7c1146e8db06f0a7e3a9"
+    },
+    "primary": {
+      "calls": 320,
+      "cost_usd": 1.354348499999999,
+      "sha256": "d8401417a29132a610b598be552d2b49f236427c7207573fede157aaac410b4a"
+    }
+  },
+  "samples": 1
+}

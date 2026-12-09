@@ -1,0 +1,17 @@
+{
+  "m_star": 1,
+  "new_boss_fits_executed": 95,
+  "out_jsonl": "D:\\Coding\\Project\\causal_inference\\data\\manifests\\p1_v5_tier1_test\\tier1_llm_as_prior_boss.jsonl",
+  "out_sha256": "4bc69d8a4a3d9f86189a8840f268dee8e43928a16da309173bf3dbeff30a072b",
+  "scenes": 80,
+  "total_omitted_required_edges": {
+    "all_rows": 19,
+    "unique_fits": 4
+  },
+  "total_rows": 400,
+  "unique_cohort_thresholds": [
+    "L1",
+    "L2",
+    "L3"
+  ]
+}
