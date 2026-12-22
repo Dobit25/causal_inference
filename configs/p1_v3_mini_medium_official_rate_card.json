@@ -1,0 +1,22 @@
+{
+  "schema_version": "fourgraph.openai_rate_card.v1",
+  "provider": "openai",
+  "model_family": "gpt-5.4-mini",
+  "service_tier": "standard_default",
+  "currency": "USD",
+  "unit": "per_1m_tokens",
+  "rates": {
+    "uncached_input": 0.75,
+    "cached_input": 0.075,
+    "output_including_reasoning": 4.5
+  },
+  "retrieved_on": "2026-09-28",
+  "source": {
+    "title": "OpenAI API Pricing",
+    "url": "https://developers.openai.com/api/docs/pricing"
+  },
+  "notes": [
+    "Responses API is not priced separately; model token rates apply.",
+    "Reasoning tokens are included in output-token billing."
+  ]
+}

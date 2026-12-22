@@ -1,0 +1,14 @@
+schema_version: fourgraph.p1_v3_cause_effect_conformance.v1
+task: P1_V3_CAUSE_EFFECT_CONTRACT_OFFLINE_CONFORMANCE
+seed: 24092026
+cases: 96
+cases_per_class: 24
+classes: [A_TO_B, B_TO_A, PROCESSING_UNCERTAIN, NO_EVIDENCE]
+prompt_variants: [P1, P2, P3, P4, P5, P6]
+live_execution_allowed: false
+api_calls_allowed: false
+artifacts:
+  suite: data/manifests/p1_v3_cause_effect_conformance.jsonl
+  audit: data/manifests/p1_v3_cause_effect_conformance_audit.json
+  prompt: prompts/p1_semantic_empirical_reliability_v3.md
+  schema: schemas/semantic_whole_graph_response_v3.schema.json

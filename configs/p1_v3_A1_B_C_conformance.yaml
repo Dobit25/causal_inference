@@ -1,0 +1,78 @@
+schema_version: fourgraph.p1_v3_A1_B_C_conformance_config.v1
+task: P1_V3_A1_B_C_OFFLINE_IMPLEMENTATION_AND_CONFORMANCE
+status: offline_execution_authorized
+
+parent:
+  protocol: configs/p1_v3_single_vs_bootstrap_comparison.yaml
+  protocol_sha256: 106DAB215D85BD6837DDB34263FF26DD05EA4AEDC35BD5D164A7099A2144C209
+  freeze_manifest: data/manifests/p1_v3_single_vs_bootstrap_protocol_freeze.json
+  freeze_manifest_sha256: 7E4B25A043B5A413B37CE8ADA7D60C5A0C5552DDD5C36144C6C63F153C156512
+
+frozen_dependencies:
+  prompt: prompts/p1_semantic_empirical_reliability_v3.md
+  prompt_sha256: 1C0D049C3F12B467D747943D9C9973FD8C1AFE2DE0CB1A564D48EB44D47D3ADD
+  response_schema: schemas/semantic_whole_graph_response_v3.schema.json
+  response_schema_sha256: EDE791ACC7BC95D5FDF345B5571CE14E5FB9A4188451B48722850F56B49F63D4
+  bootstrap_conformance_audit: data/manifests/p1_v3_bootstrap_boss_conformance_audit.json
+  bootstrap_conformance_audit_sha256: 2E9B54AC6F46A0DF9844374B900D3CFD445E14B844F49F8677481218E368042B
+  semantic_veto_conformance_audit: data/manifests/p1_v3_semantic_veto_conformance_audit.json
+  semantic_veto_conformance_audit_sha256: D079C38CFBD72017B2523F2342A1D1A890367CCDC59FADDBC062F95E44EB027F
+
+suite:
+  seed: 31011
+  synthetic_cases: 30
+  node_counts: [3, 4, 5]
+  bootstrap_threshold_candidates_per_case: 15
+  expected_candidate_slots: 450
+  expected_invalid_candidate_slots: 30
+  expected_valid_C_branches: 420
+  expected_A1_branches: 30
+  expected_B_branches: 30
+  invalid_mutations: 36
+  semantic_patterns:
+    - very_high_A_certified
+    - high_B_certified
+    - medium_A_review
+    - uncertain_A
+    - conflict
+    - very_high_A_sensitivity
+
+gates:
+  production_reference_union_agreement: 30
+  production_reference_A1_agreement: 30
+  production_reference_B_agreement: 30
+  production_reference_C_agreement: 420
+  common_B_C_cache_identity: 420
+  A1_B_single_parent_identity: 30
+  comparison_isolation_passes: 30
+  coverage_denominator_checks: 450
+  invalid_mutations_rejected: 36
+  byte_exact_replay: true
+
+contracts:
+  comparison_output: schemas/p1_v3_A1_B_C_comparison_v1.schema.json
+
+outputs:
+  cases: data/manifests/p1_v3_A1_B_C_conformance.jsonl
+  invalid: data/manifests/p1_v3_A1_B_C_invalid.jsonl
+  audit: data/manifests/p1_v3_A1_B_C_conformance_audit.json
+  report: reports/p1_v3_A1_B_C_conformance.md
+
+evidence_boundary:
+  synthetic_graphs_and_votes_only: true
+  cohort_scenes_generated: 0
+  observations_loaded: false
+  single_boss_executions: 0
+  bootstrap_boss_executions: 0
+  semantic_api_calls: 0
+  historical_results_modified: false
+  final_holdout_accessed: false
+
+authorization_after_pass:
+  next_action: P1_V3_COHORT_GENERATOR_AND_EXACT_SPLIT_FREEZE_OFFLINE
+  cohort_generation_authorized: false
+  boss_execution_authorized: false
+  bootstrap_execution_authorized: false
+  semantic_api_calls_authorized: false
+  final_holdout_access_authorized: false
+

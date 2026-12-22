@@ -1,0 +1,40 @@
+{"error":"role namespace mismatch","fixture_id":"SPLITINVALID000","fixture_type":"wrong_namespace","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"node_count targets do not sum to role size","fixture_id":"SPLITINVALID001","fixture_type":"target_sum","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"duplicate or invalid study ID","fixture_id":"SPLITINVALID002","fixture_type":"duplicate_identity","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"identity is not an unmaterialized plan record","fixture_id":"SPLITINVALID003","fixture_type":"materialized_scene","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"component seeds must be globally unique integers","fixture_id":"SPLITINVALID004","fixture_type":"duplicate_component_seed","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"unknown successor role","fixture_id":"SPLITINVALID005","fixture_type":"unknown_role","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"target dimensions mismatch","fixture_id":"SPLITINVALID006","fixture_type":"missing_target_dimension","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"duplicate or invalid story instance","fixture_id":"SPLITINVALID007","fixture_type":"duplicate_story_instance","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"role namespace mismatch","fixture_id":"SPLITINVALID008","fixture_type":"wrong_namespace","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"node_count targets do not sum to role size","fixture_id":"SPLITINVALID009","fixture_type":"target_sum","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"duplicate or invalid study ID","fixture_id":"SPLITINVALID010","fixture_type":"duplicate_identity","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"identity is not an unmaterialized plan record","fixture_id":"SPLITINVALID011","fixture_type":"materialized_scene","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"component seeds must be globally unique integers","fixture_id":"SPLITINVALID012","fixture_type":"duplicate_component_seed","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"unknown successor role","fixture_id":"SPLITINVALID013","fixture_type":"unknown_role","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"target dimensions mismatch","fixture_id":"SPLITINVALID014","fixture_type":"missing_target_dimension","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"duplicate or invalid story instance","fixture_id":"SPLITINVALID015","fixture_type":"duplicate_story_instance","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"role namespace mismatch","fixture_id":"SPLITINVALID016","fixture_type":"wrong_namespace","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"node_count targets do not sum to role size","fixture_id":"SPLITINVALID017","fixture_type":"target_sum","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"duplicate or invalid study ID","fixture_id":"SPLITINVALID018","fixture_type":"duplicate_identity","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"identity is not an unmaterialized plan record","fixture_id":"SPLITINVALID019","fixture_type":"materialized_scene","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"component seeds must be globally unique integers","fixture_id":"SPLITINVALID020","fixture_type":"duplicate_component_seed","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"unknown successor role","fixture_id":"SPLITINVALID021","fixture_type":"unknown_role","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"target dimensions mismatch","fixture_id":"SPLITINVALID022","fixture_type":"missing_target_dimension","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"duplicate or invalid story instance","fixture_id":"SPLITINVALID023","fixture_type":"duplicate_story_instance","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"role namespace mismatch","fixture_id":"SPLITINVALID024","fixture_type":"wrong_namespace","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"node_count targets do not sum to role size","fixture_id":"SPLITINVALID025","fixture_type":"target_sum","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"duplicate or invalid study ID","fixture_id":"SPLITINVALID026","fixture_type":"duplicate_identity","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"identity is not an unmaterialized plan record","fixture_id":"SPLITINVALID027","fixture_type":"materialized_scene","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"component seeds must be globally unique integers","fixture_id":"SPLITINVALID028","fixture_type":"duplicate_component_seed","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"unknown successor role","fixture_id":"SPLITINVALID029","fixture_type":"unknown_role","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"target dimensions mismatch","fixture_id":"SPLITINVALID030","fixture_type":"missing_target_dimension","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"duplicate or invalid story instance","fixture_id":"SPLITINVALID031","fixture_type":"duplicate_story_instance","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"role namespace mismatch","fixture_id":"SPLITINVALID032","fixture_type":"wrong_namespace","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"node_count targets do not sum to role size","fixture_id":"SPLITINVALID033","fixture_type":"target_sum","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"duplicate or invalid study ID","fixture_id":"SPLITINVALID034","fixture_type":"duplicate_identity","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"identity is not an unmaterialized plan record","fixture_id":"SPLITINVALID035","fixture_type":"materialized_scene","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"component seeds must be globally unique integers","fixture_id":"SPLITINVALID036","fixture_type":"duplicate_component_seed","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"unknown successor role","fixture_id":"SPLITINVALID037","fixture_type":"unknown_role","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"target dimensions mismatch","fixture_id":"SPLITINVALID038","fixture_type":"missing_target_dimension","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}
+{"error":"duplicate or invalid story instance","fixture_id":"SPLITINVALID039","fixture_type":"duplicate_story_instance","rejected":true,"schema_version":"fourgraph.p1_v3_successor_exact_split_invalid.v1"}

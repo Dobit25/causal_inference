@@ -1,0 +1,89 @@
+{
+  "api_calls": 0,
+  "calibration_grid": [
+    [
+      [
+        0.45,
+        0.05
+      ],
+      {
+        "correct": 10,
+        "negative": 12,
+        "negative_abstained": 12,
+        "positive": 12,
+        "wrong": 0
+      }
+    ],
+    [
+      [
+        0.55,
+        0.1
+      ],
+      {
+        "correct": 10,
+        "negative": 12,
+        "negative_abstained": 12,
+        "positive": 12,
+        "wrong": 0
+      }
+    ],
+    [
+      [
+        0.65,
+        0.15
+      ],
+      {
+        "correct": 6,
+        "negative": 12,
+        "negative_abstained": 12,
+        "positive": 12,
+        "wrong": 0
+      }
+    ],
+    [
+      [
+        0.8,
+        0.2
+      ],
+      {
+        "correct": 2,
+        "negative": 12,
+        "negative_abstained": 12,
+        "positive": 12,
+        "wrong": 0
+      }
+    ]
+  ],
+  "dependencies_sha256": {
+    "configs/p1_v4_semantic_stress_dev_readiness.yaml": "d6ed038b5839992a4487f50fa36ebfc2b7a97db81cdf6a59c2d7a3689f5e6688",
+    "schemas/p1_v4_semantic_stress_dev_response.schema.json": "b8fd3c2cfd432c7877cc24490b8bc8783d60a85e84221f5d1377661514b58ccb",
+    "scripts/check_p1_v4_semantic_stress_pair_v2.py": "4a041df6825deb1407c90dceadac2cd6861f9dd3b4724ef4d6a7052a50b11461",
+    "src/fourgraph/p1_stories.py": "73915b96bbd7e690fb95e6c7d8cdab7b88c815655255fec54e31597bed6a1f81",
+    "src/fourgraph/semantic_stress_dev_contract.py": "5c6451b4a6c26748898c4d0b0f799c05b080548886360cfdaa4ec585cf65fe0c",
+    "src/fourgraph/semantic_stress_pair_v2.py": "98959e069d45562a0a14849a2518eaf9b965ebd1ec072fe786a889c180bb45c5",
+    "src/fourgraph/semantic_stress_tooling.py": "fee1aec7756290bd89d1820a40dd8dad891fbab788d7f1aa6b86e22851f94417",
+    "tests/test_p1_v4_semantic_stress_pair_v2.py": "7627f44d9fea2448e8fcbc6ce461e6296c724ad1d690c0319be9936c2d6a8e68"
+  },
+  "evaluation_gold_read": 0,
+  "evaluation_inputs_read": 0,
+  "fixture_hash": "6dba6db827a1addacc3f025f47bde4732c326d36fe3a073c68a5b7c302f2dffa",
+  "live_authorized": false,
+  "paired_clusters": 12,
+  "provider_preflight_run": false,
+  "replay_rows": 120,
+  "requests_rendered": 144,
+  "score_smoke_digest": "008167b6aa7f95ce77c5cda5bc8e6f0b54258119b578831b4fc0e11196d223fe",
+  "score_smoke_not_model_performance": true,
+  "selected_threshold": [
+    0.55,
+    0.1
+  ],
+  "separate_check": {
+    "correct": 8,
+    "negative": 12,
+    "negative_abstained": 12,
+    "positive": 12,
+    "wrong": 2
+  },
+  "status": "PASS_DEV_PAIR_READINESS"
+}

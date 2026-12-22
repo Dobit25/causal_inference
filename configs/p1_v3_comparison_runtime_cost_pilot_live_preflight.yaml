@@ -1,0 +1,156 @@
+schema_version: fourgraph.p1_v3_comparison_runtime_cost_pilot_live_preflight_config.v1
+task: P1_V3_COMPARISON_RUNTIME_COST_PILOT_LIVE_PREFLIGHT_AND_FRESH_BALANCE_ATTESTATION
+status: preflight_frozen_live_execution_forbidden
+
+parent:
+  checkpoint_manifest: data/manifests/p1_v3_comparison_runtime_cost_pilot_checkpoint.json
+  checkpoint_manifest_sha256: 29B12FD9E73C08E4285BD4067CC3A1B590FE20425D02B4F9F6D33BE7BFAD8737
+  checkpoint_audit: data/manifests/p1_v3_comparison_runtime_cost_pilot_checkpoint_audit.json
+  checkpoint_audit_sha256: C6F5594A4B43A67845F7D0FC54D1784B35E641ECF2FCA2E98709E322CAC81F6B
+
+pilot:
+  namespace: CMPILOT
+  role: engineering_runtime_cost_only
+  master_seed: 71001
+  observations_per_scene: 2000
+  edge_count_ranges: {5: [4, 7], 6: [5, 8], 7: [6, 9]}
+  story_config: configs/t19_p1_semantic_stories.yaml
+  primary_semantic_scene_ids: [CMPILOT000, CMPILOT002, CMPILOT003, CMPILOT004, CMPILOT006, CMPILOT007]
+  nonedge_diagnostic_scene_ids: [CMPILOT001, CMPILOT005, CMPILOT008]
+  semantic_role_amendment:
+    reason: CMPILOT002_had_only_one_pair_excluded_by_all_statistical_parents
+    action: swap_equal_5_node_CMPILOT001_and_CMPILOT002_semantic_roles
+    oracle_used: false
+    preserves_scene_call_and_pair_quotas: true
+    scientific_evidence_use: forbidden
+  exact_plans:
+    - {pilot_id: CMPILOT000, scene_id: scene_983000, node_count: 5, primary_motif: chain, noise_family: laplace, query_stratum: valid_empty}
+    - {pilot_id: CMPILOT001, scene_id: scene_983001, node_count: 5, primary_motif: fork, noise_family: logistic, query_stratum: one_minimal_nonempty}
+    - {pilot_id: CMPILOT002, scene_id: scene_983002, node_count: 5, primary_motif: collider, noise_family: student_t_df5, query_stratum: multiple_minimal}
+    - {pilot_id: CMPILOT003, scene_id: scene_983003, node_count: 6, primary_motif: mediator, noise_family: laplace, query_stratum: no_valid_adjustment_set}
+    - {pilot_id: CMPILOT004, scene_id: scene_983004, node_count: 6, primary_motif: diamond, noise_family: logistic, query_stratum: valid_empty}
+    - {pilot_id: CMPILOT005, scene_id: scene_983005, node_count: 6, primary_motif: chain, noise_family: student_t_df5, query_stratum: one_minimal_nonempty}
+    - {pilot_id: CMPILOT006, scene_id: scene_983006, node_count: 7, primary_motif: fork, noise_family: laplace, query_stratum: multiple_minimal}
+    - {pilot_id: CMPILOT007, scene_id: scene_983007, node_count: 7, primary_motif: collider, noise_family: logistic, query_stratum: no_valid_adjustment_set}
+    - {pilot_id: CMPILOT008, scene_id: scene_983008, node_count: 7, primary_motif: mediator, noise_family: student_t_df5, query_stratum: valid_empty}
+
+workload:
+  pilot_scenes: 9
+  single_boss_fits: 9
+  bootstrap_warmups: 3
+  bootstrap_repetitions_per_scene: 30
+  bootstrap_measured_fits: 270
+  candidate_parent_builds: 135
+  semantic_A1_calls: 18
+  semantic_B_C_shared_calls: 108
+  semantic_nonedge_calls: 54
+  semantic_logical_calls: 180
+  provider_attempt_ceiling: 200
+  scientific_bootstrap_repetitions_executed: 0
+
+semantic:
+  provider: openai
+  model_snapshot: gpt-5.4-nano-2026-03-17
+  endpoint: /v1/responses
+  reasoning_effort: none
+  temperature: 0
+  service_tier: default
+  store: false
+  structured_outputs: true
+  max_output_tokens: 2000
+  timeout_seconds: 120
+  maximum_transport_retries_per_call: 2
+  semantic_contract_retry: false
+  A1_prompt: prompts/p1_semantic_preferences_v2.md
+  A1_schema: schemas/p1_semantic_preferences_response_v1.schema.json
+  BC_prompt: prompts/p1_semantic_empirical_reliability_v3.md
+  BC_schema: schemas/semantic_whole_graph_response_v3.schema.json
+
+rate_limits:
+  attested_project_tpm: 50000
+  inherited_organization_tpm: 2000000
+  attested_project_rpm: 20
+  inherited_organization_rpm: 5000
+  runner_safe_tpm: 45000
+  runner_safe_rpm: 15
+  safe_tpm: 45000
+  safe_rpm: 15
+  reservation_rule: utf8_prompt_bytes_plus_max_output_tokens
+
+rate_card:
+  record: configs/p1_v3_comparison_runtime_cost_official_rate_card.json
+  record_sha256: 7917E5E8A4A326415F570D90DBE581D38FF70062D4CC1B77342A11F3FC3E7061
+  rates_usd_per_million_tokens: {input: 0.20, cached_input: 0.02, output_including_reasoning: 1.25}
+
+fresh_user_attestation:
+  source: user_read_from_openai_platform_project_limits_ui
+  attested_at_utc: '2026-09-24T15:12:48.377671+00:00'
+  project_name: causal_builder
+  current_project_spend_usd: 5.68
+  project_spend_limit_usd: 15.00
+  calculated_headroom_usd: 9.32
+  reset_statement: resets_in_6_days_on_2026_09_24
+  derived_reset_date: '2026-09-30'
+  hard_limit_enforced: not_attested
+  prepaid_credit_state: not_attested
+  allowed_models:
+    - gpt-5.4-nano-2026-03-17
+    - gpt-5.4-mini-2026-03-17
+  requested_model_allowed: true
+  freshness_hours: 24
+
+environment:
+  snapshot: configs/p1_v3_comparison_runtime_cost_pilot_environment.json
+  snapshot_sha256: CCF7C031C5826BD75EDBD30D26B287B7E85E28D7BD54BAB5959DFE0E4397F480
+  minimum_free_disk_bytes: 10737418240
+  minimum_memory_bytes: 8589934592
+  pinned_jvm_required: true
+  api_key_presence_only: true
+  secret_capture_forbidden: true
+
+dependencies:
+  - {path: scripts/run_p1_v3_comparison_runtime_cost_pilot.py, sha256: 7B5DB26D5145CCAA2EA8A17E01572DFCA0DE4044A4B9CF0114B2E9D3C29417BD}
+  - {path: src/fourgraph/comparison_runtime_pilot.py, sha256: 1274FDAEB86E9182EE6B88375B310E6B98CD9645EC10FC3A011A50EE6A4E1ADC}
+  - {path: configs/p1_v3_comparison_runtime_cost_pilot_environment.json, sha256: CCF7C031C5826BD75EDBD30D26B287B7E85E28D7BD54BAB5959DFE0E4397F480}
+  - {path: configs/p1_v3_comparison_runtime_cost_official_rate_card.json, sha256: 7917E5E8A4A326415F570D90DBE581D38FF70062D4CC1B77342A11F3FC3E7061}
+  - {path: configs/p1_hybrid_v1.yaml, sha256: C9291167E5ADC4AAF8055222718299927F6287DC68B603DD3EE7C1C21DABE192}
+  - {path: configs/t19_p1_semantic_stories.yaml, sha256: D718E142974BABE425FAB19CBD273DC8484A8845A99E9ADEAD651F86733009E7}
+  - {path: src/fourgraph/bootstrap_boss.py, sha256: F71EB1B6BDED1BCCC1095A256A3DDCE4B9EE67DBB413E6733605F85E5366222A}
+  - {path: src/fourgraph/causalds_scd.py, sha256: AD373A3518F4B508A36F60237AFFA9DC20114228F5A0108EC66E7DDD5F5C4BF6}
+  - {path: src/fourgraph/p1_generation.py, sha256: 0782337D96DBAC330100A062B64C1C0053E85973C662DA5D8A80E00BBB0C5D1C}
+  - {path: src/fourgraph/p1_stories.py, sha256: 73915B96BBD7E690FB95E6C7D8CDAB7B88C815655255FEC54E31597BED6A1F81}
+  - {path: src/fourgraph/p1_t21.py, sha256: CCBCAF4E5D43E3B9F8C898A9801A4B16F12EA6F7EDA019ADB8EAD570B43E3901}
+  - {path: src/fourgraph/semantic_pair_contract_v3.py, sha256: A196D3C1C123C29784F40C15A0A70342A8270EBC68CB7D1124A26B991C68BC7A}
+  - {path: prompts/p1_semantic_preferences_v2.md, sha256: A4D0C3B0910AE513560DF9D705E8DF4102A141421DE97C423F7074926FEF0FBE}
+  - {path: prompts/p1_semantic_empirical_reliability_v3.md, sha256: 1C0D049C3F12B467D747943D9C9973FD8C1AFE2DE0CB1A564D48EB44D47D3ADD}
+  - {path: schemas/p1_semantic_preferences_response_v1.schema.json, sha256: 0C4D748873339E297ACA2D0AD320D8D39C63E2A1BAB84A17F9C6C0F6A1AE8920}
+  - {path: schemas/semantic_whole_graph_response_v3.schema.json, sha256: EDE791ACC7BC95D5FDF345B5571CE14E5FB9A4188451B48722850F56B49F63D4}
+
+cache_retry_policy:
+  phase_order: [materialize_pilot, single_and_bootstrap_boss, dynamic_semantic_input_build, semantic_calls, finalize]
+  raw_cache_append_only: true
+  resume_by_exact_identity: true
+  duplicate_cache_keys_forbidden: true
+  application_semantic_retry: false
+  transport_retry_only: true
+  B_C_common_response_reuse: true
+  invalid_pair_abstains_without_retry: true
+
+outputs:
+  raw_root: results/raw/p1_v3_comparison_runtime_cost_pilot
+  preflight_manifest: data/manifests/p1_v3_comparison_runtime_cost_pilot_live_preflight.json
+  preflight_audit: data/manifests/p1_v3_comparison_runtime_cost_pilot_live_preflight_audit.json
+  preflight_report: reports/p1_v3_comparison_runtime_cost_pilot_live_preflight.md
+  future_execution_audit: data/manifests/p1_v3_comparison_runtime_cost_pilot_execution_audit.json
+
+authorization:
+  artifact: data/manifests/p1_v3_comparison_runtime_cost_pilot_live_authorization.json
+  live_authorization_artifact_exists: false
+  pilot_execution: false
+  materialize_pilot_scenes: false
+  materialize_840_successor_scenes: false
+  single_boss_execution: false
+  bootstrap_boss_execution: false
+  semantic_api_calls: false
+  final_holdout_access: false
+  next_action: P1_V3_COMPARISON_RUNTIME_COST_PILOT_FINAL_GO_NO_GO

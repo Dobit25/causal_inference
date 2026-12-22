@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fourgraph.local/schemas/p1_v3_single_vs_bootstrap_protocol.schema.json",
+  "title": "P1-v3 Single-BOSS versus Bootstrap-BOSS comparison protocol",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "task", "status", "research_question", "branches",
+    "cohorts", "observational_data", "single_boss", "bootstrap_boss",
+    "semantic_pair_universe", "semantic_method", "common_semantic_cache",
+    "nonedge_diagnostic", "risk_control", "metrics", "comparisons",
+    "resource_plan", "stage_gates", "evidence_boundary",
+    "authorization_after_freeze", "artifacts"
+  ],
+  "properties": {
+    "schema_version": {"const": "fourgraph.p1_v3_single_vs_bootstrap_comparison_protocol.v1"},
+    "task": {"const": "P1_V3_SINGLE_VS_BOOTSTRAP_COMPARISON_PROTOCOL_FREEZE"},
+    "status": {"const": "design_frozen_execution_forbidden"},
+    "research_question": {"type": "string", "minLength": 20},
+    "branches": {"type": "object", "required": ["A0_historical", "A1_reproduced_h2", "B_single_boss_new_semantic", "C_bootstrap_boss_new_semantic"]},
+    "cohorts": {"type": "object", "required": ["method_development", "semantic_calibration", "threshold_validation", "existing_final_holdout"]},
+    "observational_data": {"type": "object"},
+    "single_boss": {"type": "object"},
+    "bootstrap_boss": {"type": "object"},
+    "semantic_pair_universe": {"type": "object"},
+    "semantic_method": {"type": "object"},
+    "common_semantic_cache": {"type": "object"},
+    "nonedge_diagnostic": {"type": "object"},
+    "risk_control": {"type": "object", "required": ["certified_auto", "review_required", "sensitivity_only", "selection"]},
+    "metrics": {"type": "object"},
+    "comparisons": {"type": "object"},
+    "resource_plan": {"type": "object"},
+    "stage_gates": {"type": "array", "minItems": 10, "items": {"type": "string"}},
+    "evidence_boundary": {"type": "object"},
+    "authorization_after_freeze": {"type": "object"},
+    "artifacts": {"type": "object"}
+  }
+}

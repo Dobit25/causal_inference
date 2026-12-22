@@ -1,0 +1,348 @@
+schema_version: fourgraph.p1_v3_single_vs_bootstrap_comparison_protocol.v1
+task: P1_V3_SINGLE_VS_BOOTSTRAP_COMPARISON_PROTOCOL_FREEZE
+status: design_frozen_execution_forbidden
+
+research_question: >-
+  Does a stability-filtered Bootstrap-BOSS statistical parent improve structural
+  and selective-orientation performance relative to Single-BOSS when both use
+  exactly the same frozen semantic evidence pipeline?
+
+branches:
+  A0_historical:
+    role: descriptive_historical_context_only
+    source: data/manifests/t21_v3d_validation_audit.json
+    rerun: false
+    recorded:
+      scenes: 20
+      orientation_correct: 83
+      answered_edges: 97
+      orientation_precision: 0.8556701031
+      orientation_coverage: 0.455399061
+      abstention_rate: 0.544600939
+      direct_semantic_correct: 70
+      direct_semantic_answered: 79
+      closure_correct: 13
+      closure_answered: 18
+      oriented_false_adjacencies: 13
+      graph_validity: 1.0
+      tau_semantic: 0.999
+      tau_global: 0.95
+    inferential_comparison_with_successor: forbidden
+
+  A1_reproduced_h2:
+    role: same_cohort_reproduction_of_old_semantic_h2
+    parent: single_boss
+    semantic_contract: old_self_reported_probability
+    frozen_thresholds: {tau_semantic: 0.999, tau_global: 0.95}
+    cohorts: [method_development, threshold_validation]
+    semantic_calls_per_scene: 3
+    threshold_retuning: forbidden
+    primary_comparison: A1_vs_B_semantic_pipeline_change
+
+  B_single_boss_new_semantic:
+    role: primary_control
+    parent: single_boss
+    semantic_contract: cause_effect_six_vote
+    cohorts: [method_development, semantic_calibration, threshold_validation]
+    primary_comparison: B_vs_C_statistical_parent_change
+
+  C_bootstrap_boss_new_semantic:
+    role: primary_treatment
+    parent: bootstrap_boss_stability_filtered
+    semantic_contract: cause_effect_six_vote
+    cohorts: [method_development, semantic_calibration, threshold_validation]
+    primary_comparison: B_vs_C_statistical_parent_change
+
+cohorts:
+  split_unit: scene
+  method_development:
+    scenes: 40
+    oracle_access: engineering_only
+    claims_allowed: false
+  semantic_calibration:
+    scenes: 400
+    oracle_access: grading_only_after_semantic_freeze
+    implementation_changes_after_access: forbidden
+  threshold_validation:
+    scenes: 400
+    access: one_time_after_calibration_freeze
+    oracle_access: grading_only_after_all_outputs_freeze
+    implementation_changes_after_access: forbidden
+  existing_final_holdout:
+    scenes: 80
+    status: sealed
+    access_authorized: false
+  exact_ids_materialized: false
+  generation_authorized: false
+  inherited_design: data/manifests/p1_v3_cohort_design.json
+
+observational_data:
+  family: linear_non_gaussian
+  observed_nodes: [5, 6, 7]
+  rows_per_scene: 2000
+  causally_sufficient: true
+  generation: future_separate_checkpoint
+
+single_boss:
+  score: BasisFunctionBicScore
+  penalty_discount: 1.0
+  truncation_limit: 3
+  input: standardized_N2000
+  runs_per_scene: 1
+  deterministic_seed_required: true
+  output: completed_pdag
+
+bootstrap_boss:
+  repetitions: 200
+  sample_n: 2000
+  sampling: rows_with_replacement
+  standardize_each_resample: true
+  deterministic_seed_derivation: sha256_protocol_scene_repetition
+  edge_states: [absent, undirected, A_to_B, B_to_A]
+  rates:
+    adjacency_stability: one_minus_absent_rate
+    direction_rates: unconditional_over_all_200_runs
+    conditional_direction_rates: diagnostic_only
+  threshold_grid:
+    adjacency_stability: [0.60, 0.70, 0.80, 0.90, 0.95]
+    direction_stability: [0.80, 0.90, 0.95]
+    candidates: 15
+  parent_construction:
+    adjacency_below_threshold: exclude_and_semantic_veto
+    adjacency_stable_direction_unstable: retain_undirected
+    stable_direction: retain_statistical_direction
+    unstable_compelled_direction: downgrade_to_undirected
+    add_or_delete_after_construction: forbidden
+    require_completed_pdag: true
+    require_consistent_dag_extension: true
+    invalid_parent: candidate_fail_no_repair
+
+semantic_pair_universe:
+  construction: union_once_per_scene
+  includes:
+    - single_boss_undirected_edges
+    - undirected_edges_from_all_15_valid_bootstrap_candidates
+  excludes:
+    - arbitrary_all_pairs
+    - statistical_parent_absent_pairs
+  cache_once_reuse_by_B_and_C: true
+  branch_consumption: branch_uses_only_its_own_eligible_subset
+  oracle_used_for_construction: false
+
+semantic_method:
+  provider: openai
+  model_snapshot: gpt-5.4-nano-2026-03-17
+  input: full_public_story
+  retrieval: none
+  call_unit: one_scene_one_story_variant_one_prompt_variant
+  story_variants: [full, partial, ambiguous]
+  prompt_variants: [P1, P2, P3, P4, P5, P6]
+  calls_per_scene: 18
+  pair_batch: all_union_candidate_edges_in_scene
+  maximum_possible_pairs_per_scene: 21
+  stable_pair_identity: true
+  balanced_mention_order:
+    A_first: [P1, P3, P5]
+    B_first: [P2, P4, P6]
+  response:
+    fields: [pair_id, status, cause, effect, evidence_quote]
+    statuses: [DIRECTED, NO_EVIDENCE, PROCESSING_UNCERTAIN]
+    evidence_quote: exact_shortest_single_story_sentence
+    multi_sentence_evidence: deferred_external_dataset_extension
+    deterministic_code_mapping: [A_TO_B, B_TO_A, UNDETERMINED]
+  decoding:
+    reasoning_effort: none
+    temperature: 0
+    service_tier: default
+    store: false
+    structured_outputs: true
+    max_output_tokens: 2000
+  validation:
+    unit: pair
+    exact_pair_coverage: true
+    quote_exact_story_substring: true
+    cause_effect_quote_consistency: true
+    invalid_pair_does_not_invalidate_other_pairs: true
+    semantic_error_retry: false
+  agreement:
+    very_high: six_same_direction_no_reverse
+    high: five_same_direction_one_undetermined_no_reverse
+    medium: four_same_direction_two_undetermined_no_reverse
+    uncertain: at_most_three_same_direction_no_reverse
+    conflict: at_least_one_vote_in_each_direction
+    automatic_candidates: [very_high, high]
+    medium_action: human_review_only
+    uncertain_action: abstain
+    conflict_action: abstain_and_flag
+
+common_semantic_cache:
+  required: true
+  same_pair_same_story_same_prompt_same_response_across_B_C: true
+  cache_identity:
+    - model_snapshot
+    - prompt_hash
+    - story_hash
+    - pair_universe_hash
+    - response_schema_hash
+    - decoding_hash
+  independent_B_C_provider_calls: forbidden
+
+nonedge_diagnostic:
+  role: hallucination_measurement_only
+  graph_effect: none
+  threshold_selection_effect: none
+  selection:
+    source: pairs_excluded_by_all_statistical_parents
+    oracle_used_during_selection: false
+    deterministic_seed_required: true
+    pairs_per_scene: 3
+  scene_subsets:
+    method_development: 20
+    semantic_calibration: 40
+    threshold_validation: 40
+  execution: separate_calls_from_primary_semantic_batch
+  calls_per_selected_scene: 18
+  oracle_role: post_response_grading_only
+  metrics:
+    - true_nonedge_published_direction_rate
+    - high_or_very_high_false_direction_rate
+    - no_evidence_accuracy
+    - fabricated_or_invalid_quote_rate
+
+risk_control:
+  candidate_family: 15_bootstrap_threshold_pairs
+  primary_method: learn_then_test_familywise_selective_risk_control
+  independent_scene_clusters: true
+  certified_auto:
+    orientation_precision_lower_confidence_bound_minimum: 0.95
+    common_universe_coverage_lower_confidence_bound_minimum: 0.20
+    graph_validity: 1.0
+    minimum_answered_edges: inherited_from_prospective_power
+    action: automatic_partial_graph_orientation
+  review_required:
+    point_orientation_precision_minimum: 0.90
+    graph_effect: none_until_human_approval
+    action: evidence_backed_suggestion
+  sensitivity_only:
+    point_orientation_precision_minimum: 0.85
+    graph_effect: none
+    action: descriptive_reporting_only
+  selection:
+    eligible_pool: certified_auto_only
+    objective: maximize_common_universe_coverage
+    tie_breakers:
+      - lower_selective_error_upper_bound
+      - fewer_oriented_false_adjacencies
+      - higher_adjacency_stability_threshold
+      - higher_direction_stability_threshold
+    no_certified_candidate: no_automatic_graph_and_stop_before_final_holdout
+  validation_gate_cannot_be_lowered_after_access: true
+
+metrics:
+  statistical_parent:
+    - skeleton_precision
+    - skeleton_recall
+    - skeleton_f1
+    - false_positive_adjacencies
+    - false_negative_adjacencies
+    - statistically_directed_edges
+    - unresolved_edges
+    - per_edge_bootstrap_stability
+    - completed_pdag_validity
+  semantic_stage:
+    - false_NO_EVIDENCE
+    - pair_validity_rate
+    - agreement_class_distribution
+    - published_direction_precision
+    - abstention_rate
+    - invalid_quote_rate
+  hybrid_end_to_end:
+    - orientation_precision_counting_oriented_false_adjacencies_as_errors
+    - direct_semantic_precision
+    - closure_propagated_precision
+    - graph_validity
+    - risk_coverage_curve
+  coverage_denominators:
+    method_relative: answered_over_branch_eligible_unresolved
+    common_universe: answered_over_union_candidate_edges
+    intersection: answered_over_edges_eligible_in_both_B_and_C
+  uncertainty:
+    unit: scene
+    intervals: scene_clustered
+    comparisons: paired_on_same_scene
+    multiplicity: BH_within_preregistered_metric_family
+
+comparisons:
+  A0_to_successors:
+    role: descriptive_only
+    causal_attribution: forbidden
+  A1_vs_B:
+    isolates: semantic_pipeline_change
+    same_scene_required: true
+    same_single_boss_parent_required: true
+  B_vs_C:
+    isolates: statistical_parent_change
+    same_scene_required: true
+    common_semantic_response_required: true
+  reporting:
+    effect_sizes: true
+    confidence_intervals: true
+    exact_counts: true
+    no_success_claim_from_single_positive_metric: true
+
+resource_plan:
+  bootstrap_boss_fits:
+    single_boss_shared_A1_B: 840
+    bootstrap_boss_C: 168000
+  semantic_logical_calls:
+    B_C_shared: 15120
+    A1_development_and_validation: 1320
+    nonedge_diagnostic: 1800
+    maximum_total: 18240
+  monetary_policy:
+    custom_per_phase_hard_cap: null
+    exact_logical_call_ceiling_required: true
+    exact_provider_attempt_ceiling_required: true
+    cache_resume_required: true
+    pre_phase_cost_projection_required: true
+    post_phase_usage_report_required: true
+    usage_fields: [logical_calls, provider_attempts, input_tokens, cached_input_tokens, output_tokens, reasoning_tokens, phase_cost_usd, cumulative_cost_usd]
+    platform_spend_recheck_before_each_live_phase: true
+
+stage_gates:
+  - protocol_freeze_offline
+  - semantic_edge_only_and_A1_conformance_offline
+  - paired_single_bootstrap_runner_conformance_offline
+  - cohort_generator_and_exact_split_freeze_offline
+  - runtime_cost_pilot_separate_authorization
+  - method_development_separate_authorization
+  - implementation_freeze
+  - semantic_calibration_separate_authorization
+  - candidate_and_risk_tier_freeze
+  - threshold_validation_one_time_separate_authorization
+  - paired_analysis_and_report
+  - final_holdout_go_no_go
+
+evidence_boundary:
+  bootstrap_boss_executions: 0
+  single_boss_executions: 0
+  cohorts_generated: 0
+  semantic_api_calls: 0
+  observations_loaded: false
+  historical_results_modified: false
+  existing_final_holdout_accessed: false
+
+authorization_after_freeze:
+  next_action: P1_V3_SINGLE_VS_BOOTSTRAP_OFFLINE_IMPLEMENTATION_AND_CONFORMANCE
+  offline_implementation_authorized: true
+  cohort_generation_authorized: false
+  boss_execution_authorized: false
+  bootstrap_execution_authorized: false
+  semantic_api_calls_authorized: false
+  final_holdout_access_authorized: false
+
+artifacts:
+  schema: schemas/p1_v3_single_vs_bootstrap_protocol.schema.json
+  freeze_manifest: data/manifests/p1_v3_single_vs_bootstrap_protocol_freeze.json
+  audit: data/manifests/p1_v3_single_vs_bootstrap_protocol_audit.json
+  report: reports/p1_v3_single_vs_bootstrap_protocol.md

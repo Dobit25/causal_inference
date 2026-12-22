@@ -1,0 +1,22 @@
+{
+  "cache_hits_after_restart": 720,
+  "duplicated_dispatches": 0,
+  "gold_read": 0,
+  "live_authorization_created": false,
+  "new_api_calls": 0,
+  "planned_requests": 1440,
+  "provider_adapter_wired": false,
+  "simulated_dispatches": 1440,
+  "simulated_nano_usd": 905040000,
+  "simulated_tokens": 558720,
+  "source_hashes": {
+    "configs/p1_v4_semantic_stress_study_budget.json": "af0e737d8c189651690f3bc1f224fb9afc51188535e12769c4b752eaccf74acd",
+    "data/manifests/p1_v4_semantic_stress_study_budget_freeze_audit.json": "c3c888af9ed3db4fe739858e6efce219702437136e8f2d0a86a221446882c5d9",
+    "data/manifests/p1_v4_semantic_stress_study_exact_requests.jsonl": "857ea266099e69cdb17b4694bb1500ab2b06be12c7c95f45175aa44f1a20f320",
+    "scripts/check_p1_v4_semantic_stress_dispatch_offline.py": "fc0f0d27b37a0274314e7bccaeafa438b7537b30823d6b7566a787325979a440",
+    "src/fourgraph/semantic_stress_dispatch.py": "16bf8e9e7ef00bb52dc616138b64a98d1240022968e361d087d37aad71712868",
+    "tests/test_p1_v4_semantic_stress_dispatch.py": "2b93fb39e0f7f4f4836acc57f0c52bcacede165cd2126cc885b9cf95116d04da"
+  },
+  "status": "PASS_OFFLINE_DISPATCH_CONFORMANCE_LIVE_LOCKED",
+  "study_predictions": 0
+}

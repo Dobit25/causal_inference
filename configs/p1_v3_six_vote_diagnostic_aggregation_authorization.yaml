@@ -1,0 +1,92 @@
+schema_version: fourgraph.p1_v3_six_vote_diagnostic_aggregation_authorization_config.v1
+task: P1_V3_SIX_VOTE_DIAGNOSTIC_AGGREGATION_AUTHORIZATION_CHECKPOINT
+status: authorization_checkpoint_aggregation_not_started
+
+parent:
+  rescore_records: data/manifests/p1_v3_pair_level_v4_rescore_957.jsonl
+  rescore_records_sha256: A3E5E70CC3D230677BB7D46B3F9B21C669DD24B9AC3D9C00901ED655C8449E78
+  rescore_audit: data/manifests/p1_v3_pair_level_v4_rescore_957_audit.json
+  rescore_audit_sha256: 9075C0D6C1E8974CD19836198850D87785F556066FBF2214897079F7E9FB8C39
+  rescore_config: configs/p1_v3_pair_level_rescore_180_execution.yaml
+  rescore_config_sha256: EFD009BF087FB8DDB933744F95F2328505CD2A5A3732CC9EFDA23C2F6CCF76B8
+  validator_conformance_audit: data/manifests/p1_v3_pair_level_validator_v4_conformance_audit.json
+  validator_conformance_audit_sha256: 3F8560BB378CFA92CB19FD50527FE228C9F964A3DF347B08D427D807767DE5FD
+
+aggregator:
+  implementation: src/fourgraph/semantic_pair_contract_v4.py
+  implementation_sha256: BF6404943580161492A99FAD44D492212EF5228FD7345B6E7377F160A932E355
+  function: aggregate_six_votes
+  intended_prompts: [P1, P2, P3, P4, P5, P6]
+  conflict_precedence: true
+  valid_abstentions: [NO_DIRECT_DIRECTION_EVIDENCE, PROCESSING_UNCERTAIN]
+  invalid_vote_is_valid_abstention: false
+
+frozen_inventory:
+  source_pair_records: 957
+  v4_pair_records: 864
+  legacy_A1_records_excluded: 93
+  six_vote_groups: 144
+  records_per_group: 6
+  branch_groups: {BC: 117, NONEDGE: 27}
+  story_groups: {full: 48, partial: 48, ambiguous: 48}
+
+grouping_key:
+  - branch
+  - pilot_id
+  - scene_id
+  - story_variant
+  - node_a_id
+  - node_b_id
+
+frozen_rules:
+  COMPLETE: exactly_6_VALID_votes
+  NEAR_COMPLETE: exactly_5_VALID_votes
+  INCOMPLETE: at_most_4_VALID_votes
+  agreement_scope: COMPLETE_only
+  VERY_HIGH: 6_same_direction_0_opposite_0_valid_abstention
+  HIGH: 5_same_direction_0_opposite_1_valid_abstention
+  MEDIUM: 4_same_direction_0_opposite_2_valid_abstentions
+  UNCERTAIN: at_most_3_same_direction_and_0_opposite
+  CONFLICT: at_least_1_vote_each_direction
+  semantic_candidate_classes: [VERY_HIGH, HIGH]
+  semantic_candidate_is_published_direction: false
+  near_complete_action: diagnostic_only_keep_undirected
+  incomplete_action: abstain_keep_undirected
+
+diagnostic_denominators:
+  completeness_distribution: all_144_groups
+  agreement_distribution: COMPLETE_groups_only
+  BC_semantic_candidate_coverage: all_117_BC_groups
+  NONEDGE_candidate_rate: all_27_NONEDGE_groups
+  invalid_votes: retained_in_intended_six_vote_denominator
+  A1: excluded_not_v4_applicable
+
+authorized_operation:
+  read_frozen_957_records: true
+  aggregate_exactly_144_groups: true
+  calculate_completeness: true
+  calculate_complete_only_agreement: true
+  calculate_diagnostic_candidate_coverage: true
+  calculate_nonedge_candidate_rate: true
+  use_oracle_or_score_direction_accuracy: false
+  publish_or_apply_directions_to_graph: false
+  run_closure_or_hybrid: false
+  select_threshold_or_gate: false
+  scientific_claim_use: false
+  api_calls: false
+  boss_or_bootstrap_execution: false
+  cohort_materialization: false
+  holdout_access: false
+
+lifecycle:
+  explicit_user_authorization: true
+  checkpoint_only: true
+  automatic_execution: false
+  aggregation_started: false
+  separate_execution_order_required: true
+  next_action: P1_V3_SIX_VOTE_DIAGNOSTIC_AGGREGATION_OFFLINE_EXECUTION
+
+future_outputs:
+  groups: data/manifests/p1_v3_six_vote_diagnostic_groups.jsonl
+  audit: data/manifests/p1_v3_six_vote_diagnostic_aggregation_audit.json
+  report: reports/p1_v3_six_vote_diagnostic_aggregation.md

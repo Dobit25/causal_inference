@@ -1,0 +1,17 @@
+schema_version: fourgraph.p1_v3_ensemble_constrained_reestimation_conformance.v1
+task: P1_V3_ENSEMBLE_CONSTRAINED_REESTIMATION_CONFORMANCE
+environment:
+  python: 3.10.20
+  java: 21.0.10
+  tetrad_jar: data/raw/t05/py-tetrad/pytetrad/resources/tetrad-current.jar
+  tetrad_sha256: 5A3BA56ADECE35DA8A209B39DB8B8BF29D4037FB79ED56C4B63F8D3B4C1A7051
+adapter: scripts/adapters/tetrad_adapter.py
+methods:
+  BOSS: {penalty_discount: 1.0, truncation_limit: 3}
+  FGES: {penalty_discount: 1.0, max_degree: -1, symmetric_first_step: false, faithfulness_assumed: false}
+fixture: {seed: 731, rows: 160, nodes: [X000, X001, X002, X003], allowed_edges: [[X000, X001], [X001, X002], [X002, X003]]}
+outputs:
+  manifest: data/manifests/p1_v3_ensemble_constrained_reestimation_conformance.json
+  audit: data/manifests/p1_v3_ensemble_constrained_reestimation_conformance_audit.json
+  report: reports/p1_v3_ensemble_constrained_reestimation_conformance.md
+boundaries: {study_scene_access: false, api_calls: 0, oracle_access: false, holdout_access: false}

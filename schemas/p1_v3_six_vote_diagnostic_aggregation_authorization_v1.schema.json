@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "fourgraph.p1_v3_six_vote_diagnostic_aggregation_authorization.v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "task", "status", "inventory", "rules", "denominators", "authorization", "evidence_boundary", "verdict"],
+  "properties": {
+    "schema_version": {"const": "fourgraph.p1_v3_six_vote_diagnostic_aggregation_authorization.v1"},
+    "task": {"const": "P1_V3_SIX_VOTE_DIAGNOSTIC_AGGREGATION_AUTHORIZATION_CHECKPOINT"},
+    "status": {"const": "AUTHORIZED_WAITING_FOR_SEPARATE_OFFLINE_AGGREGATION"},
+    "inventory": {"type": "object"},
+    "rules": {"type": "object"},
+    "denominators": {"type": "object"},
+    "authorization": {"type": "object"},
+    "evidence_boundary": {"type": "object"},
+    "verdict": {"type": "object"}
+  }
+}

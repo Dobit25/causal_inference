@@ -1,0 +1,236 @@
+schema_version: fourgraph.p1_v3_mini_medium_successor_protocol_amendment_config.v1
+task: P1_V3_MINI_MEDIUM_SUCCESSOR_PROTOCOL_AMENDMENT_FREEZE
+status: offline_amendment_freeze_requested
+
+parents:
+  go_no_go: data/manifests/p1_v3_mini_medium_independent_confirmation_result_review_go_no_go.json
+  go_no_go_audit: data/manifests/p1_v3_mini_medium_independent_confirmation_result_review_go_no_go_audit.json
+  predecessor_protocol: configs/p1_v3_single_vs_bootstrap_comparison.yaml
+  predecessor_freeze: data/manifests/p1_v3_single_vs_bootstrap_protocol_freeze.json
+  predecessor_conformance: data/manifests/p1_v3_A1_B_C_conformance_audit.json
+  exact_split: data/manifests/p1_v3_successor_exact_split.json
+  exact_split_audit: data/manifests/p1_v3_successor_exact_split_audit.json
+  exact_identities: data/manifests/p1_v3_successor_exact_identities.jsonl
+  cohort_design: data/manifests/p1_v3_cohort_design.json
+  prospective_power: data/manifests/p1_v3_prospective_power.json
+  confirmation_protocol: data/manifests/p1_v3_mini_medium_independent_confirmation_protocol_freeze.json
+  confirmation_scoring: data/manifests/p1_v3_mini_medium_independent_confirmation_oracle_scoring_audit.json
+  confirmation_finalization: data/manifests/p1_v3_mini_medium_independent_confirmation_oracle_scoring_execution_finalization.json
+
+research_question: >-
+  Does a stability-filtered Bootstrap-BOSS statistical parent improve structural
+  and selective-orientation performance relative to Single-BOSS when both use
+  the same independently confirmed Mini-medium semantic evidence pipeline?
+
+branches:
+  A0_historical:
+    role: descriptive_historical_context_only
+    rerun: false
+    artifact: data/manifests/t21_v3d_validation_audit.json
+    inferential_comparison_with_successor: forbidden
+    immutable: true
+  A1_legacy_contract_mini_medium:
+    role: semantic_contract_ablation
+    parent: single_boss
+    model: gpt-5.4-mini-2026-03-17
+    reasoning_effort: medium
+    semantic_contract: legacy_self_reported_probability
+    prompt: prompts/p1_semantic_preferences_v2.md
+    fixed_h2_thresholds: {tau_semantic: 0.999, tau_global: 0.95}
+    cohorts: [method_development, threshold_validation]
+    calls_per_scene: 3
+    threshold_retuning: forbidden
+  B_single_boss_confirmed_semantic:
+    role: primary_control
+    parent: single_boss
+    semantic_contract: confirmed_sentence_id_six_vote
+    cohorts: [method_development, semantic_calibration, threshold_validation]
+  C_bootstrap_boss_confirmed_semantic:
+    role: primary_treatment
+    parent: bootstrap_boss_stability_filtered
+    semantic_contract: confirmed_sentence_id_six_vote
+    cohorts: [method_development, semantic_calibration, threshold_validation]
+
+comparison_isolation:
+  A0_to_successors: descriptive_only_no_causal_attribution
+  A1_vs_B:
+    isolates: semantic_contract_change
+    same_model_and_reasoning: true
+    same_scene_and_single_boss_parent: true
+  B_vs_C:
+    isolates: statistical_parent_change
+    same_model_prompt_story_pair_pool_and_response_cache: true
+    common_semantic_response_required: true
+    primary_comparison: true
+
+confirmed_semantic_contract:
+  provider: openai
+  endpoint: /v1/responses
+  model_snapshot: gpt-5.4-mini-2026-03-17
+  reasoning_effort: medium
+  temperature_parameter: omitted
+  max_output_tokens: 8192
+  service_tier: default
+  store: false
+  structured_outputs: true
+  prompt: prompts/p1_semantic_sentence_ids_v1.md
+  response_schema: schemas/semantic_sentence_id_response_v1.schema.json
+  production_validator: src/fourgraph/semantic_sentence_id_contract.py
+  reference_validator: src/fourgraph/semantic_sentence_id_contract_reference.py
+  call_unit: one_scene_one_story_variant_one_prompt_variant
+  story_variants: [full, partial, ambiguous]
+  prompt_variants: [P1, P2, P3, P4, P5, P6]
+  calls_per_scene: 18
+  pair_batch: shared_union_candidate_edges_in_scene
+  maximum_evidence_sentence_ids_per_pair: 3
+  pair_invalid_action: abstain_pair_only
+  semantic_retry: false
+  agreement:
+    very_high: six_same_direction_no_reverse
+    high: five_same_direction_one_undetermined_no_reverse
+    medium: four_same_direction_two_undetermined_no_reverse
+    uncertain: at_most_three_same_direction_no_reverse
+    conflict: any_votes_in_both_directions
+    automatic_candidates: [VERY_HIGH, HIGH]
+    review_only: [MEDIUM]
+    abstain: [UNCERTAIN, CONFLICT]
+  confirmation_evidence:
+    scenes: 20
+    answered: 153
+    correct: 153
+    selective_precision: 1.0
+    wilson_one_sided_95_lower: 0.9826239747533906
+    coverage: 0.42857142857142855
+    role: qualification_only_not_successor_certification
+
+statistical_parents:
+  single_boss:
+    score: BasisFunctionBicScore
+    penalty_discount: 1.0
+    truncation_limit: 3
+    standardized_rows: 2000
+    runs_per_scene: 1
+  bootstrap_boss:
+    repetitions: 200
+    sample_n: 2000
+    rows_with_replacement: true
+    standardize_each_resample: true
+    threshold_grid:
+      adjacency_stability: [0.60, 0.70, 0.80, 0.90, 0.95]
+      direction_stability: [0.80, 0.90, 0.95]
+      candidate_count: 15
+    invalid_parent: candidate_fail_no_repair
+  shared_union_pair_pool:
+    union_of_single_and_all_valid_bootstrap_candidate_undirected_edges: true
+    oracle_used_for_construction: false
+    B_C_response_cache_shared: true
+    branch_consumes_only_eligible_subset: true
+
+risk_control:
+  confirmation_qualification_gate:
+    precision_lower_bound_minimum: 0.90
+    coverage_minimum: 0.20
+  successor_certified_auto:
+    orientation_precision_lower_confidence_bound_minimum: 0.95
+    common_universe_coverage_lower_confidence_bound_minimum: 0.20
+    graph_validity: 1.0
+    false_adjacency_orientation_counts_as_error: true
+    direct_and_closure_directions_in_end_to_end_risk: true
+  review_required:
+    point_precision_minimum: 0.90
+    graph_effect_before_human_approval: none
+  threshold_selection:
+    candidates: 15
+    cohort: threshold_validation_only
+    objective: maximum_coverage_among_familywise_safe_candidates
+    no_safe_candidate: stop_before_existing_final_holdout
+    validation_gate_cannot_be_lowered_after_access: true
+
+cohorts:
+  split_unit: scene
+  identity_plan_reused_without_change: true
+  method_development:
+    scenes: 40
+    oracle_access: engineering_only
+    performance_claims: forbidden
+  semantic_calibration:
+    scenes: 400
+    oracle_access: grading_only_after_semantic_response_freeze
+    certifies: story_variant_by_agreement_reliability
+    statistical_threshold_selection: forbidden
+  threshold_validation:
+    scenes: 400
+    access: one_time_after_calibration_freeze
+    selects: one_of_15_statistical_candidates
+    implementation_change_after_access: forbidden
+  existing_final_holdout:
+    scenes: 80
+    status: sealed
+    access_authorized: false
+
+stage_order:
+  - mini_medium_A1_B_C_offline_conformance_amendment
+  - successor_runtime_cost_and_budget_preflight
+  - method_development_40_separate_authorization
+  - implementation_freeze
+  - semantic_calibration_400_separate_authorization
+  - certified_semantic_groups_freeze
+  - threshold_validation_400_one_time_authorization
+  - paired_analysis_and_candidate_selection
+  - existing_final_holdout_go_no_go
+
+resource_plan:
+  single_boss_fits: 840
+  bootstrap_boss_fits: 168000
+  semantic_calls:
+    B_C_shared: 15120
+    A1_development_and_validation: 1320
+    nonedge_diagnostic: 1800
+    maximum_total: 18240
+  planning_cost_basis:
+    observed_confirmation_calls: 360
+    observed_confirmation_cost_usd: 1.3779134999999996
+    estimated_B_C_shared_cost_usd: 57.87236699999998
+    estimated_maximum_total_cost_if_same_average_usd: 69.81783999999998
+    planning_only: true
+  controls:
+    fresh_rate_and_platform_spend_before_each_live_phase: true
+    exact_call_and_attempt_ceiling_per_phase: true
+    internal_cumulative_stop_per_phase: true
+    cache_resume_required: true
+
+claim_boundary:
+  currently_supported: >-
+    Mini-medium six-vote semantic orientation achieved high selective reliability
+    on twenty fresh synthetic Oracle-consistent scenes.
+  not_yet_supported:
+    - A0_A1_B_C_successor_comparison_result
+    - Bootstrap_BOSS_improves_hybrid_performance
+    - whole_graph_accuracy_is_100_percent
+    - real_world_generalization
+    - final_holdout_performance
+
+execution_boundary:
+  successor_scenes_materialized: 0
+  observations_materialized: 0
+  single_boss_fits: 0
+  bootstrap_boss_fits: 0
+  semantic_api_calls: 0
+  calibration_access: false
+  threshold_validation_access: false
+  existing_final_holdout_access: false
+  live_execution_authorized: false
+
+authorization_after_freeze:
+  next_action: P1_V3_MINI_MEDIUM_A1_B_C_OFFLINE_CONFORMANCE_AMENDMENT
+  offline_conformance_authorized: true
+  scene_materialization_authorized: false
+  boss_execution_authorized: false
+  bootstrap_execution_authorized: false
+  semantic_api_calls_authorized: false
+  final_holdout_access_authorized: false
+
+outputs:
+  amendment: data/manifests/p1_v3_mini_medium_successor_protocol_amendment.json
+  audit: data/manifests/p1_v3_mini_medium_successor_protocol_amendment_audit.json
+  report: reports/p1_v3_mini_medium_successor_protocol_amendment.md

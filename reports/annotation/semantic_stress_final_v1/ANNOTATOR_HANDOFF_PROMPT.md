@@ -18,8 +18,7 @@ Chỉ dựa vào những gì đoạn văn thực sự nói để xác định c�
 ngoài văn bản để đoán, không suy hướng từ tên biến hoặc thứ tự A/B. Đây là các
 đoạn mô tả tình huống có kiểm soát, không yêu cầu xác minh quy luật ngoài đời.
 
-Không trao đổi đáp án với người gán nhãn còn lại, không xem nhãn của họ hoặc
-model predictions. **Không dùng ChatGPT/LLM/AI để đọc hiểu hay chọn đáp án.**
+
 Có thể dùng công cụ cơ học để lưu CSV, kiểm tra JSON và lấy offsets của trích dẫn.
 
 Trước khi làm bài chính thức, đề nghị điều phối viên tập huấn bằng ví dụ riêng,

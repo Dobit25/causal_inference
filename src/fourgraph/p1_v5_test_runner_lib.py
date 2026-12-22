@@ -269,3 +269,4 @@ def run_rule_baseline_on_test(
             "per_scene": per_scene,
         }
     return results
+

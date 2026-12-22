@@ -1,0 +1,36 @@
+schema_version: fourgraph.p1_v3_nano_medium_calibration_look120_oracle_scoring_authorization.v1
+task: P1_V3_NANO_MEDIUM_CALIBRATION_LOOK120_RESPONSE_FREEZE_REVIEW_AND_ORACLE_SCORING_AUTHORIZATION
+status: offline_authorization_checkpoint_requested
+
+scope:
+  cohort_role: semantic_calibration
+  registered_look: 120
+  allowed_oracle_scene_namespace: P1V3SC
+  allowed_oracle_scene_count: 120
+  allowed_story_variants: [full, partial, ambiguous, nonedge]
+  allowed_metrics: [precision_confidence_sequence, coverage, high_guardrail, ambiguous_abstention, nonedge_hallucination]
+  forbidden: [api_calls, statistical_rerun, threshold_selection, candidate_selection, look_160, validation, holdout, downstream_reasoner]
+
+parents:
+  response_freeze_audit: data/manifests/p1_v3_nano_medium_calibration_look120_response_freeze_audit.json
+  response_freeze_inputs: data/manifests/p1_v3_nano_medium_calibration_look120_response_freeze_inputs.json
+  six_vote_groups: data/manifests/p1_v3_nano_medium_calibration_look120_six_vote_groups.jsonl
+  pair_records: data/manifests/p1_v3_nano_medium_calibration_look120_pair_records.jsonl
+  statistical_execution_audit: data/manifests/p1_v3_nano_medium_calibration_look120_statistical_execution_audit.json
+  production_protocol: configs/p1_v3_nano_medium_successor_protocol_amendment.yaml
+  exact_identity_plan: data/manifests/p1_v3_successor_sequential_exact_identity_plan.json
+
+gates_to_evaluate_in_separate_execution:
+  certification_policies: [full_automatic, partial_automatic]
+  automatic_agreements: [VERY_HIGH, HIGH]
+  precision_lcb_target: 0.95
+  coverage_scene_mean_floor: 0.20
+  high_precision_floor: 0.90
+  high_minimum_contributing_scenes: 60
+  ambiguous_automatic_direction_failure_ceiling: 0.05
+  nonedge_role: hallucination_diagnostic_only
+
+outputs:
+  authorization: data/manifests/p1_v3_nano_medium_calibration_look120_oracle_scoring_authorization.json
+  audit: data/manifests/p1_v3_nano_medium_calibration_look120_oracle_scoring_authorization_audit.json
+  report: reports/p1_v3_nano_medium_calibration_look120_oracle_scoring_authorization.md

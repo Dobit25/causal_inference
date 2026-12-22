@@ -1,0 +1,90 @@
+schema_version: fourgraph.p1_v3_runtime_cost_pilot_v3_live_authorization_checkpoint.v1
+task: P1_V3_RUNTIME_COST_PILOT_V3_LIVE_AUTHORIZATION_CHECKPOINT
+status: remaining_88_eligible_not_started
+
+parent:
+  successor_config: configs/p1_v3_runtime_cost_pilot_v3_successor.yaml
+  successor_config_sha256: 585E2F22E3FB46EA6C6BBC65202E196A89F4153173AE035B63D418C2FE1E7EFD
+  successor_protocol_freeze: data/manifests/p1_v3_pilot_v3_successor_protocol_freeze.json
+  successor_protocol_freeze_sha256: 28777DE9CE8160FB75402413E388E4182A3E2DD51DB06012312DB36AE07F0F44
+  successor_protocol_audit: data/manifests/p1_v3_pilot_v3_successor_protocol_audit.json
+  successor_protocol_audit_sha256: 16CA6AC29233858759E9FB8F5CB9A14DC3F025FB572CDA67D4792F55CAD480BC
+  v2_raw_cache: results/raw/p1_v3_runtime_cost_pilot_v2/openai_calls.jsonl
+  v2_raw_cache_sha256: 4E86FB9102434AA78C041AE468B541156B160A63BEDB1C65959477DDCBEC65B2
+  runner: scripts/run_p1_v3_runtime_cost_pilot_v3.py
+  runner_sha256: 9B94D55BC4429E9BE01176E55A691EF4A059E8795BD15F748912E4C506033C88
+
+user_authorization:
+  authorized_at_utc: '2026-09-23T16:48:59.439970Z'
+  expires_at_utc: '2026-09-24T16:48:59.439970Z'
+  source: explicit_user_authorization_in_chat
+  exact_scope: process_only_the_88_never_called_inputs_under_per_call_INVALID_abstention
+  automatic_execution: false
+  separate_execution_order_required: true
+
+scope:
+  frozen_logical_inputs: 108
+  parent_processed_responses: 20
+  parent_valid_responses: 19
+  parent_invalid_responses: 1
+  maximum_new_logical_calls: 88
+  maximum_total_provider_attempts_including_parent: 120
+  parent_provider_attempts: 20
+  remaining_provider_attempt_capacity: 100
+  recall_parent_valid: false
+  recall_parent_invalid: false
+  use_invalid_directions: false
+  corrective_semantic_retry: false
+
+budget:
+  original_attested_project_headroom_usd: 9.48
+  cumulative_v2_cost_usd: 0.012256050000000001
+  conservative_headroom_after_v2_usd: 9.46774395
+  shared_hard_cost_cap_usd: 1.50
+  remaining_internal_cap_usd: 1.48774395
+  platform_hard_limit_enforced: false
+  rate_card: configs/p1_v3_runtime_cost_pilot_official_rate_card.json
+  rate_card_sha256: E6D966C02AAA8D920FE37F6BEF919644F70A64B97DF43C252F4534CD01078AE9
+  attestation_within_24_hours_at_checkpoint: true
+  limitation: conservative_headroom_does_not_observe_concurrent_external_project_spend
+  mitigation: pre_call_reservation_shared_cap_and_post_execution_usage_review
+
+live_authorization:
+  schema_version: fourgraph.p1_v3_runtime_cost_pilot_v3_live_authorization.v1
+  explicit_user_authorization: true
+  live_remaining_88: true
+  parent_raw_cache_sha256: 4E86FB9102434AA78C041AE468B541156B160A63BEDB1C65959477DDCBEC65B2
+  boss_or_bootstrap_runs: false
+  successor_cohort_generation: false
+  final_holdout_access: false
+  automatic_execution: false
+  execution_started: false
+
+runtime_conditions:
+  parent_cache_hash_required: true
+  successor_cache_must_be_empty_at_checkpoint: true
+  authorization_must_be_reissued_after_expiry: true
+  abort_if_dependency_model_prompt_schema_or_parent_cache_drifts: true
+  abort_if_next_attempt_could_exceed_shared_internal_cap: true
+  continue_after_completed_semantic_INVALID: true
+  never_retry_or_repair_completed_semantic_INVALID: true
+  stop_on_snapshot_drift_or_missing_provider_completion: true
+  do_not_automatically_start_boss_or_successor_study: true
+
+evidence_boundary:
+  api_or_model_calls_in_checkpoint: 0
+  new_input_tokens_in_checkpoint: 0
+  new_output_tokens_in_checkpoint: 0
+  successor_execution_started: false
+  boss_or_bootstrap_runs: 0
+  successor_scenes_generated: 0
+  historical_cohorts_accessed: false
+  final_holdout_accessed: false
+
+authorization_after_freeze:
+  next_action: P1_V3_RUNTIME_COST_PILOT_V3_REMAINING_88_EXECUTION
+  separate_explicit_run_order_required: true
+  remaining_88_execution_eligible: true
+  maximum_new_logical_calls: 88
+  successor_cohort_generation: false
+  final_holdout_access: false

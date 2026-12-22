@@ -1,0 +1,50 @@
+schema_version: fourgraph.p1_v3_independent_confirmation_fresh_spend_attestation_config.v1
+task: P1_V3_MINI_MEDIUM_INDEPENDENT_CONFIRMATION_FRESH_SPEND_ATTESTATION_AMENDMENT
+status: offline_attestation_amendment_requested
+
+parent:
+  denied_authorization_config: configs/p1_v3_mini_medium_independent_confirmation_semantic_live_authorization.yaml
+  denied_authorization_config_sha256: 3A35A745E0F2D448402BAD7C46743FB6F170745613E9F145BEDA22FF349AEB34
+  denied_authorization: data/manifests/p1_v3_mini_medium_independent_confirmation_semantic_live_authorization.json
+  denied_authorization_sha256: 853726BEDB08D1A5ECC34ED4F37F7533B1354707D526E9A37DB8593ADB1F37F3
+  denied_authorization_audit: data/manifests/p1_v3_mini_medium_independent_confirmation_semantic_live_authorization_audit.json
+  denied_authorization_audit_sha256: 66594FA42155DBE06068021C2AF6D9644DC76173B811EB1A31602CCCE6FE7A20
+
+attestation:
+  source: explicit_user_confirmation_in_chat
+  attested_at: '2026-09-28T10:34:48.2711435+07:00'
+  freshness_hours: 24
+  project_name: causal_builder
+  current_project_spend_usd: 5.87
+  project_spend_limit_usd: 18.00
+  hard_limit_enforced: true
+  reset_in_days: 3
+  reset_date_local: '2026-10-01'
+  prepaid_credits_used: false
+  api_key_or_project_identifier_captured: false
+
+budget_gate:
+  projected_12_smoke_cost_usd: 0.047274
+  smoke_internal_hard_stop_usd: 0.10
+  minimum_required_headroom_usd: 0.10
+  calculated_headroom_usd: 12.13
+  passes: true
+
+evidence_boundary:
+  api_calls: 0
+  input_tokens: 0
+  output_tokens: 0
+  new_spend_usd: 0.0
+  smoke_execution_started: false
+  oracle_scoring_access: false
+  threshold_selection: false
+  existing_p1_holdout_access: false
+
+outputs:
+  attestation: data/manifests/p1_v3_mini_medium_independent_confirmation_fresh_spend_attestation.json
+  audit: data/manifests/p1_v3_mini_medium_independent_confirmation_fresh_spend_attestation_audit.json
+  report: reports/p1_v3_mini_medium_independent_confirmation_fresh_spend_attestation.md
+
+decision:
+  next_action: P1_V3_MINI_MEDIUM_INDEPENDENT_CONFIRMATION_SMOKE_LIVE_AUTHORIZATION_CHECKPOINT
+  automatic_execution: false

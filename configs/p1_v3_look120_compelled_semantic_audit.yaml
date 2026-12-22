@@ -1,0 +1,17 @@
+schema_version: fourgraph.p1_v3_look120_compelled_semantic_audit.v1
+task: P1_V3_LOOK120_COMPELLED_DIRECTION_SEMANTIC_AUDIT
+scope: {scenes: 120, methods: [BOSS, FGES], variants: [full, partial], agreements: [VERY_HIGH, HIGH]}
+inputs:
+  constrained_graphs: data/manifests/p1_v3_ensemble_constrained_look120_diagnostic.jsonl
+  frozen_groups: data/manifests/p1_v3_nano_medium_calibration_look120_six_vote_groups_alias_mapping_amendment.jsonl
+  scene_root: data/generated/p1_v3_nano_medium_calibration_look120
+policy: {reverse_statistical_direction: forbidden, parent_mutation: forbidden, meek_closure: forbidden, missing_cache: abstain}
+outputs:
+  protocol: data/manifests/p1_v3_look120_compelled_semantic_audit_protocol.json
+  coverage: data/manifests/p1_v3_look120_compelled_semantic_audit_coverage.jsonl
+  replay: data/manifests/p1_v3_look120_compelled_semantic_audit_replay.jsonl
+  authorization: data/manifests/p1_v3_look120_compelled_semantic_audit_oracle_authorization.json
+  results: data/manifests/p1_v3_look120_compelled_semantic_audit_results.json
+  audit: data/manifests/p1_v3_look120_compelled_semantic_audit_final_audit.json
+  report: reports/p1_v3_look120_compelled_semantic_audit.md
+boundaries: {api_calls: 0, statistical_reruns: 0, parent_mutation: false, closure: false, holdout: false, look_160: false}

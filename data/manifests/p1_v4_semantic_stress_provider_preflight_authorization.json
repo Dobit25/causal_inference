@@ -1,0 +1,18 @@
+{
+  "attempt_ceiling": 1,
+  "automatic_retries": 0,
+  "evaluation_gold_allowed": 0,
+  "evaluation_inputs_allowed": 0,
+  "explicit_user_authorization": true,
+  "logical_id": "SYNTHETIC_PREFLIGHT_ONLY/P1",
+  "max_output_tokens": 8192,
+  "readiness_sha256": "22a06526bdcb8221b076ea95448e47b9c22b62ed9d0647002f8cd600ab891de5",
+  "request_hash": "4314ee8db3c49f0f2850c54c6d03de2b721eb36d81d03712121db3e946981a37",
+  "runner_sha256": "5c4b8d3dd0f07e41755c8ac7d4058ca5736c09c7839cc99c8383ab2115d2de62",
+  "schema_sha256": "b8fd3c2cfd432c7877cc24490b8bc8783d60a85e84221f5d1377661514b58ccb",
+  "service_tier": "default",
+  "status": "ONE_SYNTHETIC_ATTEMPT_ONLY",
+  "store": false,
+  "study_calls_allowed": 0,
+  "truncation": "disabled"
+}

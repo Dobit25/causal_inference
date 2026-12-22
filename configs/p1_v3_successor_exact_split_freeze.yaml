@@ -1,0 +1,120 @@
+schema_version: fourgraph.p1_v3_successor_exact_split_freeze_config.v1
+task: P1_V3_SUCCESSOR_EXACT_SPLIT_FREEZE_OFFLINE
+status: identity_plan_only_authorized
+
+parent:
+  comparison_audit: data/manifests/p1_v3_A1_B_C_conformance_audit.json
+  comparison_audit_sha256: D0FD00E103B90A5EB4D3401D7EAC4184FDBD6EB6BE28F1B8CFD76F625A7CA526
+  required_next_action: P1_V3_COHORT_GENERATOR_AND_EXACT_SPLIT_FREEZE_OFFLINE
+  cohort_design: data/manifests/p1_v3_cohort_design.json
+  cohort_design_sha256: 2BC5CC83B173965348D176CC327D43E2F70DC2E2720EA9E5ECD01E9CE708B181
+  power_design: configs/p1_v3_power_cohort_design.yaml
+  power_design_sha256: 39B93C81BF890AD0440B1E461984B7703F02E53147BD747AA45F4CFE9DDDFECF
+
+generator_contract:
+  family: linear_non_gaussian_acyclic
+  node_ids: X000_through_X006_prefix_as_needed
+  node_counts: [5, 6, 7]
+  edge_count_range:
+    5: [4, 7]
+    6: [5, 8]
+    7: [6, 9]
+  primary_motifs: [chain, fork, collider, mediator, diamond]
+  noise_families: [laplace, logistic, student_t_df5]
+  query_strata: [valid_empty, one_minimal_nonempty, multiple_minimal, no_valid_adjustment_set]
+  minimum_oracle_cpdag_unresolved_edges: 2
+  maximum_attempts_per_scene: 10000
+  observations_per_scene: 2000
+  bootstrap_repetitions_future: 200
+  implementation_parent: src/fourgraph/successor_generation.py
+  materialization_authorized: false
+
+allocator:
+  algorithm: independent_exact_marginals_by_sha256_rank_then_identity_zip
+  split_unit: scene
+  tie_break: lexicographic
+  identity_records_to_freeze: 840
+  scene_artifacts_to_generate: 0
+  component_seed_names:
+    - graph_candidates
+    - edge_weights
+    - observations
+    - query_order
+    - story_template
+    - bootstrap_boss
+  no_story_template_instance_reuse: true
+  global_component_seed_uniqueness_required: true
+
+roles:
+  method_development:
+    namespace: P1V3D
+    scene_count: 40
+    scene_number_start: 120000
+    master_seed: 41001
+    targets:
+      node_count: {5: 14, 6: 13, 7: 13}
+      primary_motif: {chain: 8, fork: 8, collider: 8, mediator: 8, diamond: 8}
+      noise_family: {laplace: 14, logistic: 13, student_t_df5: 13}
+      query_stratum: {valid_empty: 10, one_minimal_nonempty: 10, multiple_minimal: 10, no_valid_adjustment_set: 10}
+  semantic_calibration:
+    namespace: P1V3C
+    scene_count: 400
+    scene_number_start: 121000
+    master_seed: 42001
+    targets:
+      node_count: {5: 134, 6: 133, 7: 133}
+      primary_motif: {chain: 80, fork: 80, collider: 80, mediator: 80, diamond: 80}
+      noise_family: {laplace: 134, logistic: 133, student_t_df5: 133}
+      query_stratum: {valid_empty: 100, one_minimal_nonempty: 100, multiple_minimal: 100, no_valid_adjustment_set: 100}
+  threshold_validation:
+    namespace: P1V3T
+    scene_count: 400
+    scene_number_start: 122000
+    master_seed: 43001
+    targets:
+      node_count: {5: 134, 6: 133, 7: 133}
+      primary_motif: {chain: 80, fork: 80, collider: 80, mediator: 80, diamond: 80}
+      noise_family: {laplace: 134, logistic: 133, student_t_df5: 133}
+      query_stratum: {valid_empty: 100, one_minimal_nonempty: 100, multiple_minimal: 100, no_valid_adjustment_set: 100}
+
+conformance_gates:
+  exact_identity_records: 840
+  role_count_checks: 3
+  exact_marginal_checks: 12
+  independent_reference_assignment_checks: 12
+  deterministic_identity_replays: 840
+  globally_unique_component_seeds: 5040
+  unique_story_template_instances: 840
+  materialization_guard_checks: 3
+  invalid_fixtures_rejected: 40
+  byte_exact_replay: true
+
+outputs:
+  identity_manifest: data/manifests/p1_v3_successor_exact_identities.jsonl
+  exact_split: data/manifests/p1_v3_successor_exact_split.json
+  invalid_fixtures: data/manifests/p1_v3_successor_exact_split_invalid.jsonl
+  audit: data/manifests/p1_v3_successor_exact_split_audit.json
+  report: reports/p1_v3_successor_exact_split.md
+
+evidence_boundary:
+  identity_plan_records_frozen: 840
+  real_scene_artifacts_generated: 0
+  graphs_generated: 0
+  oracle_graphs_generated: 0
+  observations_generated: 0
+  stories_generated: 0
+  single_boss_executions: 0
+  bootstrap_boss_executions: 0
+  semantic_api_calls: 0
+  historical_cohorts_accessed: false
+  final_holdout_accessed: false
+
+authorization_after_pass:
+  next_action: P1_V3_COMPARISON_RUNTIME_COST_PILOT_AUTHORIZATION_CHECKPOINT
+  identity_plan_frozen: true
+  scene_materialization_authorized: false
+  boss_execution_authorized: false
+  bootstrap_execution_authorized: false
+  semantic_api_calls_authorized: false
+  final_holdout_access_authorized: false
+

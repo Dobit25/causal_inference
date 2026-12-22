@@ -1,0 +1,1 @@
+{"errors":0,"holdout_access":false,"next_action":"provider_preflight_then_stop_before_semantic_api","normalized_records":24120,"oracle_access":false,"planned":24120,"raw_records":24120,"schema_version":"fourgraph.p1_v3_nano_calibration_statistical_execution_audit.v1","semantic_api_calls":0,"status":"PASS_STATISTICAL_PARENT_COMPLETE","validation_access":false}

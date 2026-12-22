@@ -1,0 +1,44 @@
+schema_version: fourgraph.p1_v3_pair_level_rescore_180_execution_config.v1
+task: P1_V3_PAIR_LEVEL_RESCORE_180_OFFLINE_EXECUTION
+status: authorized_offline_execution
+authorization:
+  manifest: data/manifests/p1_v3_pair_level_rescore_180_authorization.json
+  manifest_sha256: D1E3D79B263708DBD62609187ABD7AD5292F7ABA91D28D708A7FC42C56221E53
+  audit: data/manifests/p1_v3_pair_level_rescore_180_authorization_audit.json
+  audit_sha256: 2AB805ACF0E22CD36CECE9AA4D40D7CEC7764D8D5A6765F60CA073B9CBFD24A2
+inputs:
+  raw_responses: results/raw/p1_v3_comparison_runtime_cost_pilot/openai_calls.jsonl
+  raw_responses_sha256: FBBF1B86F449934E446905074ADF05B4451935608343590F09C14C05CCD34E58
+  statistical_fits: results/raw/p1_v3_comparison_runtime_cost_pilot/statistical_fits.jsonl
+  statistical_fits_sha256: 125A96C07D270FCB003D907DEC3B3AE42FCDB6D517F6D068F992FF9E0E89749F
+  live_preflight: configs/p1_v3_comparison_runtime_cost_pilot_live_preflight.yaml
+  live_preflight_sha256: 9357E05CD5BADBB2C6E0364686B4314A84D5A92B4534F595B61B3D4474313DEC
+  story_config: configs/t19_p1_semantic_stories.yaml
+  story_config_sha256: D718E142974BABE425FAB19CBD273DC8484A8845A99E9ADEAD651F86733009E7
+validators:
+  production: src/fourgraph/semantic_pair_contract_v4.py
+  production_sha256: BF6404943580161492A99FAD44D492212EF5228FD7345B6E7377F160A932E355
+  reference: src/fourgraph/semantic_pair_contract_v4_reference.py
+  reference_sha256: 8CDC41D7189F425C3525D14587D3776020A596893DF44C7D4D0ECC0DDEF0EFD2
+scope:
+  responses: 180
+  output_pair_records: 957
+  v4_responses: 162
+  v4_pairs: 864
+  legacy_A1_responses: 18
+  legacy_A1_pairs: 93
+  required_production_reference_agreements: 864
+  v3_to_v4_adapter: root_schema_version_and_status_candidate_only_raw_immutable
+  aggregate_six_votes: false
+  oracle_scoring: false
+  threshold_selection: false
+  scientific_claims: false
+outputs:
+  records: data/manifests/p1_v3_pair_level_v4_rescore_957.jsonl
+  audit: data/manifests/p1_v3_pair_level_v4_rescore_957_audit.json
+  report: reports/p1_v3_pair_level_v4_rescore_957.md
+evidence_boundary:
+  api_calls: 0
+  boss_or_bootstrap_fits: 0
+  cohort_materialization: 0
+  holdout_access: false

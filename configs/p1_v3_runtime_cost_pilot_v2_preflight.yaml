@@ -1,0 +1,144 @@
+schema_version: fourgraph.p1_v3_runtime_cost_pilot_v2_preflight.v1
+task: P1_V3_RUNTIME_COST_PILOT_V2_PREFLIGHT_FREEZE
+status: preflight_frozen_live_execution_forbidden
+
+parent:
+  conformance_audit: data/manifests/p1_v3_pilot_v2_stable_pair_conformance_audit.json
+  conformance_audit_sha256: 519D3A5C36EA5FBCD8483A4C4D751E4FDE68D6E9F39A1A4248662CA6D562DD6C
+  required_next_action: P1_V3_RUNTIME_COST_PILOT_V2_PREFLIGHT_FREEZE
+
+dependencies:
+  - {path: data/manifests/p1_v3_pilot_v2_stable_pair_conformance_audit.json, sha256: 519D3A5C36EA5FBCD8483A4C4D751E4FDE68D6E9F39A1A4248662CA6D562DD6C}
+  - {path: data/manifests/p1_v3_runtime_cost_pilot_inventory.jsonl, sha256: 72AE488E44E9230272D0E542F104E188B4F472466C60CC9D3878B9F68F7B0CAB}
+  - {path: configs/p1_v3_runtime_cost_pilot_preflight.yaml, sha256: 7E80E91F6C5B87A4E202594DF1C8FAD2093E70AF758F17F4CD29D43C34278A21}
+  - {path: configs/p1_v3_runtime_cost_pilot_environment.json, sha256: ACE05D0C046F1D4ADF6F00005ECA8A98D3F06E4B9E94C62431BD192D816DB697}
+  - {path: configs/p1_v3_runtime_cost_pilot_official_rate_card.json, sha256: E6D966C02AAA8D920FE37F6BEF919644F70A64B97DF43C252F4534CD01078AE9}
+  - {path: configs/t19_p1_semantic_stories.yaml, sha256: D718E142974BABE425FAB19CBD273DC8484A8845A99E9ADEAD651F86733009E7}
+  - {path: prompts/p1_semantic_empirical_reliability_v2.md, sha256: A496D5784915A89CC805FECB04FD71382EBC4BA6B7A8E1AE33C481BAC1563A2C}
+  - {path: schemas/semantic_whole_graph_response_v2.schema.json, sha256: BEBC5F0B33D167A9D9FEA7FA82E20BFB97867C1A398EBB99E26E2CECA8F168AD}
+  - {path: src/fourgraph/semantic_pair_contract_v2.py, sha256: A958831747588A13BBDA116F6FC03466A6D0E507CC7BCB7E9F833FB204FA9631}
+  - {path: src/fourgraph/semantic_pair_contract_v2_reference.py, sha256: A0A68EDE00407D0890EC7B3B494F01F1D33C96B3036447DF483FA042429C4157}
+  - {path: src/fourgraph/successor_generation.py, sha256: 80865B28D1E689A5CCB0A24D75C222074E159C3B34C11E169BF796CF172F498A}
+  - {path: src/fourgraph/p1_generation.py, sha256: 0782337D96DBAC330100A062B64C1C0053E85973C662DA5D8A80E00BBB0C5D1C}
+  - {path: src/fourgraph/p1_stories.py, sha256: 73915B96BBD7E690FB95E6C7D8CDAB7B88C815655255FEC54E31597BED6A1F81}
+  - {path: src/fourgraph/runtime_cost_pilot.py, sha256: 9285340BAC4BC555AA7378527F321E8ADA5C2D4F63406904E530655135AD7380}
+  - {path: scripts/run_p1_v3_runtime_cost_pilot_v2.py, sha256: B8DEB5E0441820F0AFF59B3CEE2BAD19C928974E3AA1663A2BFD967E7DC1AA74}
+
+pilot_inputs:
+  semantic_scene_ids: [SYNPILOT003, SYNPILOT004, SYNPILOT005, SYNPILOT006, SYNPILOT007, SYNPILOT008]
+  story_variants: [full, partial, ambiguous]
+  prompt_variants: [P1, P2, P3, P4, P5, P6]
+  logical_calls: 108
+  whole_graph_pairs: all_unordered_pairs_in_fixed_canonical_node_order
+  public_pair_contract: immutable_A_B_across_P1_to_P6
+  model_authored_fields: [pair_id, direction, evidence_quote]
+  code_derived_fields: [cause, effect]
+
+smoke:
+  selection_policy: lexicographically_first_semantic_scene_at_node_5_full_and_node_7_ambiguous
+  units:
+    - {pilot_id: SYNPILOT004, story_variant: full, node_count: 5}
+    - {pilot_id: SYNPILOT006, story_variant: ambiguous, node_count: 7}
+  prompts_per_unit: 6
+  logical_calls: 12
+  responses_reused_in_full_108: true
+
+semantic:
+  provider: openai
+  credential_env: OPENAI_API_KEY
+  model_snapshot: gpt-5.4-nano-2026-03-17
+  endpoint: /v1/responses
+  reasoning_effort: none
+  temperature: 0
+  service_tier: default
+  store: false
+  structured_outputs: true
+  max_output_tokens: 2000
+  response_schema: schemas/semantic_whole_graph_response_v2.schema.json
+  response_schema_sha256: BEBC5F0B33D167A9D9FEA7FA82E20BFB97867C1A398EBB99E26E2CECA8F168AD
+  decoding_sha256: 51662136D0A96604AAC046B91CFCB97AB9033218B8A086B31D7692EB7DA78514
+
+retry:
+  sdk_internal_retries: 0
+  application_retryable: [HTTP_429, HTTP_5XX, APIConnectionError, APITimeoutError]
+  application_terminal:
+    - HTTP_400_or_other_nonretryable_provider_error
+    - JSON_parse_or_schema_failure
+    - pair_coverage_failure
+    - direction_evidence_quote_inconsistency
+    - model_snapshot_drift
+  corrective_prompt_after_semantic_failure: false
+  maximum_transport_retries_per_call: 2
+  maximum_total_provider_attempts: 120
+  transport_backoff_seconds: [3.34, 6.68]
+  minimum_seconds_between_requests: 3.34
+  pacing_rpm_cap: 18
+  timeout_seconds: 120
+
+cache:
+  resume_required: true
+  raw_attempts_append_only: true
+  duplicate_call_attempt_key_forbidden: true
+  smoke_cache_reused_by_full: true
+  identity_fields:
+    - model_snapshot
+    - prompt_variant
+    - prompt_sha256
+    - story_sha256
+    - requested_pairs_sha256
+    - response_schema_sha256
+    - decoding_sha256
+
+budget:
+  hard_cap_usd: 1.50
+  official_rate_card: configs/p1_v3_runtime_cost_pilot_official_rate_card.json
+  official_rate_card_sha256: E6D966C02AAA8D920FE37F6BEF919644F70A64B97DF43C252F4534CD01078AE9
+  official_rate_usd_per_million: {input: 0.20, cached_input: 0.02, output: 1.25}
+  pre_call_worst_case_reservation: true
+  current_project_spend_re_attestation_required_before_live_authorization: true
+  official_rate_reverification_required_before_live_authorization: true
+  prior_spend_attestation_is_stale: true
+  full_15120_call_projection_only_after_complete_108_call_pilot: true
+
+gates:
+  smoke:
+    completed_logical_calls: 12
+    final_parse_schema_pair_quote_success: 1.0
+    exact_model_snapshot_rate: 1.0
+    unclassified_terminal_failures: 0
+    hard_cost_cap_respected: true
+  full:
+    completed_logical_calls: 108
+    final_parse_schema_pair_quote_success: 1.0
+    first_attempt_contract_success_minimum: 0.95
+    retry_rate_maximum: 0.05
+    exact_model_snapshot_rate: 1.0
+    unclassified_terminal_failures: 0
+    hard_cost_cap_respected: true
+
+artifacts:
+  pair_manifest: data/manifests/p1_v3_pilot_v2_pair_manifest.jsonl
+  input_manifest: data/manifests/p1_v3_pilot_v2_input_manifest.jsonl
+  smoke_manifest: data/manifests/p1_v3_pilot_v2_smoke_manifest.jsonl
+  preflight_audit: data/manifests/p1_v3_pilot_v2_preflight_audit.json
+  report: reports/p1_v3_pilot_v2_preflight.md
+  raw_calls: results/raw/p1_v3_runtime_cost_pilot_v2/openai_calls.jsonl
+
+evidence_boundary:
+  exact_pilot_inputs_materialized: 108
+  exact_smoke_calls_materialized: 12
+  api_or_model_calls: 0
+  boss_or_bootstrap_runs: 0
+  successor_scenes_generated: 0
+  historical_cohorts_accessed: false
+  final_holdout_accessed: false
+
+authorization_after_freeze:
+  next_action: P1_V3_RUNTIME_COST_PILOT_V2_LIVE_AUTHORIZATION_CHECKPOINT
+  preflight_frozen: true
+  live_smoke: false
+  live_full_108: false
+  api_calls: false
+  boss_or_bootstrap_runs: false
+  successor_cohort_generation: false
+  final_holdout_access: false

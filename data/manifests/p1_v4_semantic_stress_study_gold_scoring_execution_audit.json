@@ -1,0 +1,16 @@
+{
+  "authorization": "Explicit user authorization for this frozen checkpoint only",
+  "byte_for_byte_replay": true,
+  "checkpoint_sha256": "acd56488201b1d7dbd2ee153841fca2caaa4160bb0f08692d3ee290bf4a41945",
+  "executor_sha256": "64caa50d9c38da67608845a12f29b0c8a257f4b1e5d4b4aa56afa544b7f815b0",
+  "gold_sha256": "3d2846894d9a70a1b45c65a89df88c91079e6feade8fa9370711bdbc472ffba4",
+  "new_api_calls": 0,
+  "prediction_reruns": 0,
+  "prediction_rows": 1200,
+  "predictions_sha256": "8ea80557f2c427e2408c60f5e1621b869875ef630c8db9b6308cb2503e45bf64",
+  "results_sha256": "721cfba78e7f58b6a493ed1a094fbc41a537a21b6eea5d5605b14b5740170684",
+  "scenarios": 120,
+  "scope": "Human-annotated textual support, not real-world causal truth",
+  "scored_inputs": 240,
+  "status": "PASS_GOLD_SCORING_OFFLINE"
+}

@@ -587,3 +587,474 @@
 - Scope: Exactly 9 synthetic IDs, 9 generator replays, 3 excluded BOSS warm-ups, 270 measured fits, 108 semantic calls, at most 120 attempts and USD 1.50 API spend. The 840-scene study is explicitly excluded.
 - Safety: Platform hard limit remains off; internal reservation/accounting and runtime spend freshness are mandatory. Attestation expires after 24 hours or project reset.
 - Boundary: GO is eligibility, not execution. Live authorization stays false; model/API calls, tokens, observations, BOSS runs, successor scenes and holdout access remain zero.
+
+## 2026-09-23 — P1-v3 runtime/cost pilot execution
+
+- Authorization: Re-attested unchanged spend USD 5.52 / USD 15.00 (headroom USD 9.48), reverified the frozen Nano snapshot/rates, and froze pilot-only live authorization. The 840-scene study and final holdout remained forbidden.
+- Generator/BOSS: Materialized 9 pilot scenes, 18,000 rows and 27 stories; all 9 observation replays matched. The recorded recovery run completed 270/270 measured BOSS fits after 3 warm-ups; median fit time 0.0117 s and the 168,000-fit single-worker projection with 1.25 reserve was 0.69 h.
+- Incident: The first pass completed 3 warm-ups + 270 BOSS fits but lost phase metrics when OpenAI rejected a provider schema missing an explicit `type` beside `const`. The incident and 273 extra uncheckpointed runs are retained; provider-only schema normalization and phase checkpointing were added without changing the frozen scientific validator.
+- Semantic stop: Only 3/108 logical calls completed. `SYNPILOT003:full:P4` failed all three registered attempts because returned cause/effect conflicted with the exact evidence quote. Nine model responses plus one provider-rejected request cost USD 0.006996; 6,622 input and 4,537 output tokens were recorded.
+- Verdict: `REDESIGN_REQUIRED`. Artifacts reproduce byte-for-byte. No full-study cost projection was made from the incomplete failure-selected sample; no successor scene or holdout was opened.
+
+## 2026-09-23 — P1-v3 pilot v2 stable-pair offline conformance
+
+- Contract change: Replaced model-authored `cause/effect` with immutable per-pair A/B anchors and one direction label (`A_TO_B`, `B_TO_A`, `UNDETERMINED`). Code now derives cause/effect after strict evidence validation.
+- Prompt/schema: Added six balanced P1–P6 formulations whose mention order may change but whose A/B meanings never change. The strict provider schema explicitly types `schema_version` and forbids extra root/judgment fields.
+- Conformance: Passed 120/120 valid whole-graph fixtures balanced across 5/6/7 nodes and full/partial/ambiguous labels; 1,840 pair judgments and 720 prompt renders. Production, independent reference and expected targets agreed in every case, including shuffled response order.
+- Failure coverage: Both validators rejected 84/84 malformed fixtures, including missing/duplicate/unknown pair IDs, invalid labels, non-exact or association quotes, direction–quote contradictions and reintroduced `cause/effect` fields.
+- Boundary: API/model calls 0, BOSS/bootstrap runs 0, successor scenes 0 and holdout access false. Live smoke remains forbidden; only a separate v2 preflight freeze is authorized next.
+
+## 2026-09-23 — P1-v3 pilot v2 preflight freeze
+
+- Exact inputs: Deterministically regenerated and froze six pilot scenes, six stable-pair manifests, 18 story inputs and 108 exact whole-graph prompts. Expected completed output cardinality is 1,656 pair judgments.
+- Smoke: Froze 12 exact calls: P1–P6 on `SYNPILOT004/full` (5 nodes) and `SYNPILOT006/ambiguous` (7 nodes). Their cache identities are an ordered subset of the full 108 and must be reused later.
+- Runner: Pinned a fail-closed runner with SDK retries disabled, only 429/5xx/connection/timeout application retries, no corrective retry after semantic-contract errors, 18 RPM pacing, 120-attempt global ceiling and append-only duplicate-safe cache.
+- Budget: Pinned Nano snapshot/decoding/schema/rate card and the USD 1.50 hard cap with pre-call reservation. Both official-rate reverification and a fresh project-spend attestation are required before any live authorization.
+- Verification: All dependency, prompt, pair, cache-identity and output hashes reproduce byte-for-byte. The execute path without a separate authorization artifact fails before client construction.
+- Boundary: API/model calls 0, BOSS/bootstrap runs 0, successor scenes 0, historical/final-holdout access false. Next step is a separate live-authorization checkpoint; smoke and full execution remain forbidden.
+
+## 2026-09-23 — P1-v3 pilot v2 live-authorization checkpoint
+
+- Re-attestation: Ghi nhận xác nhận mới của người dùng rằng project `causal_builder` vẫn ở USD 5,52 / USD 15,00, còn USD 9,48 headroom; không lưu API key hoặc project identifier.
+- Rate waiver: Theo yêu cầu rõ ràng của người dùng, không truy vấn lại official rate. Checkpoint tái sử dụng rate card Nano đã đóng băng và ghi rõ rủi ro rate có thể thay đổi, được giới hạn bởi phạm vi 12 calls, cap nội bộ USD 1,50 và kiểm tra Usage sau smoke.
+- Authorization: Chỉ đúng 12 call trong frozen smoke manifest đủ điều kiện chạy. Full 108, BOSS/bootstrap, sinh successor cohort và final holdout tiếp tục bị khóa; không tự động chuyển giai đoạn.
+- Boundary: Checkpoint không chạy workload, dùng 0 API/model calls và 0 tokens. Một lệnh chạy smoke riêng vẫn bắt buộc; authorization hết hạn sau 24 giờ hoặc khi project reset.
+- Verification: Artifact và audit tái sinh byte-for-byte; runner chấp nhận mode smoke nhưng từ chối mode full.
+
+## 2026-09-23 — P1-v3 pilot v2 smoke execution
+
+- Execution: Chạy đúng 12 frozen calls gồm P1–P6 trên `SYNPILOT004/full` và `SYNPILOT006/ambiguous`; không mở rộng sang full 108.
+- Contract: 12/12 responses hoàn tất ngay attempt đầu, 186/186 pair judgments vượt strict stable-pair/schema/pair-coverage/evidence-quote validation; không retry hoặc terminal failure.
+- Telemetry: 9.212 input tokens, 0 cached-input tokens, 4.520 output tokens, 0 reasoning tokens; median latency 3.533,5 ms, maximum 8.056 ms.
+- Cost: USD 0,0074924 theo frozen rate card, thấp hơn cap USD 1,50. Đây là engineering smoke measurement, chưa phải scientific accuracy result.
+- Boundary: Full 108, BOSS/bootstrap, successor cohorts, historical cohorts và final holdout vẫn chưa được mở. Full run cần authorization checkpoint riêng.
+- Verification: Smoke scores/audit/report tái sinh byte-for-byte từ append-only raw cache mà không gọi lại API.
+
+## 2026-09-23 — P1-v3 pilot v2 full-108 authorization checkpoint
+
+- Authorization: Người dùng cấp quyền hoàn tất frozen 108-call semantic pilot; checkpoint pin chính xác 12 successful smoke cache entries và cho phép tối đa 96 logical calls mới.
+- Cache semantics: Runner phải chạy `mode=full` trên cả 108 inputs và tự bỏ qua 12 cache entries. Không dùng `--call-limit 96`, vì tham số đó cắt logical target list thay vì giới hạn số call mới.
+- Budget: Smoke đã dùng USD 0,0074924; còn USD 1,4925076 trong shared internal cap USD 1,50. Conservative project headroom sau smoke là USD 9,4725076, nhưng không quan sát concurrent external spend.
+- Boundary: Checkpoint dùng 0 API calls/tokens và chưa bắt đầu full execution. BOSS/bootstrap, successor cohorts, historical cohorts và final holdout vẫn bị khóa.
+- Verification: Authorization/audit/report tái sinh byte-for-byte; runner chấp nhận artifact cho full mode mà không khởi tạo live workload.
+
+## 2026-09-23 — P1-v3 pilot v2 full-108 execution — stopped fail-closed
+
+- Cache reuse: Runner tái sử dụng đủ 12 smoke responses, sau đó tạo 8 provider responses mới. Bảy response mới hợp lệ; response thứ tám dừng execution tại `SYNPILOT003:partial:P2:v2`.
+- Terminal failure: Model chọn direction mâu thuẫn với exact evidence quote. Strict validator phân loại `StablePairContractError: direction conflicts with evidence_quote`; đây là lỗi semantic non-retryable nên không corrective retry.
+- Completion: 19/108 logical calls có valid response; 88 chưa được bắt đầu và tổng cộng 89 chưa có valid response. Có 291 validated pair judgments trước khi dừng.
+- Telemetry: Cumulative 15.249 input tokens, 7.365 output tokens, 0 reasoning tokens; tổng cost USD 0,01225605, trong đó 8 new responses tốn USD 0,00476365.
+- Verdict: `STOPPED_FAIL_CLOSED_REDESIGN_REQUIRED`; không ngoại suy full-pilot cost từ incomplete failure-selected sample và không tiếp tục 88 calls còn lại.
+- Boundary: Không chạy BOSS/bootstrap, không sinh successor cohort, không truy cập historical/final holdout, không đổi prompt/model/validator/gate trong lượt chạy.
+- Verification: Stopped-run scores/audit/report tái sinh byte-for-byte từ append-only cache mà không gọi thêm API.
+
+## 2026-09-23 — P1-v3 pilot v3 successor protocol — per-call INVALID abstention
+
+- Decision: Giữ nguyên Nano snapshot, prompt/schema v2, 108 inputs, decoding và rate card; chỉ thay outcome handling cho completed response vi phạm semantic contract.
+- Policy: Response vi phạm được gắn `INVALID`, không corrective retry, không recall, không sửa direction theo quote và không dùng bất kỳ direction nào từ whole-graph response đó; runner tiếp tục input kế tiếp.
+- Lineage: Tái sử dụng nguyên trạng 20 observations từ v2 gồm 19 `VALID` và 1 `INVALID`; chỉ 88 inputs chưa từng gọi còn lại. Invalid response vẫn nằm trong mọi denominator.
+- Metrics frozen: valid-response rate, self-contradiction rate, invalid-response rate, call coverage, pair coverage, coverage lost, input/cached/output/reasoning tokens và incremental/total cost.
+- Budget: Không reset cap; cumulative v2 cost USD 0,01225605, còn USD 1,48774395 và 100 provider-attempt slots cho 88 unstarted inputs.
+- Boundary: Hoàn toàn offline; 0 API calls, successor raw cache chưa tồn tại, live execution false; BOSS/bootstrap, cohorts và holdout vẫn khóa.
+
+## 2026-09-23 — P1-v3 pilot v3 live-authorization checkpoint
+
+- Authorization: Cấp eligibility cho đúng 88 frozen inputs chưa từng gọi; checkpoint không tự động bắt đầu execution.
+- Parent evidence: Pin 20 responses v2 gồm 19 `VALID` và 1 `INVALID`; không recall, retry, repair hoặc sử dụng direction từ parent INVALID.
+- Budget: Shared cap vẫn USD 1,50; cumulative v2 cost USD 0,01225605, còn USD 1,48774395. Conservative project headroom là USD 9,46774395; concurrent external spend vẫn là limitation được công bố.
+- Attempts: Giữ ceiling 120 attempts tính cả parent; 20 attempts đã dùng, còn 100 slots cho 88 unstarted calls và transport retries đăng ký trước.
+- Boundary: Checkpoint dùng 0 API calls/tokens; successor cache vẫn trống. BOSS/bootstrap, successor cohorts, historical cohorts và final holdout tiếp tục bị khóa.
+- Verification: Authorization/audit/report tái sinh byte-for-byte; runner chấp nhận artifact nhưng execution vẫn cần lệnh riêng.
+
+## 2026-09-24 — P1-v3 pilot v3 remaining-88 execution
+
+- Completion: Runner tái sử dụng 20 parent responses và gọi đúng 88 unstarted inputs; đủ 108/108 inputs có đúng một observed response, không transport retry.
+- Reliability: 98 `VALID`, 10 `INVALID`; valid-response/call coverage 90,74%, self-contradiction 9/108 = 8,33%, overall INVALID 10/108 = 9,26%.
+- Coverage: 1.488/1.656 pair opportunities usable = 89,86%; mất 168 pair opportunities = 10,14% vì whole-graph response INVALID. Không direction nào từ INVALID được sử dụng.
+- Diagnostics: INVALID phân bố full=2, partial=8, ambiguous=0; P1=2, P2=1, P5=3, P6=4. Chín lỗi direction–quote conflict và một lỗi quote không chứa đủ hai alias; đây không phải selection gates.
+- Telemetry: 83.418 input tokens, 39.255 output tokens, 0 cached/reasoning tokens; median latency 3.127 ms, max 8.056 ms.
+- Cost: Successor increment USD 0,05349630; cumulative USD 0,06575235, thấp hơn shared cap USD 1,50.
+- Verdict: `COMPLETE_MEASUREMENT_AVAILABLE`; không tự động scale lên 840 scenes vì chưa preregister scale-up gate cho observed INVALID rate. BOSS/bootstrap, cohorts và final holdout vẫn khóa.
+
+## 2026-09-24 — Pair-level offline re-score của 1.656 judgments
+
+- Separation: Giữ response-level validity 98/108 = 90,74% nhưng re-score từng judgment độc lập thay vì loại toàn bộ whole-graph response.
+- Pair validity: 1.645/1.656 votes hợp lệ = 99,34%; chỉ 11 votes INVALID (10 direction–quote conflicts, một missing-alias quote). Coverage loss thực ở pair level là 0,66%, không phải conservative whole-response loss 10,14%.
+- Aggregation: 1.656 votes tạo 276 scene–story–pair groups. Có 269 groups đủ sáu valid votes và 7 `incomplete_invalid`; INVALID không bị đổi thành `UNDETERMINED`.
+- Agreement: 7 very-high, 4 medium, 258 uncertain, 7 incomplete-invalid; không có high/conflict trong pilot này. Chỉ preregistered very-high/high được publish.
+- Oracle scoring: 7 published directions, đúng 7/7 nhưng coverage chỉ 7/276 = 2,54%. Đây là engineering-pilot estimate trên sáu synthetic scenes, không phải calibrated reliability hoặc scale-up evidence.
+- Boundary: Hoàn toàn offline, không gọi API, không sửa raw responses, không chạy BOSS/bootstrap, không sinh cohort hoặc truy cập holdout.
+
+## 2026-09-24 — Cause/effect successor paired diagnostic (108 inputs)
+
+- Controlled change: Giữ nguyên GPT-5.4 Nano snapshot, sáu pilot scenes, ba story variants, sáu prompt variants và whole-graph batching; chỉ thay model output từ `A_TO_B/B_TO_A/UNDETERMINED` sang `DIRECTED/NO_EVIDENCE/PROCESSING_UNCERTAIN` với public `cause/effect/evidence_quote`. Code thực hiện deterministic A/B mapping.
+- Offline gate: Synthetic conformance đạt 96/96 production-reference agreements, 96/96 invalid mutations bị cả hai implementation từ chối và 576 prompt renders không lộ canonical IDs; zero API calls.
+- Execution: Hoàn tất đúng 108 logical inputs với 110 provider attempts; hai transport errors được retry theo policy. Tổng 92.040 input tokens, 60.066 output tokens, zero reasoning/cached tokens; accounted cost USD 0,0934905.
+- Pair validity: 1.336/1.656 judgments hợp lệ; 320 invalid gồm 304 false `NO_EVIDENCE`, 14 uncertain quotes không nhắc đủ hai biến và hai cause/effect–quote contradictions. Có 17/108 responses sạch hoàn toàn.
+- Paired result: Baseline có 258 uncertain, 7 incomplete-invalid và 7 published directions; successor có 167 uncertain, 95 incomplete-invalid và 14 published directions. Vì phần lớn mức giảm uncertain chuyển thành invalid nên không được diễn giải là cải thiện 91 cases.
+- Useful change: Trên 64 groups mà story nói direction rõ, số publish tăng 7/64 lên 14/64; 14/14 direction mới publish đúng Oracle. Ambiguous-direct và no-direct-evidence vẫn có zero published direction, nên không thấy tăng false-direction trong pilot.
+- Boundary: Đây là paired engineering diagnostic trên cùng pilot inputs, không phải independent confirmation. Không chạy BOSS/bootstrap, không sinh cohort và không truy cập final holdout.
+
+## 2026-09-24 — Freeze protocol so sánh Single-BOSS và Bootstrap-BOSS
+
+- Scientific decomposition: Khóa bốn nhánh A0/A1/B/C. A0 chỉ là historical context; A1–B cô lập thay đổi semantic pipeline; B–C là primary comparison cô lập statistical parent.
+- Cohorts: Đăng ký development 40, calibration 400, validation 400 theo scene độc lập; existing final holdout 80 scene tiếp tục sealed và exact successor IDs chưa được materialize.
+- Statistical protocol: Single-BOSS dùng cấu hình cũ; Bootstrap-BOSS dùng 200 resamples N=2000 và lưới 5 adjacency × 3 direction thresholds. Invalid parent candidate phải fail, không repair.
+- Semantic protocol: Giữ `gpt-5.4-nano-2026-03-17`, full story, sáu prompt cân bằng và cause/effect/evidence quote; một common union-edge cache được dùng lại giữa B/C. Pair invalid không làm mất pair hợp lệ khác.
+- Risk control: Khóa ba tier certified-auto/review-required/sensitivity-only. Chỉ certified-auto với precision lower bound ≥0,95, common-universe coverage lower bound ≥0,20 và graph validity 100% mới được tự động orient.
+- Resources: Đăng ký ceiling 840 Single-BOSS fits, 168.000 Bootstrap-BOSS fits và tối đa 18.240 semantic logical calls; chưa tiêu thụ bất kỳ tài nguyên nào ở freeze.
+- Verification: Manifest/audit/report tái sinh byte-for-byte; 5/5 test protocol đạt. Evidence boundary: 0 API, 0 BOSS, 0 Bootstrap-BOSS, 0 cohort, 0 observations và holdout chưa truy cập.
+
+## 2026-09-24 — A1/B/C offline implementation và synthetic conformance
+
+- Implementation: Thêm common union-edge semantic cache, strict six-vote/risk-tier validation, global compatible-extension selection, Meek closure, per-edge provenance và ba coverage denominators.
+- A1: Giữ nguyên old self-reported-probability H2 và threshold `tau_semantic=0,999`, `tau_global=0,95`; không retune.
+- Controlled comparisons: A1/B bị buộc dùng cùng Single-BOSS parent; B/C bị buộc dùng cùng semantic-cache hash và chỉ được khác statistical parent. A0 tiếp tục descriptive-only.
+- Synthetic suite: 30 scene fixtures; production/reference khớp 30/30 A1, 30/30 B và 420/420 valid C branches. Mỗi scene có đúng 15 Bootstrap threshold slots, trong đó một invalid slot fail mà không repair.
+- Contracts: 420/420 B/C cache-identity checks, 30/30 A1/B parent-identity checks, 450/450 coverage checks và 36/36 malformed mutations bị từ chối.
+- Boundary: 0 cohort scenes, 0 observations, 0 Single-BOSS fits, 0 Bootstrap-BOSS fits, 0 semantic API calls, final holdout chưa truy cập.
+
+## 2026-09-24 — Successor exact identity/split freeze
+
+- Exact roles: Đóng băng `P1V3D000–039`, `P1V3C000–399`, `P1V3T000–399` tương ứng development 40, calibration 400 và validation 400.
+- Identity plan: Mỗi dòng pin contract scene ID, bốn stratification assignments, một story-template-instance ID và sáu component seeds; chưa chứa DAG, SCM, Oracle, observation hoặc story.
+- Allocation: 12/12 exact marginal checks và 12/12 independent SHA-256-rank reference checks đạt; deterministic replay đạt 840/840.
+- Isolation: 840 study IDs, 840 contract scene IDs, 840 story instances và 5.040 component seeds đều unique; không overlap role.
+- Fail closed: Materialization guard đạt 3/3 role checks và 40/40 malformed fixtures bị từ chối.
+- Boundary: identity plans=840 nhưng real scene artifacts=0, graphs=0, observations=0, stories=0, BOSS/Bootstrap=0, API=0; final holdout 80 scene vẫn sealed.
+
+## 2026-09-24 — Comparison-specific runtime/cost pilot checkpoint
+
+- Scope: Đăng ký 9 engineering-only identities `CMPILOT000–008`, tách hoàn toàn khỏi 840 successor identities; chưa materialize bất kỳ scene nào.
+- Workload frozen: 9 Single-BOSS fits, 3 excluded warmups, 270 measured Bootstrap-BOSS fits (30/scene), 135 parent builds, 18 A1 calls, 108 shared B/C calls và 54 non-edge diagnostic calls. Ceiling là 180 logical calls/200 provider attempts.
+- Rate: Xác minh OpenAI Standard/default pricing ngày 24/09/2026 ở mức USD 0,20/M input, 0,02/M cached input và 1,25/M output cho GPT-5.4 Nano.
+- Planning estimate: Ngoại suy usage pilot v4 cho khoảng USD 0,1558175/180 logical calls hoặc USD 0,1699827/200 attempts; reserve 2× là USD 0,3399655, không phải hard cap.
+- Verdict: `DENY_PENDING_FRESH_BALANCE_AND_LIVE_PREFLIGHT`. Spend attestation ngày 19/09 đã stale theo cửa sổ 24 giờ và comparison runner/live preflight chưa được hash-freeze.
+- Boundary: 0 generated scenes, 0 BOSS, 0 Bootstrap-BOSS, 0 API, không truy cập final holdout; 5/5 test chuyên biệt và byte-exact replay đạt.
+
+## 2026-09-24 — Comparison live runner/preflight và fresh balance attestation
+
+- Runner: Xây `run_p1_v3_comparison_runtime_cost_pilot.py` với phase cache/resume, exact 9/270/180 workload guards, 200-attempt ceiling, B/C response reuse, transport-only retry và fail-closed authorization check.
+- Pilot aggregate boundary: 30-run stability aggregate chỉ mang nhãn engineering runtime/cost; production Bootstrap evidence vẫn bắt buộc đúng 200 runs/scene.
+- Platform attestation: `causal_builder` spend USD 5,68 / limit USD 15,00, headroom USD 9,32, reset dự kiến 2026-09-30. Nano snapshot nằm trong allowlist; hard-limit/prepaid state không được cung cấp nên ghi `not_attested`.
+- Rate safety: Project 50.000 TPM/20 RPM; runner bị giới hạn ở 45.000 TPM/15 RPM với token reservation bảo thủ.
+- Guard audit: runner offline trả đúng 9 pilot plans, 9 Single-BOSS, 270 Bootstrap và 180 semantic calls; thử `--execute` fail trước mọi side effect vì live authorization artifact chưa tồn tại.
+- Verdict: `READY_FOR_SEPARATE_FINAL_GO_NO_GO_NOT_AUTHORIZED`. 0 pilot/scientific scenes, 0 BOSS/Bootstrap, 0 API/token/cost và final holdout chưa truy cập; 10/10 targeted tests đạt.
+
+## 2026-09-25 — Comparison runtime/cost pilot final GO/NO-GO
+
+- Decision: `GO_READY_NOT_AUTHORIZED`; tất cả preflight/hash/environment/model/budget gates đạt tại thời điểm `2026-09-24T22:24:14.647699Z`.
+- Freshness: balance attestation còn hiệu lực tới `2026-09-25T15:12:48.377671Z`; headroom USD 9,32 lớn hơn conservative reserve USD 0,339965 khoảng 27,41 lần.
+- Frozen scope: 9 engineering-only scenes, 9 Single-BOSS fits, 270 pilot Bootstrap fits, 180 logical semantic calls và 200-attempt ceiling.
+- Warning: trạng thái hard-limit enforcement chưa được attested; đây không phải hard spending guarantee.
+- Boundary: checkpoint không tạo live authorization, không materialize scene, không chạy BOSS/Bootstrap, không gọi API, không phát sinh token/spend và không truy cập holdout.
+
+## 2026-09-25 — Comparison runtime/cost pilot live authorization
+
+- Authorization: Cấp quyền chính xác cho engineering pilot gồm 9 scene, 9 Single-BOSS fits, 270 pilot Bootstrap fits, 180 semantic logical calls và tối đa 200 provider attempts.
+- Expiry: Quyền có hiệu lực tới `2026-09-25T15:12:48.377671Z`, không vượt quá hạn của balance attestation; executor mới kiểm tra expiry và dependency hashes trước khi chạy.
+- Scope exclusions: Cấm materialize 840 successor scenes, cấm truy cập existing 80-scene holdout, cấm scientific threshold selection và scientific Bootstrap repetitions.
+- Lifecycle safety: Sửa replay guard của preflight/GO checkpoint để successor artifact không kích hoạt lại `--execute`; frozen scientific runner không thay đổi.
+- Boundary: Authorization đã tồn tại nhưng `automatic_execution=false`, `execution_started=false`; 0 scene, 0 fit, 0 API/token/spend mới.
+
+## 2026-09-25 — Comparison runtime/cost pilot execution
+
+- Completed workload: 9 pilot scenes, 9 Single-BOSS fits, 270 pilot Bootstrap-BOSS fits và 180/180 semantic calls; 180 provider attempts, 0 retry, 0 provider error.
+- Runtime: Single-BOSS median/p95 `0,0111s/0,7898s`; Bootstrap-BOSS median/p95 `0,0124s/0,0287s`; semantic latency median/p95 `2000,5ms/3430,4ms`.
+- Usage: 122.927 input tokens, 42.920 output tokens, 0 reasoning/cached tokens; accounted cost USD `0,0782354`, bằng 50,21% projection và thấp hơn reserve USD `0,3399655`.
+- Planning-only scale-up: 15.120 semantic calls ngoại suy khoảng 10.325.868 input + 3.605.280 output tokens, USD `6,5718` và tối thiểu `16,8 giờ` ở 15 RPM. 168.000 Bootstrap fits tương ứng khoảng `0,58 giờ` pure-fit theo median hoặc `1,34 giờ` theo p95, chưa gồm JVM/orchestration/validation overhead.
+- Strict validity: response-level 80/180 = 44,44%; pair-level 684/957 = 71,47%. Có 273 invalid pair judgments, chủ yếu 208 false `NO_EVIDENCE`; tất cả được giữ trong denominator và không dùng làm direction.
+- Diagnostics: A1 18/18 response-valid; B/C 18/108 valid; non-edge 44/54 valid. Đây là engineering measurement, không phải kết quả khoa học.
+- Incidents: Sửa story-config pointer trước fit/API; hoán đổi hai semantic role 5-node không dùng Oracle để giữ quota non-edge; thêm rate-limit key aliases nhưng giữ nguyên 45k TPM/15 RPM. BOSS fits được cache và không chạy lại.
+- Boundary: Không sinh 840 scientific scenes, không truy cập 80 holdout, không chọn threshold; automatic scale-up vẫn `false`.
+
+## 2026-09-25 — Pair-level successor protocol freeze
+
+- Model status universe: Khóa đúng `DIRECTED`, `NO_DIRECT_DIRECTION_EVIDENCE`, `PROCESSING_UNCERTAIN`; tiếp tục GPT-5.4 Nano, whole-graph calls và P1–P6; chưa dùng evidence packets.
+- Validator: Khóa precedence `INVALID_SCHEMA → INVALID_MAPPING → INVALID_QUOTE → INVALID_FALSE_NO_EVIDENCE → VALID`; invalid pair abstain riêng, không retry/repair và không biến thành valid undetermined vote.
+- Completeness: `COMPLETE=6/6`, `NEAR_COMPLETE=5/6`, `INCOMPLETE≤4/6`. Chỉ COMPLETE nhận agreement class; conflict có precedence.
+- Hybrid: VERY_HIGH/HIGH chỉ là semantic candidate, chưa tự publish; mọi lớp khác giữ undirected. Closure phải gắn `closure_propagated`, tách khỏi `semantic_selected`.
+- Metrics: Đóng băng response-, pair-, false-no-evidence-, completeness-, agreement-, precision- và coverage denominators; invalid/incomplete luôn nằm trong denominator.
+- Evidence boundary: 180 responses/957 pair chỉ development diagnostic; cấm claim, ranking, threshold/gate selection và overwrite. Checkpoint thực hiện 0 rescore, 0 synthetic case, 0 API/BOSS/cohort access.
+
+## 2026-09-25 — P1_V3_PAIR_LEVEL_VALIDATOR_V4_AND_SYNTHETIC_CONFORMANCE_OFFLINE
+
+- Xây production validator v4 và một reference validator độc lập; khóa precedence `INVALID_SCHEMA → INVALID_MAPPING → INVALID_QUOTE → INVALID_FALSE_NO_EVIDENCE → VALID`.
+- Synthetic conformance đạt `210/210` single-pair cases và `105/105` six-vote groups giữa hai implementation.
+- 30 mixed whole-response fixtures chứng minh pair locality: giữ `60/60` pair hợp lệ, chỉ abstain `30/30` pair lỗi.
+- Kiểm tra đủ ba model statuses, đảo A/B, exact quote, false-no-evidence, completeness và conflict precedence.
+- Evidence boundary: `0` API call, `0` BOSS fit, `0` cohort scene, không đọc/re-score 180 responses hay 957 pair records, không truy cập holdout.
+- Kết quả chỉ cấp trạng thái offline conformance; re-score và live execution vẫn bị khóa.
+
+## 2026-09-26 — P1_V3_PAIR_LEVEL_RESCORE_180_OFFLINE_AUTHORIZATION_CHECKPOINT
+
+- Hash-pin raw cache, statistical fits, 27 public story files, execution artifacts và validator/reference v4.
+- Read-only inventory xác nhận `180` responses / `957` pair opportunities, nhưng có hai schema: `162/864` records dùng cause/effect và áp dụng được v4; `18/93` A1 dùng probability schema legacy.
+- Khóa quy tắc không coercion: lần execution sau phải xuất đủ 957 records nhưng gắn 93 A1 records là `LEGACY_A1_NOT_V4_APPLICABLE`, loại khỏi denominator validity v4.
+- Checkpoint chỉ cấp eligibility cho một execution order riêng: `0` response được score, `0` API call, `0` BOSS/Bootstrap fit, không aggregate votes, không Oracle scoring, không mở cohort/holdout.
+
+## 2026-09-26 — P1_V3_PAIR_LEVEL_RESCORE_180_OFFLINE_EXECUTION
+
+- Đọc đúng raw cache đã pin: `180` responses, không gọi lại provider và không sửa raw.
+- Sinh đúng `957` pair records: `864` B/C + non-edge records áp dụng validator v4; `93` A1 records giữ `LEGACY_A1_NOT_V4_APPLICABLE` và bị loại khỏi denominator v4.
+- Production/reference khớp `864/864`.
+- V4 validity: `652/864 = 75.46%`; invalid `212/864 = 24.54%`. Outcome: `VALID=652`, `INVALID_FALSE_NO_EVIDENCE=138`, `INVALID_QUOTE=65`, `INVALID_MAPPING=9`.
+- Branch: B/C `507/702` valid; non-edge `145/162` valid. Fully clean v4 responses: `67/162`.
+- Không aggregate sáu votes, không Oracle scoring, không threshold/gate selection, không API/BOSS/cohort/holdout.
+
+## 2026-09-26 — P1_V3_SIX_VOTE_DIAGNOSTIC_AGGREGATION_AUTHORIZATION_CHECKPOINT
+
+- Pin artifact re-score `957` records và aggregator v4; inventory chỉ đọc xác nhận `864` records tạo đúng `144 × 6` P1–P6 groups.
+- Group strata: `117` B/C, `27` non-edge; mỗi story variant có `48` groups. `93` A1 legacy records bị loại khỏi aggregation.
+- Khóa COMPLETE/NEAR_COMPLETE/INCOMPLETE, complete-only agreement, conflict precedence và VERY_HIGH/HIGH chỉ là candidate—không phải direction đã công bố.
+- Tách denominator B/C coverage khỏi non-edge candidate rate; invalid votes vẫn nằm trong six-vote opportunity denominator.
+- Checkpoint chưa aggregate group nào, không Oracle/accuracy, không graph modification/closure/threshold, không API/BOSS/cohort/holdout.
+
+## 2026-09-26 — P1_V3_SIX_VOTE_DIAGNOSTIC_AGGREGATION_OFFLINE_EXECUTION
+
+- Aggregate `864` v4 records thành đúng `144` groups; production/reference khớp `144/144`; loại `93` A1 legacy records.
+- Completeness: `93 COMPLETE`, `11 NEAR_COMPLETE`, `40 INCOMPLETE`.
+- Trong 93 COMPLETE groups: `20 VERY_HIGH`, `73 UNCERTAIN`; không có HIGH/MEDIUM/CONFLICT.
+- B/C semantic candidates: `18/117 = 15.38%`; non-edge diagnostic candidates: `2/27 = 7.41%`.
+- Theo story toàn bộ branches: full `13/48`, partial `7/48`, ambiguous `0/48`. Riêng B/C: full `12/39`, partial `6/39`, ambiguous `0/39`.
+- Candidate direction không được publish/apply; không Oracle accuracy, closure/Hybrid, threshold, API/BOSS/cohort/holdout.
+
+## 2026-09-26 — Story-only versus Single-BOSS CPDAG controlled diagnostic
+
+- Đóng băng 6 pilot scenes, 3 story variants, 6 prompt variants: `108` S1 calls, `558` pair judgments và `93` six-vote groups; requested pairs đúng bằng Single-BOSS undirected edges.
+- Execution v1 bị vô hiệu hóa do thứ tự edge kiểu set làm `90/108` pair mappings và `108/108` prompt hashes drift giữa Python processes. Raw log được giữ làm incident evidence; không dùng số liệu v1. Incident tạo `121` provider attempts (gồm `13` overlap và `6` calls hoàn tất sau recovery), chi phí `$0.05903035`.
+- Successor v2 sort canonical edges; hai preflight process độc lập tái sinh cùng input-manifest hash. Live run hoàn tất `108/108`, đúng snapshot, `0` retry/provider error; `92,748` input + `26,116` output tokens, chi phí `$0.0511946`.
+- Paired diagnostic: S0 validity `390/558 = 69.89%`, S1 `367/558 = 65.77%`; COMPLETE `56→48`; INCOMPLETE `32→40`; candidate coverage `11/93 = 11.83% → 7/93 = 7.53%`. Tổng chi phí thực trả gồm incident + valid successor là `$0.11022495`.
+- False no-evidence gần như không đổi `126→125`; invalid mapping giảm `8→0`, nhưng invalid quote tăng `34→66`. S1 giữ 4 candidates, mất 7 và sinh 3 candidates mới.
+- Không đọc Oracle, không đo direction accuracy, không áp direction, không chạy BOSS/Bootstrap mới và không truy cập cohort/holdout. Kết luận chỉ là thêm full CPDAG context không cải thiện semantic usability trong whole-scene contract hiện tại.
+
+## 2026-09-26 — S2a compact pair-context diagnostic
+
+- Giữ nguyên whole-scene batching, 6 scenes × 3 stories × 6 prompts = `108` calls, `558` Single-BOSS pair judgments và `93` six-vote groups; giữ Nano snapshot, schema v3 và validators v4.
+- Thay full CPDAG bằng direction-neutral pair context và rút gọn instruction. Hai preflight process độc lập tạo cùng manifest/protocol hashes trước API.
+- Hoàn tất `108/108`, `0` retry/provider error; `65,190` input + `23,901` output tokens, chi phí `$0.04291425`. Input giảm `29.71%` so với S1.
+- S2a đạt pair validity `375/558 = 67.20%`, COMPLETE `46/93`, NEAR_COMPLETE `13/93`, INCOMPLETE `34/93`, semantic candidates `7/93 = 7.53%`.
+- So S1: validity tăng `367→375`, INCOMPLETE giảm `40→34`, invalid quote giảm `66→33`; nhưng mapping errors tăng `0→20`, false no-evidence tăng `125→130` và candidate coverage không đổi.
+- Theo story, S2a validity full/partial/ambiguous là `41.40% / 65.05% / 95.16%`; candidates `5/2/0`.
+- Comparability amendment: S0 cached model-visible workload chứa union `117` groups/`702` judgments rồi mới lọc còn 93 groups; S1/S2a chỉ thấy đúng 93 groups. Vì vậy S1–S2a là controlled comparison, S0 chỉ descriptive cho tới khi rerun S0-exact.
+- Không dùng Oracle, không đo direction accuracy, không áp direction và không truy cập cohort/holdout.
+
+## 2026-09-27 — S0-exact story-only diagnostic
+
+- Chạy lại nguyên prompt v3 story-only trên đúng workload của S1/S2a: 6 scenes × 3 stories × 6 prompts = `108` calls, `558` judgments và `93` Single-BOSS groups.
+- Hai preflight process độc lập tạo cùng manifest/protocol hashes; model không nhận CPDAG, BOSS context, Oracle hoặc canonical X labels.
+- Hoàn tất `108/108`, `0` retry/provider error; `70,032` input + `26,497` output tokens, chi phí `$0.04712765`.
+- S0-exact: validity `396/558 = 70.97%`, COMPLETE `56/93`, NEAR_COMPLETE `5/93`, INCOMPLETE `32/93`, candidates `10/93 = 10.75%`.
+- Controlled comparison: S0-exact dẫn S1 (`65.77%`, 7 candidates) và S2a (`67.20%`, 7 candidates). Invalid statuses của S0-exact: false no-evidence `122`, mapping `9`, quote `31`.
+- Theo story, validity full/partial/ambiguous `44.09% / 74.73% / 94.09%`; candidates `7/3/0`.
+- Cached S0 subset gần S0-exact (`69.89%`, 11 candidates), nhưng chỉ S0-exact có model-visible workload khớp S1/S2a.
+- Chưa dùng Oracle hoặc đo direction accuracy. Kết quả không ủng hộ thêm graph context; S2b tối đa 3 cạnh/call là diagnostic riêng hợp lý tiếp theo.
+
+## 2026-09-27 — S2b story-only batch-3 diagnostic
+
+- Giữ nguyên prompt v3 story-only, exact 93 Single-BOSS groups, sáu prompts, model/schema/validators; chỉ chia deterministic tối đa 3 pairs/call.
+- Frozen allocation: `216` calls gồm `126×3` pairs và `90×2` pairs, tổng đúng `558` judgments; mỗi edge xuất hiện đúng một lần trong từng story/prompt identity.
+- Hoàn tất `216/216`, `0` retry/provider error; `129,006` input + `30,226` output tokens, chi phí `$0.06358370`.
+- S2b: validity `412/558 = 73.84%`, COMPLETE `57/93`, NEAR_COMPLETE `6/93`, INCOMPLETE `30/93`, candidates `13/93 = 13.98%`.
+- So S0-exact: validity `+2.87 pp`, candidates `+3.23 pp`, false no-evidence `122→102`; mapping `9→10`, quote `31→34`. Giữ 9 candidates cùng direction, mất 1 và thêm 4.
+- Theo story, validity full/partial/ambiguous `51.08% / 76.34% / 94.09%`; candidates `9/4/0`. Ambiguous abstention không suy giảm.
+- Trade-off: input tokens `+84.21%`, cost `+34.92%` so S0-exact do lặp story/instruction. Chưa dùng Oracle nên candidate gain chưa phải accuracy gain.
+
+## 2026-09-27 — Sentence-ID shared-union semantic diagnostic
+
+- Đóng băng shared semantic pool là union các cạnh undirected của Single-BOSS và mọi Bootstrap-BOSS candidate trên đúng 6 pilot scenes; 3 story variants × 6 prompt variants tạo `108` calls, `702` pair votes và `117` six-vote groups.
+- Thay exact free-text quote bằng tối đa 3 `evidence_sentence_ids`; model trả `cause/effect`, còn code resolve ID thành text, xác minh evidence và ánh xạ direction. Production/reference validators khớp `702/702`; synthetic conformance khớp `65/65` checks.
+- Live run hoàn tất `108/108` responses với `73,488` input + `25,830` output tokens, chi phí `$0.04698510`. Có `110` provider attempts: một schema rejection trước inference do `uniqueItems` không được Structured Outputs hỗ trợ và một transport timeout; không retry/repair semantic output.
+- Pair validity đạt `334/702 = 47.58%`; lỗi chính: false no-evidence `202`, mapping `137`, evidence ID `15`, direction–evidence contradiction `14`. Chỉ `8/108` whole responses hoàn toàn sạch, xác nhận pair-level vẫn phải là đơn vị chấm chính.
+- Balanced aggregation đạt `17 VERY_HIGH`, `6 HIGH`, `2 MEDIUM`, `92 UNCERTAIN`, `0 CONFLICT`. Automatic candidates `23/117 = 19.66%`, đúng Oracle `23/23`; one-sided 95% Wilson lower bound chỉ `89.47%`, dưới target `90%`. Auto+review đạt `25/117 = 21.37%`, đúng `25/25`, thấp hơn coverage target `45%`.
+- Coverage automatic theo story: full `14/39 = 35.90%`, partial `9/39 = 23.08%`, ambiguous `0/39`; không ép Ambiguous đóng góp direction. So với old responses/old rule `18/117`, combined successor tăng 5 automatic candidates, nhưng ablation cho thấy balanced vote rule đóng góp nhiều hơn sentence-ID contract riêng lẻ.
+- Đây là controlled development diagnostic trên shared semantic pool, không phải B/C end-to-end, calibration/validation độc lập hay final holdout. Không chạy BOSS/Bootstrap mới, không sửa graph và không cấp quyền scale-up.
+
+## 2026-09-27 — Controlled GPT-5.4 Nano → Mini ablation
+
+- Hash-froze một successor candidate dùng byte-identical 108-input manifest của Sentence-ID shared-union; prompt, schema, validators, stories, pair pool và aggregation không đổi. Scientific factor duy nhất đổi là `gpt-5.4-nano-2026-03-17` → `gpt-5.4-mini-2026-03-17`.
+- Smoke đạt `12/12` completions, `12/12` schema đúng ngay lần đầu, đúng snapshot, không retry/error; sau đó resume đúng `96` calls còn lại từ cache.
+- Full run đạt `108/108` logical calls qua đúng `108` provider attempts, `0` provider error; dùng `73,488` input, `25,401` output, `0` reasoning tokens; accounted cost `$0.16942050`.
+- Production/reference validators khớp `702/702`. Pair validity tăng `334/702 = 47.58%` → `433/702 = 61.68%`; fully clean responses tăng `8/108` → `28/108`.
+- Mapping errors giảm `137→22`, evidence-ID errors `15→4`; nhưng false-no-evidence tăng `202→220` và direction-evidence errors `14→23`.
+- Balanced automatic candidates tăng `23/117 = 19.66%` → `37/117 = 31.62%`, đúng Oracle `37/37`; auto+review tăng `25/117` → `40/117`, đúng `40/40`. Story automatic coverage: full `66.67%`, partial `28.21%`, ambiguous `0%`.
+- One-sided 95% Wilson lower bound của automatic precision là `93.19%`. Diagnostic đạt 5/6 tiêu chí đã đăng ký; không đạt mục tiêu giảm false-no-evidence, nên `all_diagnostic_criteria_passed=false`.
+- Freeze, smoke và scoring replay byte-for-byte; kết quả vẫn là six-scene development diagnostic, không phải calibration/validation độc lập và không cấp quyền holdout/scale-up.
+
+## 2026-09-27 — Controlled GPT-5.4 Mini none → medium ablation
+
+- Đóng băng candidate dùng đúng 108 Sentence-ID shared-union inputs, cùng Mini snapshot/prompt/schema/validators/aggregation; scientific factor đổi `reasoning_effort: none→medium`, còn output cap `2,400→8,192` chỉ là headroom control.
+- Candidate v1 bị HTTP 400 trước inference vì `temperature` không được hỗ trợ với medium: 1 failed attempt, 0 scientific response, 0 token/cost. Incident được pin; successor v2 bỏ đúng wire parameter này và dùng raw cache mới.
+- Successor smoke đạt `12/12`, schema đúng ngay lần đầu, 0 retry/truncation; dùng `6,744` reasoning tokens, tối đa `1,032` reasoning và `1,318` total output tokens/call.
+- Full run đạt `108/108` qua đúng `108` provider attempts, 0 provider error; `73,488` input, `82,300` output, trong đó `56,291` reasoning tokens; chi phí `$0.42546600`, median latency `3.643s`.
+- Production/reference khớp `702/702`. Pair validity tăng `433/702 = 61.68%` → `667/702 = 95.01%`; fully clean responses `28→93`.
+- False-no-evidence giảm `220→20`, mapping `22→13`, direction-evidence `23→0`. Automatic candidates tăng `37/117 = 31.62%` → `50/117 = 42.74%`, đúng Oracle `50/50`; ambiguous vẫn `0/39` direction.
+- Story automatic coverage: full `84.62%`, partial `43.59%`, ambiguous `0%`. One-sided 95% Wilson lower bound của `50/50` là `94.87%`, chưa vượt 95%; tổng coverage cũng còn dưới mốc tham khảo 45%.
+- Tất cả registered diagnostic criteria đạt; freeze/smoke/scoring replay byte-for-byte. Đây vẫn là six-scene development diagnostic và chưa cấp quyền calibration/validation/holdout.
+
+## 2026-09-27 — Controlled Nano-medium versus Mini-medium ablation
+
+- Hoàn thiện cell thứ tư của ma trận Nano/Mini × none/medium trên đúng 108 frozen inputs; Nano-medium giữ cùng prompt/schema/validators/aggregation, effort `medium`, cap 8.192 và bỏ `temperature` giống Mini-medium.
+- Smoke đạt `12/12`, 0 lỗi/truncation; full run đạt `108/108` qua đúng `108` provider attempts, 0 retry/error. Usage: `73,488` input, `82,866` output, `56,530` reasoning tokens; cost `$0.11828010`, median latency `5.212s`.
+- Offline scorer v1 lỗi wiring trước khi sinh score vì helper thiếu ba secondary target keys. Incident được lưu; scorer v2 chỉ inject default keys trong memory, không đổi raw responses, validators hoặc aggregation. Replay byte-for-byte đạt.
+- Nano-medium pair validity `640/702 = 91.17%`, false-no-evidence `35`, automatic `33/117 = 28.21%`, đúng Oracle `33/33`; auto+review `45/117 = 38.46%`, đúng `45/45`; ambiguous automatic `0/39`.
+- So Mini-medium: validity thấp hơn `3.85 pp` nhưng trong noninferiority margin 5 pp; automatic coverage thấp hơn `14.53 pp`, không đạt margin 5 pp. Mini automatic `50/117 = 42.74%`.
+- Theo story Nano automatic: full `43.59%`, partial `41.03%`, ambiguous `0%`. Nano sinh nhiều Medium review candidates hơn Mini, đặc biệt ở full stories.
+- Nano-medium chỉ tốn `27.8%` chi phí Mini-medium (`$0.1183` vs `$0.4255`) nhưng latency median cao hơn (`5.212s` vs `3.643s`). Kết quả vẫn là six-scene diagnostic, chưa cấp quyền independent validation/holdout.
+
+## 2026-09-28 — Semantic matrix checkpoint và independent-confirmation freeze
+
+- Đóng băng byte-for-byte cả bốn cells `Nano/Mini × none/medium`: 432 logical calls, 293.952 input tokens, 216.397 output tokens, 112.821 reasoning tokens, tổng accounted cost `$0.7601517`; giữ nguyên hai incident Mini-medium v1 và Nano-medium scorer v1.
+- Pin prompt `p1_semantic_sentence_ids_v1`, response schema, production/reference validators, exact 108-input manifest và balanced six-vote rules. `mini_medium` trở thành primary semantic candidate; `nano_medium` là cost-sensitive comparator. Không được tuning tiếp trên sáu pilot scenes.
+- Sinh hoàn toàn offline 20 fresh confirmation identities `P1IC000–019` / `scene_130000–130019`, master seed `53001`, 180 component seeds và 60 exact story texts. Cohort không trùng CMPILOT/P1S/P1V.
+- SCM/Oracle truth chỉ được tạo trong memory để sinh deterministic stories rồi chuyển thành hash commitments; versioned artifacts không chứa Oracle edges. Không scoring/threshold selection/manual Oracle review trước response freeze.
+- Preregister gates và scene-clustered analysis. Checkpoint gọi 0 API, materialize 0 observations, chạy 0 Single-BOSS/Bootstrap-BOSS fits và không truy cập holdout. Live execution vẫn bị khóa.
+
+## 2026-09-28 — Independent-confirmation statistical-parent preflight freeze
+
+- Tái sinh đúng 20 SCM commitments `P1IC000–019`, materialize 20 bảng quan sát N=2.000 và xác nhận story commitments không drift.
+- Chạy đúng 20 Single-BOSS fits và 4.000 Bootstrap-BOSS fits (200/scene). Tất cả raw fit graphs qua CPDAG validator trước khi ghi append-only cache.
+- Dựng 300 thresholded Bootstrap parents: 200 valid completed PDAGs; 100 fail-closed theo quy tắc `candidate_fail_no_repair`.
+- Tạo shared semantic pool hoàn toàn Oracle-blind gồm 119 scene-edge groups; đóng băng 360 exact inputs/model và 12 smoke IDs. Mini-medium là primary; Nano-medium comparator vẫn tắt.
+- Planning estimate từ frozen pilot: Mini-medium khoảng `$1.41822` cho 360 calls; Nano-medium nếu được cấp quyền riêng khoảng `$0.394267`.
+- Ghi nhận nguyên trạng runtime incident `P1IC016/bootstrap/167 = 2194.0568s`; không rerun, không thay graph và không chọn kết quả thay thế. Median/p95 fit vẫn là `0.01244s/0.03821s`.
+- Không gọi API, không chấm/đọc Oracle graph để chọn pair, không chọn threshold và không truy cập existing 80-scene holdout. Live semantic execution vẫn bị khóa.
+
+## 2026-09-28 — Independent-confirmation semantic live-authorization checkpoint
+
+- Pin exact 360 inputs, 12 smoke IDs, Mini snapshot `gpt-5.4-mini-2026-03-17`, reasoning `medium`, output cap 8.192, prompt/schema/validators và runner/cache/retry policy.
+- Pin official Standard rate card ngày 2026-09-28: `$0.75/M` uncached input, `$0.075/M` cached input và `$4.50/M` output gồm reasoning.
+- Đăng ký smoke scope `12` logical calls, tối đa `16` attempts, safe `4 RPM / 45k TPM`, projected `$0.047274`, internal stop `$0.10`. Full 360 calls và Nano comparator không được tự động cấp quyền.
+- `.env` có `OPENAI_API_KEY`, nhưng secret không được ghi/hiển thị. Runner preflight đạt và `--execute-smoke` fail-closed trước provider import/request.
+- Quyết định: `DENY_PENDING_FRESH_SPEND_AND_LIMIT_ATTESTATION`, vì attestation gần nhất `$5.68/$15` ngày 2026-09-24 đã quá 24 giờ. API calls/tokens/spend mới đều bằng 0; Oracle và holdout vẫn khóa.
+
+## 2026-09-28 — Fresh spend amendment và 12-call smoke authorization
+
+- Giữ nguyên checkpoint DENY trước đó; ghi amendment riêng từ xác nhận của người dùng: project `causal_builder`, spend `$5.87`, hard limit `$18.00`, headroom `$12.13`, reset sau 3 ngày.
+- Fresh attestation qua budget gate so với projected smoke cost `$0.047274` và internal stop `$0.10`; artifact và audit tái sinh byte-for-byte.
+- Cấp successor live authorization cho đúng 12 frozen smoke IDs, tối đa 16 provider attempts, Mini-medium và 4 RPM / 45k TPM. Authorization không tự thực thi.
+- 348 calls còn lại, Nano comparator, Oracle scoring, threshold selection và existing P1 holdout vẫn bị khóa. Checkpoint gọi 0 API, dùng 0 token và không phát sinh spend.
+
+## 2026-09-28 — Mini-medium independent-confirmation smoke execution
+
+- Thực thi đúng 12 frozen smoke inputs qua 12 provider attempts; không retry, provider error hoặc automatic follow-on.
+- Structured parse thành công 12/12. Có 11/12 response hoàn toàn hợp lệ; pair-level là 62/63 = 98,41%. Một pair `INVALID_EVIDENCE_ID` được giữ nguyên và abstain, không retry hoặc sửa hộ model. Production/reference validators khớp 63/63.
+- Usage: 7.740 input tokens, 7.078 output tokens gồm 4.649 reasoning tokens; accounted cost `$0.037656`, dưới internal stop `$0.10`. Latency median/p95 `4,428s/6,684s`.
+- Max observed output là 974/8.192 tokens nên không có truncation. Raw cache được hash-pin; offline score/audit replay byte-for-byte.
+- Smoke đạt `PASS_ENGINEERING_SMOKE`, nhưng không phải Oracle accuracy test. 348 calls còn lại vẫn chưa được cấp quyền.
+
+## 2026-09-28 — Smoke review và full-run GO/NO-GO
+
+- Đối chiếu offline smoke audit với toàn bộ technical gates đã đăng ký: 12 terminal/parse, pair validity 98,41% ≥ 90%, validator agreement 100%, 0 provider error/retry/truncation và `$0.037656 < $0.10`; tất cả cùng đạt.
+- Dự báo 348 calls còn lại: `$1.092024` theo observed smoke rate; `$1.370946` theo frozen planning rate và được dùng làm conservative projection. Phần cumulative internal cap còn lại là `$1.962344`; conservative project headroom sau smoke là `$12.092344`.
+- Quyết định `GO_READY_NOT_AUTHORIZED`: workload đủ điều kiện nhận live authorization riêng, nhưng checkpoint gọi 0 API và không tự cấp quyền/chạy 348 calls.
+- Concurrent external spend vẫn không quan sát được; authorization kế tiếp phải kiểm tra attestation còn hạn, pin exact IDs, attempt/resume policy và cumulative `$2.00` stop. Oracle, threshold và holdout vẫn khóa.
+
+## 2026-09-28 — Full-348 live authorization checkpoint
+
+- Sinh exact remaining manifest bằng phép trừ deterministic `360 frozen inputs − 12 completed smoke IDs = 348`; manifest và toàn bộ call IDs được hash-pin.
+- Cấp trạng thái `ELIGIBLE_WAITING_FOR_FULL_348_EXECUTION_ORDER`, nhưng không tự thực thi. New provider-attempt ceiling là 464; mỗi call tối đa hai transport-only retries. Semantic/schema invalidity không retry và trở thành pair-level abstention.
+- Runner mới kiểm tra cache append-only, tái sử dụng terminal calls, từ chối unexpected ID, duplicate terminal hoặc attempt index không liên tục. Preflight thấy 12 smoke records, 0/348 remaining completed và planned 348 new calls.
+- Cumulative stop giữ ở `$2.00` cho toàn bộ 360 calls; smoke đã dùng `$0.037656`, remaining cap `$1.962344`, và runner dành reserve `$0.05` trước mỗi request.
+- Authorization hết hạn cùng spend attestation `2026-09-29 10:34:48 +07:00`. Checkpoint gọi 0 API; Oracle, threshold, Nano comparator và holdout vẫn khóa.
+
+## 2026-09-28 — Mini-medium independent-confirmation full-348 execution
+
+- Hoàn thành đúng 348 calls còn lại và tái sử dụng 12 smoke calls; tổng cache có 360 terminal responses qua đúng 360 provider attempts, không retry, provider error hoặc truncation.
+- Structured output parse `360/360`; response hoàn toàn sạch `311/360`. Pair-level validator chấp nhận `2.004/2.142 = 93,56%`; lỗi gồm 105 false-no-evidence, 27 mapping và 6 evidence-ID.
+- Production/reference khớp `2.142/2.142` pair records và `357/357` six-vote groups. Có `153/357 = 42,86%` automatic candidates; Full `99/119 = 83,19%`, Partial `54/119 = 45,38%`, Ambiguous `0/119`.
+- Usage: 237.882 input, 266.556 output gồm 186.069 reasoning tokens; accounted cost `$1,3779135`, dưới cumulative stop `$2,00`. Latency median/p95 `4,411s/9,163s`; max output `2.487/8.192` tokens.
+- Raw cache, call scores, 2.142 pair records, 357 groups và audit được hash-pin; replay byte-for-byte không gọi API. Oracle/accuracy, threshold selection, Nano comparator và holdout vẫn khóa.
+
+## 2026-09-28 — Response-freeze review và Oracle-scoring authorization
+
+- Review xác nhận đủ 360 terminal calls, 2.142 pair records, 357 six-vote groups và 153 frozen automatic candidates; pair validity `93,56%`, coverage `42,86%`, Ambiguous tự động `0`.
+- Tất cả prerequisite cùng đạt: structured parse, production/reference agreement, byte-exact replay, no truncation, Nano comparator đã disable trước live calls, không threshold selection/holdout/Oracle access trước đó.
+- Cấp trạng thái `ELIGIBLE_WAITING_FOR_ORACLE_SCORING_EXECUTION_ORDER` cho đúng 153 candidate identities. Pin scorer, Oracle seal, cohort 20 scenes, denominator và các gate precision/coverage đã đăng ký.
+- Checkpoint hoàn toàn offline: chưa regenerate Oracle, chưa tính accuracy/precision, chưa gọi API và chưa tự chạy bước kế tiếp.
+
+## 2026-09-28 — Mini-medium independent-confirmation Oracle scoring
+
+- Thực thi đúng authorization: regenerate và xác minh `20/20` Oracle commitments, sau đó chấm đúng `153` frozen automatic candidate identities; không thêm candidate hoặc chọn threshold.
+- Kết quả `153/153 = 100%` selective precision; one-sided 95% Wilson lower bound `98,26%`; scene-clustered bootstrap interval `[100%, 100%]`; coverage `153/357 = 42,86%`.
+- Full `99/99`, Partial `54/54`; Ambiguous không công bố direction. Agreement gồm 120 VERY_HIGH và 33 HIGH; toàn bộ 153 quan hệ đều là Oracle `MATCH`, không reverse hay false adjacency trong published set.
+- Tất cả gate đã đăng ký cùng đạt. Không gọi API, không thay prompt/schema, không chọn threshold và không truy cập existing P1 holdout.
+- Kết quả là selective precision trên synthetic Oracle-consistent stories, không phải whole-graph accuracy hoặc bằng chứng generalization ngoài domain. Score/audit/finalization được hash-pin và replay byte-for-byte.
+
+## 2026-09-28 — Independent-confirmation result review và successor-study GO/NO-GO
+
+- Tất cả confirmation và integrity checks đạt; semantic component Mini-medium được xác nhận trên 20 independent scenes.
+- Verdict `GO_SUCCESSOR_PROTOCOL_AMENDMENT_ONLY_NOT_EXECUTION`: chỉ cho phép thiết kế amendment, chưa cho materialize scene, chạy BOSS/Bootstrap hoặc gọi API.
+- Phát hiện protocol A0/A1/B/C cũ pin `gpt-5.4-nano-2026-03-17` và contract cũ; phải re-freeze sang Mini-medium + sentence-ID contract để không trộn nguồn cải thiện.
+- Exact identity plan 840 scenes vẫn dùng được và chưa materialize: development 40, calibration 400, validation 400. Calibration/validation/final holdout tiếp tục khóa.
+- Ngoại suy planning-only từ chi phí confirmation cho 15.120 Mini calls là khoảng `$57,87`; cần runtime/cost và budget checkpoint mới. Không có live side effect ở bước review.
+
+## 2026-09-28 — Mini-medium successor protocol amendment freeze
+
+- Đóng băng amendment A0/A1/B/C hoàn toàn offline. A0 giữ nguyên historical; A1 dùng Mini-medium/medium nhưng giữ legacy probability contract; B và C dùng chung sentence-ID six-vote semantic contract, chỉ khác Single-BOSS với Bootstrap-BOSS.
+- Giữ nguyên exact identity plan `40/400/400` nhưng chưa materialize. Gate successor certified-auto vẫn yêu cầu precision lower bound `95%` và coverage lower bound `20%`; không hạ xuống gate qualification `90%` của confirmation.
+- Planning-only: B/C dùng chung `15.120` calls, maximum gồm A1/non-edge là `18.240`; chi phí ngoại suy lần lượt khoảng `$57,87/$69,82` và phải được tái thẩm định trước từng live phase.
+- Audit `PASS_OFFLINE_AMENDMENT_FREEZE`; scene/data/BOSS/Bootstrap/API/holdout đều bằng 0. Chỉ bước offline conformance kế nhiệm được phép.
+
+## 2026-09-28 — Successor scene-count optimization design note
+
+- Đồng thuận giảm Bootstrap-BOSS threshold family từ 15 xuống 6: adjacency `[0.60, 0.80, 0.95]` × direction `[0.80, 0.90]`.
+- Certification chính gộp thành hai automatic policies `Full` và `Partial`; Very High/High vẫn phải báo riêng, với numeric High guardrail cần được preregister trong power amendment. Ambiguous chuyển thành stratified abstention diagnostic 80 scenes/phase, gate one-sided 95% upper scene-failure bound `≤5%`.
+- Thiết kế cần kiểm định offline: development 30; calibration looks `120/160/200/240`; validation looks `160/200/240/280`; anytime-valid scene-level confidence sequences và deterministic best-case futility.
+- A1 dự kiến chỉ chạy development + 120-scene validation subset; non-edge diagnostic 80 scenes/phase. Đây mới là design note, chưa sửa artifact frozen, chưa sinh scene, fit graph hoặc gọi API.
+- Bước kế tiếp: successor prospective-power/sequential-design amendment hoàn toàn offline; chỉ khi audit đạt mới re-freeze protocol và exact identity plan.
+
+## 2026-09-28 — Successor sequential power/cohort amendment
+
+- Xây mixture e-process confidence-sequence implementation ở cấp scene cho risk/coverage, 2 semantic policies và 6 Bootstrap-BOSS candidates; optional stopping hợp lệ tại các registered looks.
+- Chạy 20.000 power/stopping simulations và 50.000 familywise-null simulations. Thiết kế `30/240/280` bị bác: calibration joint power `16,39%`, validation power `32,90%`.
+- Không hạ gate. Extension nhỏ nhất đạt target là calibration max `440` (joint power `82,78%`) và validation max `480` (power `86,55%`). Familywise false-certification estimates `0,854%/0,760%`, dưới budget `2,5%/phase`.
+- High guardrail: error ceiling `10%`, minimum 60 contributing scenes, thiếu evidence thì HIGH review-only. Ambiguous tăng lên 120 scenes/phase vì e-process cần ít nhất 101 zero-failure scenes để chứng nhận upper failure bound `≤5%`.
+- Observed-like expected stopping khoảng 221 calibration + 160 validation; tổng envelope kỳ vọng 411 scenes, 82.200 Bootstrap fits, 7.969 calls, `$30,50`. Worst-case 950 scenes, 190.000 fits, 14.430 calls, `$55,23`.
+- Status `PASS_WITH_REVISED_MAXIMA`; chưa tạo identity plan, scene/data/fit/API/Oracle/holdout đều bằng 0. Bước kế tiếp chỉ là offline successor protocol re-freeze.
+
+## 2026-09-28 — Mini-medium successor sequential protocol re-freeze
+
+- Chuyển power amendment thành protocol chính thức `FROZEN_OFFLINE_SEQUENTIAL_PROTOCOL`: development 30, calibration max 440, validation max 480 và chỉ kiểm tra tại registered looks.
+- Khóa six-candidate Bootstrap grid, hai Full/Partial automatic policies, precision/coverage `95%/20%`, familywise budget 5%, High guardrail 90%/60 contributing scenes và Ambiguous/non-edge/A1 subsets.
+- Khóa success/futility, threshold-selection tie-breaks và fail-closed actions. High thiếu evidence dẫn tới review-only và dừng để amend; không safe candidate thì dừng trước final holdout.
+- Audit `PASS_OFFLINE_PROTOCOL_REFREEZE`, 16/16 checks; replacement identities/scenes/data/fits/API/Oracle/holdout đều bằng 0. Chỉ exact sequential identity-plan freeze offline được cấp quyền.
+
+## 2026-09-28 — Successor sequential exact identity plan freeze
+
+- Đóng băng deterministic đúng `950` identities trong namespace mới: development `30`, calibration `440`, validation `480`; toàn bộ study IDs, contract scene IDs, strata và `5.700` component seeds là duy nhất.
+- Khóa batch membership cho 19 registered looks: calibration `120 + 8×40`, validation `160 + 8×40`; mỗi identity ghi first look và toàn bộ later looks mà nó tham gia.
+- Khóa trước diagnostic subsets: A1 development `30`, A1 validation `120`, Ambiguous `120/phase`, non-edge `80/phase`; non-edge nằm trong Ambiguous và validation A1 dùng cùng 120 scene IDs với Ambiguous.
+- Audit `PASS_OFFLINE_EXACT_IDENTITY_FREEZE`; replay byte-for-byte đạt. Không sinh SCM/data/story/Oracle, không chạy BOSS/Bootstrap, không gọi API và không truy cập final holdout.
+- Targeted tests `5/5`; regression không gồm replay lịch sử `t21_v3b_replay_is_byte_exact` đạt `548/548` (test bị loại là kiểm tra chậm đã biết, không liên quan checkpoint này).
+
+## 2026-09-28 — Successor generator/split synthetic conformance
+
+- Chạy conformance hoàn toàn offline trên 24 synthetic fixtures riêng (`SYNSEQDEV/CAL/VAL`), không dùng bất kỳ successor study ID nào để generate.
+- Production/reference allocation khớp 12/12 dimension checks; sequential batch membership khớp 24/24; blueprint replay đạt 24/24; task solvers khớp 120/120.
+- Kiểm tra read-only 950 identities thật bằng 22 arithmetic/nesting/containment checks; 36/36 malformed fixtures bị từ chối.
+- Audit `PASS_SYNTHETIC_OFFLINE_CONFORMANCE`; study SCM/data/story/Oracle, BOSS/Bootstrap/API/final holdout đều bằng 0. Targeted tests `5/5`.
+- Regression không gồm replay lịch sử chậm đã biết đạt `553/553`; artifact replay byte-for-byte và JSON/diff checks đều đạt.
+
+## 2026-09-28 — Successor runtime/cost and budget preflight
+
+- Dùng 360 Mini-medium calls đã đo và official rate card đã pin để khóa mean `660,78` input + `740,43` output-including-reasoning tokens/call, tương ứng `$0,0038275/call`.
+- Development-only: 30 scenes, 6.000 Bootstrap fits, 630 calls, point/reserved cost `$2,41/$3,01`, API lower bound `0,70h` tại 15 RPM.
+- Expected stopping: 411 scenes, 82.200 fits, 7.969 calls, `$30,50/$38,13`, API lower bound `8,85h`. Worst case: 950 scenes, 190.000 fits, 14.430 calls, `$55,23/$69,04`, `16,03h`.
+- Status `PASS_OFFLINE_PREFLIGHT`, nhưng whole-study authorization là false. Mỗi phase/look cần fresh spend attestation và cost stop riêng; study materialization/BOSS/API/Oracle/holdout đều bằng 0. Targeted tests `5/5`.
+- Replay byte-for-byte, JSON/diff checks và regression `558/558` (không gồm replay lịch sử chậm đã biết) đều đạt.
+
+## 2026-09-30 — External research summary PDF
+
+- Tạo bản tổng hợp repository-grounded để gửi paperreview.ai: mục tiêu nghiên cứu, chronology T00–T10, P0 T11–T16, P1 T17–T21, independent Mini-medium confirmation, negative gates và successor Evidence-Selective Hybrid protocol.
+- Giữ riêng exploratory/development/validation/planning-only evidence; không biến kết quả synthetic confirmation thành claim khái quát hóa.
+- PDF: `reports/project_research_summary_for_paperreview.pdf`, 15 trang, 252,845 bytes (<10MB). HTML source: `reports/project_research_summary_for_paperreview.html`.
+
+## 2026-10-01 — P1-v3 successor method-development 30 preflight freeze
+
+- Đóng băng offline đúng 30 identity `P1V3SD000–P1V3SD029` theo exact identity plan; mỗi record giữ study ID, contract scene ID, master/component seeds và strata. Không materialize SCM, observation hay story.
+- Khóa generator linear non-Gaussian acyclic, `N=2000` (sensitivity `N=500/10000` chỉ được ghi nhận, chưa được phép chạy), Single-BOSS 1 fit/scene và Bootstrap-BOSS `200` repetitions/scene.
+- Khóa 6 threshold candidates: adjacency stability `0.60/0.80/0.95` × direction stability `0.80/0.90`; invalid parent fail-closed, không repair.
+- Khóa semantic contract `gpt-5.4-nano-2026-03-17`, reasoning `medium`, sentence-ID prompt/schema và production/reference validators. Inputs chỉ gồm A1 và B/C với `full`/`partial`; Ambiguous/non-edge development subset **không nằm trong identity plan đã đóng băng** và được tắt rõ ràng.
+- Envelope: `630` logical calls (90 A1 + 540 B/C), `30` Single-BOSS fits, `6.000` Bootstrap fits; dự báo `416.294` input và `466.473` output-including-reasoning tokens, point cost `$2,411348625`, reserve `$3,01418578125`.
+- Audit `PASS_OFFLINE_METHOD_DEVELOPMENT_PREFLIGHT_FREEZE`; replay byte-for-byte đạt, targeted tests `5/5`. Calibration, validation, holdout, Oracle, scene materialization, BOSS/Bootstrap execution và semantic API đều bằng `0`/`false`. Bước kế tiếp cần live authorization riêng.

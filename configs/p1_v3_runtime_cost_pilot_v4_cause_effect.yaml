@@ -1,0 +1,56 @@
+schema_version: fourgraph.p1_v3_runtime_cost_pilot_v4.v1
+task: P1_V3_CAUSE_EFFECT_PAIRED_DIAGNOSTIC
+status: frozen_successor_candidate
+parent:
+  baseline_inputs: data/manifests/p1_v3_pilot_v2_input_manifest.jsonl
+  baseline_scores: data/manifests/p1_v3_pilot_pair_agreement_oracle_scores.jsonl
+  baseline_rescore_audit: data/manifests/p1_v3_pilot_pair_level_rescore_audit.json
+  offline_conformance_audit: data/manifests/p1_v3_cause_effect_conformance_audit.json
+frozen_design:
+  semantic_model: gpt-5.4-nano-2026-03-17
+  story_variants: [full, partial, ambiguous]
+  prompt_variants: [P1, P2, P3, P4, P5, P6]
+  semantic_call_granularity: whole_graph
+  logical_inputs: 108
+  paired_input_rule: same_scene_story_pairs_and_query_variant_as_baseline
+  only_scientific_change: cause_effect_output_contract_and_abstention_taxonomy
+semantic:
+  provider: openai
+  credential_env: OPENAI_API_KEY
+  model_snapshot: gpt-5.4-nano-2026-03-17
+  endpoint: /v1/responses
+  reasoning_effort: none
+  temperature: 0
+  service_tier: default
+  store: false
+  structured_outputs: true
+  max_output_tokens: 2000
+  prompt: prompts/p1_semantic_empirical_reliability_v3.md
+  response_schema: schemas/semantic_whole_graph_response_v3.schema.json
+retry:
+  sdk_internal_retries: 0
+  application_retryable: [HTTP_429, HTTP_5XX, APIConnectionError, APITimeoutError]
+  maximum_transport_retries_per_call: 2
+  maximum_total_provider_attempts: 120
+  transport_backoff_seconds: [3.34, 6.68]
+  minimum_seconds_between_requests: 3.34
+  timeout_seconds: 120
+  semantic_contract_retry: false
+budget:
+  hard_cap_usd: 1.50
+  official_rate_usd_per_million: {input: 0.20, cached_input: 0.02, output: 1.25}
+artifacts:
+  input_manifest: data/manifests/p1_v3_pilot_v4_input_manifest.jsonl
+  preflight_audit: data/manifests/p1_v3_pilot_v4_preflight_audit.json
+  authorization: data/manifests/p1_v3_pilot_v4_live_authorization.json
+  raw_calls: results/raw/p1_v3_runtime_cost_pilot_v4/openai_calls.jsonl
+  pair_scores: data/manifests/p1_v3_pilot_v4_pair_judgments.jsonl
+  agreement_scores: data/manifests/p1_v3_pilot_v4_agreement_oracle_scores.jsonl
+  comparison_audit: data/manifests/p1_v3_pilot_v4_paired_comparison_audit.json
+  report: reports/p1_v3_pilot_v4_paired_comparison.md
+boundaries:
+  paired_diagnostic_not_confirmatory: true
+  pilot_scenes_excluded_from_scientific_cohorts: true
+  boss_or_bootstrap_runs: false
+  successor_cohort_generation: false
+  final_holdout_access: false

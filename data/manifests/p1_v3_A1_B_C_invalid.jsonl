@@ -1,0 +1,36 @@
+{"error":"semantic cache hash mismatch","fixture_id":"ABCINVALID000","fixture_type":"cache_hash_mutation","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"semantic cache must cover every union pair exactly once","fixture_id":"ABCINVALID001","fixture_type":"missing_cache_record","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"agreement class does not match six valid votes","fixture_id":"ABCINVALID002","fixture_type":"wrong_agreement","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"published direction violates frozen agreement rule","fixture_id":"ABCINVALID003","fixture_type":"wrong_publication","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"bootstrap candidates must be the ordered frozen 15-candidate grid","fixture_id":"ABCINVALID004","fixture_type":"candidate_order","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"candidate changed the scene node universe","fixture_id":"ABCINVALID005","fixture_type":"candidate_node_universe","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"semantic cache hash mismatch","fixture_id":"ABCINVALID006","fixture_type":"cache_hash_mutation","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"semantic cache must cover every union pair exactly once","fixture_id":"ABCINVALID007","fixture_type":"missing_cache_record","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"agreement class does not match six valid votes","fixture_id":"ABCINVALID008","fixture_type":"wrong_agreement","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"published direction violates frozen agreement rule","fixture_id":"ABCINVALID009","fixture_type":"wrong_publication","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"bootstrap candidates must be the ordered frozen 15-candidate grid","fixture_id":"ABCINVALID010","fixture_type":"candidate_order","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"candidate changed the scene node universe","fixture_id":"ABCINVALID011","fixture_type":"candidate_node_universe","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"semantic cache hash mismatch","fixture_id":"ABCINVALID012","fixture_type":"cache_hash_mutation","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"semantic cache must cover every union pair exactly once","fixture_id":"ABCINVALID013","fixture_type":"missing_cache_record","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"agreement class does not match six valid votes","fixture_id":"ABCINVALID014","fixture_type":"wrong_agreement","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"published direction violates frozen agreement rule","fixture_id":"ABCINVALID015","fixture_type":"wrong_publication","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"bootstrap candidates must be the ordered frozen 15-candidate grid","fixture_id":"ABCINVALID016","fixture_type":"candidate_order","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"candidate changed the scene node universe","fixture_id":"ABCINVALID017","fixture_type":"candidate_node_universe","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"semantic cache hash mismatch","fixture_id":"ABCINVALID018","fixture_type":"cache_hash_mutation","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"semantic cache must cover every union pair exactly once","fixture_id":"ABCINVALID019","fixture_type":"missing_cache_record","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"agreement class does not match six valid votes","fixture_id":"ABCINVALID020","fixture_type":"wrong_agreement","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"published direction violates frozen agreement rule","fixture_id":"ABCINVALID021","fixture_type":"wrong_publication","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"bootstrap candidates must be the ordered frozen 15-candidate grid","fixture_id":"ABCINVALID022","fixture_type":"candidate_order","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"candidate changed the scene node universe","fixture_id":"ABCINVALID023","fixture_type":"candidate_node_universe","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"semantic cache hash mismatch","fixture_id":"ABCINVALID024","fixture_type":"cache_hash_mutation","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"semantic cache must cover every union pair exactly once","fixture_id":"ABCINVALID025","fixture_type":"missing_cache_record","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"agreement class does not match six valid votes","fixture_id":"ABCINVALID026","fixture_type":"wrong_agreement","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"published direction violates frozen agreement rule","fixture_id":"ABCINVALID027","fixture_type":"wrong_publication","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"bootstrap candidates must be the ordered frozen 15-candidate grid","fixture_id":"ABCINVALID028","fixture_type":"candidate_order","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"candidate changed the scene node universe","fixture_id":"ABCINVALID029","fixture_type":"candidate_node_universe","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"semantic cache hash mismatch","fixture_id":"ABCINVALID030","fixture_type":"cache_hash_mutation","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"semantic cache must cover every union pair exactly once","fixture_id":"ABCINVALID031","fixture_type":"missing_cache_record","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"agreement class does not match six valid votes","fixture_id":"ABCINVALID032","fixture_type":"wrong_agreement","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"published direction violates frozen agreement rule","fixture_id":"ABCINVALID033","fixture_type":"wrong_publication","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"bootstrap candidates must be the ordered frozen 15-candidate grid","fixture_id":"ABCINVALID034","fixture_type":"candidate_order","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}
+{"error":"candidate changed the scene node universe","fixture_id":"ABCINVALID035","fixture_type":"candidate_node_universe","rejected":true,"schema_version":"fourgraph.p1_v3_A1_B_C_invalid_fixture.v1"}

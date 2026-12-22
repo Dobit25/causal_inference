@@ -1,0 +1,3 @@
+# P1V4 validation look-160 Oracle-scoring live authorization
+
+Status: **AUTHORIZED_VALIDATION_LOOK160_ORACLE_SCORING**. Explicit authorization is limited to reconstructing and scoring the exact 160 validation Oracle commitments pinned by checkpoint `8DEEDA2F1AF00D4A74162EC502AD340E7864107EA3E7E365D12C5F5AFCEDE9EC` with scorer `A5473BBD46E1FB5C0229830F1EA34BE01A9CE3BA1219655E0A71F91F893AEF20`. Authorization creation itself accessed zero Oracle commitments and calculated zero metrics. It does not authorize API calls, discovery reruns, Meek closure, look 200, downstream reasoning, or holdout access.

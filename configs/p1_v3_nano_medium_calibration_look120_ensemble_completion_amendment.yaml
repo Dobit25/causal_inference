@@ -1,0 +1,105 @@
+schema_version: fourgraph.p1_v3_nano_medium_calibration_look120_ensemble_completion_amendment.v1
+task: LOOK120_ENSEMBLE_PARENT_COMPLETION_AMENDMENT
+status: user_authorized_statistical_completion_then_offline_hybrid_oracle_comparison
+
+purpose:
+  - complete the registered 3-of-5 parent ensemble for the already-materialized look-120 cohort
+  - reuse the frozen 24,120 Single/Bootstrap-BOSS fits and all 2,640 frozen semantic responses
+  - report semantic-selected-only and semantic-selected-plus-Meek-closure outcomes in parallel
+  - preserve semantic-only calibration gates as primary; parallel hybrid results are supplementary
+
+parents:
+  ensemble_manifest:
+    path: configs/p1v3_statistical_ensemble_manifest.yaml
+    sha256: 473818F580189D7CA8B0D5D1E2C17BC01C2A4841E5C844D93609BA9FCDF6FFC9
+  algorithm_manifest:
+    path: configs/p1v3_algorithm_manifest.yaml
+    sha256: 4444709F243050BF14D3B48E20D253286EEBF70958BD851533F6C28AA98A7B28
+  existing_boss_execution:
+    path: configs/p1_v3_nano_medium_calibration_look120_statistical_execution.yaml
+    sha256: 7C1636030D7E7845AD05AF0354365CDA4411CBD79A9C993F85CFD61A50364595
+  existing_boss_audit:
+    path: data/manifests/p1_v3_nano_medium_calibration_look120_statistical_execution_audit.json
+    sha256: D6365AD47A4EEA0FB5D866530F19412856D83B2386884FE05A7C9FCBF31D4D34
+  corrected_six_vote_groups:
+    path: data/manifests/p1_v3_nano_medium_calibration_look120_six_vote_groups_alias_mapping_amendment.jsonl
+    sha256: 1DB7A1F5F01C0DD2FFDE928657037781B6C48E66D4804E37487EB155D70C9D83
+  alias_mapping_audit:
+    path: data/manifests/p1_v3_nano_medium_calibration_look120_alias_mapping_amendment_audit.json
+    sha256: 7B1DB3E68E2AE3B5A779ADD208A58C3BD9F014CFEF3B7B763FD728E18460B974
+  exact_identities:
+    path: data/manifests/p1_v3_successor_sequential_exact_identities.jsonl
+    sha256: 5957797094EE415FA898D82E3C5D660A1AB9323077BD1DA5E1A79D78F75E63F3
+  tetrad_adapter:
+    path: scripts/adapters/tetrad_adapter.py
+    sha256: 6AF3D7C5F61EBEA09A450B58D079312BFABC7312E767B59693F8440E6FCFD6A5
+  mmpc_adapter:
+    path: scripts/adapters/mmpc_adapter.py
+    sha256: 66EE296FEF1556C0C902AC1A2F7762BCF367FFB6042F2FF6CBB3034BC6CA89AB
+  bootstrap_aggregator:
+    path: src/fourgraph/bootstrap_boss.py
+    sha256: F71EB1B6BDED1BCCC1095A256A3DDCE4B9EE67DBB413E6733605F85E5366222A
+
+cohort:
+  role: semantic_calibration
+  sequence_index_lt: 120
+  exact_scene_count: 120
+  scene_namespace: P1V3SC
+  scene_root: data/generated/p1_v3_nano_medium_calibration_look120
+
+execution:
+  new_statistical_fits: 360
+  methods: [PC, MMPC, FGES]
+  fits_per_method_per_scene: 1
+  concurrency: 1
+  retries: 0
+  resume: true
+  duplicate_policy: fail_closed
+  raw_root: results/raw/p1_v3_nano_medium_calibration_look120_ensemble_completion/raw
+  normalized_root: results/raw/p1_v3_nano_medium_calibration_look120_ensemble_completion/normalized
+  error_root: results/raw/p1_v3_nano_medium_calibration_look120_ensemble_completion/errors
+  existing_boss_normalized: results/raw/p1_v3_nano_medium_calibration_look120_statistical/normalized.jsonl
+
+environment:
+  python_required: 3.10.20
+  java_required: 21.0.10
+  tetrad_jar: data/raw/t05/py-tetrad/pytetrad/resources/tetrad-current.jar
+  tetrad_jar_sha256: 5A3BA56ADECE35DA8A209B39DB8B8BF29D4037FB79ED56C4B63F8D3B4C1A7051
+  rscript: Rscript
+  r_library: D:/Coding/R44/library
+  r_required: 4.4.3
+  bnlearn_required: 5.3-20260901
+
+method_parameters:
+  PC: {ci_test: Fisher-Z, alpha: 0.01, depth: -1, stable_fas: true}
+  MMPC: {ci_test: zf, alpha: 0.01, max_sx: null, undirected: true}
+  FGES: {score: SemBicScore, penalty_discount: 1.0, max_degree: -1, symmetric_first_step: false, faithfulness_assumed: false}
+
+parents_and_hybrid:
+  bootstrap_method_level_adjacency_stability: 0.80
+  primary_ensemble_members: [single_boss, bootstrap_boss, pc, mmpc, fges]
+  primary_ensemble_rule: majority_at_least_3_of_5
+  sensitivity_conditions: [C1, C2, C3, C4, C5, C6]
+  story_variants: [full, partial]
+  semantic_direction_source: automatic_candidate_only
+  condition_specific_filtering: selected_pair_must_be_parent_undirected
+  parent_validation: valid_cpdag_and_consistent_extension_required
+  global_conflict: fail_closed_publish_no_new_directions
+  closure: Meek_R1_R4_condition_specific
+
+boundaries:
+  semantic_api_calls: 0
+  single_or_bootstrap_boss_reruns: 0
+  prompt_schema_model_change: forbidden
+  threshold_or_candidate_selection: forbidden
+  look_160: forbidden
+  holdout_access: forbidden
+  downstream_reasoner: forbidden
+
+outputs:
+  plan: data/manifests/p1_v3_nano_medium_calibration_look120_ensemble_completion_plan.json
+  parent_graphs: data/manifests/p1_v3_nano_medium_calibration_look120_ensemble_completion_parents.jsonl
+  hybrid_replay: data/manifests/p1_v3_nano_medium_calibration_look120_ensemble_completion_hybrid_replay.jsonl
+  metrics: data/manifests/p1_v3_nano_medium_calibration_look120_ensemble_completion_metrics.json
+  audit: data/manifests/p1_v3_nano_medium_calibration_look120_ensemble_completion_audit.json
+  report: reports/p1_v3_nano_medium_calibration_look120_ensemble_completion.md

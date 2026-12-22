@@ -6,12 +6,23 @@ requirements:
   python: 3.10.20
   java: 21.0.10
   tetrad_jar_sha256: 5A3BA56ADECE35DA8A209B39DB8B8BF29D4037FB79ED56C4B63F8D3B4C1A7051
+  r: 4.4.3
   rscript: required
   bnlearn: 5.3-20260901
-  provider_tokenizer_context_envelope: required
+  semantic_model: gpt-5.4-nano-2026-03-17
+  provider_tokenizer_context_envelope: provider_authoritative_after_live_call
 
 checks:
-  environment: [r_bnlearn, python, java_tetrad, token_preflight, fixture_smoke]
+  environment: [r_bnlearn, python, java_tetrad, token_preflight_diagnostic, fixture_smoke]
+
+token_preflight:
+  max_nodes: 7
+  max_pairs: 21
+  prompt_contract: exact_production_prompt_and_schema
+  truncation: disabled
+  offline_estimate: diagnostic_only
+  provider_usage: authoritative
+  request_id_before_live_call: null
 
 authorization:
   study_scene_materialization: false

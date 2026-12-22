@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2c3e50"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b03a2e"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e8449"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="920" height="380" fill="#ffffff"/>
+
+  <!-- Inputs column -->
+  <rect x="18" y="26" width="180" height="106" rx="8" fill="#eef4fb" stroke="#2c5aa0" stroke-width="1.5"/>
+  <text x="108" y="50" text-anchor="middle" font-size="12" font-weight="700" fill="#1a3b6e">1a. Dữ liệu quan sát</text>
+  <text x="108" y="70" text-anchor="middle" font-size="10.5" fill="#222">N = 1.000 dòng / cảnh</text>
+  <text x="108" y="88" text-anchor="middle" font-size="10.5" fill="#222">8–20 biến, phi-Gauss</text>
+  <text x="108" y="106" text-anchor="middle" font-size="10" fill="#444">(cùng bảng cho Cell A &amp; B)</text>
+
+  <rect x="18" y="214" width="180" height="142" rx="8" fill="#fef5e7" stroke="#b9770e" stroke-width="1.5"/>
+  <text x="108" y="236" text-anchor="middle" font-size="12" font-weight="700" fill="#7e5109">1b. Văn bản ghép cặp</text>
+  <text x="108" y="255" text-anchor="middle" font-size="10.5" fill="#222">Tên trung tính (60% phủ)</text>
+  <text x="108" y="273" text-anchor="middle" font-size="10.5" fill="#222">Qwen2.5-7B + Audit 0/150 flip</text>
+  <line x1="30" y1="284" x2="186" y2="284" stroke="#e5c49f" stroke-width="1"/>
+  <text x="108" y="302" text-anchor="middle" font-size="10" font-weight="700" fill="#1e8449">Cell A: Sạch (0% bịa)</text>
+  <text x="108" y="317" text-anchor="middle" font-size="9.5" fill="#333">2 tầng hỗ trợ + 5 tầng bẫy</text>
+  <text x="108" y="336" text-anchor="middle" font-size="10" font-weight="700" fill="#b03a2e">Cell B: Tiêm 227 lỗi sai</text>
+  <text x="108" y="350" text-anchor="middle" font-size="9.5" fill="#333">GT-i (77), GT-ii (70), GT-iii (80)</text>
+
+  <!-- Layer 2: Stat parent & LLM reader -->
+  <rect x="242" y="26" width="218" height="144" rx="8" fill="#f4f8fd" stroke="#2c5aa0" stroke-width="1.5"/>
+  <text x="351" y="48" text-anchor="middle" font-size="12" font-weight="700" fill="#1a3b6e">2a. Tầng Thống kê Bất biến</text>
+  <text x="351" y="68" text-anchor="middle" font-size="10.5" fill="#222">Parent chính: Single-BOSS CPDAG</text>
+  <text x="351" y="86" text-anchor="middle" font-size="10.5" fill="#222">• Cạnh compelled (800 ở TEST)</text>
+  <text x="351" y="103" text-anchor="middle" font-size="10.5" fill="#222">• Cạnh reversible (617 vô hướng)</text>
+  <text x="351" y="122" text-anchor="middle" font-size="10.5" fill="#222">Bootstrap-BOSS (B = 200) → s_ij</text>
+  <text x="351" y="140" text-anchor="middle" font-size="10" fill="#444">Hội đồng 3/5 → Constrained-BOSS</text>
+  <text x="351" y="156" text-anchor="middle" font-size="9.5" font-style="italic" fill="#555">Khung hỏi: Single ∪ Constrained</text>
+
+  <rect x="242" y="214" width="218" height="142" rx="8" fill="#fef9f0" stroke="#b9770e" stroke-width="1.5"/>
+  <text x="351" y="236" text-anchor="middle" font-size="12" font-weight="700" fill="#7e5109">2b. Trình đọc Ngữ nghĩa P1 (m*=1)</text>
+  <text x="351" y="256" text-anchor="middle" font-size="10.5" fill="#222">Tier 1: gpt-5.4-mini (reasoning=med)</text>
+  <text x="351" y="274" text-anchor="middle" font-size="10.5" fill="#222">Tier 2(b): claude-haiku-5.5 (ZDR)</text>
+  <text x="351" y="294" text-anchor="middle" font-size="10.5" fill="#222">Chỉ hỏi cạnh thuộc khung thống kê</text>
+  <text x="351" y="312" text-anchor="middle" font-size="10.5" fill="#222">Đầu ra: A→B | B→A | ABSTAIN</text>
+  <text x="351" y="329" text-anchor="middle" font-size="10.5" fill="#222">+ mức tự tin v ∈ {1..5}</text>
+  <text x="351" y="346" text-anchor="middle" font-size="9.5" fill="#555">Kiểm tra JSON Tier-1 (bỏ bộ lọc regex)</text>
+
+  <!-- Layer 3: Verification Gate -->
+  <rect x="502" y="42" width="206" height="296" rx="8" fill="#f9fbf9" stroke="#1e8449" stroke-width="1.8"/>
+  <text x="605" y="65" text-anchor="middle" font-size="12" font-weight="700" fill="#145a32">3. Hai chốt kiểm chứng chéo</text>
+
+  <rect x="514" y="80" width="182" height="106" rx="6" fill="#eafaf1" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="605" y="99" text-anchor="middle" font-size="11" font-weight="700" fill="#145a32">Chốt Compelled Confirmation</text>
+  <text x="605" y="117" text-anchor="middle" font-size="10" fill="#222">Cạnh compelled của Single-BOSS</text>
+  <text x="605" y="133" text-anchor="middle" font-size="10" fill="#222">CHỈ công bố nếu P1 khớp cùng chiều.</text>
+  <text x="605" y="151" text-anchor="middle" font-size="9.8" font-weight="600" fill="#1e8449">• Chặn 165/167 lỗi BOSS (Cell A)</text>
+  <text x="605" y="167" text-anchor="middle" font-size="9.8" font-weight="600" fill="#1e8449">• Chặn 88.3% tiêm GT-i (Cell B)</text>
+
+  <rect x="514" y="200" width="182" height="124" rx="6" fill="#eafaf1" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="605" y="219" text-anchor="middle" font-size="11" font-weight="700" fill="#145a32">Nhất quán theo Nhóm Đồng hạng</text>
+  <text x="605" y="237" text-anchor="middle" font-size="10" fill="#222">Xếp hạng từ điển: (v, s_ij)</text>
+  <text x="605" y="253" text-anchor="middle" font-size="10" fill="#222">Duyệt đồng thời cả nhóm tie:</text>
+  <text x="605" y="269" text-anchor="middle" font-size="10" fill="#222">kiểm tra mở rộng DAG hợp lệ</text>
+  <text x="605" y="285" text-anchor="middle" font-size="9.8" font-weight="700" fill="#b03a2e">CẤM lan truyền đóng Meek</text>
+  <text x="605" y="303" text-anchor="middle" font-size="9.8" font-weight="600" fill="#1e8449">• Chặn 42/42 xung đột đảo chiều</text>
+  <text x="605" y="317" text-anchor="middle" font-size="9.8" font-weight="600" fill="#1e8449">• Reversible đạt 99.10% (110/111)</text>
+
+  <!-- Layer 4: 4 Publication States -->
+  <rect x="746" y="42" width="158" height="296" rx="8" fill="#f8f9fa" stroke="#34495e" stroke-width="1.5"/>
+  <text x="825" y="65" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2833">4. Lớp Phủ Công bố</text>
+  <text x="825" y="81" text-anchor="middle" font-size="9.5" fill="#555">(Parent CPDAG bất biến)</text>
+
+  <rect x="756" y="94" width="138" height="48" rx="5" fill="#d5f5e3" stroke="#1e8449" stroke-width="1"/>
+  <text x="825" y="113" text-anchor="middle" font-size="10" font-weight="700" fill="#145a32">certified_compelled</text>
+  <text x="825" y="130" text-anchor="middle" font-size="9.5" fill="#222">Công bố hướng (Cell A: 114)</text>
+
+  <rect x="756" y="152" width="138" height="48" rx="5" fill="#d5f5e3" stroke="#1e8449" stroke-width="1"/>
+  <text x="825" y="171" text-anchor="middle" font-size="9.5" font-weight="700" fill="#145a32">certified_semantic_orient.</text>
+  <text x="825" y="188" text-anchor="middle" font-size="9.5" fill="#222">Công bố hướng (Cell A: 111)</text>
+
+  <rect x="756" y="212" width="138" height="52" rx="5" fill="#f2f4f4" stroke="#7f8c8d" stroke-width="1"/>
+  <text x="825" y="230" text-anchor="middle" font-size="9.2" font-weight="700" fill="#424949">parent_compelled_unconf.</text>
+  <text x="825" y="246" text-anchor="middle" font-size="9.5" fill="#444">Giữ cạnh, KHÔNG công bố</text>
+  <text x="825" y="259" text-anchor="middle" font-size="9" fill="#555">(Cell A: 686 giữ lại)</text>
+
+  <rect x="756" y="274" width="138" height="52" rx="5" fill="#f2f4f4" stroke="#7f8c8d" stroke-width="1"/>
+  <text x="825" y="292" text-anchor="middle" font-size="9.2" font-weight="700" fill="#424949">unresolved_undirected</text>
+  <text x="825" y="308" text-anchor="middle" font-size="9.5" fill="#444">Giữ vô hướng / bỏ qua</text>
+  <text x="825" y="321" text-anchor="middle" font-size="9" fill="#555">(Cell A: 506 giữ lại)</text>
+
+  <!-- Arrows -->
+  <line x1="198" y1="79" x2="240" y2="79" stroke="#2c3e50" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="198" y1="285" x2="240" y2="285" stroke="#2c3e50" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="351" y1="170" x2="351" y2="212" stroke="#2c3e50" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="460" y1="115" x2="512" y2="115" stroke="#2c3e50" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="460" y1="265" x2="512" y2="265" stroke="#2c3e50" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="460" y1="145" x2="512" y2="235" stroke="#2c3e50" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+  <line x1="460" y1="245" x2="512" y2="145" stroke="#2c3e50" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+  <line x1="696" y1="130" x2="754" y2="118" stroke="#1e8449" stroke-width="1.6" marker-end="url(#arrow-green)"/>
+  <line x1="696" y1="255" x2="754" y2="176" stroke="#1e8449" stroke-width="1.6" marker-end="url(#arrow-green)"/>
+  <line x1="696" y1="158" x2="754" y2="236" stroke="#7f8c8d" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+  <line x1="696" y1="285" x2="754" y2="300" stroke="#7f8c8d" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+</svg>

@@ -1,0 +1,28 @@
+checkpoint: P1_V4_SEMANTIC_STRESS_BASELINES_TIER2_AND_CONTRACT_DEV_FREEZE
+scope: DEV_ONLY
+runtime: cau Python 3.10.21
+historical_template: frozen DIRECTIONAL_CLAUSE
+general_rule: role-aware active/passive and nominal causatives; adjacent explicit input anaphora; conservative veto and conflict
+small_extractor:
+  model: multinomial naive Bayes with uniform priors
+  corpus: TRAIN constant in semantic_stress_dev_contract.py only
+  training_rows: 40 after deterministic A/B swaps
+  features: alias-masked word unigrams and bigrams
+  smoothing: 1
+  min_posterior: 0.80
+  min_margin: 0.20
+tier2: conservative cited-support rule gate shared with general-rule recognizer; no independent learned verifier claim
+semantic:
+  model: gpt-5.4-mini-2026-03-17
+  reasoning_effort: medium
+  prompts: [P1, P2, P3, P4, P5, P6]
+  schema: schemas/p1_v4_semantic_stress_dev_response.schema.json
+  P1_reused: true
+  aggregation: any valid opposite vote blocks; 5 or 6 valid agreeing votes needed; earliest agreeing prompt supplies citation
+  prefilter_and_postfilter: report separately
+  maximum_future_logical_study_calls: 1440
+gates:
+  provider_schema_acceptance: NOT_VERIFIED
+  evaluation_runner_and_scoring_freeze: PENDING
+  provider_preflight_budget_live_auth: PENDING_SEPARATE_AUTHORIZATION
+  statistical_only_end_to_end: BLOCKED_NO_MATCHED_PARENTS

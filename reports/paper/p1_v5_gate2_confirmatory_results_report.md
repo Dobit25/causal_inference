@@ -145,3 +145,4 @@
 2. **Compelling Benchmark Trade-Off Demonstrated Across 3 Axes:**
    - **vs. Statistical Discovery & Naive Hybrids (`Cell A`):** `P1V5` reduces selective risk by an order of magnitude (`1.33%` vs `18.07%–34.85%` pure statistical CPDAGs, `20.57%` `Boot-CPDAG`, `29.22%` `Naive hybrid` with `25%` cyclic scenes, `18.44%` `confirmation_off`) and resolves Markov-reversible pairs at **`99.10%` (`110/111`) accuracy** vs `50%` statistical chance.
    - **vs. Text-Only LLMs Under Textual Corruption (`Cell B`):** When passages contain injected causal errors, `LLM-only` publishes **`226 / 227` (`99.6%`)** of false claims (`53.55%` selective risk on Tier 1; `52.75%` on Tier 2(b)), whereas `P1V5`'s immutable CPDAG confirmation and global tie-group consistency cut published injected wrongs to **`69 / 227` (`30.4%`)**, lowering risk by **`~21 percentage points`** (`32.39%` Tier 1; `31.78%` Tier 2(b) with **LCB 98.33% = `+0.1658 > 0`** for `ΔpAURC` over `LLM-only`).
+

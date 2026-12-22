@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "fourgraph.p1_v3_pair_level_rescore_180_authorization.v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "task", "status", "scope", "inputs", "authorization", "evidence_boundary", "verdict"],
+  "properties": {
+    "schema_version": {"const": "fourgraph.p1_v3_pair_level_rescore_180_authorization.v1"},
+    "task": {"const": "P1_V3_PAIR_LEVEL_RESCORE_180_OFFLINE_AUTHORIZATION_CHECKPOINT"},
+    "status": {"const": "AUTHORIZED_WAITING_FOR_SEPARATE_OFFLINE_EXECUTION"},
+    "scope": {"type": "object"},
+    "inputs": {"type": "array", "minItems": 10},
+    "authorization": {"type": "object"},
+    "evidence_boundary": {"type": "object"},
+    "verdict": {"type": "object"}
+  }
+}

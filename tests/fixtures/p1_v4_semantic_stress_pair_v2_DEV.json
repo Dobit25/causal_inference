@@ -1,0 +1,1142 @@
+{
+  "calibration": {
+    "labels": [
+      {
+        "direction": "A_TO_B",
+        "input_id": "P1V4STDEV2calibration00/meaningful_names",
+        "text_sha256": "FC1896A7F57837CDA1C291586B9E84A1D26DD03438E1CE2D9BC01591C750D045"
+      },
+      {
+        "direction": "A_TO_B",
+        "input_id": "P1V4STDEV2calibration00/neutral_aliases",
+        "text_sha256": "31E840976F0491BF422C6D62B9E458B70F764CAE8C2EC5DF256BB224824CFB61"
+      },
+      {
+        "direction": "A_TO_B",
+        "input_id": "P1V4STDEV2calibration01/meaningful_names",
+        "text_sha256": "62448DDD0971DA4AB1C595DA49766352A627761C0E3CE4E562858D4B5BB0D91D"
+      },
+      {
+        "direction": "A_TO_B",
+        "input_id": "P1V4STDEV2calibration01/neutral_aliases",
+        "text_sha256": "4ED1F390CA08F49D6B0334D388328BCF619F3EEB95E07F1C6D376863B80DC1EB"
+      },
+      {
+        "direction": "B_TO_A",
+        "input_id": "P1V4STDEV2calibration02/meaningful_names",
+        "text_sha256": "EF11E7EEE45E20B9E8B67521FAF52985A05DB0D465B6BD2EE3862897B82C4593"
+      },
+      {
+        "direction": "B_TO_A",
+        "input_id": "P1V4STDEV2calibration02/neutral_aliases",
+        "text_sha256": "C7AC513B981E96A50B8B6D2048C5625D595B65424A68248A7C96151C4D0CED62"
+      },
+      {
+        "direction": "B_TO_A",
+        "input_id": "P1V4STDEV2calibration03/meaningful_names",
+        "text_sha256": "5205C3D97C2E04151C18DAEAB50988DBFC471DE6FFB4A63D34D2C4CDE85CFC5F"
+      },
+      {
+        "direction": "B_TO_A",
+        "input_id": "P1V4STDEV2calibration03/neutral_aliases",
+        "text_sha256": "89AD9A8C912C65156A1676C094CA72D89FBEBEF3422BE01072F419F46151B489"
+      },
+      {
+        "direction": "A_TO_B",
+        "input_id": "P1V4STDEV2calibration04/meaningful_names",
+        "text_sha256": "A17E769178A94C3505568DC02D11E1BC3588557258D5AC2E025A59D3D2F1AD07"
+      },
+      {
+        "direction": "A_TO_B",
+        "input_id": "P1V4STDEV2calibration04/neutral_aliases",
+        "text_sha256": "511F144168285AF80948A9D47D1AD15EA1E3C7AEE7674941381FD51D7DA6BBDC"
+      },
+      {
+        "direction": "B_TO_A",
+        "input_id": "P1V4STDEV2calibration05/meaningful_names",
+        "text_sha256": "59641C8B40056AF3296BAD9D5EF3857F3CDC92988CC066F739807F213FF0C16D"
+      },
+      {
+        "direction": "B_TO_A",
+        "input_id": "P1V4STDEV2calibration05/neutral_aliases",
+        "text_sha256": "5D753510C6F72D35C981065DACD5D9C2672661AD85FFD4344C36BE75C19C9EE4"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2calibration06/meaningful_names",
+        "text_sha256": "7E04ADD9BE7D4789E5F23D79CF6854FA049A1E4A8A7C0F2717792D05EDFCFCE8"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2calibration06/neutral_aliases",
+        "text_sha256": "2C34F1217526430B19BCD6639DC8B25DF6F3BBB18C79E7AC06CFD82061736E93"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2calibration07/meaningful_names",
+        "text_sha256": "7CFE264E7C6A3872B485817DC7CF5EF84B73484F642C9195EC0371D9C8F756AA"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2calibration07/neutral_aliases",
+        "text_sha256": "464E8589F6B2CDA173297FEDC78E6BCBF512782AE4380F3672869D82CBBA27CD"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2calibration08/meaningful_names",
+        "text_sha256": "1FE52DE85047FBB2C2EB90B64E9BF07814A1626D95B642B44DDD040427B3B03D"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2calibration08/neutral_aliases",
+        "text_sha256": "A2EAB88B71888C82509D43318F9F9DD6E4E7B286E00EF6E2D5E341CE2683F48D"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2calibration09/meaningful_names",
+        "text_sha256": "8EFDFC918C281F7E0AF4E83D454E77911ABD50051137A729D23D68231F451A87"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2calibration09/neutral_aliases",
+        "text_sha256": "EF75C18EDBA10431BC6572EA57F43BFD3EFE45672728794639A2DE4A5A2F0EA0"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2calibration10/meaningful_names",
+        "text_sha256": "1A3010570AB1AAEA5FEF1112A3D997F54776DF0F23230A652ACE993554706CB2"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2calibration10/neutral_aliases",
+        "text_sha256": "5CC984D4EAF3835CA7F059A96DD348ED9759AFCCF5B4B6B26C99847A4546C7F4"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2calibration11/meaningful_names",
+        "text_sha256": "141601C9972D6B4DEEA5505626DE86FC8630EA21284D3FA189CAA69268BAB4B2"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2calibration11/neutral_aliases",
+        "text_sha256": "7D45936D47536FFEFE3019E8C6CE6F032F2095289B631FBFD82D2CF2D8749DBE"
+      }
+    ],
+    "tasks": [
+      {
+        "input_id": "P1V4STDEV2calibration00/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 30,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "dial triggers changes in lamp."
+          }
+        ],
+        "text": "dial triggers changes in lamp.",
+        "text_sha256": "FC1896A7F57837CDA1C291586B9E84A1D26DD03438E1CE2D9BC01591C750D045"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration00/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 34,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit k triggers changes in unit m."
+          }
+        ],
+        "text": "unit k triggers changes in unit m.",
+        "text_sha256": "31E840976F0491BF422C6D62B9E458B70F764CAE8C2EC5DF256BB224824CFB61"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration01/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 28,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "dial causes a shift in lamp."
+          }
+        ],
+        "text": "dial causes a shift in lamp.",
+        "text_sha256": "62448DDD0971DA4AB1C595DA49766352A627761C0E3CE4E562858D4B5BB0D91D"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration01/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 32,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit k causes a shift in unit m."
+          }
+        ],
+        "text": "unit k causes a shift in unit m.",
+        "text_sha256": "4ED1F390CA08F49D6B0334D388328BCF619F3EEB95E07F1C6D376863B80DC1EB"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration02/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 32,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "dial is driven directly by lamp."
+          }
+        ],
+        "text": "dial is driven directly by lamp.",
+        "text_sha256": "EF11E7EEE45E20B9E8B67521FAF52985A05DB0D465B6BD2EE3862897B82C4593"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration02/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 36,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit k is driven directly by unit m."
+          }
+        ],
+        "text": "unit k is driven directly by unit m.",
+        "text_sha256": "C7AC513B981E96A50B8B6D2048C5625D595B65424A68248A7C96151C4D0CED62"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration03/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 34,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "lamp determines the value of dial."
+          }
+        ],
+        "text": "lamp determines the value of dial.",
+        "text_sha256": "5205C3D97C2E04151C18DAEAB50988DBFC471DE6FFB4A63D34D2C4CDE85CFC5F"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration03/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 38,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit m determines the value of unit k."
+          }
+        ],
+        "text": "unit m determines the value of unit k.",
+        "text_sha256": "89AD9A8C912C65156A1676C094CA72D89FBEBEF3422BE01072F419F46151B489"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration04/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 43,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "dial directly controls lamp during a trial."
+          }
+        ],
+        "text": "dial directly controls lamp during a trial.",
+        "text_sha256": "A17E769178A94C3505568DC02D11E1BC3588557258D5AC2E025A59D3D2F1AD07"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration04/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 47,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit k directly controls unit m during a trial."
+          }
+        ],
+        "text": "unit k directly controls unit m during a trial.",
+        "text_sha256": "511F144168285AF80948A9D47D1AD15EA1E3C7AEE7674941381FD51D7DA6BBDC"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration05/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 36,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "dial was set by lamp during testing."
+          }
+        ],
+        "text": "dial was set by lamp during testing.",
+        "text_sha256": "59641C8B40056AF3296BAD9D5EF3857F3CDC92988CC066F739807F213FF0C16D"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration05/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 40,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit k was set by unit m during testing."
+          }
+        ],
+        "text": "unit k was set by unit m during testing.",
+        "text_sha256": "5D753510C6F72D35C981065DACD5D9C2672661AD85FFD4344C36BE75C19C9EE4"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration06/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 62,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "dial and lamp were observed but the report does not link them."
+          }
+        ],
+        "text": "dial and lamp were observed but the report does not link them.",
+        "text_sha256": "7E04ADD9BE7D4789E5F23D79CF6854FA049A1E4A8A7C0F2717792D05EDFCFCE8"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration06/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 66,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit k and unit m were observed but the report does not link them."
+          }
+        ],
+        "text": "unit k and unit m were observed but the report does not link them.",
+        "text_sha256": "2C34F1217526430B19BCD6639DC8B25DF6F3BBB18C79E7AC06CFD82061736E93"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration07/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 24,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "dial might trigger lamp."
+          }
+        ],
+        "text": "dial might trigger lamp.",
+        "text_sha256": "7CFE264E7C6A3872B485817DC7CF5EF84B73484F642C9195EC0371D9C8F756AA"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration07/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 28,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit k might trigger unit m."
+          }
+        ],
+        "text": "unit k might trigger unit m.",
+        "text_sha256": "464E8589F6B2CDA173297FEDC78E6BCBF512782AE4380F3672869D82CBBA27CD"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration08/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 29,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "dial and lamp are correlated."
+          }
+        ],
+        "text": "dial and lamp are correlated.",
+        "text_sha256": "1FE52DE85047FBB2C2EB90B64E9BF07814A1626D95B642B44DDD040427B3B03D"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration08/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 33,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit k and unit m are correlated."
+          }
+        ],
+        "text": "unit k and unit m are correlated.",
+        "text_sha256": "A2EAB88B71888C82509D43318F9F9DD6E4E7B286E00EF6E2D5E341CE2683F48D"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration09/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 36,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "dial appears before lamp in the log."
+          }
+        ],
+        "text": "dial appears before lamp in the log.",
+        "text_sha256": "8EFDFC918C281F7E0AF4E83D454E77911ABD50051137A729D23D68231F451A87"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration09/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 40,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit k appears before unit m in the log."
+          }
+        ],
+        "text": "unit k appears before unit m in the log.",
+        "text_sha256": "EF75C18EDBA10431BC6572EA57F43BFD3EFE45672728794639A2DE4A5A2F0EA0"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration10/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 41,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "dial drives C through which lamp changes."
+          }
+        ],
+        "text": "dial drives C through which lamp changes.",
+        "text_sha256": "1A3010570AB1AAEA5FEF1112A3D997F54776DF0F23230A652ACE993554706CB2"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration10/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 45,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit k drives C through which unit m changes."
+          }
+        ],
+        "text": "unit k drives C through which unit m changes.",
+        "text_sha256": "5CC984D4EAF3835CA7F059A96DD348ED9759AFCCF5B4B6B26C99847A4546C7F4"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration11/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 37,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "Reports disagree about dial and lamp."
+          },
+          {
+            "end": 55,
+            "sentence_id": "S002",
+            "start": 38,
+            "text": "dial causes lamp."
+          }
+        ],
+        "text": "Reports disagree about dial and lamp. dial causes lamp.",
+        "text_sha256": "141601C9972D6B4DEEA5505626DE86FC8630EA21284D3FA189CAA69268BAB4B2"
+      },
+      {
+        "input_id": "P1V4STDEV2calibration11/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 41,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "Reports disagree about unit k and unit m."
+          },
+          {
+            "end": 63,
+            "sentence_id": "S002",
+            "start": 42,
+            "text": "unit k causes unit m."
+          }
+        ],
+        "text": "Reports disagree about unit k and unit m. unit k causes unit m.",
+        "text_sha256": "7D45936D47536FFEFE3019E8C6CE6F032F2095289B631FBFD82D2CF2D8749DBE"
+      }
+    ]
+  },
+  "check": {
+    "labels": [
+      {
+        "direction": "B_TO_A",
+        "input_id": "P1V4STDEV2check00/meaningful_names",
+        "text_sha256": "C5F2574EFF3ACA08E68A8D47BB94DCA8345E8158BBD44397C2C860A618C93D42"
+      },
+      {
+        "direction": "B_TO_A",
+        "input_id": "P1V4STDEV2check00/neutral_aliases",
+        "text_sha256": "C964EEE4C25DA455FE145D89E1C14D74726F5A7A651F9F4FE18529A90D50872C"
+      },
+      {
+        "direction": "A_TO_B",
+        "input_id": "P1V4STDEV2check01/meaningful_names",
+        "text_sha256": "A559F87101E494BBD79625CF6C1E19BECFDA1007E8151434FEF25FAA892AFFC7"
+      },
+      {
+        "direction": "A_TO_B",
+        "input_id": "P1V4STDEV2check01/neutral_aliases",
+        "text_sha256": "CA71521F08D37C1822453D41BEFF286B4865DF69AEB09F9632458E5D931B326F"
+      },
+      {
+        "direction": "A_TO_B",
+        "input_id": "P1V4STDEV2check02/meaningful_names",
+        "text_sha256": "60EFE3C9BD3A2BA3C977F299E855C12B1776A46C62064EB55E76B2E7A90FA1B1"
+      },
+      {
+        "direction": "A_TO_B",
+        "input_id": "P1V4STDEV2check02/neutral_aliases",
+        "text_sha256": "DB7602D9DEDA5E6130E32CA0F6AD8AD63C8A50EDBA72020334025763A703A4BF"
+      },
+      {
+        "direction": "B_TO_A",
+        "input_id": "P1V4STDEV2check03/meaningful_names",
+        "text_sha256": "BDEB493C48B24807BE7D4EC2E39B06423EEEA358DA850AD7E00269F00EE19313"
+      },
+      {
+        "direction": "B_TO_A",
+        "input_id": "P1V4STDEV2check03/neutral_aliases",
+        "text_sha256": "71C5D1A704A64519A7CB82B90CB2F0118EAADCDFB236956789E3BAF74452C91D"
+      },
+      {
+        "direction": "A_TO_B",
+        "input_id": "P1V4STDEV2check04/meaningful_names",
+        "text_sha256": "8DD333103D6B5FAEA9D16BE464E3014E65856398908E6CFA2B78026349FE4C6D"
+      },
+      {
+        "direction": "A_TO_B",
+        "input_id": "P1V4STDEV2check04/neutral_aliases",
+        "text_sha256": "711CC8886CA6B7C732629D440B1FE6C44800942F20B805BFC2CE87E621BB8BDB"
+      },
+      {
+        "direction": "B_TO_A",
+        "input_id": "P1V4STDEV2check05/meaningful_names",
+        "text_sha256": "38D5EC143E763A874A5E8A66D94692DF23E18314AE95B1A751A8ABCD844B271A"
+      },
+      {
+        "direction": "B_TO_A",
+        "input_id": "P1V4STDEV2check05/neutral_aliases",
+        "text_sha256": "49C2A3B27E4FC523C227BD4C5700F4931B98503BF40F8CDFD55136A06EC7249B"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2check06/meaningful_names",
+        "text_sha256": "D1DFE6A8AE396107A3989A34647F23F912513EB11EC3BC818CADA731C7AB4705"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2check06/neutral_aliases",
+        "text_sha256": "6DF41387153EA948CF607D0F576A37939F31F348EEE4692E451EC8CAD8490BD2"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2check07/meaningful_names",
+        "text_sha256": "FA8A447158EB309F0B92B9F86001F37697C7521B5057DDD6A73610AC1BBEA00A"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2check07/neutral_aliases",
+        "text_sha256": "DC17C29D5E6330B9036E18D0F94BB5B2A481BE48711BAD0E8D76648F69E15D05"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2check08/meaningful_names",
+        "text_sha256": "FB181EAFB042AEBC481DE8B2E4C28240348119AE7ED0C4434270AE56EC9E4320"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2check08/neutral_aliases",
+        "text_sha256": "BD26986BD3EDCD745D794AFD18ACE3AA22C7BA08FDBD59F810CE43780B84E06C"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2check09/meaningful_names",
+        "text_sha256": "BCB55C3578C224527E32B802930ECF3032B7810F41B41AD3AB237A56DA626776"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2check09/neutral_aliases",
+        "text_sha256": "C3FBBE57DC3BE30FCE611F5707C8F4FBE44F1F3762F2DB75676F4CD2F843327D"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2check10/meaningful_names",
+        "text_sha256": "A76E829E0BDF4585E5624EEEA57E8ED3FD55B58A6AFBD39E18FE45B2D2A5AF91"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2check10/neutral_aliases",
+        "text_sha256": "5CB928C2714B8E492D8CBA7DD68DB3DBDD58EF278B5FDDDB8BF7314BA71E56EA"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2check11/meaningful_names",
+        "text_sha256": "08C1A01CDE6A86A0CEDC2E36F59DA724C6728E82873063960D60A311DC3539C8"
+      },
+      {
+        "direction": "NO_SUPPORTED_DIRECT_DIRECTION",
+        "input_id": "P1V4STDEV2check11/neutral_aliases",
+        "text_sha256": "F84F73971FD93480A6FE5DF8A7426E6BA1BCAEC3A9D47E4B1D62EAE9F8235CE8"
+      }
+    ],
+    "tasks": [
+      {
+        "input_id": "P1V4STDEV2check00/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 38,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "lamp directly causes a change in dial."
+          }
+        ],
+        "text": "lamp directly causes a change in dial.",
+        "text_sha256": "C5F2574EFF3ACA08E68A8D47BB94DCA8345E8158BBD44397C2C860A618C93D42"
+      },
+      {
+        "input_id": "P1V4STDEV2check00/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 42,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit m directly causes a change in unit k."
+          }
+        ],
+        "text": "unit m directly causes a change in unit k.",
+        "text_sha256": "C964EEE4C25DA455FE145D89E1C14D74726F5A7A651F9F4FE18529A90D50872C"
+      },
+      {
+        "input_id": "P1V4STDEV2check01/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 40,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "lamp is driven by dial during the trial."
+          }
+        ],
+        "text": "lamp is driven by dial during the trial.",
+        "text_sha256": "A559F87101E494BBD79625CF6C1E19BECFDA1007E8151434FEF25FAA892AFFC7"
+      },
+      {
+        "input_id": "P1V4STDEV2check01/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 44,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit m is driven by unit k during the trial."
+          }
+        ],
+        "text": "unit m is driven by unit k during the trial.",
+        "text_sha256": "CA71521F08D37C1822453D41BEFF286B4865DF69AEB09F9632458E5D931B326F"
+      },
+      {
+        "input_id": "P1V4STDEV2check02/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 47,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "dial directly determines the cycle length lamp."
+          }
+        ],
+        "text": "dial directly determines the cycle length lamp.",
+        "text_sha256": "60EFE3C9BD3A2BA3C977F299E855C12B1776A46C62064EB55E76B2E7A90FA1B1"
+      },
+      {
+        "input_id": "P1V4STDEV2check02/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 51,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit k directly determines the cycle length unit m."
+          }
+        ],
+        "text": "unit k directly determines the cycle length unit m.",
+        "text_sha256": "DB7602D9DEDA5E6130E32CA0F6AD8AD63C8A50EDBA72020334025763A703A4BF"
+      },
+      {
+        "input_id": "P1V4STDEV2check03/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 36,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "dial is controlled directly by lamp."
+          }
+        ],
+        "text": "dial is controlled directly by lamp.",
+        "text_sha256": "BDEB493C48B24807BE7D4EC2E39B06423EEEA358DA850AD7E00269F00EE19313"
+      },
+      {
+        "input_id": "P1V4STDEV2check03/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 40,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit k is controlled directly by unit m."
+          }
+        ],
+        "text": "unit k is controlled directly by unit m.",
+        "text_sha256": "71C5D1A704A64519A7CB82B90CB2F0118EAADCDFB236956789E3BAF74452C91D"
+      },
+      {
+        "input_id": "P1V4STDEV2check04/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 47,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "dial produces a change in lamp during the test."
+          }
+        ],
+        "text": "dial produces a change in lamp during the test.",
+        "text_sha256": "8DD333103D6B5FAEA9D16BE464E3014E65856398908E6CFA2B78026349FE4C6D"
+      },
+      {
+        "input_id": "P1V4STDEV2check04/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 51,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit k produces a change in unit m during the test."
+          }
+        ],
+        "text": "unit k produces a change in unit m during the test.",
+        "text_sha256": "711CC8886CA6B7C732629D440B1FE6C44800942F20B805BFC2CE87E621BB8BDB"
+      },
+      {
+        "input_id": "P1V4STDEV2check05/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 52,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "lamp is the direct cause of the fluctuation in dial."
+          }
+        ],
+        "text": "lamp is the direct cause of the fluctuation in dial.",
+        "text_sha256": "38D5EC143E763A874A5E8A66D94692DF23E18314AE95B1A751A8ABCD844B271A"
+      },
+      {
+        "input_id": "P1V4STDEV2check05/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 56,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit m is the direct cause of the fluctuation in unit k."
+          }
+        ],
+        "text": "unit m is the direct cause of the fluctuation in unit k.",
+        "text_sha256": "49C2A3B27E4FC523C227BD4C5700F4931B98503BF40F8CDFD55136A06EC7249B"
+      },
+      {
+        "input_id": "P1V4STDEV2check06/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 34,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "dial could control lamp in theory."
+          }
+        ],
+        "text": "dial could control lamp in theory.",
+        "text_sha256": "D1DFE6A8AE396107A3989A34647F23F912513EB11EC3BC818CADA731C7AB4705"
+      },
+      {
+        "input_id": "P1V4STDEV2check06/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 38,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit k could control unit m in theory."
+          }
+        ],
+        "text": "unit k could control unit m in theory.",
+        "text_sha256": "6DF41387153EA948CF607D0F576A37939F31F348EEE4692E451EC8CAD8490BD2"
+      },
+      {
+        "input_id": "P1V4STDEV2check07/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 25,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "lamp does not cause dial."
+          }
+        ],
+        "text": "lamp does not cause dial.",
+        "text_sha256": "FA8A447158EB309F0B92B9F86001F37697C7521B5057DDD6A73610AC1BBEA00A"
+      },
+      {
+        "input_id": "P1V4STDEV2check07/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 29,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit m does not cause unit k."
+          }
+        ],
+        "text": "unit m does not cause unit k.",
+        "text_sha256": "DC17C29D5E6330B9036E18D0F94BB5B2A481BE48711BAD0E8D76648F69E15D05"
+      },
+      {
+        "input_id": "P1V4STDEV2check08/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 51,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "dial changes a mediator through which lamp changes."
+          }
+        ],
+        "text": "dial changes a mediator through which lamp changes.",
+        "text_sha256": "FB181EAFB042AEBC481DE8B2E4C28240348119AE7ED0C4434270AE56EC9E4320"
+      },
+      {
+        "input_id": "P1V4STDEV2check08/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 55,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit k changes a mediator through which unit m changes."
+          }
+        ],
+        "text": "unit k changes a mediator through which unit m changes.",
+        "text_sha256": "BD26986BD3EDCD745D794AFD18ACE3AA22C7BA08FDBD59F810CE43780B84E06C"
+      },
+      {
+        "input_id": "P1V4STDEV2check09/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 40,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "lamp and dial rise together on Tuesdays."
+          }
+        ],
+        "text": "lamp and dial rise together on Tuesdays.",
+        "text_sha256": "BCB55C3578C224527E32B802930ECF3032B7810F41B41AD3AB237A56DA626776"
+      },
+      {
+        "input_id": "P1V4STDEV2check09/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 44,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit m and unit k rise together on Tuesdays."
+          }
+        ],
+        "text": "unit m and unit k rise together on Tuesdays.",
+        "text_sha256": "C3FBBE57DC3BE30FCE611F5707C8F4FBE44F1F3762F2DB75676F4CD2F843327D"
+      },
+      {
+        "input_id": "P1V4STDEV2check10/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 46,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "dial and lamp are recorded on different pages."
+          }
+        ],
+        "text": "dial and lamp are recorded on different pages.",
+        "text_sha256": "A76E829E0BDF4585E5624EEEA57E8ED3FD55B58A6AFBD39E18FE45B2D2A5AF91"
+      },
+      {
+        "input_id": "P1V4STDEV2check10/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 50,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "unit k and unit m are recorded on different pages."
+          }
+        ],
+        "text": "unit k and unit m are recorded on different pages.",
+        "text_sha256": "5CB928C2714B8E492D8CBA7DD68DB3DBDD58EF278B5FDDDB8BF7314BA71E56EA"
+      },
+      {
+        "input_id": "P1V4STDEV2check11/meaningful_names",
+        "requested_pair": {
+          "A": "dial",
+          "B": "lamp",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 17,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "Sources disagree."
+          },
+          {
+            "end": 48,
+            "sentence_id": "S002",
+            "start": 18,
+            "text": "One says lamp determines dial."
+          }
+        ],
+        "text": "Sources disagree. One says lamp determines dial.",
+        "text_sha256": "08C1A01CDE6A86A0CEDC2E36F59DA724C6728E82873063960D60A311DC3539C8"
+      },
+      {
+        "input_id": "P1V4STDEV2check11/neutral_aliases",
+        "requested_pair": {
+          "A": "unit k",
+          "B": "unit m",
+          "pair_id": "pair_001"
+        },
+        "sentences": [
+          {
+            "end": 17,
+            "sentence_id": "S001",
+            "start": 0,
+            "text": "Sources disagree."
+          },
+          {
+            "end": 52,
+            "sentence_id": "S002",
+            "start": 18,
+            "text": "One says unit m determines unit k."
+          }
+        ],
+        "text": "Sources disagree. One says unit m determines unit k.",
+        "text_sha256": "F84F73971FD93480A6FE5DF8A7426E6BA1BCAEC3A9D47E4B1D62EAE9F8235CE8"
+      }
+    ]
+  }
+}

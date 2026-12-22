@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Evidence-Selective Hybrid Causal Analysis — Research Progress</title>
+  <style>
+    :root {
+      --paper: #f6f2e9;
+      --ink: #172326;
+      --muted: #5f6b6d;
+      --line: #cfc9bc;
+      --stat: #116b73;
+      --stat-soft: #dceced;
+      --sem: #b8582b;
+      --sem-soft: #f3dfd3;
+      --hybrid: #5b4a91;
+      --hybrid-soft: #e7e1f3;
+      --ok: #33735b;
+      --warn: #a66a1d;
+      --danger: #9b3d36;
+      --white: #fffdf8;
+      --shadow: 0 18px 60px rgba(33, 42, 42, .12);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-snap-type: y mandatory; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      overflow-x: hidden;
+    }
+    button, a { font: inherit; }
+    a { color: inherit; }
+    .deck { counter-reset: slide; }
+    .slide {
+      counter-increment: slide;
+      min-height: 100svh;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+      position: relative;
+      display: grid;
+      align-items: center;
+      padding: clamp(70px, 7vh, 96px) clamp(48px, 7vw, 140px) clamp(54px, 6vh, 82px);
+      isolation: isolate;
+      overflow: hidden;
+    }
+    .slide:nth-child(even) { background: #f1ede4; }
+    .slide::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(23,35,38,.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(23,35,38,.035) 1px, transparent 1px);
+      background-size: 42px 42px;
+      mask-image: linear-gradient(to bottom, transparent, black 18%, black 82%, transparent);
+    }
+    .slide::after {
+      content: counter(slide, decimal-leading-zero);
+      position: absolute;
+      right: clamp(30px, 4vw, 74px);
+      bottom: 24px;
+      color: rgba(23,35,38,.28);
+      font: 700 13px/1 ui-monospace, SFMono-Regular, Consolas, monospace;
+      letter-spacing: .14em;
+    }
+    .inner { width: min(1420px, 100%); margin: 0 auto; }
+    .kicker {
+      margin: 0 0 13px;
+      color: var(--hybrid);
+      font-size: clamp(.72rem, .9vw, .93rem);
+      font-weight: 800;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 {
+      max-width: 1200px;
+      margin-bottom: 24px;
+      font-family: Cambria, Georgia, "Times New Roman", serif;
+      font-size: clamp(3.2rem, 6vw, 6.8rem);
+      line-height: .96;
+      letter-spacing: -.045em;
+      font-weight: 500;
+    }
+    h2 {
+      max-width: 1180px;
+      margin-bottom: 26px;
+      font-family: Cambria, Georgia, "Times New Roman", serif;
+      font-size: clamp(2.2rem, 4vw, 4.6rem);
+      line-height: 1.02;
+      letter-spacing: -.035em;
+      font-weight: 500;
+    }
+    h3 { margin-bottom: 9px; font-size: clamp(1rem, 1.25vw, 1.3rem); }
+    .lead {
+      max-width: 1080px;
+      margin-bottom: 30px;
+      color: #354447;
+      font-size: clamp(1.05rem, 1.45vw, 1.55rem);
+      line-height: 1.48;
+    }
+    .small { font-size: .86rem; line-height: 1.45; color: var(--muted); }
+    .source {
+      position: absolute;
+      left: clamp(26px, 3.8vw, 70px);
+      bottom: 22px;
+      max-width: 78%;
+      color: #70797a;
+      font: 500 11px/1.35 ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 28px;
+      padding: 5px 10px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255,255,255,.55);
+      color: #394647;
+      font-size: .72rem;
+      font-weight: 800;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+    .tag.stat { color: var(--stat); border-color: #9dc4c7; background: var(--stat-soft); }
+    .tag.sem { color: var(--sem); border-color: #dbad94; background: var(--sem-soft); }
+    .tag.hybrid { color: var(--hybrid); border-color: #b9afd9; background: var(--hybrid-soft); }
+    .tag.ok { color: var(--ok); border-color: #9fc3b5; background: #e3efe9; }
+    .tag.warn { color: var(--warn); border-color: #d7bc91; background: #f6ecd9; }
+    .grid-2, .grid-3, .grid-4 { display: grid; gap: 18px; }
+    .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .card {
+      position: relative;
+      min-width: 0;
+      padding: clamp(18px, 2vw, 29px);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255,253,248,.84);
+      box-shadow: 0 10px 28px rgba(33, 42, 42, .06);
+    }
+    .card p:last-child, .card ul:last-child { margin-bottom: 0; }
+    .metric {
+      font-family: Cambria, Georgia, "Times New Roman", serif;
+      font-size: clamp(2.15rem, 3.7vw, 4.2rem);
+      line-height: 1;
+      letter-spacing: -.04em;
+      color: var(--ink);
+    }
+    .metric.stat { color: var(--stat); }
+    .metric.sem { color: var(--sem); }
+    .metric.hybrid { color: var(--hybrid); }
+    .metric.ok { color: var(--ok); }
+    .label { margin-top: 8px; font-weight: 800; }
+    .muted { color: var(--muted); }
+    .callout {
+      padding: 16px 19px;
+      border-left: 5px solid var(--hybrid);
+      background: rgba(91,74,145,.09);
+      font-size: clamp(.94rem, 1.15vw, 1.18rem);
+      line-height: 1.48;
+    }
+    .callout.warn { border-color: var(--warn); background: #f6ecd9; }
+    .callout.danger { border-color: var(--danger); background: #f5e4e1; }
+    .callout.ok { border-color: var(--ok); background: #e3efe9; }
+    .split-title { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 22px; }
+    .split-title h2 { margin-bottom: 0; }
+    .stamp {
+      flex: 0 0 auto;
+      padding: 9px 13px;
+      border: 1px solid var(--ink);
+      border-radius: 4px;
+      font: 800 .72rem/1.2 ui-monospace, SFMono-Regular, Consolas, monospace;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      transform: rotate(-1.4deg);
+    }
+    .table-wrap { overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,253,248,.82); }
+    table { width: 100%; border-collapse: collapse; font-size: clamp(.75rem, .92vw, .98rem); }
+    th, td { padding: 10px 13px; border-bottom: 1px solid #ded8cc; text-align: left; vertical-align: middle; }
+    th { color: #445052; background: rgba(23,35,38,.055); font-size: .76em; letter-spacing: .06em; text-transform: uppercase; }
+    tr:last-child td { border-bottom: 0; }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    tr.primary td { background: rgba(91,74,145,.08); font-weight: 700; }
+    .flow { display: flex; align-items: stretch; gap: 10px; width: 100%; }
+    .flow .node {
+      flex: 1 1 0;
+      min-width: 0;
+      padding: 15px 13px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: var(--white);
+      text-align: center;
+      line-height: 1.3;
+    }
+    .flow .node b { display: block; margin-bottom: 6px; font-size: .9rem; }
+    .flow .node span { color: var(--muted); font-size: .72rem; }
+    .arrow { align-self: center; color: #7b8586; font-weight: 900; }
+    .timeline { display: grid; grid-template-columns: repeat(8, minmax(0,1fr)); gap: 8px; align-items: start; }
+    .time {
+      position: relative;
+      min-height: 154px;
+      padding: 17px 12px 12px;
+      border-top: 4px solid var(--line);
+      background: rgba(255,255,255,.46);
+    }
+    .time::before { content: ""; position: absolute; width: 10px; height: 10px; top: -7px; left: 14px; border-radius: 50%; background: var(--hybrid); }
+    .time b { display: block; margin-bottom: 8px; font-size: .82rem; }
+    .time span { color: var(--muted); font-size: .7rem; line-height: 1.42; }
+    .formula-row { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px; }
+    .formula {
+      padding: 17px 15px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: var(--white);
+      text-align: center;
+      font-family: Cambria, Georgia, "Times New Roman", serif;
+      font-size: clamp(.9rem, 1.15vw, 1.2rem);
+    }
+    .frac { display: inline-grid; grid-template-rows: auto auto; vertical-align: middle; text-align: center; line-height: 1.1; }
+    .frac > span:first-child { padding: 0 5px 4px; border-bottom: 1.4px solid currentColor; }
+    .frac > span:last-child { padding: 4px 5px 0; }
+    .vote-diagram { display: grid; grid-template-columns: 1.15fr .28fr 1fr; gap: 18px; align-items: center; }
+    .algos { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .algo { padding: 11px 12px; border: 1px solid #9dbfc2; border-radius: 10px; background: var(--stat-soft); color: #164f55; font-weight: 800; font-size: .83rem; }
+    .algo small { display: block; margin-top: 3px; color: #517276; font-weight: 500; }
+    .parent-graph { padding: 21px; border: 1px solid #b9afd9; border-radius: 14px; background: var(--hybrid-soft); }
+    .graph-svg { display: block; width: min(100%, 470px); height: auto; margin: 0 auto; color: var(--ink); }
+    .graph-svg text { font: 700 13px/1 "Segoe UI", Arial, sans-serif; fill: var(--ink); }
+    .compare-path { display: grid; grid-template-columns: 1fr 90px 1.25fr; align-items: center; gap: 16px; }
+    .path-box { min-height: 184px; padding: 23px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); }
+    .path-box.old { border-top: 6px solid var(--danger); }
+    .path-box.new { border-top: 6px solid var(--hybrid); }
+    .path-box .question { margin: 14px 0 0; font: 500 clamp(1.25rem, 2vw, 2.1rem)/1.25 Cambria, Georgia, serif; }
+    .big-arrow { text-align: center; color: var(--hybrid); font-size: 3rem; font-weight: 300; }
+    .bar-list { display: grid; gap: 11px; }
+    .bar-line { display: grid; grid-template-columns: 124px 1fr 85px; gap: 12px; align-items: center; font-size: .78rem; }
+    .bar-track { height: 12px; background: #ddd7ca; border-radius: 10px; overflow: hidden; }
+    .bar-fill { height: 100%; width: var(--w); background: var(--hybrid); border-radius: inherit; }
+    .bar-fill.stat { background: var(--stat); }
+    .bar-fill.sem { background: var(--sem); }
+    .edge-ledger { display: grid; grid-template-columns: repeat(4,1fr); gap: 12px; }
+    .edge-state { padding: 17px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--white); }
+    .edge-symbol { margin: 12px 0; text-align: center; font: 500 2rem/1 Cambria, Georgia, serif; }
+    .edge-state small { color: var(--muted); line-height: 1.4; }
+    .checklist { list-style: none; padding: 0; margin: 0; display: grid; gap: 11px; }
+    .checklist li { position: relative; padding-left: 29px; line-height: 1.42; }
+    .checklist li::before { content: "✓"; position: absolute; left: 0; top: 0; width: 21px; height: 21px; border-radius: 50%; background: var(--stat-soft); color: var(--stat); display: grid; place-items: center; font-size: .72rem; font-weight: 900; }
+    .checklist.no li::before { content: "×"; background: #f4e2df; color: var(--danger); }
+    .progress {
+      position: fixed;
+      top: 0; left: 0; z-index: 100;
+      height: 4px; width: 0;
+      background: linear-gradient(90deg, var(--stat), var(--hybrid), var(--sem));
+      transition: width .2s ease;
+    }
+    .topbar {
+      position: fixed;
+      top: 17px; left: 22px; right: 22px;
+      z-index: 90;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      pointer-events: none;
+      color: rgba(23,35,38,.62);
+      font: 700 11px/1 ui-monospace, SFMono-Regular, Consolas, monospace;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .topbar span { padding: 7px 10px; border-radius: 999px; background: rgba(246,242,233,.8); backdrop-filter: blur(7px); }
+    .nav {
+      position: fixed;
+      right: 18px; top: 50%; transform: translateY(-50%);
+      z-index: 95;
+      display: grid; gap: 7px;
+    }
+    .nav a { width: 9px; height: 9px; border: 1px solid rgba(23,35,38,.45); border-radius: 50%; background: rgba(246,242,233,.8); transition: transform .2s, background .2s; }
+    .nav a.active { transform: scale(1.45); background: var(--hybrid); border-color: var(--hybrid); }
+    .help {
+      position: fixed; right: 18px; bottom: 14px; z-index: 95;
+      border: 0; border-radius: 999px; padding: 7px 10px;
+      background: rgba(23,35,38,.82); color: white; cursor: pointer;
+      font-size: .7rem;
+    }
+    .helpbox {
+      position: fixed; right: 18px; bottom: 54px; z-index: 96;
+      display: none; width: 265px; padding: 15px;
+      border-radius: 12px; background: #172326; color: white; box-shadow: var(--shadow);
+      font-size: .78rem; line-height: 1.55;
+    }
+    .helpbox.show { display: block; }
+    .hero { color: #f8f2e8; background: #162629 !important; }
+    .hero::before { opacity: .32; background-image: linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px); }
+    .hero::after, .hero .source { color: rgba(255,255,255,.48); }
+    .hero .kicker { color: #d8cffa; }
+    .hero .lead { color: #d9e1df; }
+    .hero-grid { display: grid; grid-template-columns: 1.4fr .8fr; gap: 58px; align-items: end; }
+    .hero-mark { position: relative; aspect-ratio: 1; max-width: 500px; justify-self: end; }
+    .hero-mark .ring { position: absolute; border: 1px solid rgba(255,255,255,.22); border-radius: 50%; inset: var(--i); }
+    .hero-mark .core { position: absolute; inset: 33%; display: grid; place-items: center; border-radius: 50%; background: #d8cffa; color: #172326; text-align: center; font-weight: 900; line-height: 1.2; box-shadow: 0 0 80px rgba(216,207,250,.24); }
+    .hero-mark .orbit { position: absolute; width: 86px; height: 34px; border-radius: 999px; display: grid; place-items: center; font-size: .67rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; }
+    .orbit.stat { top: 13%; left: 2%; background: #73b5b9; color: #102a2d; }
+    .orbit.sem { right: -2%; top: 45%; background: #df9067; color: #381b10; }
+    .orbit.risk { left: 5%; bottom: 11%; background: #d6c9ee; color: #2f2451; }
+    .hero-stats { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 31px; }
+    .hero-stats span { padding: 8px 11px; border: 1px solid rgba(255,255,255,.2); border-radius: 999px; color: #dce4e2; font-size: .75rem; }
+    .status-ribbon { display: grid; grid-template-columns: repeat(3,1fr); gap: 13px; margin-top: 24px; }
+    .status-ribbon div { padding: 14px; border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.045); border-radius: 12px; }
+    .status-ribbon b { display: block; color: white; font-size: 1.05rem; }
+    .status-ribbon span { color: #bfcac8; font-size: .72rem; }
+    .closing { color: white; background: #26243a !important; }
+    .closing::after, .closing .source { color: rgba(255,255,255,.45); }
+    .closing .kicker { color: #d8cffa; }
+    .closing .lead { color: #d9d7e4; }
+    .closing blockquote { max-width: 1200px; margin: 0 0 30px; font: 500 clamp(2rem, 4.4vw, 5rem)/1.08 Cambria, Georgia, serif; letter-spacing: -.035em; }
+    .closing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; }
+    .closing .card { color: var(--ink); }
+    @media (max-width: 1050px) {
+      .slide { min-height: auto; padding: 82px 34px 68px; }
+      .hero-grid, .grid-4, .grid-3, .timeline, .edge-ledger { grid-template-columns: repeat(2, minmax(0,1fr)); }
+      .hero-mark { max-width: 340px; }
+      .flow { flex-wrap: wrap; }
+      .flow .node { flex: 1 1 28%; }
+      .arrow { display: none; }
+      .vote-diagram { grid-template-columns: 1fr; }
+      .vote-diagram > .big-arrow { transform: rotate(90deg); }
+    }
+    @media (max-width: 700px) {
+      html { scroll-snap-type: none; }
+      .slide { padding: 72px 20px 64px; }
+      .grid-2, .grid-3, .grid-4, .hero-grid, .timeline, .formula-row, .closing-grid, .edge-ledger, .status-ribbon, .compare-path { grid-template-columns: 1fr; }
+      .hero-mark { display: none; }
+      .big-arrow { transform: rotate(90deg); }
+      .nav { display: none; }
+      .source { position: static; max-width: 100%; margin-top: 24px; }
+      .slide::after { right: 18px; }
+      .table-wrap { overflow-x: auto; }
+      table { min-width: 650px; }
+      .bar-line { grid-template-columns: 88px 1fr 70px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print {
+      @page { size: 16in 9in; margin: 0; }
+      html, body { background: white; scroll-snap-type: none; }
+      .slide { min-height: 9in; height: 9in; width: 16in; page-break-after: always; break-after: page; padding: .68in .9in .55in; }
+      .progress, .topbar, .nav, .help, .helpbox { display: none !important; }
+      .slide::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="topbar"><span>Evidence-Selective Hybrid · 20/10/2026</span><span id="counter">01 / 15</span></div>
+  <nav class="nav" id="nav" aria-label="Điều hướng slide"></nav>
+  <button class="help" id="help" type="button" aria-expanded="false">Phím tắt ?</button>
+  <div class="helpbox" id="helpbox"><b>Điều hướng</b><br>← / → hoặc Page Up / Page Down<br>Home / End: đầu / cuối<br>Space: slide kế tiếp<br>In: Ctrl+P (16:9)</div>
+
+  <main class="deck" id="deck">
+    <section class="slide hero" id="s01" data-title="Mở đầu">
+      <div class="inner hero-grid">
+        <div>
+          <p class="kicker">Research progress · từ T21 đến P1V4 calibration</p>
+          <h1>From graph comparison to evidence‑selective causal analysis</h1>
+          <p class="lead">Một framework kết hợp <b>statistical parent</b>, <b>semantic evidence</b> và <b>selective publication</b>—chỉ công bố hướng khi bằng chứng đủ mạnh, còn lại giữ uncertainty.</p>
+          <div class="hero-stats">
+            <span>5 statistical procedures</span><span>6 balanced prompts</span><span>sentence‑ID evidence</span><span>sequential calibration</span>
+          </div>
+          <div class="status-ribbon">
+            <div><b>Look 160 đã chấm Oracle</b><span>Calibration, chưa phải validation</span></div>
+            <div><b>Look 200 đã freeze response</b><span>Oracle vẫn khóa</span></div>
+            <div><b>Holdout chưa mở</b><span>Không claim generalization</span></div>
+          </div>
+        </div>
+        <div class="hero-mark" aria-hidden="true">
+          <div class="ring" style="--i:2%"></div><div class="ring" style="--i:16%"></div><div class="ring" style="--i:29%"></div>
+          <div class="core">EVIDENCE<br>OVERLAY</div>
+          <div class="orbit stat">Statistical</div><div class="orbit sem">Semantic</div><div class="orbit risk">Risk control</div>
+        </div>
+      </div>
+      <div class="source">Phạm vi deck: tiến triển sau new_path.html (16/09/2026) · Số liệu lấy từ audit/artifact trong repository.</div>
+    </section>
+
+    <section class="slide" id="s02" data-title="Điểm dừng cũ">
+      <div class="inner">
+        <p class="kicker">Điểm dừng của lần thuyết trình trước</p>
+        <h2>T21 tìm thấy tín hiệu semantic—nhưng chưa đủ an toàn để công bố</h2>
+        <div class="compare-path">
+          <article class="path-box old">
+            <span class="tag warn">T21 · historical baseline</span>
+            <div class="metric" style="margin-top:18px">83 / 97</div>
+            <p class="label">85,57% precision</p>
+            <p class="muted">Coverage 45,54% · best threshold vẫn dưới gate 95%.</p>
+          </article>
+          <div class="big-arrow">→</div>
+          <article class="path-box new">
+            <span class="tag hybrid">Câu hỏi mới</span>
+            <p class="question">Làm sao xây một hệ thống biết <em>cạnh nào đủ bằng chứng để công bố</em>—và giải thích bằng chứng đến từ đâu?</p>
+          </article>
+        </div>
+        <div class="grid-3" style="margin-top:22px">
+          <div class="card"><h3>Single‑BOSS có false adjacency</h3><p class="small">Semantic model có thể tự tin định hướng một cạnh vốn không tồn tại trong Oracle.</p></div>
+          <div class="card"><h3>Self‑reported probability chưa calibrated</h3><p class="small"><span class="mono">0.999</span> là lựa chọn của model, không phải tần suất đúng đã được đo.</p></div>
+          <div class="card"><h3>Meek closure tăng coverage nhưng lan truyền lỗi</h3><p class="small">Direction suy ra logic không đồng nghĩa với direction có semantic evidence trực tiếp.</p></div>
+        </div>
+        <div class="callout danger" style="margin-top:20px"><b>Quyết định khoa học:</b> không hạ gate, không prompt‑tune trên cùng validation, không mở holdout. T21 trở thành evidence dẫn tới thiết kế successor.</div>
+      </div>
+      <div class="source">Nguồn: experiment.md §5 · reports/t21_v3d_validation.md · new_path.html slide 09–11.</div>
+    </section>
+
+    <section class="slide" id="s03" data-title="Tiến hóa nghiên cứu">
+      <div class="inner">
+        <p class="kicker">Từ failure analysis đến kiến trúc mới</p>
+        <h2>Tám bước thay đổi—mỗi bước giải quyết một failure mode cụ thể</h2>
+        <div class="timeline">
+          <div class="time"><b>1 · Probability</b><span>LLM tự báo xác suất hướng; nhanh nhưng confidence chưa hiệu chuẩn.</span></div>
+          <div class="time"><b>2 · Six prompts</b><span>Đo agreement qua sáu cách hỏi cố định, cân bằng thứ tự biến.</span></div>
+          <div class="time"><b>3 · Evidence IDs</b><span>Model trả cause/effect + sentence IDs; code xác minh bằng chứng.</span></div>
+          <div class="time"><b>4 · Medium reasoning</b><span>Giảm false‑no‑evidence và mapping error rõ rệt.</span></div>
+          <div class="time"><b>5 · Statistical ensemble</b><span>BOSS + Bootstrap + PC + MMPC + FGES, vote adjacency.</span></div>
+          <div class="time"><b>6 · Constrained parent</b><span>Re‑estimate CPDAG trong ensemble skeleton để giữ graph hợp lệ.</span></div>
+          <div class="time"><b>7 · Evidence overlay</b><span>Không “sửa CPDAG”; công bố một partial graph có provenance.</span></div>
+          <div class="time"><b>8 · Sequential calibration</b><span>Kiểm tra ở 120 → 160 → 200… với confidence sequence.</span></div>
+        </div>
+        <div class="callout" style="margin-top:25px"><b>Thay đổi lớn nhất:</b> output không còn là “một graph hoàn chỉnh bằng mọi giá”. Output là tập direction đã được chứng nhận nằm trên skeleton thống kê, cùng các edge chưa đủ bằng chứng.</div>
+      </div>
+      <div class="source">Nguồn: experiment.md — 8 prompt/template versions, 6 response schemas; P1V3/P1V4 amendment reports.</div>
+    </section>
+
+    <section class="slide" id="s04" data-title="Framework hiện tại">
+      <div class="inner">
+        <p class="kicker">Luồng production đã đóng băng</p>
+        <h2>Observations chọn cấu trúc; story cung cấp hướng; policy quyết định công bố</h2>
+        <div class="flow" aria-label="Luồng framework">
+          <div class="node"><b>Observational data</b><span>2.000 rows / scene</span></div><div class="arrow">→</div>
+          <div class="node"><b>5 parent conditions</b><span>BOSS · Boot‑BOSS · PC · MMPC · FGES</span></div><div class="arrow">→</div>
+          <div class="node"><b>Ensemble skeleton</b><span>3/5; 3/4 nếu đúng 1 INVALID_NO_VOTE</span></div><div class="arrow">→</div>
+          <div class="node"><b>Constrained CPDAG</b><span>BOSS primary · FGES robustness</span></div><div class="arrow">→</div>
+          <div class="node"><b>Public story</b><span>Full · Partial · Ambiguous</span></div><div class="arrow">→</div>
+          <div class="node"><b>Mini‑medium × 6</b><span>cause · effect · sentence IDs</span></div><div class="arrow">→</div>
+          <div class="node"><b>Evidence overlay</b><span>publish / review / abstain</span></div>
+        </div>
+        <div class="grid-2" style="margin-top:28px">
+          <div class="card">
+            <span class="tag stat">Statistical track</span>
+            <h3 style="margin-top:14px">Một adjacency chỉ vào semantic pool nếu parent graph có cạnh đó</h3>
+            <p class="small">Shared raw semantic evidence được dùng lại cho BOSS và FGES, nhưng filtering và output được dựng riêng từng condition.</p>
+          </div>
+          <div class="card">
+            <span class="tag sem">Semantic track</span>
+            <h3 style="margin-top:14px">Mini không được dùng CPDAG như bằng chứng hướng</h3>
+            <p class="small">Direction phải đến trực tiếp từ story. Parent chỉ xác định “cặp nào đáng hỏi”; code kiểm tra evidence IDs và mapping.</p>
+          </div>
+        </div>
+        <div class="formula-row" style="margin-top:18px">
+          <div class="formula">Automatic = VERY_HIGH ∪ HIGH</div>
+          <div class="formula">Review only = MEDIUM</div>
+          <div class="formula">Abstain = UNCERTAIN ∪ CONFLICT</div>
+        </div>
+      </div>
+      <div class="source">P1V4 final architecture: Constrained‑BOSS primary; Constrained‑FGES robustness; Mini‑medium; no primary Meek closure.</div>
+    </section>
+
+    <section class="slide" id="s05" data-title="Statistical ensemble">
+      <div class="inner">
+        <p class="kicker">Phát hiện mới #1 · skeleton tốt hơn trước LLM</p>
+        <div class="split-title"><h2>Heterogeneous ensemble loại false adjacency mà vẫn giữ recall cao</h2><span class="stamp">30 development scenes</span></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Statistical condition</th><th class="num">TP</th><th class="num">FP</th><th class="num">FN</th><th class="num">Precision</th><th class="num">Recall</th><th class="num">F1</th></tr></thead>
+            <tbody>
+              <tr><td>Single‑BOSS</td><td class="num">212</td><td class="num">45</td><td class="num">1</td><td class="num">82,49%</td><td class="num">99,53%</td><td class="num">90,21%</td></tr>
+              <tr><td>Bootstrap C3/C4 (stability ≥ .80)</td><td class="num">211</td><td class="num">27</td><td class="num">2</td><td class="num">88,66%</td><td class="num">99,06%</td><td class="num">93,57%</td></tr>
+              <tr><td>PC</td><td class="num">200</td><td class="num">0</td><td class="num">13</td><td class="num">100%</td><td class="num">93,90%</td><td class="num">96,85%</td></tr>
+              <tr><td>MMPC</td><td class="num">201</td><td class="num">1</td><td class="num">12</td><td class="num">99,50%</td><td class="num">94,37%</td><td class="num">96,87%</td></tr>
+              <tr><td>FGES</td><td class="num">211</td><td class="num">15</td><td class="num">2</td><td class="num">93,36%</td><td class="num">99,06%</td><td class="num">96,13%</td></tr>
+              <tr class="primary"><td>Ensemble 3/5</td><td class="num">210</td><td class="num">0</td><td class="num">3</td><td class="num">100%</td><td class="num">98,59%</td><td class="num">99,29%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="vote-diagram" style="margin-top:22px">
+          <div class="algos">
+            <div class="algo">Single‑BOSS<small>high recall baseline</small></div><div class="algo">Bootstrap‑BOSS<small>one method-level vote</small></div>
+            <div class="algo">PC<small>constraint based</small></div><div class="algo">MMPC<small>undirected skeleton</small></div>
+            <div class="algo">FGES<small>score based</small></div><div class="algo" style="opacity:.55">GFCI<small>sensitivity only</small></div>
+          </div>
+          <div class="big-arrow">→</div>
+          <div class="parent-graph"><b>Adaptive vote</b><p class="small">5 valid methods: ≥3/5.<br>Đúng 1 invalid: ≥3/4.<br>≥2 invalid: fail‑closed.<br>Không repair graph lỗi.</p></div>
+        </div>
+      </div>
+      <div class="source">Nguồn: reports/p1v3_statistical_skeleton_metric_review.md · pooled adjacency metrics, development only.</div>
+    </section>
+
+    <section class="slide" id="s06" data-title="Constrained parent">
+      <div class="inner">
+        <p class="kicker">Phát hiện mới #2 · ensemble skeleton chưa phải CPDAG</p>
+        <h2>Constrained re‑estimation biến skeleton đồng thuận thành parent graph hợp lệ</h2>
+        <div class="grid-2">
+          <div class="card">
+            <span class="tag warn">Thiết kế trung gian</span>
+            <h3 style="margin-top:14px">Vote edge rồi gắn direction trực tiếp</h3>
+            <p class="small">Có thể tạo graph không thuộc equivalence class hợp lệ. Ở look 120 cũ, Ensemble parent fail‑closed 51/120 scenes.</p>
+            <svg class="graph-svg" viewBox="0 0 420 190" aria-label="Ví dụ graph xung đột">
+              <defs><marker id="redarr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10z" fill="#9b3d36"/></marker></defs>
+              <circle cx="80" cy="94" r="28" fill="#fffdf8" stroke="#9b3d36" stroke-width="3"/><circle cx="210" cy="42" r="28" fill="#fffdf8" stroke="#9b3d36" stroke-width="3"/><circle cx="335" cy="120" r="28" fill="#fffdf8" stroke="#9b3d36" stroke-width="3"/>
+              <path d="M107 83 L180 53" stroke="#9b3d36" stroke-width="3" marker-end="url(#redarr)"/><path d="M235 58 L309 103" stroke="#9b3d36" stroke-width="3" marker-end="url(#redarr)"/><path d="M307 116 Q194 178 101 111" fill="none" stroke="#9b3d36" stroke-width="3" marker-end="url(#redarr)"/>
+              <text x="74" y="99">A</text><text x="204" y="47">B</text><text x="329" y="125">C</text>
+            </svg>
+          </div>
+          <div class="card">
+            <span class="tag ok">Kiến trúc hiện tại</span>
+            <h3 style="margin-top:14px">Dùng skeleton ensemble như hard mask</h3>
+            <p class="small">BOSS hoặc FGES được chạy lại bên trong skeleton đã chấp thuận. Search chọn direction/CPDAG nhưng bị cấm thêm edge ngoài mask.</p>
+            <div class="grid-2" style="margin-top:18px">
+              <div><div class="metric stat">120/120</div><div class="label">BOSS valid CPDAG</div><div class="small">Skeleton P/R: 98,40% / 95,91%</div></div>
+              <div><div class="metric sem">120/120</div><div class="label">FGES valid CPDAG</div><div class="small">Skeleton P/R: 98,99% / 94,22%</div></div>
+            </div>
+            <div class="callout ok" style="margin-top:22px"><b>Diễn giải sạch:</b> cải thiện adjacency đến từ ensemble; orientation statistical vẫn đến từ một thuật toán có objective nhất quán.</div>
+          </div>
+        </div>
+      </div>
+      <div class="source">Nguồn: data/manifests/p1_v3_ensemble_constrained_look120_diagnostic_audit.json + conformance adapter.</div>
+    </section>
+
+    <section class="slide" id="s07" data-title="Semantic contract">
+      <div class="inner">
+        <p class="kicker">Phát hiện mới #3 · workload và reasoning matter</p>
+        <h2>Evidence contract trở nên kiểm chứng được—và Mini‑medium xử lý nó tốt nhất</h2>
+        <div class="grid-2">
+          <div class="card">
+            <span class="tag sem">Một pair vote hiện tại</span>
+            <pre style="white-space:pre-wrap;margin:16px 0 0;padding:15px;border-radius:11px;background:#221f1c;color:#f6efe4;font:500 .8rem/1.55 ui-monospace,Consolas,monospace">{
+  "status": "DIRECTED",
+  "cause": "Fallow index",
+  "effect": "Cobalt index",
+  "evidence_sentence_ids": ["S014"]
+}</pre>
+            <p class="small" style="margin-top:14px">Code resolve <span class="mono">S014</span> thành exact text, kiểm tra hai aliases, cause/effect, requested pair và direction. Pair lỗi thì chỉ pair đó abstain.</p>
+          </div>
+          <div class="card">
+            <span class="tag hybrid">Controlled ablation · 108 inputs</span>
+            <div class="table-wrap" style="margin-top:14px">
+              <table>
+                <thead><tr><th>Model / effort</th><th class="num">Pair valid</th><th class="num">False no‑evidence</th><th class="num">Auto coverage</th></tr></thead>
+                <tbody>
+                  <tr><td>Nano · none</td><td class="num">47,58%</td><td class="num">202</td><td class="num">19,66%</td></tr>
+                  <tr><td>Mini · none</td><td class="num">61,68%</td><td class="num">220</td><td class="num">31,62%</td></tr>
+                  <tr><td>Nano · medium</td><td class="num">91,17%</td><td class="num">35</td><td class="num">28,21%</td></tr>
+                  <tr class="primary"><td>Mini · medium</td><td class="num">95,01%</td><td class="num">20</td><td class="num">42,74%</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="small" style="margin-top:13px">Cả bốn cells đều 100% precision trên automatic candidates của pilot nhỏ; phép đo này chọn contract/model cho confirmation, không chứng minh “Mini tốt nhất” nói chung.</p>
+          </div>
+        </div>
+        <div class="callout" style="margin-top:20px"><b>Kết luận thiết kế:</b> lỗi false‑no‑evidence không chỉ do model; nó phụ thuộc reasoning effort, workload toàn scene và contract evidence. Medium reasoning giải quyết bottleneck lớn nhất mà không phải nới validator.</div>
+      </div>
+      <div class="source">Nguồn: experiment.md §16.1–16.3 · reports/p1_v3_sentence_id_union_nano_medium_diagnostic.md.</div>
+    </section>
+
+    <section class="slide" id="s08" data-title="Independent confirmation">
+      <div class="inner">
+        <p class="kicker">Semantic component · independent confirmation</p>
+        <h2>Mini‑medium đạt precision cao khi chỉ công bố edge có agreement mạnh</h2>
+        <div class="grid-3">
+          <div class="card"><div class="metric ok">153 / 153</div><div class="label">automatic directions đúng</div><p class="small">Không có direction sai trong cohort confirmation.</p></div>
+          <div class="card"><div class="metric hybrid">42,86%</div><div class="label">coverage · 153 / 357 groups</div><p class="small">Hệ thống chủ động abstain ở 204 groups còn lại.</p></div>
+          <div class="card"><div class="metric stat">98,26%</div><div class="label">one‑sided 95% Wilson lower bound</div><p class="small">Vượt gate 90% đã đăng ký cho confirmation.</p></div>
+        </div>
+        <div class="grid-2" style="margin-top:22px">
+          <div class="card"><h3>Điều kết quả này xác nhận</h3><ul class="checklist"><li>Sentence‑ID + six prompts có thể tạo selective directions rất chính xác.</li><li>Abstention bảo toàn an toàn trên Ambiguous: 0 automatic publication.</li><li>Model output có thể được audit ở cấp evidence.</li></ul></div>
+          <div class="card"><h3>Điều kết quả này chưa xác nhận</h3><ul class="checklist no"><li>Không đo toàn bộ framework statistical + semantic.</li><li>Không phải real‑world external validation.</li><li>Không cho phép mở holdout hay claim causal discovery hoàn chỉnh.</li></ul></div>
+        </div>
+      </div>
+      <div class="source">Nguồn: reports/p1_v3_mini_medium_independent_confirmation_oracle_scoring_execution.md.</div>
+    </section>
+
+    <section class="slide" id="s09" data-title="Meek closure">
+      <div class="inner">
+        <p class="kicker">Phát hiện mới #4 · coverage không miễn phí</p>
+        <h2>Meek closure tăng coverage—nhưng hạ precision, nhất là khi story chỉ Partial</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Parent / story</th><th>Track</th><th class="num">Correct / published</th><th class="num">Precision</th><th class="num">Coverage</th></tr></thead>
+            <tbody>
+              <tr><td rowspan="4"><b>Constrained‑BOSS</b></td><td>Full · semantic only</td><td class="num">201/201</td><td class="num">100%</td><td class="num">50,00%</td></tr>
+              <tr><td>Full · + Meek</td><td class="num">226/229</td><td class="num">98,69%</td><td class="num">56,97%</td></tr>
+              <tr><td>Partial · semantic only</td><td class="num">133/133</td><td class="num">100%</td><td class="num">33,08%</td></tr>
+              <tr><td>Partial · + Meek</td><td class="num">161/177</td><td class="num">90,96%</td><td class="num">44,03%</td></tr>
+              <tr><td rowspan="4"><b>Constrained‑FGES</b></td><td>Full · semantic only</td><td class="num">202/202</td><td class="num">100%</td><td class="num">47,98%</td></tr>
+              <tr><td>Full · + Meek</td><td class="num">236/243</td><td class="num">97,12%</td><td class="num">57,72%</td></tr>
+              <tr><td>Partial · semantic only</td><td class="num">138/138</td><td class="num">100%</td><td class="num">32,78%</td></tr>
+              <tr><td>Partial · + Meek</td><td class="num">174/198</td><td class="num">87,88%</td><td class="num">47,03%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout warn" style="margin-top:20px"><b>Policy hiện tại:</b> Meek closure bị cấm trong primary output. Nó vẫn là sensitivity track hợp lệ, nhưng provenance phải ghi <span class="mono">closure_propagated</span> và không được gộp với semantic-selected để “làm đẹp” coverage.</div>
+      </div>
+      <div class="source">Nguồn: data/manifests/p1_v3_ensemble_constrained_look120_semantic_replay_metrics.json; retrospective development diagnostic.</div>
+    </section>
+
+    <section class="slide" id="s10" data-title="Publication overlay">
+      <div class="inner">
+        <p class="kicker">Output contract cuối</p>
+        <h2>Không sửa parent CPDAG—chỉ phủ một lớp “được phép công bố” lên trên</h2>
+        <div class="edge-ledger">
+          <article class="edge-state"><span class="tag stat">Parent</span><div class="edge-symbol">A → B</div><h3>Statistical compelled</h3><small>Direction do parent CPDAG cung cấp. Artifact parent luôn bất biến.</small></article>
+          <article class="edge-state"><span class="tag ok">Published</span><div class="edge-symbol">A → B</div><h3>certified_compelled</h3><small>Mini xác nhận cùng chiều bằng evidence + agreement đủ mạnh.</small></article>
+          <article class="edge-state"><span class="tag warn">Abstain</span><div class="edge-symbol">A — B</div><h3>parent_compelled_unconfirmed</h3><small>Cạnh vẫn tồn tại; framework không công bố hướng. Không có nghĩa CPDAG nói cạnh reversible.</small></article>
+          <article class="edge-state"><span class="tag sem">Published</span><div class="edge-symbol">C → D</div><h3>certified_semantic_orientation</h3><small>Parent để C—D; Mini VERY_HIGH/HIGH cung cấp hướng tương thích.</small></article>
+        </div>
+        <div class="grid-2" style="margin-top:21px">
+          <div class="card"><h3>Validity của overlay</h3><ul class="checklist"><li>Skeleton output = skeleton parent.</li><li>Không directed cycle.</li><li>Tồn tại ít nhất một DAG extension.</li><li>Semantic conflict → bỏ hướng xung đột, giữ edge unresolved.</li></ul></div>
+          <div class="card"><h3>Vì sao đây là thay đổi học thuật quan trọng?</h3><p class="small">CPDAG mã hóa equivalence class thống kê; publication overlay mã hóa chính sách bằng chứng. Tách hai lớp giúp tránh tuyên bố sai rằng việc LLM không xác nhận đã làm thay đổi statistical equivalence class.</p></div>
+        </div>
+      </div>
+      <div class="source">Nguồn: LOOK120_EVIDENCE_ANNOTATED_PARTIAL_GRAPH_CONTRACT_AMENDMENT và P1V4 final architecture amendment.</div>
+    </section>
+
+    <section class="slide" id="s11" data-title="Development evidence">
+      <div class="inner">
+        <p class="kicker">P1V4 · 30 fresh development scenes</p>
+        <h2>LLM certification biến các hướng compelled “thô” thành selective evidence</h2>
+        <div class="grid-2">
+          <div class="card">
+            <span class="tag stat">Constrained‑BOSS parent</span>
+            <div class="metric" style="margin-top:16px">86 / 113</div><div class="label">76,11% compelled precision thô</div>
+            <p class="small">27 statistical directions sai nếu công bố tất cả.</p>
+            <div class="bar-list" style="margin-top:18px">
+              <div class="bar-line"><span>Full confirmed</span><div class="bar-track"><div class="bar-fill" style="--w:73.45%"></div></div><b>83/113</b></div>
+              <div class="bar-line"><span>Partial confirmed</span><div class="bar-track"><div class="bar-fill" style="--w:46.02%"></div></div><b>52/113</b></div>
+            </div>
+            <p class="small" style="margin-top:13px">Các hướng được Mini xác nhận: Full 83/83 đúng; Partial 52/52 đúng.</p>
+          </div>
+          <div class="card">
+            <span class="tag sem">Parent‑undirected edges</span>
+            <div class="grid-2" style="margin-top:16px">
+              <div><div class="metric sem">78/78</div><div class="label">Full semantic-selected</div><div class="small">Coverage 77,23%</div></div>
+              <div><div class="metric sem">48/48</div><div class="label">Partial semantic-selected</div><div class="small">Coverage 47,52%</div></div>
+            </div>
+            <div class="callout ok" style="margin-top:24px">Không có semantic-selected direction sai trên 30 scenes, nhưng đây là <b>development evidence</b>; vì vậy policy phải được giữ nguyên và đưa sang calibration độc lập.</div>
+          </div>
+        </div>
+        <div class="callout" style="margin-top:20px"><b>Insight:</b> LLM không chỉ “định hướng phần còn thiếu”. Nó còn đóng vai trò auditor: xác nhận hoặc từ chối công bố compelled directions có độ chính xác thô chỉ khoảng 73–76%.</div>
+      </div>
+      <div class="source">Nguồn: reports/p1_v4_stage3_parent_semantic_metric_results.md · reports/p1_v4_stage3_compelled_audit.md.</div>
+    </section>
+
+    <section class="slide" id="s12" data-title="Calibration design">
+      <div class="inner">
+        <p class="kicker">Đo risk ở cấp scene, không giả vờ edges độc lập</p>
+        <h2>Sequential calibration chỉ dừng khi precision, coverage và subgroup guardrail cùng đủ bằng chứng</h2>
+        <div class="formula-row">
+          <div class="formula"><b>Precision</b><br><span class="frac"><span>directions đúng đã công bố</span><span>tất cả directions đã công bố</span></span></div>
+          <div class="formula"><b>Coverage</b><br><span class="frac"><span>directions đã công bố</span><span>eligible parent edges</span></span></div>
+          <div class="formula"><b>Abstention</b><br>1 − Coverage</div>
+        </div>
+        <div class="grid-3" style="margin-top:22px">
+          <div class="card"><span class="tag ok">Precision gate</span><h3 style="margin-top:13px">Confidence sequence ≥ 95%</h3><p class="small">E‑process hợp lệ qua nhiều registered looks; scene là cluster độc lập.</p></div>
+          <div class="card"><span class="tag hybrid">Coverage gate</span><h3 style="margin-top:13px">Scene‑mean coverage ≥ 20%</h3><p class="small">Ngăn hệ thống đạt precision đẹp bằng cách chỉ trả lời vài edge.</p></div>
+          <div class="card"><span class="tag warn">High guardrail</span><h3 style="margin-top:13px">Precision floor 90% + ≥60 scenes</h3><p class="small">VERY_HIGH không được che một subgroup HIGH có lỗi hệ thống.</p></div>
+        </div>
+        <div class="flow" style="margin-top:23px">
+          <div class="node"><b>Look 120</b><span>continue</span></div><div class="arrow">→</div>
+          <div class="node"><b>Look 160</b><span>continue</span></div><div class="arrow">→</div>
+          <div class="node"><b>Look 200</b><span>responses frozen</span></div><div class="arrow">→</div>
+          <div class="node"><b>Look 240…440</b><span>chỉ nếu chưa pass / chưa futile</span></div><div class="arrow">→</div>
+          <div class="node"><b>Validation</b><span>160 → … → 480</span></div>
+        </div>
+        <p class="small" style="margin-top:15px"><b>Ambiguous</b> là abstention diagnostic (không ép coverage). <b>Full và Partial</b> là hai certification families. Không chọn threshold sau khi nhìn kết quả.</p>
+      </div>
+      <div class="source">Nguồn: successor sequential power/cohort amendment + P1V4 final architecture precalibration amendment.</div>
+    </section>
+
+    <section class="slide" id="s13" data-title="Look 160 results">
+      <div class="inner">
+        <p class="kicker">Kết quả khoa học mới nhất đã mở Oracle</p>
+        <div class="split-title"><h2>Look 160: precision và coverage mạnh; gate tổng thể chưa pass vì High còn thiếu scene</h2><span class="stamp">Calibration · not validation</span></div>
+        <div class="grid-2">
+          <div class="card">
+            <span class="tag hybrid">Primary · Constrained‑BOSS</span>
+            <div class="table-wrap" style="margin-top:14px">
+              <table>
+                <thead><tr><th>Story</th><th class="num">Correct / published</th><th class="num">Coverage</th><th class="num">Abstain</th></tr></thead>
+                <tbody><tr><td>Full</td><td class="num"><b>871/871</b></td><td class="num">79,10%</td><td class="num">20,90%</td></tr><tr><td>Partial</td><td class="num"><b>529/529</b></td><td class="num">48,06%</td><td class="num">51,94%</td></tr></tbody>
+              </table>
+            </div>
+            <div class="grid-2" style="margin-top:17px"><div><div class="metric ok">0</div><div class="label">observed direction errors</div></div><div><div class="metric ok">0</div><div class="label">FP adjacency → orientation</div></div></div>
+          </div>
+          <div class="card">
+            <span class="tag stat">Robustness · Constrained‑FGES</span>
+            <div class="table-wrap" style="margin-top:14px">
+              <table>
+                <thead><tr><th>Story</th><th class="num">Correct / published</th><th class="num">Coverage</th><th class="num">Abstain</th></tr></thead>
+                <tbody><tr><td>Full</td><td class="num"><b>753/753</b></td><td class="num">69,48%</td><td class="num">30,52%</td></tr><tr><td>Partial</td><td class="num"><b>465/465</b></td><td class="num">43,43%</td><td class="num">56,57%</td></tr></tbody>
+              </table>
+            </div>
+            <p class="small" style="margin-top:17px">Cùng semantic responses, nhưng condition‑specific parent filtering tạo coverage khác nhau. Kết luận chính không phụ thuộc duy nhất vào BOSS.</p>
+          </div>
+        </div>
+        <div class="grid-3" style="margin-top:18px">
+          <div class="card"><h3>Precision CS</h3><p class="small"><b>PASS</b> ở cả Full và Partial.</p></div>
+          <div class="card"><h3>Ambiguous diagnostic</h3><p class="small"><b>0/120</b> scenes có automatic direction.</p></div>
+          <div class="card"><h3>High guardrail</h3><p class="small"><b>Chưa đủ sample:</b> Full 51/60 scenes; Partial 20/60.</p></div>
+        </div>
+        <div class="callout warn" style="margin-top:17px"><b>Vì vậy quyết định đúng protocol là CONTINUE_TO_LOOK_200</b>—không phải vì point estimate xấu, mà vì subgroup evidence chưa đạt minimum contributing scenes đã đăng ký trước.</div>
+      </div>
+      <div class="source">Nguồn: data/manifests/p1_v4_look160_cumulative_overlay_oracle_metric_results.json.</div>
+    </section>
+
+    <section class="slide" id="s14" data-title="Look 200 status">
+      <div class="inner">
+        <p class="kicker">Vị trí hiện tại · fail-closed boundary</p>
+        <h2>Look 200 đã hoàn tất statistical + semantic response freeze; Oracle vẫn chưa được mở</h2>
+        <div class="grid-4">
+          <div class="card"><div class="metric stat">8.240</div><div class="label">statistical fits</div><p class="small">40 scenes mới; toàn bộ audit PASS.</p></div>
+          <div class="card"><div class="metric sem">480</div><div class="label">Mini‑medium responses</div><p class="small">Một transport retry được authorize và hash‑pin.</p></div>
+          <div class="card"><div class="metric hybrid">3.059 / 3.192</div><div class="label">valid pair votes · 95,83%</div><p class="small">133 invalid pairs abstain riêng.</p></div>
+          <div class="card"><div class="metric ok">400 / 532</div><div class="label">automatic groups · 75,19%</div><p class="small">Increment only; chưa biết đúng/sai Oracle.</p></div>
+        </div>
+        <div class="grid-2" style="margin-top:22px">
+          <div class="card">
+            <h3>Six‑vote distribution · 40 scenes mới</h3>
+            <div class="bar-list" style="margin-top:15px">
+              <div class="bar-line"><span>VERY_HIGH</span><div class="bar-track"><div class="bar-fill" style="--w:65.60%"></div></div><b>349</b></div>
+              <div class="bar-line"><span>HIGH</span><div class="bar-track"><div class="bar-fill" style="--w:9.59%"></div></div><b>51</b></div>
+              <div class="bar-line"><span>MEDIUM</span><div class="bar-track"><div class="bar-fill" style="--w:.38%"></div></div><b>2</b></div>
+              <div class="bar-line"><span>UNCERTAIN</span><div class="bar-track"><div class="bar-fill" style="--w:24.44%"></div></div><b>130</b></div>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Cumulative scoring package đã khóa</h3>
+            <ul class="checklist"><li>200 exact calibration scenes.</li><li>400 constrained parent graphs.</li><li>21.324 pair records.</li><li>3.554 six‑vote groups: Full 1.368 · Partial 1.368 · Ambiguous 818.</li></ul>
+            <p class="small" style="margin-top:14px">Checkpoint status: <span class="mono">PASS_READY_FOR_EXPLICIT_ORACLE_SCORING_AUTHORIZATION</span>.</p>
+          </div>
+        </div>
+        <div class="callout" style="margin-top:18px"><b>Không được suy ra precision look 200 từ agreement counts.</b> Bước khoa học kế tiếp là mở đúng Oracle của 200 calibration scenes và áp lại nguyên gate—không gọi API, không rerun discovery.</div>
+      </div>
+      <div class="source">Nguồn: look200 incremental response-freeze audit + cumulative Oracle-scoring authorization checkpoint audit.</div>
+    </section>
+
+    <section class="slide closing" id="s15" data-title="Kết luận & hướng đi">
+      <div class="inner">
+        <p class="kicker">Research contribution & next decision</p>
+        <blockquote>Đóng góp không phải “một LLM dựng graph tốt hơn”—mà là một cơ chế tách nguồn bằng chứng, kiểm soát rủi ro và giữ quyền được nói “chưa đủ bằng chứng”.</blockquote>
+        <div class="closing-grid">
+          <div class="card">
+            <h3>Điều dữ liệu hiện tại hỗ trợ</h3>
+            <ul class="checklist"><li>Ensemble + constrained re‑estimation cải thiện skeleton và tính hợp lệ.</li><li>Sentence‑ID + six‑vote agreement tạo semantic directions có provenance.</li><li>LLM confirmation có thể lọc compelled directions thô độ chính xác thấp.</li><li>Look 160 cho thấy precision–coverage rất hứa hẹn trên calibration synthetic.</li></ul>
+          </div>
+          <div class="card">
+            <h3>Trình tự để hoàn thiện nghiên cứu</h3>
+            <ol style="margin:0;padding-left:22px;line-height:1.55"><li><b>Score cumulative look 200</b> theo checkpoint đã freeze.</li><li>Nếu gate pass: freeze policy; nếu chưa: tiếp tục registered look hoặc futility.</li><li>Chạy independent validation 160 → … → 480.</li><li>Chỉ sau validation: downstream reasoner / hypothesis prioritization.</li><li>Mở final holdout đúng một lần, rồi external/real‑domain study.</li></ol>
+          </div>
+        </div>
+        <p class="lead" style="margin-top:24px">Claim mục tiêu: <b>Evidence‑Selective Hybrid</b> có thể công bố một tập causal directions có precision được kiểm soát, coverage hữu ích và provenance rõ ràng—đồng thời bảo toàn uncertainty thay vì ép graph hoàn chỉnh.</p>
+      </div>
+      <div class="source">Trạng thái 20/10/2026 · validation/holdout chưa mở · không có claim real‑world causality.</div>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      const slides = [...document.querySelectorAll('.slide')];
+      const nav = document.getElementById('nav');
+      const progress = document.getElementById('progress');
+      const counter = document.getElementById('counter');
+      const help = document.getElementById('help');
+      const helpbox = document.getElementById('helpbox');
+      const params = new URLSearchParams(location.search);
+      let current = 0;
+
+      const focusedSlide = params.get('slide');
+      if (focusedSlide) {
+        slides.forEach(slide => { if (slide.id !== focusedSlide) slide.style.display = 'none'; });
+      }
+
+      slides.forEach((slide, index) => {
+        const a = document.createElement('a');
+        a.href = `#${slide.id}`;
+        a.setAttribute('aria-label', `${String(index + 1).padStart(2, '0')} · ${slide.dataset.title}`);
+        a.title = slide.dataset.title;
+        nav.appendChild(a);
+      });
+      const dots = [...nav.children];
+
+      const activate = index => {
+        current = Math.max(0, Math.min(slides.length - 1, index));
+        dots.forEach((dot, i) => dot.classList.toggle('active', i === current));
+        counter.textContent = `${String(current + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
+        progress.style.width = `${((current + 1) / slides.length) * 100}%`;
+        document.title = `${slides[current].dataset.title} — Evidence-Selective Hybrid`;
+      };
+
+      const observer = new IntersectionObserver(entries => {
+        const visible = entries.filter(e => e.isIntersecting).sort((a,b) => b.intersectionRatio - a.intersectionRatio)[0];
+        if (visible) activate(slides.indexOf(visible.target));
+      }, { threshold: [0.48, 0.68] });
+      slides.forEach(slide => observer.observe(slide));
+      activate(0);
+
+      const initialTarget = location.hash && document.querySelector(location.hash);
+      if (initialTarget) requestAnimationFrame(() => initialTarget.scrollIntoView({ block: 'start' }));
+
+      const go = index => slides[Math.max(0, Math.min(slides.length - 1, index))].scrollIntoView({ behavior: 'smooth', block: 'start' });
+      window.addEventListener('keydown', event => {
+        const next = ['ArrowRight','ArrowDown','PageDown',' '].includes(event.key);
+        const prev = ['ArrowLeft','ArrowUp','PageUp'].includes(event.key);
+        if (next || prev) { event.preventDefault(); go(current + (next ? 1 : -1)); }
+        if (event.key === 'Home') { event.preventDefault(); go(0); }
+        if (event.key === 'End') { event.preventDefault(); go(slides.length - 1); }
+        if (event.key === '?' || event.key.toLowerCase() === 'h') help.click();
+      });
+      help.addEventListener('click', () => {
+        const open = helpbox.classList.toggle('show');
+        help.setAttribute('aria-expanded', String(open));
+      });
+
+      if (params.has('qa')) {
+        requestAnimationFrame(() => {
+          document.body.dataset.qa = JSON.stringify(slides.map(slide => ({
+            id: slide.id,
+            clientHeight: slide.clientHeight,
+            scrollHeight: slide.scrollHeight,
+            overflow: slide.scrollHeight > slide.clientHeight + 2
+          })));
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

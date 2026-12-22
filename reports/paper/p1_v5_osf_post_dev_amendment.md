@@ -161,3 +161,4 @@ Master SHA-256 list digest: `c8a4038d0c9e9df6484594bf4ebfd68511e42f92c14d65b9001
 | `data/manifests/p1_v5_step3_3_dev_selection/dev_openai_calls.jsonl` | 294369 | `dd0b30532574582cddb9b7cf1871e07b81647f87a7869eaa84dc10045b4df723` |
 | `data/manifests/p1_v5_step3_3_dev_selection/dev_selection_summary.json` | 4693 | `f6879b37ea9fceb8481cc342a2df1f72b020e4dceff4b965e0459b39f6162316` |
 | `data/manifests/p1_v5_sealed_postpub_seed_freeze.json` | 1978 | `842ad19405577404719ae850546e4f5d700913763129256ddc508e281066a1f0` |
+

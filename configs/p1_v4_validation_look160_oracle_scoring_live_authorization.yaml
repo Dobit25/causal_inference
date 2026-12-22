@@ -1,0 +1,45 @@
+schema_version: fourgraph.p1_v4_validation_look160_oracle_scoring_live_authorization_config.v1
+task: P1_V4_VALIDATION_LOOK160_ORACLE_SCORING_LIVE_AUTHORIZATION
+status: explicit_user_authorization_recorded
+
+parents:
+  checkpoint_config:
+    path: configs/p1_v4_validation_look160_oracle_scoring_authorization_checkpoint.yaml
+    sha256: 1D702E73625F8D2E12706CA4598A1BA6FA68C008117419F2CFB8E5B857C6054D
+  checkpoint:
+    path: data/manifests/p1_v4_validation_look160_oracle_scoring_authorization_checkpoint.json
+    sha256: 8DEEDA2F1AF00D4A74162EC502AD340E7864107EA3E7E365D12C5F5AFCEDE9EC
+  checkpoint_audit:
+    path: data/manifests/p1_v4_validation_look160_oracle_scoring_authorization_checkpoint_audit.json
+    sha256: 0937422AAF90292F60607DCDE8DEE5C77A2A5D2F3206D39D0A1C3CD39CE24CEC
+  scorer:
+    path: scripts/score_p1_v4_validation_look160_oracle.py
+    sha256: 98150C71072778642E251EB7F29CE884A5DD3732F69A0943A2892F2B8C4E78D4
+
+authorization:
+  explicit_user_authorization: true
+  exact_validation_scenes: 160
+  oracle_scope: exact_scene_ids_from_checkpoint_only
+  authorized_operation: execute_frozen_validation_look160_oracle_scorer
+  authorization_does_not_extend_to:
+    - semantic_api
+    - statistical_rerun
+    - meek_closure
+    - calibration_reselection
+    - validation_look200
+    - holdout
+    - downstream_reasoner
+
+pre_execution_boundary:
+  oracle_access: 0
+  holdout_access: 0
+  semantic_api_calls: 0
+  statistical_reruns: 0
+  metrics_calculated: 0
+  meek_closure: 0
+
+outputs:
+  authorization: data/manifests/p1_v4_validation_look160_oracle_scoring_live_authorization.json
+  audit: data/manifests/p1_v4_validation_look160_oracle_scoring_live_authorization_audit.json
+  execution_config: configs/p1_v4_validation_look160_oracle_scoring_execution.yaml
+  report: reports/p1_v4_validation_look160_oracle_scoring_live_authorization.md

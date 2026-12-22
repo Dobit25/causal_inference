@@ -1,0 +1,83 @@
+{
+  "joint_wall_s": 4866.900964300001,
+  "max_worker_peak_rss_mib": 132.859375,
+  "pairs": [
+    "J5:0",
+    "J6:0"
+  ],
+  "phase": "TIME",
+  "sum_worker_peak_rss_mib": 262.57421875,
+  "sum_worker_s": 9515.3074576,
+  "within_6gib_per_worker_limit": true,
+  "worker_records": [
+    {
+      "cell": "J5",
+      "dgp_rq1_s": 0.03976719999991474,
+      "dgp_rq2_s": 0.03683369999998831,
+      "draws_shape": [
+        10000,
+        80
+      ],
+      "index": 0,
+      "j6_cutoffs": null,
+      "kind": "inference",
+      "logic_violations": 0,
+      "max_scm_edges_across_scenes": 35,
+      "n_priors_per_rq": 400,
+      "n_records_per_rq": 320,
+      "pair_bind_s": 0.14265440000008311,
+      "phase": "TIME",
+      "phase_tally_s": 4865.180228700001,
+      "preflight_python_sha256": "5812759bdd07062547301f59c2aaffeb4b4f50618601238380fcf3c9928ee6bb",
+      "process_peak_commit_mib": 1075.87109375,
+      "process_peak_rss_mib": 132.859375,
+      "rss_after_mib": 99.76953125,
+      "rss_before_mib": 72.9296875,
+      "serialize_s": 0.00017639999987295596,
+      "study_count_in_round": 5000,
+      "sys_avail_gib_after": 3.6642608642578125,
+      "tally_digest_sha256": "d2c5db2fcca48c810b89a73e5fda69e9f88b40162a7ea757ff0c463e838b2029",
+      "total_cpu_s": 583.65625,
+      "total_worker_s": 4865.3996749,
+      "unique_draw_patterns": 10000
+    },
+    {
+      "cell": "J6",
+      "dgp_rq1_s": 0.025764299999991636,
+      "dgp_rq2_s": 0.02718349999986458,
+      "draws_shape": [
+        10000,
+        80
+      ],
+      "index": 0,
+      "j6_cutoffs": {
+        "eligible": 5,
+        "interior": 4,
+        "interpretation": "INTERPRETABLE",
+        "studies": 1,
+        "studies_with_interior": 1
+      },
+      "kind": "inference",
+      "logic_violations": 0,
+      "max_scm_edges_across_scenes": 14,
+      "n_priors_per_rq": 400,
+      "n_records_per_rq": 320,
+      "pair_bind_s": 0.1272038000001885,
+      "phase": "TIME",
+      "phase_tally_s": 4649.7274855,
+      "preflight_python_sha256": "5812759bdd07062547301f59c2aaffeb4b4f50618601238380fcf3c9928ee6bb",
+      "process_peak_commit_mib": 1072.62890625,
+      "process_peak_rss_mib": 129.71484375,
+      "rss_after_mib": 87.0703125,
+      "rss_before_mib": 72.88671875,
+      "serialize_s": 0.00013450000005832408,
+      "study_count_in_round": 5000,
+      "sys_avail_gib_after": 2.0088539123535156,
+      "tally_digest_sha256": "08c96bca66ac96eb4ad5cf0ccdbad71be64c5961e63b2acc0bd79bfdcf400067",
+      "total_cpu_s": 379.09375,
+      "total_worker_s": 4649.9077827,
+      "unique_draw_patterns": 10000
+    }
+  ],
+  "workers": 2
+}

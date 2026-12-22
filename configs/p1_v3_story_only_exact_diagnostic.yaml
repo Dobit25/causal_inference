@@ -1,0 +1,104 @@
+schema_version: fourgraph.p1_v3_story_only_exact_diagnostic_config.v1
+task: P1_V3_S0_EXACT_STORY_ONLY_DIAGNOSTIC
+status: explicitly_authorized_controlled_diagnostic
+
+design:
+  S0: cached_union_workload_story_only_scored_subset
+  S1: story_only_v3_exact_Single_BOSS_pairs
+  controlled_change: exact_pair_workload_original_story_only_v3_prompt
+  model_receives_oracle: false
+  model_receives_canonical_X_ids: false
+  model_receives_graph_context: false
+  requested_pairs: exactly_Single_BOSS_undirected_edges
+  batching: whole_scene
+  story_variants: [full, partial, ambiguous]
+  prompt_variants: [P1, P2, P3, P4, P5, P6]
+  primary_pilot_ids: [CMPILOT000, CMPILOT002, CMPILOT003, CMPILOT004, CMPILOT006, CMPILOT007]
+
+dependencies:
+  live_preflight: configs/p1_v3_comparison_runtime_cost_pilot_live_preflight.yaml
+  live_preflight_sha256: 9357E05CD5BADBB2C6E0364686B4314A84D5A92B4534F595B61B3D4474313DEC
+  statistical_fits: results/raw/p1_v3_comparison_runtime_cost_pilot/statistical_fits.jsonl
+  statistical_fits_sha256: 125A96C07D270FCB003D907DEC3B3AE42FCDB6D517F6D068F992FF9E0E89749F
+  story_config: configs/t19_p1_semantic_stories.yaml
+  story_config_sha256: D718E142974BABE425FAB19CBD273DC8484A8845A99E9ADEAD651F86733009E7
+  primary_story_glob: results/raw/p1_v3_comparison_runtime_cost_pilot/scenes/*/story_*.json
+  primary_story_file_count: 18
+  primary_story_bundle_sha256: 081A9D831A793A06D322955FC2E276555A9F35E270212CE0C2C8D16E680576AF
+  base_prompt_module: src/fourgraph/semantic_pair_contract_v3.py
+  base_prompt_module_sha256: A196D3C1C123C29784F40C15A0A70342A8270EBC68CB7D1124A26B991C68BC7A
+  cpdag_prompt_template: prompts/p1_semantic_cpdag_context_v1.md
+  cpdag_prompt_template_sha256: 6A6B144602563F7E9DF0F84BD35E15E8305508055A3153D09A7594EE6FC45D18
+  cpdag_prompt_module: src/fourgraph/semantic_cpdag_conditioned.py
+  cpdag_prompt_module_sha256: 435FB92DF5B4DA691129AC6D972BD37AF84FD837FB8849C6AF4EE45E55F9FF4B
+  response_schema: schemas/semantic_whole_graph_response_v3.schema.json
+  response_schema_sha256: EDE791ACC7BC95D5FDF345B5571CE14E5FB9A4188451B48722850F56B49F63D4
+  v4_production: src/fourgraph/semantic_pair_contract_v4.py
+  v4_production_sha256: BF6404943580161492A99FAD44D492212EF5228FD7345B6E7377F160A932E355
+  v4_reference: src/fourgraph/semantic_pair_contract_v4_reference.py
+  v4_reference_sha256: 8CDC41D7189F425C3525D14587D3776020A596893DF44C7D4D0ECC0DDEF0EFD2
+  S0_pair_records: data/manifests/p1_v3_pair_level_v4_rescore_957.jsonl
+  S0_pair_records_sha256: A3E5E70CC3D230677BB7D46B3F9B21C669DD24B9AC3D9C00901ED655C8449E78
+  S1_execution_audit: data/manifests/p1_v3_story_only_vs_cpdag_v2_execution_audit.json
+  S1_execution_audit_sha256: 08C108F277C68C5CAD45ECF134CF283D908B61C107CF7643D23F38267DE82923
+  S2A_execution_audit: data/manifests/p1_v3_story_only_vs_compact_pair_context_execution_audit.json
+  S2A_execution_audit_sha256: D8EFE6113CD994940170AC7ACA0990800D825744436D1A22CE31FE9B1C1B9B62
+  rate_card: configs/p1_v3_comparison_runtime_cost_official_rate_card.json
+  rate_card_sha256: 7917E5E8A4A326415F570D90DBE581D38FF70062D4CC1B77342A11F3FC3E7061
+
+workload:
+  scenes: 6
+  logical_calls: 108
+  story_variants_per_scene: 3
+  prompts_per_story: 6
+  pair_opportunities: 558
+  six_vote_groups_per_condition: 93
+  smoke_calls: 12
+  maximum_provider_attempts: 120
+
+model:
+  provider: openai
+  model_snapshot: gpt-5.4-nano-2026-03-17
+  endpoint: /v1/responses
+  temperature: 0
+  reasoning_effort: none
+  service_tier: default
+  store: false
+  structured_outputs: true
+  max_output_tokens: 2000
+  timeout_seconds: 120
+  maximum_transport_retries_per_call: 2
+  application_semantic_retry: false
+
+rate_limits:
+  safe_rpm: 15
+  safe_tpm: 45000
+  reservation_rule: utf8_prompt_bytes_plus_max_output_tokens
+
+budget:
+  rates_usd_per_million_tokens: {input: 0.20, cached_input: 0.02, output_including_reasoning: 1.25}
+  internal_cost_cap_usd: 0.25
+  estimated_cost_usd: 0.05
+
+authorization:
+  explicit_user_authorization: true
+  authorized_date: '2026-09-27'
+  authorization_scope: complete_108_response_S0_exact_controlled_diagnostic
+  preflight_freeze_required: true
+  smoke_then_resume_full: true
+  live_S1_calls: true
+  maximum_new_logical_calls: 108
+  oracle_access: false
+  cohort_or_holdout_access: false
+  boss_or_bootstrap_new_fits: false
+
+outputs:
+  raw_cache: results/raw/p1_v3_story_only_exact_diagnostic/openai_calls.jsonl
+  input_manifest: data/manifests/p1_v3_story_only_exact_input_manifest.jsonl
+  protocol_freeze: data/manifests/p1_v3_story_only_exact_protocol_freeze.json
+  preflight_audit: data/manifests/p1_v3_story_only_exact_preflight_audit.json
+  S1_pair_records: data/manifests/p1_v3_story_only_exact_pair_records.jsonl
+  S1_groups: data/manifests/p1_v3_story_only_exact_groups.jsonl
+  paired_groups: data/manifests/p1_v3_cached_subset_vs_story_only_exact_paired_groups.jsonl
+  execution_audit: data/manifests/p1_v3_story_only_exact_execution_audit.json
+  report: reports/p1_v3_story_only_exact_diagnostic.md

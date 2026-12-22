@@ -1,0 +1,85 @@
+schema_version: fourgraph.p1_v3_runtime_cost_pilot_v2_full_108_authorization_checkpoint.v1
+task: P1_V3_RUNTIME_COST_PILOT_V2_FULL_108_AUTHORIZATION_CHECKPOINT
+status: full_108_eligible_not_started
+
+parent:
+  preflight_audit: data/manifests/p1_v3_pilot_v2_preflight_audit.json
+  preflight_audit_sha256: C4B3BEA2BF20F9268E1ED5490CEBDC1090867BE182FA786A3E7B05EDB51EB746
+  smoke_execution_audit: data/manifests/p1_v3_pilot_v2_smoke_execution_audit.json
+  smoke_execution_audit_sha256: 7ADE537F1CA970496528C160079A0604203B0FB3B1938027C8694B5F4AD1A377
+  smoke_scores: data/manifests/p1_v3_pilot_v2_smoke_scores.jsonl
+  smoke_scores_sha256: 6E2928AD0A5B72DA3EA60EC1326AB71EDCBDDD4B43086FE2FF552AC16D9A62D0
+  smoke_raw_cache: results/raw/p1_v3_runtime_cost_pilot_v2/openai_calls.jsonl
+  smoke_raw_cache_sha256: A9E5960588E6B7945ADF0A17F19AAB8E5B6BF785754492A6CD26A9F868BAEAF5
+  runner: scripts/run_p1_v3_runtime_cost_pilot_v2.py
+  runner_sha256: B8DEB5E0441820F0AFF59B3CEE2BAD19C928974E3AA1663A2BFD967E7DC1AA74
+
+user_authorization:
+  authorized_at_utc: '2026-09-23T10:10:28.007220Z'
+  expires_at_utc: '2026-09-24T10:10:28.007220Z'
+  source: explicit_user_authorization_in_chat
+  exact_scope: complete_frozen_108_logical_call_pilot_using_12_cached_and_at_most_96_new
+  automatic_execution: false
+  separate_full_execution_order_required: true
+
+cache_and_scope:
+  frozen_logical_inputs: 108
+  completed_cached_calls: 12
+  maximum_new_logical_calls: 96
+  cached_provider_attempts: 12
+  cached_cost_usd: 0.007492400000000001
+  maximum_total_provider_attempts_including_cache: 120
+  remaining_provider_attempt_capacity: 108
+  full_execution_mode: full
+  call_limit_argument: null
+  rationale: full_mode_iterates_all_108_and_skips_the_12_strictly_valid_cache_entries
+
+budget:
+  previously_attested_project_headroom_usd: 9.48
+  conservative_headroom_after_smoke_usd: 9.4725076
+  hard_cost_cap_usd_shared_with_smoke: 1.50
+  remaining_internal_cap_usd: 1.4925076
+  platform_hard_limit_enforced: false
+  rate_card: configs/p1_v3_runtime_cost_pilot_official_rate_card.json
+  rate_card_sha256: E6D966C02AAA8D920FE37F6BEF919644F70A64B97DF43C252F4534CD01078AE9
+  limitation: conservative_headroom_does_not_observe_concurrent_external_project_spend
+  mitigation: pre_call_reservation_shared_cap_and_post_full_usage_review
+
+live_authorization:
+  schema_version: fourgraph.p1_v3_runtime_cost_pilot_v2_live_authorization.v1
+  preflight_audit_sha256: C4B3BEA2BF20F9268E1ED5490CEBDC1090867BE182FA786A3E7B05EDB51EB746
+  explicit_user_authorization: true
+  live_smoke: true
+  live_full_108: true
+  boss_or_bootstrap_runs: false
+  successor_cohort_generation: false
+  final_holdout_access: false
+  attested_project_headroom_usd: 9.4725076
+  automatic_execution: false
+  execution_started: false
+
+runtime_conditions:
+  exact_cache_hash_required: true
+  authorization_must_be_reissued_after_expiry: true
+  abort_if_dependency_model_or_cache_drifts: true
+  abort_if_next_attempt_could_exceed_shared_internal_cap: true
+  stop_on_first_terminal_semantic_contract_failure: true
+  do_not_automatically_start_boss_or_successor_study: true
+
+evidence_boundary:
+  api_or_model_calls_in_checkpoint: 0
+  new_input_tokens_in_checkpoint: 0
+  new_output_tokens_in_checkpoint: 0
+  full_108_execution_started: false
+  boss_or_bootstrap_runs: 0
+  successor_scenes_generated: 0
+  historical_cohorts_accessed: false
+  final_holdout_accessed: false
+
+authorization_after_freeze:
+  next_action: P1_V3_RUNTIME_COST_PILOT_V2_FULL_108_EXECUTION
+  separate_explicit_run_order_required: true
+  full_108_execution_eligible: true
+  maximum_new_logical_calls: 96
+  successor_cohort_generation: false
+  final_holdout_access: false

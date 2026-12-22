@@ -1,0 +1,12 @@
+{"call_id":"P1IC001:ambiguous:P5","prompt_sha256":"B7F4C54EF91C70A42397D08470C32C343C3EBF712B5A4DB4813D49DDD3AC9C38","prompt_variant":"P5","story_variant":"ambiguous","study_id":"P1IC001"}
+{"call_id":"P1IC001:full:P4","prompt_sha256":"26AF8F8ABDFE8D77F76EA4A2DB2AE27BD116B15B95306D94358FF922167BEBBC","prompt_variant":"P4","story_variant":"full","study_id":"P1IC001"}
+{"call_id":"P1IC005:full:P2","prompt_sha256":"9945052481B2768CF764F248D349AA56F68CE708E5D05656A7807D8C073C67DA","prompt_variant":"P2","story_variant":"full","study_id":"P1IC005"}
+{"call_id":"P1IC005:full:P5","prompt_sha256":"E67455DDD7083115447AC139CA0B741A22BDF3E400E0F589EB02DC89A87EF70F","prompt_variant":"P5","story_variant":"full","study_id":"P1IC005"}
+{"call_id":"P1IC005:partial:P6","prompt_sha256":"776CBF7FF3E36B1B96ED503D5845201A23E2A0067859411C72E0CB1340907D71","prompt_variant":"P6","story_variant":"partial","study_id":"P1IC005"}
+{"call_id":"P1IC007:ambiguous:P6","prompt_sha256":"112583078C8E4BEAB58767D1F4E2F1C74A0A6AFDE23F0A0DB50F60D94974E24D","prompt_variant":"P6","story_variant":"ambiguous","study_id":"P1IC007"}
+{"call_id":"P1IC015:ambiguous:P3","prompt_sha256":"0CA0C29D7190475924D05530E61ABE98E826A3594E03C414C9D5627BF5343EBF","prompt_variant":"P3","story_variant":"ambiguous","study_id":"P1IC015"}
+{"call_id":"P1IC016:ambiguous:P2","prompt_sha256":"03BC5023059977582B54BF449D56552EB5BF2498A90CC5E6E6F8B1D0345E46D5","prompt_variant":"P2","story_variant":"ambiguous","study_id":"P1IC016"}
+{"call_id":"P1IC017:partial:P3","prompt_sha256":"899AB67088DC11DA33E81EA5DCDCFFBD1677875934FE1DF06339C1F39C9CB38B","prompt_variant":"P3","story_variant":"partial","study_id":"P1IC017"}
+{"call_id":"P1IC018:full:P1","prompt_sha256":"987FB5BF11C7094F70BEEF4E1AE5A2CB3990C092CF5806653FC2257DF1B22DBA","prompt_variant":"P1","story_variant":"full","study_id":"P1IC018"}
+{"call_id":"P1IC018:partial:P4","prompt_sha256":"A5E4E0C999F0A382A92D16C1CD04E81EF8BA5ADAE86CD27469BEBCBE2C79BC43","prompt_variant":"P4","story_variant":"partial","study_id":"P1IC018"}
+{"call_id":"P1IC019:partial:P1","prompt_sha256":"82754B30727735F650879DF579F60009BD96E7C5DA03996754FFD574A27CA252","prompt_variant":"P1","story_variant":"partial","study_id":"P1IC019"}

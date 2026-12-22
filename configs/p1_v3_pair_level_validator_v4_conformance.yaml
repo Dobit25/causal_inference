@@ -1,0 +1,36 @@
+schema_version: fourgraph.p1_v3_pair_level_validator_v4_conformance_config.v1
+task: P1_V3_PAIR_LEVEL_VALIDATOR_V4_AND_SYNTHETIC_CONFORMANCE_OFFLINE
+status: offline_conformance_only
+seed: 250925
+lineage:
+  protocol_config: configs/p1_v3_pair_level_successor_protocol.yaml
+  protocol_config_sha256: 18852DA38F888DDC207CC23A09F0751DB07ACCA5F62C9F44BADB1D39C4FC4DD0
+  protocol_manifest: data/manifests/p1_v3_pair_level_successor_protocol_freeze.json
+  protocol_manifest_sha256: 9B408B22BA987F2091BC81DF4EC064A9F114D367CCA2A27C877445DFAA312C18
+  protocol_audit: data/manifests/p1_v3_pair_level_successor_protocol_audit.json
+  protocol_audit_sha256: 5D5BA705E45BB2BAF739836284DF23805BB486FFFBAC4741CE1576475A9440D0
+contract:
+  response_schema: schemas/semantic_whole_graph_response_v4.schema.json
+  production_validator: src/fourgraph/semantic_pair_contract_v4.py
+  reference_validator: src/fourgraph/semantic_pair_contract_v4_reference.py
+  validator_precedence: [INVALID_SCHEMA, INVALID_MAPPING, INVALID_QUOTE, INVALID_FALSE_NO_EVIDENCE, VALID]
+suite:
+  single_pair_cases: 210
+  cases_per_stratum: 30
+  strata: [VALID_DIRECTED, VALID_NO_DIRECT, VALID_PROCESSING_UNCERTAIN, INVALID_SCHEMA, INVALID_MAPPING, INVALID_QUOTE, INVALID_FALSE_NO_EVIDENCE]
+  mixed_response_cases: 30
+  vote_groups: 105
+  groups_per_stratum: 15
+  vote_strata: [VERY_HIGH, HIGH, MEDIUM, UNCERTAIN, CONFLICT, NEAR_COMPLETE_DIAGNOSTIC_ONLY, INCOMPLETE_ABSTAIN]
+authorization:
+  read_current_180_responses: false
+  api_calls: false
+  boss_or_bootstrap_execution: false
+  cohort_materialization: false
+  next_action_on_pass: P1_V3_PAIR_LEVEL_RESCORE_180_OFFLINE_SEPARATE_CHECKPOINT
+outputs:
+  cases: data/manifests/p1_v3_pair_level_validator_v4_conformance.jsonl
+  mixed_responses: data/manifests/p1_v3_pair_level_validator_v4_mixed_responses.jsonl
+  vote_groups: data/manifests/p1_v3_pair_level_validator_v4_vote_groups.jsonl
+  audit: data/manifests/p1_v3_pair_level_validator_v4_conformance_audit.json
+  report: reports/p1_v3_pair_level_validator_v4_conformance.md

@@ -1,0 +1,17 @@
+{
+  "task": "P1_V4_LOOK240_INCREMENTAL_MINI_SEMANTIC_EXECUTION",
+  "planned_logical_calls": 480,
+  "scheduled_this_run": 480,
+  "recorded_logical_calls": 480,
+  "provider_usage": {
+    "input_tokens": 314016,
+    "output_tokens": 383373,
+    "reasoning_tokens": 260771,
+    "total_tokens": 697389
+  },
+  "token_window_used": 699307,
+  "token_hard_stop": 2500000,
+  "oracle_access": 0,
+  "holdout_access": 0,
+  "status": "PASS"
+}

@@ -1,0 +1,306 @@
+{
+  "bootstrap_repetitions": 10000,
+  "bootstrap_seed": 2026111601,
+  "metrics": {
+    "general_rule/post": {
+      "abstention": 0.9166666666666666,
+      "correct": 14,
+      "coverage": 0.08333333333333333,
+      "eligible": 240,
+      "precision": 0.7,
+      "published": 20,
+      "supported": 80,
+      "supported_recall": 0.175,
+      "unsupported_direction_rate": 0.025
+    },
+    "general_rule/pre": {
+      "abstention": 0.9166666666666666,
+      "correct": 14,
+      "coverage": 0.08333333333333333,
+      "eligible": 240,
+      "precision": 0.7,
+      "published": 20,
+      "supported": 80,
+      "supported_recall": 0.175,
+      "unsupported_direction_rate": 0.025
+    },
+    "historical_template/post": {
+      "abstention": 1.0,
+      "correct": 0,
+      "coverage": 0.0,
+      "eligible": 240,
+      "precision": null,
+      "published": 0,
+      "supported": 80,
+      "supported_recall": 0.0,
+      "unsupported_direction_rate": 0.0
+    },
+    "historical_template/pre": {
+      "abstention": 1.0,
+      "correct": 0,
+      "coverage": 0.0,
+      "eligible": 240,
+      "precision": null,
+      "published": 0,
+      "supported": 80,
+      "supported_recall": 0.0,
+      "unsupported_direction_rate": 0.0
+    },
+    "mini_p1/post": {
+      "abstention": 0.9458333333333333,
+      "correct": 13,
+      "coverage": 0.05416666666666667,
+      "eligible": 240,
+      "precision": 1.0,
+      "published": 13,
+      "supported": 80,
+      "supported_recall": 0.1625,
+      "unsupported_direction_rate": 0.0
+    },
+    "mini_p1/pre": {
+      "abstention": 0.7166666666666667,
+      "correct": 68,
+      "coverage": 0.2833333333333333,
+      "eligible": 240,
+      "precision": 1.0,
+      "published": 68,
+      "supported": 80,
+      "supported_recall": 0.85,
+      "unsupported_direction_rate": 0.0
+    },
+    "mini_six/post": {
+      "abstention": 0.9458333333333333,
+      "correct": 13,
+      "coverage": 0.05416666666666667,
+      "eligible": 240,
+      "precision": 1.0,
+      "published": 13,
+      "supported": 80,
+      "supported_recall": 0.1625,
+      "unsupported_direction_rate": 0.0
+    },
+    "mini_six/pre": {
+      "abstention": 0.7708333333333334,
+      "correct": 55,
+      "coverage": 0.22916666666666666,
+      "eligible": 240,
+      "precision": 1.0,
+      "published": 55,
+      "supported": 80,
+      "supported_recall": 0.6875,
+      "unsupported_direction_rate": 0.0
+    },
+    "small_nb/post": {
+      "abstention": 0.9583333333333334,
+      "correct": 8,
+      "coverage": 0.041666666666666664,
+      "eligible": 240,
+      "precision": 0.8,
+      "published": 10,
+      "supported": 80,
+      "supported_recall": 0.1,
+      "unsupported_direction_rate": 0.008333333333333333
+    },
+    "small_nb/pre": {
+      "abstention": 0.85,
+      "correct": 18,
+      "coverage": 0.15,
+      "eligible": 240,
+      "precision": 0.5,
+      "published": 36,
+      "supported": 80,
+      "supported_recall": 0.225,
+      "unsupported_direction_rate": 0.075
+    }
+  },
+  "paired_clusters": 120,
+  "primary_pre_tier2_contrasts": {
+    "mini_p1-general_rule": {
+      "abstention": {
+        "bonferroni_3": [
+          -0.3041666666666666,
+          -0.10416666666666663
+        ],
+        "defined": 10000,
+        "point_difference": -0.19999999999999996,
+        "pointwise_95": [
+          -0.2833333333333333,
+          -0.12083333333333324
+        ]
+      },
+      "coverage": {
+        "bonferroni_3": [
+          0.10416666666666666,
+          0.30416666666666664
+        ],
+        "defined": 10000,
+        "point_difference": 0.2,
+        "pointwise_95": [
+          0.12083333333333332,
+          0.2833333333333333
+        ]
+      },
+      "precision": {
+        "bonferroni_3": [
+          0.0,
+          0.7
+        ],
+        "defined": 10000,
+        "point_difference": 0.30000000000000004,
+        "pointwise_95": [
+          0.0,
+          0.6153846153846154
+        ]
+      },
+      "supported_recall": {
+        "bonferroni_3": [
+          0.48684210526315785,
+          0.8428571428571429
+        ],
+        "defined": 10000,
+        "point_difference": 0.675,
+        "pointwise_95": [
+          0.5222101449275363,
+          0.8152316933638443
+        ]
+      },
+      "unsupported_direction_rate": {
+        "bonferroni_3": [
+          -0.06666666666666667,
+          0.0
+        ],
+        "defined": 10000,
+        "point_difference": -0.025,
+        "pointwise_95": [
+          -0.058333333333333334,
+          0.0
+        ]
+      }
+    },
+    "mini_p1-small_nb": {
+      "abstention": {
+        "bonferroni_3": [
+          -0.23749999999999993,
+          -0.0374999999999999
+        ],
+        "defined": 10000,
+        "point_difference": -0.1333333333333333,
+        "pointwise_95": [
+          -0.22083333333333333,
+          -0.050000000000000044
+        ]
+      },
+      "coverage": {
+        "bonferroni_3": [
+          0.03749999999999998,
+          0.2375
+        ],
+        "defined": 10000,
+        "point_difference": 0.13333333333333333,
+        "pointwise_95": [
+          0.05000000000000002,
+          0.22083333333333333
+        ]
+      },
+      "precision": {
+        "bonferroni_3": [
+          0.20342105263157895,
+          0.7894736842105263
+        ],
+        "defined": 10000,
+        "point_difference": 0.5,
+        "pointwise_95": [
+          0.26315789473684215,
+          0.736842105263158
+        ]
+      },
+      "supported_recall": {
+        "bonferroni_3": [
+          0.42517287234042556,
+          0.8125
+        ],
+        "defined": 10000,
+        "point_difference": 0.625,
+        "pointwise_95": [
+          0.4625,
+          0.7837837837837838
+        ]
+      },
+      "unsupported_direction_rate": {
+        "bonferroni_3": [
+          -0.14166666666666666,
+          -0.025
+        ],
+        "defined": 10000,
+        "point_difference": -0.075,
+        "pointwise_95": [
+          -0.125,
+          -0.03333333333333333
+        ]
+      }
+    },
+    "mini_six-mini_p1": {
+      "abstention": {
+        "bonferroni_3": [
+          0.02083333333333326,
+          0.09999999999999998
+        ],
+        "defined": 10000,
+        "point_difference": 0.054166666666666696,
+        "pointwise_95": [
+          0.025000000000000022,
+          0.08750000000000013
+        ]
+      },
+      "coverage": {
+        "bonferroni_3": [
+          -0.1,
+          -0.020833333333333315
+        ],
+        "defined": 10000,
+        "point_difference": -0.05416666666666667,
+        "pointwise_95": [
+          -0.08750000000000002,
+          -0.024999999999999994
+        ]
+      },
+      "precision": {
+        "bonferroni_3": [
+          0.0,
+          0.0
+        ],
+        "defined": 10000,
+        "point_difference": 0.0,
+        "pointwise_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "supported_recall": {
+        "bonferroni_3": [
+          -0.2777777777777778,
+          -0.0625
+        ],
+        "defined": 10000,
+        "point_difference": -0.16249999999999998,
+        "pointwise_95": [
+          -0.25609756097560976,
+          -0.07894736842105265
+        ]
+      },
+      "unsupported_direction_rate": {
+        "bonferroni_3": [
+          0.0,
+          0.0
+        ],
+        "defined": 10000,
+        "point_difference": 0.0,
+        "pointwise_95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "quarantined": 0
+}

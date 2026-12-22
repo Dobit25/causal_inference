@@ -1,0 +1,151 @@
+schema_version: fourgraph.p1_v3_successor_sequential_power_cohort_amendment_config.v1
+task: P1_V3_SUCCESSOR_SEQUENTIAL_POWER_AND_COHORT_AMENDMENT
+status: offline_power_design_only
+
+parents:
+  successor_amendment:
+    path: data/manifests/p1_v3_mini_medium_successor_protocol_amendment.json
+    sha256: 38B2A828FAA578CC26BCF85FC680B6478977C307BF6F453CBB070553F2C8C791
+  successor_amendment_audit:
+    path: data/manifests/p1_v3_mini_medium_successor_protocol_amendment_audit.json
+    sha256: 0A92AFBB37E3FF107720ABEB8A2001ED1506CA6C3B25362D19E9D2E5AD68ADC5
+  confirmation_scoring:
+    path: data/manifests/p1_v3_mini_medium_independent_confirmation_oracle_scoring_audit.json
+    sha256: 5021E73EB9FFE898A15AB4FD23332011AEF9EBD011A90A640042FF9F665033A3
+  predecessor_power:
+    path: data/manifests/p1_v3_prospective_power.json
+    sha256: 74AC4848C4C4D577DA54F43C16986B756108AE10D21EF737F02E34489F363528
+
+inference:
+  independent_unit: scene
+  within_scene_edges_independent: false
+  method: mixture_e_process_targeted_confidence_sequence
+  risk_loss: mean_within_scene_direction_error_fraction
+  coverage_value: answered_common_universe_fraction_per_scene
+  registered_looks_only: true
+  optional_stopping_valid: true
+  total_failure_probability: 0.05
+  allocation:
+    semantic_calibration: 0.025
+    threshold_validation: 0.025
+  risk:
+    error_ceiling: 0.05
+    alternative_means: [0.005, 0.01, 0.02, 0.03, 0.04]
+  coverage:
+    floor: 0.20
+    alternative_means: [0.25, 0.30, 0.35, 0.43, 0.55, 0.70]
+
+semantic_certification:
+  primary_policies:
+    full_automatic: [VERY_HIGH, HIGH]
+    partial_automatic: [VERY_HIGH, HIGH]
+  family_size: 2
+  alpha_per_policy: 0.0125
+  report_subgroups_separately: [full_VERY_HIGH, full_HIGH, partial_VERY_HIGH, partial_HIGH]
+  minimum_contributing_scenes_per_policy: 100
+  high_guardrail:
+    error_ceiling: 0.10
+    alpha_per_subgroup: 0.025
+    alternative_means: [0.005, 0.01, 0.02, 0.04, 0.06, 0.08]
+    minimum_contributing_scenes: 60
+    insufficient_evidence_action: HIGH_becomes_review_only_not_automatic
+    systematic_failure_action: stop_without_validation
+
+threshold_family:
+  adjacency_stability: [0.60, 0.80, 0.95]
+  direction_stability: [0.80, 0.90]
+  candidate_count: 6
+  alpha_per_candidate: 0.004166666666666667
+  selection: maximum_common_universe_coverage_among_safe_candidates
+
+sequential_design:
+  requested:
+    method_development: 30
+    calibration_looks: [120, 160, 200, 240]
+    validation_looks: [160, 200, 240, 280]
+  extension_grid:
+    calibration: [280, 320, 360, 400, 440, 480]
+    validation: [320, 360, 400, 440, 480]
+  target_power: 0.80
+  success: all_applicable_targeted_confidence_sequences_cross
+  futility: best_case_remaining_scenes_cannot_cross_by_registered_maximum
+  conditional_power_futility: false
+  design_alternatives:
+    calibration:
+      full:
+        contribution_probability: 0.95
+        error_rate: 0.01
+        coverage_mean: 0.60
+        high_contribution_probability: 0.55
+        high_error_rate: 0.02
+      partial:
+        contribution_probability: 0.90
+        error_rate: 0.01
+        coverage_mean: 0.35
+        high_contribution_probability: 0.35
+        high_error_rate: 0.02
+    validation_good_candidate:
+      contribution_probability: 0.90
+      error_rate: 0.01
+      coverage_mean: 0.30
+    observed_like:
+      error_rate: 0.0
+      full_coverage_mean: 0.8319327731092437
+      partial_coverage_mean: 0.453781512605042
+      candidate_coverage_mean: 0.42857142857142855
+
+diagnostics:
+  ambiguous:
+    calibration_scenes: 120
+    validation_scenes: 120
+    primary_failure_unit: scene
+    failure: any_new_semantic_selected_or_closure_propagated_direction
+    error_ceiling: 0.05
+    alpha_per_phase: 0.025
+    expected_failures_for_power_design: 0
+  nonedge:
+    calibration_scenes: 80
+    validation_scenes: 80
+  A1:
+    development_scenes: 30
+    validation_subset_scenes: 120
+    calls_per_scene: 3
+
+simulation:
+  seed: 61001
+  repetitions: 20000
+  conservative_bernoulli_scene_values: true
+  familywise_null_repetitions: 50000
+
+resource_model:
+  bootstrap_repetitions_per_scene: 200
+  single_boss_fits_per_scene: 1
+  B_C_calls_per_full_or_partial_scene: 12
+  calls_per_diagnostic_scene: 6
+  development_calls_per_scene: 18
+  observed_confirmation_cost_usd: 1.3779135
+  observed_confirmation_calls: 360
+  rate_is_planning_only: true
+
+evidence_boundary:
+  successor_scenes_materialized: 0
+  observations_materialized: 0
+  single_boss_fits: 0
+  bootstrap_boss_fits: 0
+  semantic_api_calls: 0
+  oracle_access: false
+  existing_final_holdout_access: false
+
+outputs:
+  power: data/manifests/p1_v3_successor_sequential_power_amendment.json
+  cohort: data/manifests/p1_v3_successor_sequential_cohort_amendment.json
+  audit: data/manifests/p1_v3_successor_sequential_power_amendment_audit.json
+  report: reports/p1_v3_successor_sequential_power_cohort_amendment.md
+
+authorization_after_freeze:
+  protocol_refreeze_authorized_only_if_power_passes: true
+  identity_plan_replacement_authorized_only_if_power_passes: true
+  scene_generation: false
+  boss_or_bootstrap_execution: false
+  semantic_api_calls: false
+  final_holdout_access: false

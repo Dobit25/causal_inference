@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "fourgraph.p1_v3_pair_level_successor_protocol.v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "task", "status", "config", "lineage",
+    "fixed_semantic_design", "model_statuses", "validator_statuses",
+    "legacy_migration", "six_vote_completeness", "complete_only_agreement",
+    "hybrid_policy", "denominators_and_metrics", "current_180_boundary",
+    "future_sequence", "authorization", "evidence_boundary"
+  ],
+  "properties": {
+    "schema_version": {"const": "fourgraph.p1_v3_pair_level_successor_protocol.v1"},
+    "task": {"const": "P1_V3_PAIR_LEVEL_SUCCESSOR_PROTOCOL_FREEZE"},
+    "status": {"const": "FROZEN_OFFLINE_EXECUTION_FORBIDDEN"},
+    "config": {"type": "object"},
+    "lineage": {"type": "array", "minItems": 6},
+    "fixed_semantic_design": {"type": "object"},
+    "model_statuses": {"type": "object"},
+    "validator_statuses": {"type": "object"},
+    "legacy_migration": {"type": "object"},
+    "six_vote_completeness": {"type": "object"},
+    "complete_only_agreement": {"type": "object"},
+    "hybrid_policy": {"type": "object"},
+    "denominators_and_metrics": {"type": "object"},
+    "current_180_boundary": {"type": "object"},
+    "future_sequence": {"type": "array", "minItems": 7},
+    "authorization": {"type": "object"},
+    "evidence_boundary": {"type": "object"}
+  }
+}
+

@@ -1,0 +1,101 @@
+schema_version: fourgraph.p1_v3_independent_confirmation_statistical_parent_preflight_config.v1
+task: P1_V3_MINI_MEDIUM_INDEPENDENT_CONFIRMATION_STATISTICAL_PARENT_PREFLIGHT_FREEZE
+status: offline_statistical_parent_preflight_authorized
+
+parent:
+  protocol_freeze: data/manifests/p1_v3_mini_medium_independent_confirmation_protocol_freeze.json
+  protocol_freeze_sha256: 1F43F7B28B6417DA1BAE847A52A59196AA00E4E41F6D72DAC8D15DB4EA8F96DC
+  scenes: data/manifests/p1_v3_mini_medium_independent_confirmation_scenes.jsonl
+  scenes_sha256: 3C4035C7148A02B388C95D7565A87D4D166B4581148D7F3788770152D043B6A8
+  stories: data/manifests/p1_v3_mini_medium_independent_confirmation_stories.jsonl
+  stories_sha256: EF77032357EABFC784E8702FD3B13A89AA4CFD764012FC567532D6B72A6BADEE
+
+cohort:
+  study_ids: [P1IC000, P1IC001, P1IC002, P1IC003, P1IC004, P1IC005, P1IC006, P1IC007, P1IC008, P1IC009, P1IC010, P1IC011, P1IC012, P1IC013, P1IC014, P1IC015, P1IC016, P1IC017, P1IC018, P1IC019]
+  scene_ids: [scene_130000, scene_130001, scene_130002, scene_130003, scene_130004, scene_130005, scene_130006, scene_130007, scene_130008, scene_130009, scene_130010, scene_130011, scene_130012, scene_130013, scene_130014, scene_130015, scene_130016, scene_130017, scene_130018, scene_130019]
+  master_seed: 53001
+  observations_per_scene: 2000
+
+statistical_parent:
+  environment_snapshot: configs/p1_v3_comparison_runtime_cost_pilot_environment.json
+  environment_snapshot_sha256: CCF7C031C5826BD75EDBD30D26B287B7E85E28D7BD54BAB5959DFE0E4397F480
+  method: BOSS
+  score: BasisFunctionBicScore
+  penalty_discount: 1.0
+  truncation_limit: 3
+  standardize_single_dataset: true
+  single_fits_per_scene: 1
+  bootstrap:
+    repetitions: 200
+    sample_size: 2000
+    sampling: rows_with_replacement
+    standardize_each_resample: true
+  threshold_grid:
+    adjacency_stability: [0.60, 0.70, 0.80, 0.90, 0.95]
+    direction_stability: [0.80, 0.90, 0.95]
+    candidates_per_scene: 15
+  invalid_parent_policy: candidate_fail_no_repair
+
+pair_pool:
+  rule: union_single_boss_undirected_and_all_valid_bootstrap_candidate_undirected
+  oracle_used_for_selection: false
+  directed_or_absent_edges_included: false
+  empty_pool_policy: record_zero_pair_scene_without_semantic_call
+  stable_pair_order: canonical_node_pair_lexicographic
+
+future_semantic_inputs:
+  prompt: prompts/p1_semantic_sentence_ids_v1.md
+  prompt_sha256: 26D2B4EB42F316F9DFB2CCB38D93A7E506E83FA0A43CBEF371B6B12ECA82A276
+  response_schema: schemas/semantic_sentence_id_response_v1.schema.json
+  response_schema_sha256: 9B448071DCAB8D81CF727B6FE481E98CD73BF810ED5FA16DC7830C24565EC591
+  story_variants: [full, partial, ambiguous]
+  prompt_variants: [P1, P2, P3, P4, P5, P6]
+  primary_model: gpt-5.4-mini-2026-03-17
+  primary_reasoning_effort: medium
+  optional_comparator: gpt-5.4-nano-2026-03-17
+  optional_comparator_reasoning_effort: medium
+  comparator_enabled: false
+  maximum_output_tokens: 8192
+  expected_calls_per_nonempty_scene_per_model: 18
+  smoke_calls: 12
+
+planning_rate_from_frozen_pilot:
+  primary_mini_medium:
+    observed_calls: 108
+    observed_input_tokens: 73488
+    observed_output_tokens: 82300
+    observed_reasoning_tokens: 56291
+    observed_cost_usd: 0.4254659999999999
+  optional_nano_medium:
+    observed_calls: 108
+    observed_input_tokens: 73488
+    observed_output_tokens: 82866
+    observed_reasoning_tokens: 56530
+    observed_cost_usd: 0.11828009999999999
+
+artifacts:
+  raw_root: results/raw/p1_v3_mini_medium_independent_confirmation_preflight
+  statistical_cache: results/raw/p1_v3_mini_medium_independent_confirmation_preflight/statistical_fits.jsonl
+  observations: results/raw/p1_v3_mini_medium_independent_confirmation_preflight/scenes
+  aggregates: data/manifests/p1_v3_mini_medium_independent_confirmation_bootstrap_aggregates.jsonl
+  candidate_parents: data/manifests/p1_v3_mini_medium_independent_confirmation_candidate_parents.jsonl
+  pair_pool: data/manifests/p1_v3_mini_medium_independent_confirmation_pair_pool.jsonl
+  semantic_inputs: data/manifests/p1_v3_mini_medium_independent_confirmation_semantic_inputs.jsonl
+  smoke_manifest: data/manifests/p1_v3_mini_medium_independent_confirmation_smoke_manifest.jsonl
+  preflight_freeze: data/manifests/p1_v3_mini_medium_independent_confirmation_statistical_parent_preflight_freeze.json
+  audit: data/manifests/p1_v3_mini_medium_independent_confirmation_statistical_parent_preflight_audit.json
+  report: reports/p1_v3_mini_medium_independent_confirmation_statistical_parent_preflight.md
+
+execution_boundary:
+  observations_materialized: 20
+  single_boss_fits: 20
+  bootstrap_boss_fits: 4000
+  statistical_candidates_evaluated: 300
+  api_calls: 0
+  provider_sdk_imports: false
+  semantic_responses: 0
+  oracle_pair_selection: false
+  oracle_graph_scoring: false
+  existing_p1_holdout_access: false
+  live_semantic_execution_authorized: false
+  next_action: P1_V3_MINI_MEDIUM_INDEPENDENT_CONFIRMATION_SEMANTIC_LIVE_AUTHORIZATION_CHECKPOINT

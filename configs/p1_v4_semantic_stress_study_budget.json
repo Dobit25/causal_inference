@@ -1,0 +1,21 @@
+{
+  "checkpoint": "P1_V4_SEMANTIC_STRESS_EXACT_REQUEST_AND_BUDGET_FREEZE",
+  "live_authorized": false,
+  "user_attestation": {"project_spend_usd_displayed": 0, "project_limit_usd": 18, "provider_limit_enforced": true, "reset_as_reported": "in 11 days", "fresh_verification_required_before_live": true},
+  "daily_total_tokens": 2500000,
+  "timezone": "Asia/Ho_Chi_Minh",
+  "reset_local": "07:00",
+  "request_policy": {"max_output_tokens": 8192, "truncation": "disabled", "service_tier": "default", "store": false, "automatic_retries": 0, "concurrency": 1},
+  "standard_rates_usd_per_million": {"uncached_input": 0.75, "output_including_reasoning": 4.5},
+  "pricing_source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+  "provider_context_window_tokens": 400000,
+  "budget_policy": {
+    "project_remaining_ceiling_usd": 18,
+    "do_not_extend_this_envelope_on_provider_reset": true,
+    "before_every_dispatch": "reserve 408192 total tokens and USD 0.336864 at standard rates (400000 input plus 8192 output); stop before dispatch if either remaining ceiling does not cover the reservation",
+    "after_every_dispatch": "reconcile with provider usage; total=input+output; reasoning is included in output. Missing usage/ambiguous attempt stops execution and leaves the reservation unresolved",
+    "window_rollover": "assign usage to the window when dispatched, restart count only at 07:00 Asia/Ho_Chi_Minh; no automatic next-day resume",
+    "project_scope": "local ledger governs this workflow, not other clients; confirm available balance, standard endpoint and no conflicting concurrent spend before live",
+    "production_enforcement": "policy freeze only; demonstrate persistent ledger, reservation, replay and deduplication in the authorization-gated live runner before any study call"
+  }
+}

@@ -1,0 +1,76 @@
+schema_version: fourgraph.p1_v3_successor_sequential_generator_split_conformance_config.v1
+task: P1_V3_SUCCESSOR_GENERATOR_AND_SPLIT_CONFORMANCE_OFFLINE
+status: synthetic_offline_only
+
+parent:
+  identity_audit: data/manifests/p1_v3_successor_sequential_exact_identity_plan_audit.json
+  identity_audit_sha256: B88EBE9218F6DADF77FC297A71C625FC098029724DEF3EAC905A6CCDEE84393F
+  identities: data/manifests/p1_v3_successor_sequential_exact_identities.jsonl
+  identities_sha256: 5957797094EE415FA898D82E3C5D660A1AB9323077BD1DA5E1A79D78F75E63F3
+  plan: data/manifests/p1_v3_successor_sequential_exact_identity_plan.json
+  plan_sha256: 2AAC7BE19DA273602C04C3457672EBE42983199144740AD100C5A9D44B5BDA33
+  required_next_action: P1_V3_SUCCESSOR_GENERATOR_AND_SPLIT_CONFORMANCE_OFFLINE
+
+generator:
+  implementation: src/fourgraph/successor_generation.py
+  reference: src/fourgraph/successor_generation_reference.py
+  family: linear_non_gaussian_acyclic
+  edge_count_range: {5: [4, 7], 6: [5, 8], 7: [6, 9]}
+  minimum_oracle_cpdag_unresolved_edges: 2
+  maximum_attempts_per_scene: 10000
+  task_solver_agreements_per_scene: 5
+  reserved_successor_namespaces: [P1V3SD, P1V3SC, P1V3SV]
+
+synthetic_suite:
+  seed: 81001
+  roles: [SYNSEQDEV, SYNSEQCAL, SYNSEQVAL]
+  scenes_per_role: 8
+  total_scenes: 24
+  registered_looks:
+    SYNSEQDEV: [8]
+    SYNSEQCAL: [4, 8]
+    SYNSEQVAL: [4, 8]
+  role_marginals:
+    node_count: {5: 3, 6: 3, 7: 2}
+    primary_motif: {chain: 2, fork: 2, collider: 2, mediator: 1, diamond: 1}
+    noise_family: {laplace: 3, logistic: 3, student_t_df5: 2}
+    query_stratum: {valid_empty: 2, one_minimal_nonempty: 2, multiple_minimal: 2, no_valid_adjustment_set: 2}
+  expected_task_solver_agreements: 120
+  expected_deterministic_replays: 24
+  invalid_fixtures: 36
+
+synthetic_diagnostics:
+  a1_development: {role: SYNSEQDEV, size: 8}
+  a1_validation: {role: SYNSEQVAL, size: 4}
+  ambiguous_calibration: {role: SYNSEQCAL, size: 4}
+  ambiguous_validation: {role: SYNSEQVAL, size: 4}
+  nonedge_calibration: {role: SYNSEQCAL, size: 2, within: ambiguous_calibration}
+  nonedge_validation: {role: SYNSEQVAL, size: 2, within: ambiguous_validation}
+
+outputs:
+  synthetic_inventory: data/manifests/p1_v3_successor_sequential_generator_synthetic.jsonl
+  invalid_fixtures: data/manifests/p1_v3_successor_sequential_generator_invalid.jsonl
+  audit: data/manifests/p1_v3_successor_sequential_generator_split_conformance_audit.json
+  report: reports/p1_v3_successor_sequential_generator_split_conformance.md
+
+evidence_boundary:
+  synthetic_fixtures_generated: 24
+  real_identity_records_read_for_arithmetic_only: 950
+  real_successor_scenes_materialized: 0
+  scm_records_materialized: 0
+  observation_rows_generated: 0
+  stories_generated: 0
+  single_boss_fits: 0
+  bootstrap_boss_fits: 0
+  semantic_api_calls: 0
+  oracle_access: false
+  final_holdout_access: false
+
+authorization_after_pass:
+  next_action: P1_V3_SUCCESSOR_RUNTIME_COST_AND_BUDGET_PREFLIGHT
+  runtime_cost_budget_preflight_offline_authorized: true
+  scene_materialization_authorized: false
+  statistical_execution_authorized: false
+  semantic_api_calls_authorized: false
+  oracle_access_authorized: false
+  final_holdout_access_authorized: false

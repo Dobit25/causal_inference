@@ -1,0 +1,25 @@
+schema_version: fourgraph.p1_v3_nano_medium_calibration_look120_scientific_review.v1
+task: P1_V3_NANO_MEDIUM_CALIBRATION_LOOK120_SCIENTIFIC_REVIEW
+inputs:
+  oracle_results: data/manifests/p1_v3_nano_medium_calibration_look120_oracle_scoring_results_alias_mapping_amendment.json
+  six_vote_groups: data/manifests/p1_v3_nano_medium_calibration_look120_six_vote_groups_alias_mapping_amendment.jsonl
+  ensemble_replay: data/manifests/p1_v3_nano_medium_calibration_look120_ensemble_completion_hybrid_replay.jsonl
+  ensemble_metrics: data/manifests/p1_v3_nano_medium_calibration_look120_ensemble_completion_metrics.json
+  ensemble_audit: data/manifests/p1_v3_nano_medium_calibration_look120_ensemble_completion_audit.json
+  scene_root: data/generated/p1_v3_nano_medium_calibration_look120
+scope: {scenes: 120, primary_condition: primary_ensemble, certification_variants: [full, partial]}
+gates:
+  precision_floor: 0.95
+  coverage_floor: 0.20
+  high_precision_floor: 0.90
+  high_minimum_contributing_scenes: 60
+  minimum_contributing_scenes: 100
+  risk_error_ceiling: 0.05
+  risk_alternatives: [0.005, 0.01, 0.02, 0.03, 0.04]
+  alpha_per_policy: 0.0125
+  ambiguous_error_ceiling: 0.05
+outputs:
+  results: data/manifests/p1_v3_nano_medium_calibration_look120_scientific_review.json
+  audit: data/manifests/p1_v3_nano_medium_calibration_look120_scientific_review_audit.json
+  report: reports/p1_v3_nano_medium_calibration_look120_scientific_review.md
+boundaries: {api_calls: 0, statistical_reruns: 0, look_160: forbidden, threshold_selection: forbidden, holdout: false}

@@ -1,0 +1,81 @@
+schema_version: fourgraph.p1_v3_comparison_runtime_cost_pilot_final_go_no_go_config.v1
+task: P1_V3_COMPARISON_RUNTIME_COST_PILOT_FINAL_GO_NO_GO
+status: frozen_go_ready_execution_forbidden
+
+evaluation:
+  evaluated_at_utc: '2026-09-24T22:24:14.647699+00:00'
+  decision: GO_READY_NOT_AUTHORIZED
+  attestation_expires_at_utc: '2026-09-25T15:12:48.377671+00:00'
+
+parent_preflight:
+  config: configs/p1_v3_comparison_runtime_cost_pilot_live_preflight.yaml
+  config_sha256: 9357E05CD5BADBB2C6E0364686B4314A84D5A92B4534F595B61B3D4474313DEC
+  manifest: data/manifests/p1_v3_comparison_runtime_cost_pilot_live_preflight.json
+  manifest_sha256: 10138E95C8D264E915C7322AEC31ED257D0460711485F9F8E1E57E36C5474B44
+  audit: data/manifests/p1_v3_comparison_runtime_cost_pilot_live_preflight_audit.json
+  audit_sha256: 56A17B19B0AE5E2A216A38A3D02816DD9A940C263D73837563A1540C76103F7A
+  report: reports/p1_v3_comparison_runtime_cost_pilot_live_preflight.md
+  report_sha256: 5827D1FF55CE5B99C705DF9134B5F4D68E919B0A1594D0F954C719191AAF1AE8
+
+frozen_runtime:
+  runner: scripts/run_p1_v3_comparison_runtime_cost_pilot.py
+  runner_sha256: 7B5DB26D5145CCAA2EA8A17E01572DFCA0DE4044A4B9CF0114B2E9D3C29417BD
+  helper: src/fourgraph/comparison_runtime_pilot.py
+  helper_sha256: 1274FDAEB86E9182EE6B88375B310E6B98CD9645EC10FC3A011A50EE6A4E1ADC
+  model_snapshot: gpt-5.4-nano-2026-03-17
+  service_tier: default
+  runner_safe_tpm: 45000
+  runner_safe_rpm: 15
+
+registered_workload:
+  pilot_scenes: 9
+  single_boss_fits: 9
+  bootstrap_measured_fits: 270
+  bootstrap_repetitions_per_scene: 30
+  semantic_logical_calls: 180
+  provider_attempt_ceiling: 200
+  role: engineering_runtime_cost_only
+  scientific_bootstrap_repetitions: 0
+
+budget:
+  project_name: causal_builder
+  attested_at_utc: '2026-09-24T15:12:48.377671+00:00'
+  freshness_hours: 24
+  current_spend_usd: 5.68
+  project_spend_limit_usd: 15.00
+  headroom_usd: 9.32
+  projected_180_calls_usd: 0.1558175
+  projected_200_attempt_ceiling_usd: 0.16998272727272729
+  conservative_two_x_reserve_usd: 0.3399654545
+  minimum_headroom_to_reserve_ratio: 1.0
+  hard_limit_enforced: not_attested
+  hard_limit_unknown_is_warning: true
+
+go_criteria:
+  parent_preflight_passed: true
+  runner_guard_passed: true
+  hashes_match: true
+  attestation_fresh_at_decision: true
+  requested_model_allowed: true
+  environment_capacity_passed: true
+  project_headroom_covers_conservative_reserve: true
+  live_authorization_absent: true
+  raw_execution_root_absent: true
+
+authorization:
+  pilot_execution: false
+  materialize_pilot_scenes: false
+  materialize_840_successor_scenes: false
+  single_boss_execution: false
+  bootstrap_boss_execution: false
+  semantic_api_calls: false
+  final_holdout_access: false
+  creates_live_authorization: false
+  next_action: P1_V3_COMPARISON_RUNTIME_COST_PILOT_LIVE_AUTHORIZATION_CHECKPOINT
+  live_authorization_artifact: data/manifests/p1_v3_comparison_runtime_cost_pilot_live_authorization.json
+  raw_root: results/raw/p1_v3_comparison_runtime_cost_pilot
+
+outputs:
+  manifest: data/manifests/p1_v3_comparison_runtime_cost_pilot_final_go_no_go.json
+  audit: data/manifests/p1_v3_comparison_runtime_cost_pilot_final_go_no_go_audit.json
+  report: reports/p1_v3_comparison_runtime_cost_pilot_final_go_no_go.md

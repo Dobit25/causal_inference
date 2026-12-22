@@ -1,0 +1,24 @@
+{
+  "attempts": 1,
+  "context_check": "completed_with_truncation_disabled",
+  "evaluation_gold_read": 0,
+  "evaluation_inputs_read": 0,
+  "input_tokens": 298,
+  "latency_ms": 8675,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "output_tokens": 90,
+  "reasoning_tokens": 40,
+  "request_hash": "4314ee8db3c49f0f2850c54c6d03de2b721eb36d81d03712121db3e946981a37",
+  "request_id": "req_ed958bfdef2744d0b50441c28ad992be",
+  "response_sha256": "3df7463cc88c9e2a80a5824eb059d5320d7b1272c837ae8d9c777cb2d27cc9e2",
+  "response_status": "completed",
+  "status": "PASS_PROVIDER_PREFLIGHT",
+  "study_calls": 0,
+  "tier1": {
+    "direction": "A_TO_B",
+    "pass": true,
+    "reason": null,
+    "semantic_verified": false
+  },
+  "total_tokens": 388
+}

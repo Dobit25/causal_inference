@@ -1,0 +1,97 @@
+schema_version: fourgraph.p1_v3_independent_confirmation_smoke_live_authorization_config.v1
+task: P1_V3_MINI_MEDIUM_INDEPENDENT_CONFIRMATION_SMOKE_LIVE_AUTHORIZATION_CHECKPOINT
+status: successor_live_authorization_checkpoint_requested
+
+parent:
+  preflight_freeze: data/manifests/p1_v3_mini_medium_independent_confirmation_statistical_parent_preflight_freeze.json
+  preflight_freeze_sha256: 8A6A69A8C478670BCD20611BD4BA6E156B50D9F9283EAFCB6470535A0D836FC2
+  preflight_audit: data/manifests/p1_v3_mini_medium_independent_confirmation_statistical_parent_preflight_audit.json
+  preflight_audit_sha256: 11B99696931DEAD118F6C416AF3762CC9BBB2C9586B54D896497638FF0B7FD65
+  input_manifest: data/manifests/p1_v3_mini_medium_independent_confirmation_semantic_inputs.jsonl
+  input_manifest_sha256: 0E28A354B98FA1F884055CECC7E08CB6173D4B406B69DCD871B7968B0E316B02
+  smoke_manifest: data/manifests/p1_v3_mini_medium_independent_confirmation_smoke_manifest.jsonl
+  smoke_manifest_sha256: 7CF0081ED89FA0DCF14EA6959499BC06EB00C7F011DF57AA98E36F127D3C9EB5
+  prior_denial: data/manifests/p1_v3_mini_medium_independent_confirmation_semantic_live_authorization.json
+  prior_denial_sha256: 853726BEDB08D1A5ECC34ED4F37F7533B1354707D526E9A37DB8593ADB1F37F3
+  fresh_attestation: data/manifests/p1_v3_mini_medium_independent_confirmation_fresh_spend_attestation.json
+  fresh_attestation_sha256: F026E7CF6BD91469F67ECCBEDDA224CA040950AF835C42715E473C9E0BB4227A
+  fresh_attestation_audit: data/manifests/p1_v3_mini_medium_independent_confirmation_fresh_spend_attestation_audit.json
+  fresh_attestation_audit_sha256: 88AB2B12D2821BFB442A9631663F69D4BC0F002C97086DA044B8B97E75569111
+
+semantic_contract:
+  prompt: prompts/p1_semantic_sentence_ids_v1.md
+  prompt_sha256: 26D2B4EB42F316F9DFB2CCB38D93A7E506E83FA0A43CBEF371B6B12ECA82A276
+  response_schema: schemas/semantic_sentence_id_response_v1.schema.json
+  response_schema_sha256: 9B448071DCAB8D81CF727B6FE481E98CD73BF810ED5FA16DC7830C24565EC591
+  production_validator: src/fourgraph/semantic_sentence_id_contract.py
+  production_validator_sha256: 6F2B3F84EBD5CBD95FAFFD11E9C78253BC39F0C3BD26BB4E9C52B679602F8BD9
+  reference_validator: src/fourgraph/semantic_sentence_id_contract_reference.py
+  reference_validator_sha256: 59C35B9507DE7A76A98848669C0AF0859F595D03FFC50284A6A6E243728727ED
+
+model:
+  provider: openai
+  endpoint: /v1/responses
+  snapshot: gpt-5.4-mini-2026-03-17
+  reasoning_effort: medium
+  max_output_tokens: 8192
+  temperature_parameter: omitted
+  service_tier: default
+  store: false
+  structured_outputs: true
+  comparator_enabled: false
+
+smoke_scope:
+  exact_logical_calls: 12
+  provider_attempt_ceiling: 16
+  resume_from_cache: true
+  maximum_transport_retries_per_call: 2
+  semantic_or_schema_retry: false
+  after_smoke_automatic_full_run: false
+  remaining_348_calls_authorized: false
+  safe_limits: {requests_per_minute: 4, tokens_per_minute: 45000}
+
+cache:
+  raw_path: results/raw/p1_v3_mini_medium_independent_confirmation_semantic/openai_calls.jsonl
+  append_only: true
+  key_fields: [model_snapshot, reasoning_effort, prompt_sha256, response_schema_sha256]
+  duplicate_terminal_call_policy: fail_closed
+  terminal_provider_failure_policy: retain_and_stop_smoke
+
+rate_card:
+  path: configs/p1_v3_mini_medium_official_rate_card.json
+  source_url: https://developers.openai.com/api/docs/pricing
+  retrieved_on: 2026-09-28
+  rates_usd_per_million_tokens: {uncached_input: 0.75, cached_input: 0.075, output_including_reasoning: 4.5}
+
+budget:
+  attestation_project: causal_builder
+  attested_at: '2026-09-28T10:34:48.2711435+07:00'
+  attestation_expires_at: '2026-09-29T10:34:48.2711435+07:00'
+  current_project_spend_usd: 5.87
+  hard_project_limit_usd: 18.00
+  attested_headroom_usd: 12.13
+  projected_12_smoke_cost_usd: 0.047274
+  smoke_internal_hard_stop_usd: 0.10
+  full_360_internal_hard_stop_usd: 2.00
+
+outputs:
+  authorization: data/manifests/p1_v3_mini_medium_independent_confirmation_smoke_live_authorization.json
+  audit: data/manifests/p1_v3_mini_medium_independent_confirmation_smoke_live_authorization_audit.json
+  report: reports/p1_v3_mini_medium_independent_confirmation_smoke_live_authorization.md
+
+evidence_boundary:
+  api_calls: 0
+  input_tokens: 0
+  output_tokens: 0
+  new_spend_usd: 0.0
+  execution_started: false
+  oracle_scoring_access: false
+  threshold_selection: false
+  existing_p1_holdout_access: false
+  nano_comparator_calls: false
+  automatic_full_run: false
+
+decision:
+  status: ELIGIBLE_WAITING_FOR_SMOKE_EXECUTION_ORDER
+  next_action: P1_V3_MINI_MEDIUM_INDEPENDENT_CONFIRMATION_SMOKE_EXECUTION
+  automatic_execution: false

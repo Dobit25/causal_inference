@@ -1,0 +1,33 @@
+schema_version: fourgraph.p1_v3_nano_medium_calibration_look120_response_freeze.v1
+task: P1_V3_NANO_MEDIUM_CALIBRATION_LOOK120_RESPONSE_FREEZE_AND_SEMANTIC_RESCORE
+status: offline_response_freeze_requested
+
+inputs:
+  raw_semantic_cache: results/raw/p1_v3_nano_medium_calibration_look120/semantic_calls.jsonl
+  request_metadata: results/runtime/p1_v3_nano_medium_calibration_look120/request_metadata.jsonl
+  token_ledger: results/runtime/p1_v3_nano_medium_calibration_look120/token_ledger_batch360.jsonl
+  live_execution_audit: data/manifests/p1_v3_nano_medium_calibration_look120_semantic_execution_audit.json
+  production_runner: configs/p1_v3_nano_medium_calibration_look120_production_runner.yaml
+  prompt: prompts/p1_semantic_sentence_ids_v1.md
+  schema: schemas/semantic_sentence_id_response_v1.schema.json
+  production_validator: src/fourgraph/semantic_sentence_id_contract.py
+  reference_validator: src/fourgraph/semantic_sentence_id_contract_reference.py
+
+contract:
+  logical_calls: 2640
+  prompt_variants: [P1, P2, P3, P4, P5, P6]
+  model_snapshot: gpt-5.4-nano-2026-03-17
+  reasoning_effort: medium
+  aggregation_requires_complete_six_valid_votes: true
+  automatic_candidate_agreements: [VERY_HIGH, HIGH]
+  oracle_access: false
+  threshold_selection: false
+  next_look_execution: false
+
+outputs:
+  input_freeze: data/manifests/p1_v3_nano_medium_calibration_look120_response_freeze_inputs.json
+  call_scores: data/manifests/p1_v3_nano_medium_calibration_look120_call_scores.jsonl
+  pair_records: data/manifests/p1_v3_nano_medium_calibration_look120_pair_records.jsonl
+  six_vote_groups: data/manifests/p1_v3_nano_medium_calibration_look120_six_vote_groups.jsonl
+  audit: data/manifests/p1_v3_nano_medium_calibration_look120_response_freeze_audit.json
+  report: reports/p1_v3_nano_medium_calibration_look120_response_freeze.md

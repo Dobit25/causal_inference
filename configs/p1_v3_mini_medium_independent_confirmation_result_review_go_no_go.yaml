@@ -1,0 +1,60 @@
+schema_version: fourgraph.p1_v3_independent_confirmation_result_review_go_no_go_config.v1
+task: P1_V3_MINI_MEDIUM_INDEPENDENT_CONFIRMATION_RESULT_REVIEW_AND_SUCCESSOR_STUDY_GO_NO_GO
+status: offline_result_review_requested
+
+parents:
+  confirmation_protocol: data/manifests/p1_v3_mini_medium_independent_confirmation_protocol_freeze.json
+  oracle_authorization: data/manifests/p1_v3_mini_medium_independent_confirmation_oracle_scoring_authorization.json
+  response_freeze_execution: data/manifests/p1_v3_mini_medium_independent_confirmation_full_348_execution_audit.json
+  oracle_scores: data/manifests/p1_v3_mini_medium_independent_confirmation_oracle_scores.jsonl
+  oracle_scoring_audit: data/manifests/p1_v3_mini_medium_independent_confirmation_oracle_scoring_audit.json
+  execution_finalization: data/manifests/p1_v3_mini_medium_independent_confirmation_oracle_scoring_execution_finalization.json
+  successor_protocol: data/manifests/p1_v3_single_vs_bootstrap_protocol_freeze.json
+  successor_conformance: data/manifests/p1_v3_A1_B_C_conformance_audit.json
+  successor_split: data/manifests/p1_v3_successor_exact_split.json
+  successor_split_audit: data/manifests/p1_v3_successor_exact_split_audit.json
+  successor_identities: data/manifests/p1_v3_successor_exact_identities.jsonl
+  cohort_design: data/manifests/p1_v3_cohort_design.json
+  prospective_power: data/manifests/p1_v3_prospective_power.json
+  runtime_pilot: data/manifests/p1_v3_comparison_runtime_cost_pilot_execution_audit.json
+
+confirmation_pass_requirements:
+  independent_scenes: 20
+  answered: 153
+  correct: 153
+  point_precision_minimum: 0.90
+  wilson_one_sided_95_lower_minimum: 0.90
+  minimum_coverage: 0.20
+  ambiguous_automatic_directions_maximum: 0
+  oracle_commitments_verified: 20
+  all_registered_gates_pass: true
+
+successor_review:
+  exact_identity_plan_required: {method_development: 40, semantic_calibration: 400, threshold_validation: 400}
+  exact_identity_total: 840
+  semantic_primary_required:
+    model: gpt-5.4-mini-2026-03-17
+    reasoning_effort: medium
+    prompt: prompts/p1_semantic_sentence_ids_v1.md
+    response_schema: schemas/semantic_sentence_id_response_v1.schema.json
+    six_vote_rule: automatic_HIGH_or_VERY_HIGH
+  existing_successor_protocol_semantic_model: gpt-5.4-nano-2026-03-17
+  semantic_contract_amendment_required: true
+  cost_reprojection_required: true
+  first_live_stage_after_future_authorizations: method_development_40_only
+  calibration_and_validation_may_not_be_opened_together: true
+  existing_final_holdout_remains_sealed: true
+
+decision:
+  pass_status: GO_SUCCESSOR_PROTOCOL_AMENDMENT_ONLY_NOT_EXECUTION
+  fail_status: NO_GO_SUCCESSOR_STUDY
+  next_action_if_pass: P1_V3_MINI_MEDIUM_SUCCESSOR_PROTOCOL_AMENDMENT_FREEZE
+  next_action_if_fail: P1_V3_MINI_MEDIUM_CONFIRMATION_FAILURE_REVIEW
+  automatic_materialization: false
+  automatic_boss_or_bootstrap: false
+  automatic_api_calls: false
+
+outputs:
+  decision: data/manifests/p1_v3_mini_medium_independent_confirmation_result_review_go_no_go.json
+  audit: data/manifests/p1_v3_mini_medium_independent_confirmation_result_review_go_no_go_audit.json
+  report: reports/p1_v3_mini_medium_independent_confirmation_result_review_go_no_go.md

@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["pair_id", "status", "cause", "effect", "evidence_sentence_ids"],
+  "properties": {
+    "pair_id": {"type": "string"},
+    "status": {"type": "string", "enum": ["DIRECTED", "NO_DIRECT_DIRECTION_EVIDENCE", "PROCESSING_UNCERTAIN"]},
+    "cause": {"type": ["string", "null"]},
+    "effect": {"type": ["string", "null"]},
+    "evidence_sentence_ids": {"type": "array", "items": {"type": "string"}}
+  }
+}

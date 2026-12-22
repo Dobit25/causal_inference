@@ -1,0 +1,78 @@
+schema_version: fourgraph.p1_v3_independent_confirmation_oracle_scoring_authorization_config.v1
+task: P1_V3_MINI_MEDIUM_INDEPENDENT_CONFIRMATION_RESPONSE_FREEZE_REVIEW_AND_ORACLE_SCORING_AUTHORIZATION_CHECKPOINT
+status: offline_response_freeze_review_requested
+
+parents:
+  protocol: data/manifests/p1_v3_mini_medium_independent_confirmation_protocol_freeze.json
+  statistical_preflight: data/manifests/p1_v3_mini_medium_independent_confirmation_statistical_parent_preflight_freeze.json
+  input_manifest: data/manifests/p1_v3_mini_medium_independent_confirmation_semantic_inputs.jsonl
+  execution_audit: data/manifests/p1_v3_mini_medium_independent_confirmation_full_348_execution_audit.json
+  call_scores: data/manifests/p1_v3_mini_medium_independent_confirmation_full_360_call_scores.jsonl
+  pair_records: data/manifests/p1_v3_mini_medium_independent_confirmation_full_360_pair_records.jsonl
+  six_vote_groups: data/manifests/p1_v3_mini_medium_independent_confirmation_full_360_six_vote_groups.jsonl
+  oracle_seal: data/manifests/p1_v3_mini_medium_independent_confirmation_oracle_seal.json
+
+eligibility_requirements:
+  exact_terminal_calls: 360
+  exact_pair_records: 2142
+  exact_six_vote_groups: 357
+  exact_automatic_candidates: 153
+  parse_and_schema_success: 1.00
+  pair_validity_minimum: 0.90
+  automatic_minimum_answered_groups: 20
+  automatic_minimum_coverage: 0.20
+  ambiguous_automatic_directions_maximum: 0
+  output_truncations_maximum: 0
+  production_reference_pair_agreement: 1.00
+  production_reference_group_agreement: 1.00
+  response_cache_byte_exact_replay: true
+  nano_comparator_enabled: false
+  all_enabled_models_frozen: true
+
+authorized_oracle_scope:
+  cohort: [P1IC000, P1IC001, P1IC002, P1IC003, P1IC004, P1IC005, P1IC006, P1IC007, P1IC008, P1IC009, P1IC010, P1IC011, P1IC012, P1IC013, P1IC014, P1IC015, P1IC016, P1IC017, P1IC018, P1IC019]
+  score_only_frozen_automatic_candidates: true
+  automatic_candidate_count: 153
+  total_group_denominator: 357
+  false_adjacency_candidate_counts_as_incorrect: true
+  reverse_direction_counts_as_incorrect: true
+  abstained_groups_not_direction_errors: true
+  no_threshold_selection: true
+  no_prompt_or_schema_change: true
+  no_api_calls: true
+  no_existing_p1_holdout_access: true
+
+registered_gates:
+  pair_validity_minimum: 0.90
+  automatic_point_precision_minimum: 0.90
+  automatic_precision_one_sided_95_wilson_lower_minimum: 0.90
+  automatic_minimum_answered_groups: 20
+  automatic_minimum_coverage: 0.20
+  ambiguous_automatic_directions_maximum: 0
+  output_truncations_maximum: 0
+  all_gates_must_pass: true
+
+analysis:
+  independent_unit: scene
+  clustered_within_scene: true
+  cluster_bootstrap_resamples: 10000
+  cluster_bootstrap_seed: 53002
+  confidence_level: 0.95
+  one_sided_wilson_confidence_level: 0.95
+  report_by_story_variant: [full, partial, ambiguous]
+  secondary_auto_plus_review_blocking: false
+
+decision:
+  pass_status: ELIGIBLE_WAITING_FOR_ORACLE_SCORING_EXECUTION_ORDER
+  fail_status: DENY_ORACLE_SCORING
+  automatic_execution: false
+  next_action_if_pass: P1_V3_MINI_MEDIUM_INDEPENDENT_CONFIRMATION_ORACLE_SCORING_EXECUTION
+  next_action_if_fail: P1_V3_MINI_MEDIUM_INDEPENDENT_CONFIRMATION_RESPONSE_FREEZE_REMEDIATION
+
+outputs:
+  authorization: data/manifests/p1_v3_mini_medium_independent_confirmation_oracle_scoring_authorization.json
+  audit: data/manifests/p1_v3_mini_medium_independent_confirmation_oracle_scoring_authorization_audit.json
+  report: reports/p1_v3_mini_medium_independent_confirmation_oracle_scoring_authorization.md
+  future_scores: data/manifests/p1_v3_mini_medium_independent_confirmation_oracle_scores.jsonl
+  future_audit: data/manifests/p1_v3_mini_medium_independent_confirmation_oracle_scoring_audit.json
+  future_report: reports/p1_v3_mini_medium_independent_confirmation_oracle_scoring.md

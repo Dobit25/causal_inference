@@ -1,0 +1,877 @@
+{
+  "part_a_full_10k_profile": {
+    "breakdown": {
+      "core._batched_counts": {
+        "calls": 2,
+        "time_s": 2.7999994927085936e-06
+      },
+      "core._batched_counts_iter": {
+        "calls": 20002,
+        "time_s": 2.7213701001601294
+      },
+      "core._batched_counts_setup": {
+        "calls": 2,
+        "time_s": 7.500002539018169e-06
+      },
+      "core._decision": {
+        "calls": 10,
+        "time_s": 3.2373628999957873
+      },
+      "core._guaranteed": {
+        "calls": 8,
+        "time_s": 0.015800400000443915
+      },
+      "core._prior": {
+        "calls": 20002,
+        "time_s": 310.66735749982035
+      },
+      "core.score_cell_a_call_1": {
+        "calls": 1,
+        "time_s": 447.10166540000137
+      },
+      "core.score_cell_a_call_2": {
+        "calls": 1,
+        "time_s": 451.8938854000007
+      },
+      "core.score_cell_a_total": {
+        "calls": 2,
+        "time_s": 898.9955508000021
+      },
+      "dgp.fixture_dgp": {
+        "calls": 2,
+        "time_s": 0.07483309999952326
+      },
+      "harness._score_phase_fixture_tallies": {
+        "calls": 1,
+        "time_s": 899.5834533000016
+      },
+      "harness.paired_fixture_study": {
+        "calls": 1,
+        "time_s": 0.14312119999885908
+      },
+      "harness.score_fixture_tally": {
+        "calls": 1,
+        "time_s": 899.583372000001
+      },
+      "math.expected_prefix_risks_from_evaluate_paurc": {
+        "calls": 80008,
+        "time_s": 390.5123484993419
+      },
+      "math.expected_prefix_risks_from_prior": {
+        "calls": 100010,
+        "time_s": 299.4487867999087
+      },
+      "math.expected_prefix_risks_total": {
+        "calls": 180018,
+        "time_s": 689.9611352992506
+      },
+      "math.matched_prefix_counts": {
+        "calls": 80008,
+        "time_s": 2.297352300342027
+      },
+      "replay._normalize": {
+        "calls": 2,
+        "time_s": 0.0740178999985801
+      },
+      "replay._score_fixture": {
+        "calls": 2,
+        "time_s": 899.1367946999999
+      },
+      "replay.score_simulation_fixture": {
+        "calls": 2,
+        "time_s": 899.2116678999992
+      },
+      "scope.classify_publication": {
+        "calls": 6282,
+        "time_s": 0.015190899870503927
+      }
+    },
+    "cell": "J6",
+    "cpu_s": 722.078125,
+    "derived_shares_of_wall": {
+      "batched_counts_iter_pct": 0.3024411567525669,
+      "decision_pct": 0.35978633712664,
+      "dgp_rq1_plus_rq2_pct": 0.008316623059063001,
+      "expected_prefix_risks_from_evaluate_paurc_pct": 43.39983245915463,
+      "expected_prefix_risks_from_prior_pct": 33.27942695577796,
+      "expected_prefix_risks_total_pct": 76.67925941493259,
+      "matched_prefix_counts_pct": 0.2553176751455927,
+      "paired_fixture_study_pct": 0.015905863476975594,
+      "prior_non_epr_overhead_pct": 1.246782824354573,
+      "score_cell_a_call1_rq1_pct": 49.688921349440434,
+      "score_cell_a_call2_rq2_pct": 50.22150769634243,
+      "score_cell_a_other_loop_and_sum_fraction_pct": 21.06508565020074,
+      "score_cell_a_other_loop_and_sum_fraction_s": 189.54395910034145,
+      "score_cell_a_total_pct": 99.91042904578286
+    },
+    "index": 0,
+    "j6_cutoffs": {
+      "eligible": 5,
+      "interior": 4,
+      "interpretation": "INTERPRETABLE",
+      "studies": 1,
+      "studies_with_interior": 1
+    },
+    "logic_violations": 0,
+    "mode": "part_a_full_10000_draws_boundary_profile",
+    "tally_digest_sha256": "08c96bca66ac96eb4ad5cf0ccdbad71be64c5961e63b2acc0bd79bfdcf400067",
+    "wall_s": 899.8015116000024
+  },
+  "part_b_200unique_cprofile": {
+    "builtins_sum_callers": [],
+    "cprofile_total_tt_s": 43.753261399999985,
+    "cpu_s": 32.5,
+    "expected_prefix_risks_callers": [
+      {
+        "caller": "src/fourgraph/p1_v5_scoring_core.py:151:evaluate",
+        "cumtime": 16.4583249,
+        "ncalls": 1608,
+        "prim_calls": 1608,
+        "tottime": 2.1337728
+      },
+      {
+        "caller": "src/fourgraph/p1_v5_scoring_core.py:40:_prior",
+        "cumtime": 13.108878200000001,
+        "ncalls": 2010,
+        "prim_calls": 2010,
+        "tottime": 1.6315801
+      }
+    ],
+    "mode": "part_b_cprofile_200_unique_real_draws_diagnostic_only",
+    "prim_calls": 46712538,
+    "top_35_cumtime": [
+      {
+        "cumtime": 43.1406769,
+        "func": "src/fourgraph/p1_v5_simulation_harness.py:299:_score_phase_fixture_tallies",
+        "ncalls": 1,
+        "pct_cumtime": 98.59991122856047,
+        "pct_tottime": 0.014255623010539741,
+        "prim_calls": 1,
+        "raw_name": "_score_phase_fixture_tallies",
+        "tottime": 0.0062373
+      },
+      {
+        "cumtime": 43.1343758,
+        "func": "src/fourgraph/p1_v5_simulation_harness.py:175:score_fixture_tally",
+        "ncalls": 1,
+        "pct_cumtime": 98.58550978784866,
+        "pct_tottime": 0.01941660970672235,
+        "prim_calls": 1,
+        "raw_name": "score_fixture_tally",
+        "tottime": 0.0084954
+      },
+      {
+        "cumtime": 42.434959400000004,
+        "func": "src/fourgraph/p1_v5_simulation_harness.py:206:score",
+        "ncalls": 2,
+        "pct_cumtime": 96.98696289643912,
+        "pct_tottime": 5.7138597672629745e-05,
+        "prim_calls": 2,
+        "raw_name": "score",
+        "tottime": 2.5e-05
+      },
+      {
+        "cumtime": 42.4348429,
+        "func": "src/fourgraph/p1_v5_scoring_replay.py:157:score_simulation_fixture",
+        "ncalls": 2,
+        "pct_cumtime": 96.98669663057396,
+        "pct_tottime": 0.003452085516989599,
+        "prim_calls": 2,
+        "raw_name": "score_simulation_fixture",
+        "tottime": 0.0015104
+      },
+      {
+        "cumtime": 42.317520800000004,
+        "func": "src/fourgraph/p1_v5_scoring_replay.py:77:_score_fixture",
+        "ncalls": 2,
+        "pct_cumtime": 96.71855181977364,
+        "pct_tottime": 0.12161653393911342,
+        "prim_calls": 2,
+        "raw_name": "_score_fixture",
+        "tottime": 0.0532112
+      },
+      {
+        "cumtime": 42.0457096,
+        "func": "src/fourgraph/p1_v5_scoring_core.py:129:score_cell_a",
+        "ncalls": 2,
+        "pct_cumtime": 96.09731538778505,
+        "pct_tottime": 0.08572663796898125,
+        "prim_calls": 2,
+        "raw_name": "score_cell_a",
+        "tottime": 0.037508200000000005
+      },
+      {
+        "cumtime": 37.4688262,
+        "func": "src/fourgraph/p1_v5_scoring_core.py:151:evaluate",
+        "ncalls": 402,
+        "pct_cumtime": 85.63664742029954,
+        "pct_tottime": 0.2472117427113674,
+        "prim_calls": 402,
+        "raw_name": "evaluate",
+        "tottime": 0.1081632
+      },
+      {
+        "cumtime": 29.5672031,
+        "func": "src/fourgraph/p1_v5_scoring_math.py:5:expected_prefix_risks",
+        "ncalls": 3618,
+        "pct_cumtime": 67.57714088943324,
+        "pct_tottime": 8.605879377942786,
+        "prim_calls": 3618,
+        "raw_name": "expected_prefix_risks",
+        "tottime": 3.7653529000000003
+      },
+      {
+        "cumtime": 16.4979353,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/fractions.py:356:forward",
+        "ncalls": 1972036,
+        "pct_cumtime": 37.70675550143105,
+        "pct_tottime": 4.2258125242293385,
+        "prim_calls": 1972036,
+        "raw_name": "forward",
+        "tottime": 1.8489308000000002
+      },
+      {
+        "cumtime": 13.789907900000001,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/fractions.py:451:_add",
+        "ncalls": 1971624,
+        "pct_cumtime": 31.517439977628744,
+        "pct_tottime": 16.77758540761033,
+        "prim_calls": 1971624,
+        "raw_name": "_add",
+        "tottime": 7.340740800000001
+      },
+      {
+        "cumtime": 13.4494529,
+        "func": "src/fourgraph/p1_v5_scoring_core.py:40:_prior",
+        "ncalls": 402,
+        "pct_cumtime": 30.739315126803337,
+        "pct_tottime": 0.41859759510407624,
+        "prim_calls": 402,
+        "raw_name": "_prior",
+        "tottime": 0.1831501
+      },
+      {
+        "cumtime": 11.642865700000002,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/fractions.py:368:reverse",
+        "ncalls": 1261632,
+        "pct_cumtime": 26.61028075955043,
+        "pct_tottime": 3.173695527072184,
+        "prim_calls": 1261632,
+        "raw_name": "reverse",
+        "tottime": 1.3885953
+      },
+      {
+        "cumtime": 11.383477200000002,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/fractions.py:62:__new__",
+        "ncalls": 4498902,
+        "pct_cumtime": 26.017436953854155,
+        "pct_tottime": 22.155905159563723,
+        "prim_calls": 4498902,
+        "raw_name": "__new__",
+        "tottime": 9.6939311
+      },
+      {
+        "cumtime": 8.1776029,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/fractions.py:499:_div",
+        "ncalls": 1258420,
+        "pct_cumtime": 18.690270481185213,
+        "pct_tottime": 10.397049852836803,
+        "prim_calls": 1258420,
+        "raw_name": "_div",
+        "tottime": 4.5490484
+      },
+      {
+        "cumtime": 7.282468100000001,
+        "func": "~:0:<built-in method builtins.sum>",
+        "ncalls": 11372,
+        "pct_cumtime": 16.644400593186415,
+        "pct_tottime": 0.9855690437741862,
+        "prim_calls": 11372,
+        "raw_name": "<built-in method builtins.sum>",
+        "tottime": 0.4312186
+      },
+      {
+        "cumtime": 3.5584794000000004,
+        "func": "~:0:<built-in method builtins.isinstance>",
+        "ncalls": 5382467,
+        "pct_cumtime": 8.133060910517637,
+        "pct_tottime": 4.614608912331278,
+        "prim_calls": 5382467,
+        "raw_name": "<built-in method builtins.isinstance>",
+        "tottime": 2.0190419
+      },
+      {
+        "cumtime": 3.1272485000000003,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/collections/__init__.py:565:__init__",
+        "ncalls": 23570,
+        "pct_cumtime": 7.147463754553396,
+        "pct_tottime": 0.17015737254274724,
+        "prim_calls": 3570,
+        "raw_name": "__init__",
+        "tottime": 0.0744494
+      },
+      {
+        "cumtime": 3.1184193000000002,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/collections/__init__.py:640:update",
+        "ncalls": 23570,
+        "pct_cumtime": 7.127284230290548,
+        "pct_tottime": 0.07279754464200927,
+        "prim_calls": 3570,
+        "raw_name": "update",
+        "tottime": 0.0318513
+      },
+      {
+        "cumtime": 3.1167785,
+        "func": "~:0:<built-in method _collections._count_elements>",
+        "ncalls": 20003,
+        "pct_cumtime": 7.123534109848098,
+        "pct_tottime": 1.301592571108311,
+        "prim_calls": 3,
+        "raw_name": "<built-in method _collections._count_elements>",
+        "tottime": 0.5694892
+      },
+      {
+        "cumtime": 2.994511,
+        "func": "src/fourgraph/p1_v5_scoring_core.py:144:digest_draw",
+        "ncalls": 20000,
+        "pct_cumtime": 6.844086370210567,
+        "pct_tottime": 0.3459579815460341,
+        "prim_calls": 20000,
+        "raw_name": "digest_draw",
+        "tottime": 0.1513679
+      },
+      {
+        "cumtime": 1.9271596000000002,
+        "func": "~:0:<built-in method math.gcd>",
+        "ncalls": 6454235,
+        "pct_cumtime": 4.404607881413844,
+        "pct_tottime": 4.404607881413844,
+        "prim_calls": 6454235,
+        "raw_name": "<built-in method math.gcd>",
+        "tottime": 1.9271596000000002
+      },
+      {
+        "cumtime": 1.6727507000000001,
+        "func": "~:0:<built-in method builtins.any>",
+        "ncalls": 60814,
+        "pct_cumtime": 3.823145170156392,
+        "pct_tottime": 0.6830119411395469,
+        "prim_calls": 60814,
+        "raw_name": "<built-in method builtins.any>",
+        "tottime": 0.29884
+      },
+      {
+        "cumtime": 1.5394938,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/abc.py:117:__instancecheck__",
+        "ncalls": 1696206,
+        "pct_cumtime": 3.518580674308317,
+        "pct_tottime": 1.4933581614101121,
+        "prim_calls": 1696206,
+        "raw_name": "__instancecheck__",
+        "tottime": 0.6533929
+      },
+      {
+        "cumtime": 1.3393683,
+        "func": "src/fourgraph/p1_v5_scoring_core.py:145:<genexpr>",
+        "ncalls": 1620000,
+        "pct_cumtime": 3.0611850571669628,
+        "pct_tottime": 2.235885208776689,
+        "prim_calls": 1620000,
+        "raw_name": "<genexpr>",
+        "tottime": 0.9782727000000001
+      },
+      {
+        "cumtime": 1.3189188,
+        "func": "~:0:<built-in method __new__ of type object at 0x00007FFCC108FF40>",
+        "ncalls": 4498902,
+        "pct_cumtime": 3.014446827042705,
+        "pct_tottime": 3.014446827042705,
+        "prim_calls": 4498902,
+        "raw_name": "<built-in method __new__ of type object at 0x00007FFCC108FF40>",
+        "tottime": 1.3189188
+      },
+      {
+        "cumtime": 1.1727244000000001,
+        "func": "src/fourgraph/p1_v5_scoring_replay.py:17:digest",
+        "ncalls": 3531,
+        "pct_cumtime": 2.680313106899045,
+        "pct_tottime": 0.03695975907295451,
+        "prim_calls": 3531,
+        "raw_name": "digest",
+        "tottime": 0.0161711
+      },
+      {
+        "cumtime": 1.1142166,
+        "func": "src/fourgraph/p1_v5_scoring_replay.py:13:canonical",
+        "ncalls": 3531,
+        "pct_cumtime": 2.546590961102617,
+        "pct_tottime": 0.03430144295483309,
+        "prim_calls": 3531,
+        "raw_name": "canonical",
+        "tottime": 0.015008
+      },
+      {
+        "cumtime": 1.1097729,
+        "func": "src/fourgraph/p1_v5_scoring_core.py:65:_decision",
+        "ncalls": 10,
+        "pct_cumtime": 2.5364346896435026,
+        "pct_tottime": 0.000741201889009353,
+        "prim_calls": 10,
+        "raw_name": "_decision",
+        "tottime": 0.0003243
+      },
+      {
+        "cumtime": 1.1050255,
+        "func": "~:0:<built-in method builtins.sorted>",
+        "ncalls": 23516,
+        "pct_cumtime": 2.5255842984998607,
+        "pct_tottime": 0.7912363305561495,
+        "prim_calls": 23516,
+        "raw_name": "<built-in method builtins.sorted>",
+        "tottime": 0.34619170000000005
+      },
+      {
+        "cumtime": 1.0890541,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/json/__init__.py:183:dumps",
+        "ncalls": 3531,
+        "pct_cumtime": 2.489080962545115,
+        "pct_tottime": 0.04335951056667974,
+        "prim_calls": 3531,
+        "raw_name": "dumps",
+        "tottime": 0.0189712
+      },
+      {
+        "cumtime": 1.0627863,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/json/encoder.py:182:encode",
+        "ncalls": 3531,
+        "pct_cumtime": 2.429044752307311,
+        "pct_tottime": 0.036932789654853034,
+        "prim_calls": 3531,
+        "raw_name": "encode",
+        "tottime": 0.0161593
+      },
+      {
+        "cumtime": 1.0336465000000001,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/json/encoder.py:204:iterencode",
+        "ncalls": 3531,
+        "pct_cumtime": 2.3624444599688754,
+        "pct_tottime": 2.3624444599688754,
+        "prim_calls": 3531,
+        "raw_name": "iterencode",
+        "tottime": 1.0336465000000001
+      },
+      {
+        "cumtime": 0.8861009000000001,
+        "func": "~:0:<built-in method _abc._abc_instancecheck>",
+        "ncalls": 1696206,
+        "pct_cumtime": 2.025222512898205,
+        "pct_tottime": 2.025222512898205,
+        "prim_calls": 1696206,
+        "raw_name": "<built-in method _abc._abc_instancecheck>",
+        "tottime": 0.8861009000000001
+      },
+      {
+        "cumtime": 0.7437695000000001,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/fractions.py:713:__lt__",
+        "ncalls": 189108,
+        "pct_cumtime": 1.6999178488669198,
+        "pct_tottime": 0.20030758209946845,
+        "prim_calls": 189108,
+        "raw_name": "__lt__",
+        "tottime": 0.0876411
+      },
+      {
+        "cumtime": 0.6561783,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/fractions.py:691:_richcmp",
+        "ncalls": 189118,
+        "pct_cumtime": 1.4997243154084057,
+        "pct_tottime": 0.8707051493080242,
+        "prim_calls": 189118,
+        "raw_name": "_richcmp",
+        "tottime": 0.3809619
+      }
+    ],
+    "top_35_tottime": [
+      {
+        "cumtime": 11.383477200000002,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/fractions.py:62:__new__",
+        "ncalls": 4498902,
+        "pct_cumtime": 26.017436953854155,
+        "pct_tottime": 22.155905159563723,
+        "prim_calls": 4498902,
+        "raw_name": "__new__",
+        "tottime": 9.6939311
+      },
+      {
+        "cumtime": 13.789907900000001,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/fractions.py:451:_add",
+        "ncalls": 1971624,
+        "pct_cumtime": 31.517439977628744,
+        "pct_tottime": 16.77758540761033,
+        "prim_calls": 1971624,
+        "raw_name": "_add",
+        "tottime": 7.340740800000001
+      },
+      {
+        "cumtime": 8.1776029,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/fractions.py:499:_div",
+        "ncalls": 1258420,
+        "pct_cumtime": 18.690270481185213,
+        "pct_tottime": 10.397049852836803,
+        "prim_calls": 1258420,
+        "raw_name": "_div",
+        "tottime": 4.5490484
+      },
+      {
+        "cumtime": 29.5672031,
+        "func": "src/fourgraph/p1_v5_scoring_math.py:5:expected_prefix_risks",
+        "ncalls": 3618,
+        "pct_cumtime": 67.57714088943324,
+        "pct_tottime": 8.605879377942786,
+        "prim_calls": 3618,
+        "raw_name": "expected_prefix_risks",
+        "tottime": 3.7653529000000003
+      },
+      {
+        "cumtime": 3.5584794000000004,
+        "func": "~:0:<built-in method builtins.isinstance>",
+        "ncalls": 5382467,
+        "pct_cumtime": 8.133060910517637,
+        "pct_tottime": 4.614608912331278,
+        "prim_calls": 5382467,
+        "raw_name": "<built-in method builtins.isinstance>",
+        "tottime": 2.0190419
+      },
+      {
+        "cumtime": 1.9271596000000002,
+        "func": "~:0:<built-in method math.gcd>",
+        "ncalls": 6454235,
+        "pct_cumtime": 4.404607881413844,
+        "pct_tottime": 4.404607881413844,
+        "prim_calls": 6454235,
+        "raw_name": "<built-in method math.gcd>",
+        "tottime": 1.9271596000000002
+      },
+      {
+        "cumtime": 16.4979353,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/fractions.py:356:forward",
+        "ncalls": 1972036,
+        "pct_cumtime": 37.70675550143105,
+        "pct_tottime": 4.2258125242293385,
+        "prim_calls": 1972036,
+        "raw_name": "forward",
+        "tottime": 1.8489308000000002
+      },
+      {
+        "cumtime": 11.642865700000002,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/fractions.py:368:reverse",
+        "ncalls": 1261632,
+        "pct_cumtime": 26.61028075955043,
+        "pct_tottime": 3.173695527072184,
+        "prim_calls": 1261632,
+        "raw_name": "reverse",
+        "tottime": 1.3885953
+      },
+      {
+        "cumtime": 1.3189188,
+        "func": "~:0:<built-in method __new__ of type object at 0x00007FFCC108FF40>",
+        "ncalls": 4498902,
+        "pct_cumtime": 3.014446827042705,
+        "pct_tottime": 3.014446827042705,
+        "prim_calls": 4498902,
+        "raw_name": "<built-in method __new__ of type object at 0x00007FFCC108FF40>",
+        "tottime": 1.3189188
+      },
+      {
+        "cumtime": 1.0336465000000001,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/json/encoder.py:204:iterencode",
+        "ncalls": 3531,
+        "pct_cumtime": 2.3624444599688754,
+        "pct_tottime": 2.3624444599688754,
+        "prim_calls": 3531,
+        "raw_name": "iterencode",
+        "tottime": 1.0336465000000001
+      },
+      {
+        "cumtime": 1.3393683,
+        "func": "src/fourgraph/p1_v5_scoring_core.py:145:<genexpr>",
+        "ncalls": 1620000,
+        "pct_cumtime": 3.0611850571669628,
+        "pct_tottime": 2.235885208776689,
+        "prim_calls": 1620000,
+        "raw_name": "<genexpr>",
+        "tottime": 0.9782727000000001
+      },
+      {
+        "cumtime": 0.8861009000000001,
+        "func": "~:0:<built-in method _abc._abc_instancecheck>",
+        "ncalls": 1696206,
+        "pct_cumtime": 2.025222512898205,
+        "pct_tottime": 2.025222512898205,
+        "prim_calls": 1696206,
+        "raw_name": "<built-in method _abc._abc_instancecheck>",
+        "tottime": 0.8861009000000001
+      },
+      {
+        "cumtime": 0.6537167,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/fractions.py:260:denominator",
+        "ncalls": 4160910,
+        "pct_cumtime": 1.494098220527168,
+        "pct_tottime": 1.494098220527168,
+        "prim_calls": 4160910,
+        "raw_name": "denominator",
+        "tottime": 0.6537167
+      },
+      {
+        "cumtime": 1.5394938,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/abc.py:117:__instancecheck__",
+        "ncalls": 1696206,
+        "pct_cumtime": 3.518580674308317,
+        "pct_tottime": 1.4933581614101121,
+        "prim_calls": 1696206,
+        "raw_name": "__instancecheck__",
+        "tottime": 0.6533929
+      },
+      {
+        "cumtime": 0.6454448,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/fractions.py:256:numerator",
+        "ncalls": 4161832,
+        "pct_cumtime": 1.475192429883639,
+        "pct_tottime": 1.475192429883639,
+        "prim_calls": 4161832,
+        "raw_name": "numerator",
+        "tottime": 0.6454448
+      },
+      {
+        "cumtime": 3.1167785,
+        "func": "~:0:<built-in method _collections._count_elements>",
+        "ncalls": 20003,
+        "pct_cumtime": 7.123534109848098,
+        "pct_tottime": 1.301592571108311,
+        "prim_calls": 3,
+        "raw_name": "<built-in method _collections._count_elements>",
+        "tottime": 0.5694892
+      },
+      {
+        "cumtime": 7.282468100000001,
+        "func": "~:0:<built-in method builtins.sum>",
+        "ncalls": 11372,
+        "pct_cumtime": 16.644400593186415,
+        "pct_tottime": 0.9855690437741862,
+        "prim_calls": 11372,
+        "raw_name": "<built-in method builtins.sum>",
+        "tottime": 0.4312186
+      },
+      {
+        "cumtime": 0.40602210000000005,
+        "func": "~:0:<method 'append' of 'list' objects>",
+        "ncalls": 1274071,
+        "pct_cumtime": 0.9279813367238499,
+        "pct_tottime": 0.9279813367238499,
+        "prim_calls": 1274071,
+        "raw_name": "<method 'append' of 'list' objects>",
+        "tottime": 0.40602210000000005
+      },
+      {
+        "cumtime": 0.3851367,
+        "func": "src/fourgraph/p1_v5_scoring_core.py:147:<genexpr>",
+        "ncalls": 1620000,
+        "pct_cumtime": 0.8802468380105719,
+        "pct_tottime": 0.8802468380105719,
+        "prim_calls": 1620000,
+        "raw_name": "<genexpr>",
+        "tottime": 0.3851367
+      },
+      {
+        "cumtime": 0.6561783,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/fractions.py:691:_richcmp",
+        "ncalls": 189118,
+        "pct_cumtime": 1.4997243154084057,
+        "pct_tottime": 0.8707051493080242,
+        "prim_calls": 189118,
+        "raw_name": "_richcmp",
+        "tottime": 0.3809619
+      },
+      {
+        "cumtime": 1.1050255,
+        "func": "~:0:<built-in method builtins.sorted>",
+        "ncalls": 23516,
+        "pct_cumtime": 2.5255842984998607,
+        "pct_tottime": 0.7912363305561495,
+        "prim_calls": 23516,
+        "raw_name": "<built-in method builtins.sorted>",
+        "tottime": 0.34619170000000005
+      },
+      {
+        "cumtime": 1.6727507000000001,
+        "func": "~:0:<built-in method builtins.any>",
+        "ncalls": 60814,
+        "pct_cumtime": 3.823145170156392,
+        "pct_tottime": 0.6830119411395469,
+        "prim_calls": 60814,
+        "raw_name": "<built-in method builtins.any>",
+        "tottime": 0.29884
+      },
+      {
+        "cumtime": 0.1883392,
+        "func": "~:0:<built-in method builtins.len>",
+        "ncalls": 1649138,
+        "pct_cumtime": 0.430457510991398,
+        "pct_tottime": 0.430457510991398,
+        "prim_calls": 1649138,
+        "raw_name": "<built-in method builtins.len>",
+        "tottime": 0.1883392
+      },
+      {
+        "cumtime": 13.4494529,
+        "func": "src/fourgraph/p1_v5_scoring_core.py:40:_prior",
+        "ncalls": 402,
+        "pct_cumtime": 30.739315126803337,
+        "pct_tottime": 0.41859759510407624,
+        "prim_calls": 402,
+        "raw_name": "_prior",
+        "tottime": 0.1831501
+      },
+      {
+        "cumtime": 2.994511,
+        "func": "src/fourgraph/p1_v5_scoring_core.py:144:digest_draw",
+        "ncalls": 20000,
+        "pct_cumtime": 6.844086370210567,
+        "pct_tottime": 0.3459579815460341,
+        "prim_calls": 20000,
+        "raw_name": "digest_draw",
+        "tottime": 0.1513679
+      },
+      {
+        "cumtime": 0.3773538,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/fractions.py:670:__eq__",
+        "ncalls": 125430,
+        "pct_cumtime": 0.8624586783375195,
+        "pct_tottime": 0.2984760354344695,
+        "prim_calls": 125430,
+        "raw_name": "__eq__",
+        "tottime": 0.13059300000000001
+      },
+      {
+        "cumtime": 37.4688262,
+        "func": "src/fourgraph/p1_v5_scoring_core.py:151:evaluate",
+        "ncalls": 402,
+        "pct_cumtime": 85.63664742029954,
+        "pct_tottime": 0.2472117427113674,
+        "prim_calls": 402,
+        "raw_name": "evaluate",
+        "tottime": 0.1081632
+      },
+      {
+        "cumtime": 0.7437695000000001,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/fractions.py:713:__lt__",
+        "ncalls": 189108,
+        "pct_cumtime": 1.6999178488669198,
+        "pct_tottime": 0.20030758209946845,
+        "prim_calls": 189108,
+        "raw_name": "__lt__",
+        "tottime": 0.0876411
+      },
+      {
+        "cumtime": 0.30905520000000003,
+        "func": "src/fourgraph/p1_v5_simulation_fixture_dgp.py:18:fixture_dgp",
+        "ncalls": 2,
+        "pct_cumtime": 0.7063592292573648,
+        "pct_tottime": 0.18777388786839105,
+        "prim_calls": 2,
+        "raw_name": "fixture_dgp",
+        "tottime": 0.0821572
+      },
+      {
+        "cumtime": 0.07748400000000001,
+        "func": "~:0:<method 'tolist' of 'numpy.ndarray' objects>",
+        "ncalls": 403,
+        "pct_cumtime": 0.17709308408264174,
+        "pct_tottime": 0.17709308408264174,
+        "prim_calls": 403,
+        "raw_name": "<method 'tolist' of 'numpy.ndarray' objects>",
+        "tottime": 0.07748400000000001
+      },
+      {
+        "cumtime": 3.1272485000000003,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/collections/__init__.py:565:__init__",
+        "ncalls": 23570,
+        "pct_cumtime": 7.147463754553396,
+        "pct_tottime": 0.17015737254274724,
+        "prim_calls": 3570,
+        "raw_name": "__init__",
+        "tottime": 0.0744494
+      },
+      {
+        "cumtime": 0.0638124,
+        "func": "~:0:<built-in method builtins.min>",
+        "ncalls": 45880,
+        "pct_cumtime": 0.14584604200499676,
+        "pct_tottime": 0.14584604200499676,
+        "prim_calls": 45880,
+        "raw_name": "<built-in method builtins.min>",
+        "tottime": 0.0638124
+      },
+      {
+        "cumtime": 42.317520800000004,
+        "func": "src/fourgraph/p1_v5_scoring_replay.py:77:_score_fixture",
+        "ncalls": 2,
+        "pct_cumtime": 96.71855181977364,
+        "pct_tottime": 0.12161653393911342,
+        "prim_calls": 2,
+        "raw_name": "_score_fixture",
+        "tottime": 0.0532112
+      },
+      {
+        "cumtime": 0.1057156,
+        "func": "D:/Coding/Anaconda/envs/cau/lib/fractions.py:637:__hash__",
+        "ncalls": 25474,
+        "pct_cumtime": 0.24161764544482628,
+        "pct_tottime": 0.11094898630802418,
+        "prim_calls": 25474,
+        "raw_name": "__hash__",
+        "tottime": 0.048543800000000005
+      },
+      {
+        "cumtime": 0.0467648,
+        "func": "src/fourgraph/p1_v5_scoring_core.py:44:<genexpr>",
+        "ncalls": 104170,
+        "pct_cumtime": 0.10688300369763984,
+        "pct_tottime": 0.10688300369763984,
+        "prim_calls": 104170,
+        "raw_name": "<genexpr>",
+        "tottime": 0.0467648
+      }
+    ],
+    "total_calls": 46772538,
+    "total_draw_rows": 10000,
+    "unique_draws_input": 200,
+    "wall_s": 43.7539947999976,
+    "warning": "200 unique draws tiled 50x; NEVER use as study runtime or budget evidence; use only for internal primitive cost attribution."
+  },
+  "preflight": {
+    "env": {
+      "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+      "PYTHONNOUSERSITE": "1",
+      "PYTHONPATH": "D:\\Coding\\Project\\causal_inference\\src"
+    },
+    "manifest_ok": 34,
+    "manifest_total": 34,
+    "packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.13.1"
+    },
+    "python_executable": "D:\\Coding\\Anaconda\\envs\\cau\\python.exe",
+    "python_sha256": "5812759bdd07062547301f59c2aaffeb4b4f50618601238380fcf3c9928ee6bb"
+  },
+  "verified_study": {
+    "cell": "J6",
+    "draws_shape": [
+      10000,
+      80
+    ],
+    "index": 0,
+    "tally_digest_sha256": "08c96bca66ac96eb4ad5cf0ccdbad71be64c5961e63b2acc0bd79bfdcf400067",
+    "unique_draw_patterns": 10000
+  }
+}

@@ -1,0 +1,77 @@
+schema_version: fourgraph.p1_v3_runtime_cost_pilot_execution.v1
+task: P1_V3_RUNTIME_COST_PILOT_EXECUTION
+status: live_execution_authorized
+
+parent:
+  final_go_no_go: configs/p1_v3_runtime_cost_pilot_final_go_no_go.yaml
+  preflight_audit: data/manifests/p1_v3_runtime_cost_pilot_preflight_audit.json
+  preflight_audit_sha256: 020016E88DC2A1DB1DB6E53EE1D89C28019CCA7E03BF2DE5E595C9148E9E5C41
+
+user_attestation:
+  reattested_date: '2026-09-23'
+  project_name: causal_builder
+  current_spend_usd: 5.52
+  project_spend_limit_usd: 15.00
+  calculated_headroom_usd: 9.48
+  hard_limit_enforced: false
+  reset_date: '2026-09-30'
+  prepaid_credits_used: false
+  values_unchanged_since_previous_attestation: true
+  secrets_captured: false
+
+official_rate:
+  record: configs/p1_v3_runtime_cost_pilot_official_rate_card.json
+  record_sha256: E6D966C02AAA8D920FE37F6BEF919644F70A64B97DF43C252F4534CD01078AE9
+  reverified_date: '2026-09-23'
+  model_snapshot: gpt-5.4-nano-2026-03-17
+  input_usd_per_million: 0.20
+  cached_input_usd_per_million: 0.02
+  output_usd_per_million: 1.25
+
+live_authorization:
+  schema_version: fourgraph.p1_v3_runtime_cost_pilot_live_authorization.v1
+  preflight_audit_sha256: 020016E88DC2A1DB1DB6E53EE1D89C28019CCA7E03BF2DE5E595C9148E9E5C41
+  explicit_user_authorization: true
+  pilot_execution: true
+  pilot_scene_generation: true
+  pilot_boss_execution: true
+  semantic_api_calls: true
+  successor_cohort_generation: false
+  study_scene_bootstrap_execution: false
+  final_holdout_access: false
+
+scope:
+  pilot_ids: [SYNPILOT000, SYNPILOT001, SYNPILOT002, SYNPILOT003, SYNPILOT004, SYNPILOT005, SYNPILOT006, SYNPILOT007, SYNPILOT008]
+  semantic_sample_ids: [SYNPILOT003, SYNPILOT004, SYNPILOT005, SYNPILOT006, SYNPILOT007, SYNPILOT008]
+  observation_rows_per_scene: 2000
+  generator_scenes: 9
+  generator_replays: 9
+  boss_warmups: 3
+  boss_repetitions_per_scene: 30
+  boss_measured_fits: 270
+  semantic_logical_calls: 108
+  maximum_api_attempts: 120
+  pilot_cost_cap_usd: 1.50
+
+runtime:
+  runner: scripts/run_p1_v3_runtime_cost_pilot_execution.py
+  runner_sha256: 1E9637979C80B3F8AB634D95EA704EEB26508953DC075952BB0A62A93D0143DE
+  credential_env: OPENAI_API_KEY
+  python: D:/Coding/Anaconda/envs/cau/python.exe
+  environment_snapshot: configs/p1_v3_runtime_cost_pilot_environment.json
+  environment_snapshot_sha256: ACE05D0C046F1D4ADF6F00005ECA8A98D3F06E4B9E94C62431BD192D816DB697
+  story_config: configs/t19_p1_semantic_stories.yaml
+  story_config_sha256: D718E142974BABE425FAB19CBD273DC8484A8845A99E9ADEAD651F86733009E7
+  prompt: prompts/p1_semantic_empirical_reliability_v1.md
+  prompt_sha256: 7813D04646F4F0CAE5874AC89120D3BAB15E3118C25417DD05940C32B9E8F403
+  response_schema: schemas/semantic_whole_graph_response_v1.schema.json
+  response_schema_sha256: DCE511340DF467740D8DEBE9C7847A110B0E5C3642BDED1F544098AB88E84228
+  raw_root: results/raw/p1_v3_runtime_cost_pilot
+  minimum_seconds_between_requests: 3.34
+
+outputs:
+  generator_metrics: data/manifests/p1_v3_runtime_cost_pilot_generator_metrics.jsonl
+  boss_metrics: data/manifests/p1_v3_runtime_cost_pilot_boss_metrics.jsonl
+  semantic_metrics: data/manifests/p1_v3_runtime_cost_pilot_semantic_metrics.jsonl
+  execution_audit: data/manifests/p1_v3_runtime_cost_pilot_execution_audit.json
+  report: reports/p1_v3_runtime_cost_pilot_execution.md

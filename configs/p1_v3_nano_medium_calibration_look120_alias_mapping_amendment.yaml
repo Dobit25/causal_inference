@@ -1,0 +1,101 @@
+schema_version: fourgraph.p1_v3_nano_medium_calibration_look120_alias_mapping_amendment.v1
+task: P1_V3_NANO_MEDIUM_CALIBRATION_LOOK120_ALIAS_MAPPING_RECOVERY_AND_ORACLE_RESCORE
+status: user_authorized_offline_replay_and_development_oracle_rescore
+
+purpose:
+  - recover the deterministic public-alias to canonical-node mapping used by T19 story generation
+  - replay the frozen raw semantic cache with corrected internal pair identities
+  - rescore only the registered 120 development-calibration Oracle records
+  - preserve, rather than overwrite, the superseded incorrect-mapping metric artifacts
+
+parents:
+  t19_story_config:
+    path: configs/t19_p1_semantic_stories.yaml
+    sha256: D718E142974BABE425FAB19CBD273DC8484A8845A99E9ADEAD651F86733009E7
+  t19_story_generator:
+    path: src/fourgraph/p1_stories.py
+    sha256: 73915B96BBD7E690FB95E6C7D8CDAB7B88C815655255FEC54E31597BED6A1F81
+  response_freeze_config:
+    path: configs/p1_v3_nano_medium_calibration_look120_response_freeze.yaml
+    sha256: AB4AC52D64462D38F4F2C3784FA4A74D9EDD7B0F1030A3B39E4B78A393FB3C1E
+  response_freeze_audit:
+    path: data/manifests/p1_v3_nano_medium_calibration_look120_response_freeze_audit.json
+    sha256: E8309291A37486881CCDE0ABC394BF1FFA06437411D46760F2F39E30D44C3547
+  original_pair_records:
+    path: data/manifests/p1_v3_nano_medium_calibration_look120_pair_records.jsonl
+    sha256: 3F8A5FD79016CEEAAD1DAA29E3D882D63902CB2D8E2EB9405101C379D5632641
+  original_six_vote_groups:
+    path: data/manifests/p1_v3_nano_medium_calibration_look120_six_vote_groups.jsonl
+    sha256: 7168504591AF3F9894F98639DDE28CDE063CFC9DF42D9EEE90ADAA612A47207E
+  frozen_raw_semantic_cache:
+    path: results/raw/p1_v3_nano_medium_calibration_look120/semantic_calls.jsonl
+    sha256: 024A2F0AEB814C43FA927D48057C842E25C69ECC7A7BDEA40C4B291545A007A2
+  public_input_manifest:
+    path: data/manifests/p1_v3_nano_medium_calibration_public_semantic_input_manifest.json
+    sha256: 44A01E823D45CBC3AB07D85926C847BD2E2520291C2CBFAFA90010B1BB913C26
+  superseded_oracle_results:
+    path: data/manifests/p1_v3_nano_medium_calibration_look120_oracle_scoring_results.json
+    sha256: DB906059521F96182986BF0334D8401727CA1D475BBB44A3501A78AD3F4FF392
+  superseded_oracle_audit:
+    path: data/manifests/p1_v3_nano_medium_calibration_look120_oracle_scoring_audit.json
+    sha256: D98C2751FA783D714E44040994CBDB6002F0D46DB28A3C4975246414C2544F79
+
+scope:
+  scene_namespace: P1V3SC
+  exact_scene_count: 120
+  registered_look: 120
+  public_story_variants: [full, partial, ambiguous]
+  scored_variants: [full, partial, ambiguous, nonedge]
+  raw_logical_calls: 2640
+  expected_pair_records: 34560
+  expected_six_vote_groups: 5760
+  oracle_access: development_calibration_look120_only
+  holdout_access: forbidden
+  semantic_api_calls: forbidden
+  statistical_reruns: forbidden
+  threshold_or_candidate_selection: forbidden
+  look_160: forbidden
+
+mapping_recovery:
+  source: deterministic_T19_build_story_bundle
+  public_alias_order_in_story_header: alphabetical
+  canonical_mapping_source: StoryBundle.alias_map
+  replay_rule: regenerated_public_story_payload_must_equal_frozen_public_story_payload
+  raw_semantic_outputs_reused: true
+  pair_identity_rule: preserve_pair_id_and_raw_prompt_aliases_then_canonicalize_internal_anchor_order
+
+oracle_scoring:
+  certification_policies:
+    full_automatic: {story_variant: full, agreements: [VERY_HIGH, HIGH]}
+    partial_automatic: {story_variant: partial, agreements: [VERY_HIGH, HIGH]}
+  risk:
+    error_ceiling: 0.05
+    alternatives: [0.005, 0.01, 0.02, 0.03, 0.04]
+    alpha_per_policy: 0.0125
+    minimum_contributing_scenes: 100
+  coverage:
+    floor: 0.20
+    alternatives: [0.25, 0.30, 0.35, 0.43, 0.55, 0.70]
+    alpha_per_policy: 0.0125
+  high_guardrail:
+    error_ceiling: 0.10
+    alternatives: [0.005, 0.01, 0.02, 0.04, 0.06, 0.08]
+    alpha: 0.025
+    minimum_contributing_scenes: 60
+  ambiguous:
+    error_ceiling: 0.05
+    alternatives: [0.005, 0.01, 0.02, 0.03, 0.04]
+    alpha: 0.025
+
+paths:
+  scene_root: data/generated/p1_v3_nano_medium_calibration_look120
+  story_root: data/generated/p1_v3_nano_medium_calibration_look120_stories
+  alias_mapping_manifest: data/manifests/p1_v3_nano_medium_calibration_look120_recovered_alias_maps.jsonl
+  corrected_pair_records: data/manifests/p1_v3_nano_medium_calibration_look120_pair_records_alias_mapping_amendment.jsonl
+  corrected_six_vote_groups: data/manifests/p1_v3_nano_medium_calibration_look120_six_vote_groups_alias_mapping_amendment.jsonl
+  metric_dataset: data/manifests/p1_v3_nano_medium_calibration_look120_oracle_metric_dataset_alias_mapping_amendment.jsonl
+  results: data/manifests/p1_v3_nano_medium_calibration_look120_oracle_scoring_results_alias_mapping_amendment.json
+  risk_coverage: data/manifests/p1_v3_nano_medium_calibration_look120_oracle_risk_coverage_alias_mapping_amendment.json
+  incident: data/manifests/p1_v3_nano_medium_calibration_look120_oracle_scoring_alias_mapping_incident.json
+  audit: data/manifests/p1_v3_nano_medium_calibration_look120_alias_mapping_amendment_audit.json
+  report: reports/p1_v3_nano_medium_calibration_look120_alias_mapping_amendment.md

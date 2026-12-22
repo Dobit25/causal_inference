@@ -459,6 +459,545 @@
       "name": "p1_v3_runtime_cost_pilot_final_go_no_go",
       "role": "all_gate_go_ready_decision_with_live_execution_still_separately_gated",
       "manifest": "data/manifests/p1_v3_runtime_cost_pilot_final_go_no_go_audit.json"
+    },
+    {
+      "name": "p1_v3_runtime_cost_pilot_execution",
+      "role": "pilot_only_runtime_cost_measurement_stopped_fail_closed_on_terminal_semantic_validation_failure",
+      "manifest": "data/manifests/p1_v3_runtime_cost_pilot_execution_audit.json"
+    },
+    {
+      "name": "p1_v3_pilot_v2_stable_pair_conformance",
+      "role": "offline_stable_AB_pair_prompt_schema_production_reference_validator_and_synthetic_conformance",
+      "manifest": "data/manifests/p1_v3_pilot_v2_stable_pair_conformance_audit.json"
+    },
+    {
+      "name": "p1_v3_pilot_v2_preflight",
+      "role": "offline_exact_108_inputs_12_smoke_calls_runner_retry_cache_hash_and_budget_freeze",
+      "manifest": "data/manifests/p1_v3_pilot_v2_preflight_audit.json"
+    },
+    {
+      "name": "p1_v3_pilot_v2_live_authorization",
+      "role": "smoke_only_live_eligibility_with_fresh_budget_attestation_explicit_rate_reverification_waiver_and_zero_execution",
+      "manifest": "data/manifests/p1_v3_pilot_v2_live_authorization_audit.json"
+    },
+    {
+      "name": "p1_v3_pilot_v2_smoke_execution",
+      "role": "exact_12_call_stable_pair_live_smoke_with_strict_contract_token_runtime_and_cost_audit",
+      "manifest": "data/manifests/p1_v3_pilot_v2_smoke_execution_audit.json"
+    },
+    {
+      "name": "p1_v3_pilot_v2_full_108_authorization",
+      "role": "cache_pinned_full_semantic_pilot_eligibility_for_at_most_96_new_logical_calls_with_shared_cost_cap",
+      "manifest": "data/manifests/p1_v3_pilot_v2_full_108_authorization_audit.json"
+    },
+    {
+      "name": "p1_v3_pilot_v2_full_108_execution",
+      "role": "fail_closed_full_semantic_pilot_stopped_on_nonretryable_direction_evidence_contradiction",
+      "manifest": "data/manifests/p1_v3_pilot_v2_full_108_execution_audit.json"
+    },
+    {
+      "name": "p1_v3_pilot_v3_successor_protocol",
+      "role": "offline_per_call_invalid_abstention_protocol_reusing_v2_evidence_without_recall_repair_or_denominator_exclusion",
+      "manifest": "data/manifests/p1_v3_pilot_v3_successor_protocol_audit.json"
+    },
+    {
+      "name": "p1_v3_pilot_v3_live_authorization",
+      "role": "fail_closed_eligibility_for_exactly_88_unstarted_semantic_inputs_under_per_call_invalid_abstention",
+      "manifest": "data/manifests/p1_v3_pilot_v3_live_authorization_audit.json"
+    },
+    {
+      "name": "p1_v3_pilot_v3_execution",
+      "role": "complete_108_response_runtime_cost_self_contradiction_and_coverage_measurement_under_invalid_abstention",
+      "manifest": "data/manifests/p1_v3_pilot_v3_execution_audit.json"
+    },
+    {
+      "name": "p1_v3_pilot_pair_level_rescore",
+      "role": "offline_individual_judgment_validity_six_vote_agreement_and_oracle_direction_accuracy_rescore",
+      "manifest": "data/manifests/p1_v3_pilot_pair_level_rescore_audit.json"
+    },
+    {
+      "name": "p1_v3_cause_effect_conformance",
+      "role": "offline_cause_effect_extraction_abstention_mapping_production_reference_conformance",
+      "manifest": "data/manifests/p1_v3_cause_effect_conformance_audit.json"
+    },
+    {
+      "name": "p1_v3_pilot_v4_cause_effect_paired_diagnostic",
+      "role": "same_108_input_paired_output_contract_diagnostic_with_pair_level_oracle_comparison",
+      "manifest": "data/manifests/p1_v3_pilot_v4_paired_comparison_audit.json"
+    },
+    {
+      "name": "p1_v3_single_vs_bootstrap_protocol_freeze",
+      "role": "offline_preregistered_A0_A1_single_boss_bootstrap_boss_comparison_risk_tiers_resource_ceiling_and_evidence_boundary",
+      "manifest": "data/manifests/p1_v3_single_vs_bootstrap_protocol_audit.json"
+    },
+    {
+      "name": "p1_v3_A1_B_C_offline_conformance",
+      "role": "synthetic_A1_historical_B_single_boss_C_bootstrap_boss_orchestration_reference_agreement_and_comparison_isolation",
+      "manifest": "data/manifests/p1_v3_A1_B_C_conformance_audit.json"
+    },
+    {
+      "name": "p1_v3_successor_exact_split_freeze",
+      "role": "identity_only_40_400_400_exact_split_strata_seed_and_story_instance_freeze_with_scene_materialization_guard",
+      "manifest": "data/manifests/p1_v3_successor_exact_split_audit.json"
+    },
+    {
+      "name": "p1_v3_comparison_runtime_cost_pilot_checkpoint",
+      "role": "fail_closed_exact_A1_B_C_pilot_identity_workload_rate_cost_and_stale_balance_registration",
+      "manifest": "data/manifests/p1_v3_comparison_runtime_cost_pilot_checkpoint_audit.json"
+    },
+    {
+      "name": "p1_v3_comparison_runtime_cost_pilot_live_preflight",
+      "role": "hash_frozen_comparison_runner_environment_cache_retry_rate_limit_and_fresh_balance_preflight_without_execution",
+      "manifest": "data/manifests/p1_v3_comparison_runtime_cost_pilot_live_preflight_audit.json"
+    },
+    {
+      "name": "p1_v3_comparison_runtime_cost_pilot_final_go_no_go",
+      "role": "separate_all_gate_go_ready_decision_with_execution_and_live_authorization_still_forbidden",
+      "manifest": "data/manifests/p1_v3_comparison_runtime_cost_pilot_final_go_no_go_audit.json"
+    },
+    {
+      "name": "p1_v3_comparison_runtime_cost_pilot_live_authorization",
+      "role": "expiry_guarded_exact_engineering_pilot_eligibility_waiting_for_separate_execution_order",
+      "manifest": "data/manifests/p1_v3_comparison_runtime_cost_pilot_live_authorization_audit.json"
+    },
+    {
+      "name": "p1_v3_comparison_runtime_cost_pilot_execution",
+      "role": "completed_engineering_runtime_cost_response_and_pair_validity_measurement_without_scientific_scaleup",
+      "manifest": "data/manifests/p1_v3_comparison_runtime_cost_pilot_execution_audit.json"
+    },
+    {
+      "name": "p1_v3_pair_level_successor_protocol",
+      "role": "offline_frozen_pair_local_status_validation_six_vote_completeness_agreement_metrics_and_hybrid_abstention_contract",
+      "manifest": "data/manifests/p1_v3_pair_level_successor_protocol_audit.json"
     }
   ]
+  ,"p1_v3_pair_level_validator_v4_conformance": {
+    "config": "configs/p1_v3_pair_level_validator_v4_conformance.yaml",
+    "response_schema": "schemas/semantic_whole_graph_response_v4.schema.json",
+    "cases": "data/manifests/p1_v3_pair_level_validator_v4_conformance.jsonl",
+    "mixed_responses": "data/manifests/p1_v3_pair_level_validator_v4_mixed_responses.jsonl",
+    "vote_groups": "data/manifests/p1_v3_pair_level_validator_v4_vote_groups.jsonl",
+    "audit": "data/manifests/p1_v3_pair_level_validator_v4_conformance_audit.json",
+    "report": "reports/p1_v3_pair_level_validator_v4_conformance.md",
+    "status": "PASS_OFFLINE_CONFORMANCE",
+    "api_calls": 0,
+    "current_responses_read": 0
+  }
+  ,"p1_v3_pair_level_rescore_180_authorization": {
+    "config": "configs/p1_v3_pair_level_rescore_180_authorization.yaml",
+    "schema": "schemas/p1_v3_pair_level_rescore_180_authorization_v1.schema.json",
+    "authorization": "data/manifests/p1_v3_pair_level_rescore_180_authorization.json",
+    "audit": "data/manifests/p1_v3_pair_level_rescore_180_authorization_audit.json",
+    "report": "reports/p1_v3_pair_level_rescore_180_authorization.md",
+    "status": "AUTHORIZED_WAITING_FOR_SEPARATE_OFFLINE_EXECUTION",
+    "responses_scored": 0,
+    "api_calls": 0
+  }
+  ,"p1_v3_pair_level_v4_rescore_957": {
+    "config": "configs/p1_v3_pair_level_rescore_180_execution.yaml",
+    "runner": "scripts/run_p1_v3_pair_level_rescore_180_offline.py",
+    "records": "data/manifests/p1_v3_pair_level_v4_rescore_957.jsonl",
+    "audit": "data/manifests/p1_v3_pair_level_v4_rescore_957_audit.json",
+    "report": "reports/p1_v3_pair_level_v4_rescore_957.md",
+    "status": "PASS_OFFLINE_RESCORE_DEVELOPMENT_DIAGNOSTIC",
+    "records_count": 957,
+    "api_calls": 0
+  }
+  ,"p1_v3_six_vote_diagnostic_aggregation_authorization": {
+    "config": "configs/p1_v3_six_vote_diagnostic_aggregation_authorization.yaml",
+    "schema": "schemas/p1_v3_six_vote_diagnostic_aggregation_authorization_v1.schema.json",
+    "authorization": "data/manifests/p1_v3_six_vote_diagnostic_aggregation_authorization.json",
+    "audit": "data/manifests/p1_v3_six_vote_diagnostic_aggregation_authorization_audit.json",
+    "report": "reports/p1_v3_six_vote_diagnostic_aggregation_authorization.md",
+    "status": "AUTHORIZED_WAITING_FOR_SEPARATE_OFFLINE_AGGREGATION",
+    "groups_aggregated": 0,
+    "api_calls": 0
+  }
+  ,"p1_v3_six_vote_diagnostic_aggregation": {
+    "config": "configs/p1_v3_six_vote_diagnostic_aggregation_execution.yaml",
+    "runner": "scripts/run_p1_v3_six_vote_diagnostic_aggregation_offline.py",
+    "groups": "data/manifests/p1_v3_six_vote_diagnostic_groups.jsonl",
+    "audit": "data/manifests/p1_v3_six_vote_diagnostic_aggregation_audit.json",
+    "report": "reports/p1_v3_six_vote_diagnostic_aggregation.md",
+    "status": "PASS_OFFLINE_DIAGNOSTIC_AGGREGATION",
+    "group_count": 144,
+    "oracle_records_read": 0,
+    "api_calls": 0
+  }
+  ,"p1_v3_story_only_vs_single_boss_cpdag_diagnostic": {
+    "config": "configs/p1_v3_cpdag_conditioned_diagnostic_v2.yaml",
+    "runner": "scripts/run_p1_v3_cpdag_conditioned_diagnostic_v2.py",
+    "input_manifest": "data/manifests/p1_v3_cpdag_conditioned_v2_input_manifest.jsonl",
+    "pair_records": "data/manifests/p1_v3_cpdag_conditioned_v2_pair_records.jsonl",
+    "groups": "data/manifests/p1_v3_cpdag_conditioned_v2_groups.jsonl",
+    "paired_groups": "data/manifests/p1_v3_story_only_vs_cpdag_v2_paired_groups.jsonl",
+    "audit": "data/manifests/p1_v3_story_only_vs_cpdag_v2_execution_audit.json",
+    "report": "reports/p1_v3_story_only_vs_cpdag_v2_review.md",
+    "predecessor_incident": "data/manifests/p1_v3_cpdag_conditioned_v1_execution_incident.json",
+    "status": "PASS_CONTROLLED_DIAGNOSTIC_COMPLETE",
+    "logical_calls": 108,
+    "pair_records_count": 558,
+    "six_vote_groups": 93,
+    "oracle_records_read": 0
+  }
+  ,"p1_v3_s2a_compact_pair_context_diagnostic": {
+    "config": "configs/p1_v3_compact_pair_context_diagnostic.yaml",
+    "runner": "scripts/run_p1_v3_compact_pair_context_diagnostic.py",
+    "prompt": "prompts/p1_semantic_pair_context_compact_v1.md",
+    "input_manifest": "data/manifests/p1_v3_compact_pair_context_input_manifest.jsonl",
+    "pair_records": "data/manifests/p1_v3_compact_pair_context_pair_records.jsonl",
+    "groups": "data/manifests/p1_v3_compact_pair_context_groups.jsonl",
+    "paired_groups": "data/manifests/p1_v3_story_only_vs_compact_pair_context_paired_groups.jsonl",
+    "audit": "data/manifests/p1_v3_story_only_vs_compact_pair_context_execution_audit.json",
+    "comparability_addendum": "data/manifests/p1_v3_compact_pair_context_comparability_addendum.json",
+    "report": "reports/p1_v3_compact_pair_context_review.md",
+    "status": "PASS_CONTROLLED_DIAGNOSTIC_COMPLETE",
+    "logical_calls": 108,
+    "pair_records_count": 558,
+    "six_vote_groups": 93,
+    "oracle_records_read": 0
+  }
+  ,"p1_v3_s0_exact_story_only_diagnostic": {
+    "config": "configs/p1_v3_story_only_exact_diagnostic.yaml",
+    "runner": "scripts/run_p1_v3_story_only_exact_diagnostic.py",
+    "input_manifest": "data/manifests/p1_v3_story_only_exact_input_manifest.jsonl",
+    "pair_records": "data/manifests/p1_v3_story_only_exact_pair_records.jsonl",
+    "groups": "data/manifests/p1_v3_story_only_exact_groups.jsonl",
+    "paired_groups": "data/manifests/p1_v3_cached_subset_vs_story_only_exact_paired_groups.jsonl",
+    "audit": "data/manifests/p1_v3_story_only_exact_execution_audit.json",
+    "report": "reports/p1_v3_story_only_exact_review.md",
+    "status": "PASS_CONTROLLED_DIAGNOSTIC_COMPLETE",
+    "logical_calls": 108,
+    "pair_records_count": 558,
+    "six_vote_groups": 93,
+    "oracle_records_read": 0
+  }
+  ,"p1_v3_s2b_story_only_batch3_diagnostic": {
+    "config": "configs/p1_v3_story_only_batch3_diagnostic.yaml",
+    "runner": "scripts/run_p1_v3_story_only_batch3_diagnostic.py",
+    "input_manifest": "data/manifests/p1_v3_story_only_batch3_input_manifest.jsonl",
+    "pair_records": "data/manifests/p1_v3_story_only_batch3_pair_records.jsonl",
+    "groups": "data/manifests/p1_v3_story_only_batch3_groups.jsonl",
+    "paired_groups": "data/manifests/p1_v3_story_only_exact_vs_batch3_paired_groups.jsonl",
+    "audit": "data/manifests/p1_v3_story_only_batch3_execution_audit.json",
+    "report": "reports/p1_v3_story_only_batch3_review.md",
+    "status": "PASS_CONTROLLED_DIAGNOSTIC_COMPLETE",
+    "logical_calls": 216,
+    "pair_records_count": 558,
+    "six_vote_groups": 93,
+    "oracle_records_read": 0
+  }
+  ,"p1_v3_sentence_id_shared_union_diagnostic": {
+    "config": "configs/p1_v3_sentence_id_union_diagnostic.yaml",
+    "prompt": "prompts/p1_semantic_sentence_ids_v1.md",
+    "schema": "schemas/semantic_sentence_id_response_v1.schema.json",
+    "input_manifest": "data/manifests/p1_v3_sentence_id_union_inputs.jsonl",
+    "pair_records": "data/manifests/p1_v3_sentence_id_union_pair_records.jsonl",
+    "groups": "data/manifests/p1_v3_sentence_id_union_groups.jsonl",
+    "audit": "data/manifests/p1_v3_sentence_id_union_execution_audit.json",
+    "report": "reports/p1_v3_sentence_id_union_diagnostic.md",
+    "status": "PASS_CONTROLLED_DIAGNOSTIC_TARGETS_NOT_MET",
+    "logical_calls": 108,
+    "pair_records_count": 702,
+    "six_vote_groups": 117,
+    "automatic_candidates": 23,
+    "oracle_records_read_after_execution": true,
+    "holdout_accessed": false
+  }
+  ,"p1_v3_semantic_matrix_pilot_checkpoint": {
+    "config": "configs/p1_v3_semantic_matrix_pilot_checkpoint.yaml",
+    "builder": "scripts/freeze_p1_v3_semantic_matrix_pilot_checkpoint.py",
+    "freeze_manifest": "data/manifests/p1_v3_semantic_matrix_pilot_checkpoint.json",
+    "audit": "data/manifests/p1_v3_semantic_matrix_pilot_checkpoint_audit.json",
+    "report": "reports/p1_v3_semantic_matrix_pilot_checkpoint.md",
+    "status": "FROZEN_COMPLETE",
+    "matrix_cells": 4,
+    "logical_calls_historical": 432,
+    "new_api_calls": 0
+  }
+  ,"p1_v3_mini_medium_independent_confirmation_protocol": {
+    "config": "configs/p1_v3_mini_medium_independent_confirmation_protocol.yaml",
+    "builder": "scripts/freeze_p1_v3_mini_medium_independent_confirmation_protocol.py",
+    "scenes": "data/manifests/p1_v3_mini_medium_independent_confirmation_scenes.jsonl",
+    "stories": "data/manifests/p1_v3_mini_medium_independent_confirmation_stories.jsonl",
+    "oracle_seal": "data/manifests/p1_v3_mini_medium_independent_confirmation_oracle_seal.json",
+    "protocol_freeze": "data/manifests/p1_v3_mini_medium_independent_confirmation_protocol_freeze.json",
+    "audit": "data/manifests/p1_v3_mini_medium_independent_confirmation_protocol_audit.json",
+    "report": "reports/p1_v3_mini_medium_independent_confirmation_protocol.md",
+    "status": "PASS_OFFLINE_PROTOCOL_FREEZE",
+    "fresh_scenes": 20,
+    "exact_stories": 60,
+    "api_calls": 0,
+    "live_execution_authorized": false
+  }
+  ,"p1_v3_mini_medium_independent_confirmation_statistical_parent_preflight": {
+    "config": "configs/p1_v3_mini_medium_independent_confirmation_statistical_parent_preflight.yaml",
+    "runner": "scripts/freeze_p1_v3_mini_medium_independent_confirmation_statistical_parent_preflight.py",
+    "aggregates": "data/manifests/p1_v3_mini_medium_independent_confirmation_bootstrap_aggregates.jsonl",
+    "candidate_parents": "data/manifests/p1_v3_mini_medium_independent_confirmation_candidate_parents.jsonl",
+    "pair_pool": "data/manifests/p1_v3_mini_medium_independent_confirmation_pair_pool.jsonl",
+    "semantic_inputs": "data/manifests/p1_v3_mini_medium_independent_confirmation_semantic_inputs.jsonl",
+    "smoke_manifest": "data/manifests/p1_v3_mini_medium_independent_confirmation_smoke_manifest.jsonl",
+    "freeze": "data/manifests/p1_v3_mini_medium_independent_confirmation_statistical_parent_preflight_freeze.json",
+    "audit": "data/manifests/p1_v3_mini_medium_independent_confirmation_statistical_parent_preflight_audit.json",
+    "report": "reports/p1_v3_mini_medium_independent_confirmation_statistical_parent_preflight.md",
+    "status": "PASS_OFFLINE_PREFLIGHT_FREEZE",
+    "single_boss_fits": 20,
+    "bootstrap_boss_fits": 4000,
+    "valid_candidate_parents": 200,
+    "shared_pair_groups": 119,
+    "semantic_inputs_per_model": 360,
+    "api_calls": 0,
+    "live_execution_authorized": false
+  }
+  ,"p1_v3_mini_medium_independent_confirmation_semantic_live_authorization": {
+    "config": "configs/p1_v3_mini_medium_independent_confirmation_semantic_live_authorization.yaml",
+    "rate_card": "configs/p1_v3_mini_medium_official_rate_card.json",
+    "runner": "scripts/run_p1_v3_mini_medium_independent_confirmation_semantic.py",
+    "builder": "scripts/freeze_p1_v3_mini_medium_independent_confirmation_semantic_live_authorization.py",
+    "authorization": "data/manifests/p1_v3_mini_medium_independent_confirmation_semantic_live_authorization.json",
+    "audit": "data/manifests/p1_v3_mini_medium_independent_confirmation_semantic_live_authorization_audit.json",
+    "report": "reports/p1_v3_mini_medium_independent_confirmation_semantic_live_authorization.md",
+    "status": "DENY_PENDING_FRESH_SPEND_AND_LIMIT_ATTESTATION",
+    "registered_smoke_calls": 12,
+    "authorized_calls": 0,
+    "api_calls": 0,
+    "live_execution_authorized": false
+  }
+  ,"p1_v3_mini_medium_independent_confirmation_fresh_spend_attestation": {
+    "config": "configs/p1_v3_mini_medium_independent_confirmation_fresh_spend_attestation_amendment.yaml",
+    "builder": "scripts/freeze_p1_v3_mini_medium_independent_confirmation_fresh_spend_attestation.py",
+    "attestation": "data/manifests/p1_v3_mini_medium_independent_confirmation_fresh_spend_attestation.json",
+    "audit": "data/manifests/p1_v3_mini_medium_independent_confirmation_fresh_spend_attestation_audit.json",
+    "report": "reports/p1_v3_mini_medium_independent_confirmation_fresh_spend_attestation.md",
+    "status": "PASS_OFFLINE_ATTESTATION_FREEZE",
+    "current_spend_usd": 5.87,
+    "hard_limit_usd": 18.0,
+    "headroom_usd": 12.13,
+    "api_calls": 0
+  }
+  ,"p1_v3_mini_medium_independent_confirmation_smoke_live_authorization": {
+    "config": "configs/p1_v3_mini_medium_independent_confirmation_smoke_live_authorization.yaml",
+    "runner": "scripts/run_p1_v3_mini_medium_independent_confirmation_smoke.py",
+    "builder": "scripts/freeze_p1_v3_mini_medium_independent_confirmation_smoke_live_authorization.py",
+    "authorization": "data/manifests/p1_v3_mini_medium_independent_confirmation_smoke_live_authorization.json",
+    "audit": "data/manifests/p1_v3_mini_medium_independent_confirmation_smoke_live_authorization_audit.json",
+    "report": "reports/p1_v3_mini_medium_independent_confirmation_smoke_live_authorization.md",
+    "status": "ELIGIBLE_WAITING_FOR_SMOKE_EXECUTION_ORDER",
+    "authorized_smoke_calls": 12,
+    "provider_attempt_ceiling": 16,
+    "api_calls": 0,
+    "automatic_execution": false
+  }
+  ,"p1_v3_mini_medium_independent_confirmation_smoke_execution": {
+    "finalizer": "scripts/finalize_p1_v3_mini_medium_independent_confirmation_smoke_execution.py",
+    "scores": "data/manifests/p1_v3_mini_medium_independent_confirmation_smoke_execution_scores.jsonl",
+    "audit": "data/manifests/p1_v3_mini_medium_independent_confirmation_smoke_execution_audit.json",
+    "report": "reports/p1_v3_mini_medium_independent_confirmation_smoke_execution.md",
+    "status": "PASS_ENGINEERING_SMOKE",
+    "logical_calls": 12,
+    "provider_attempts": 12,
+    "valid_pairs": 62,
+    "pair_records": 63,
+    "accounted_cost_usd": 0.037656,
+    "remaining_348_calls_authorized": false
+  }
+  ,"p1_v3_mini_medium_independent_confirmation_smoke_review_go_no_go": {
+    "config": "configs/p1_v3_mini_medium_independent_confirmation_smoke_review_go_no_go.yaml",
+    "builder": "scripts/freeze_p1_v3_mini_medium_independent_confirmation_smoke_review_go_no_go.py",
+    "decision": "data/manifests/p1_v3_mini_medium_independent_confirmation_smoke_review_go_no_go.json",
+    "audit": "data/manifests/p1_v3_mini_medium_independent_confirmation_smoke_review_go_no_go_audit.json",
+    "report": "reports/p1_v3_mini_medium_independent_confirmation_smoke_review_go_no_go.md",
+    "status": "GO_READY_NOT_AUTHORIZED",
+    "remaining_calls": 348,
+    "conservative_remaining_projection_usd": 1.370946,
+    "remaining_internal_cap_usd": 1.962344,
+    "api_calls": 0,
+    "live_authorization_created": false
+  }
+  ,"p1_v3_mini_medium_independent_confirmation_full_348_live_authorization": {
+    "config": "configs/p1_v3_mini_medium_independent_confirmation_full_348_live_authorization.yaml",
+    "runner": "scripts/run_p1_v3_mini_medium_independent_confirmation_full_348.py",
+    "builder": "scripts/freeze_p1_v3_mini_medium_independent_confirmation_full_348_live_authorization.py",
+    "remaining_manifest": "data/manifests/p1_v3_mini_medium_independent_confirmation_full_348_manifest.jsonl",
+    "authorization": "data/manifests/p1_v3_mini_medium_independent_confirmation_full_348_live_authorization.json",
+    "audit": "data/manifests/p1_v3_mini_medium_independent_confirmation_full_348_live_authorization_audit.json",
+    "report": "reports/p1_v3_mini_medium_independent_confirmation_full_348_live_authorization.md",
+    "status": "ELIGIBLE_WAITING_FOR_FULL_348_EXECUTION_ORDER",
+    "authorized_calls": 348,
+    "new_provider_attempt_ceiling": 464,
+    "cumulative_internal_cost_stop_usd": 2.0,
+    "api_calls": 0,
+    "execution_started": false
+  }
+  ,"p1_v3_mini_medium_independent_confirmation_full_348_execution": {
+    "finalizer": "scripts/finalize_p1_v3_mini_medium_independent_confirmation_full_348_execution.py",
+    "call_scores": "data/manifests/p1_v3_mini_medium_independent_confirmation_full_360_call_scores.jsonl",
+    "pair_records": "data/manifests/p1_v3_mini_medium_independent_confirmation_full_360_pair_records.jsonl",
+    "six_vote_groups": "data/manifests/p1_v3_mini_medium_independent_confirmation_full_360_six_vote_groups.jsonl",
+    "audit": "data/manifests/p1_v3_mini_medium_independent_confirmation_full_348_execution_audit.json",
+    "report": "reports/p1_v3_mini_medium_independent_confirmation_full_348_execution.md",
+    "status": "PASS_FULL_360_RESPONSE_FREEZE",
+    "logical_calls": 360,
+    "new_calls": 348,
+    "provider_attempts": 360,
+    "valid_pairs": 2004,
+    "pair_records_count": 2142,
+    "six_vote_groups_count": 357,
+    "automatic_candidates": 153,
+    "accounted_cost_usd": 1.3779135,
+    "oracle_scoring_access": false
+  }
+  ,"p1_v3_mini_medium_independent_confirmation_oracle_scoring_authorization": {
+    "config": "configs/p1_v3_mini_medium_independent_confirmation_oracle_scoring_authorization.yaml",
+    "builder": "scripts/freeze_p1_v3_mini_medium_independent_confirmation_oracle_scoring_authorization.py",
+    "scorer": "scripts/run_p1_v3_mini_medium_independent_confirmation_oracle_scoring.py",
+    "authorization": "data/manifests/p1_v3_mini_medium_independent_confirmation_oracle_scoring_authorization.json",
+    "audit": "data/manifests/p1_v3_mini_medium_independent_confirmation_oracle_scoring_authorization_audit.json",
+    "report": "reports/p1_v3_mini_medium_independent_confirmation_oracle_scoring_authorization.md",
+    "status": "ELIGIBLE_WAITING_FOR_ORACLE_SCORING_EXECUTION_ORDER",
+    "authorized_candidates": 153,
+    "total_group_denominator": 357,
+    "oracle_scoring_executed": false,
+    "api_calls": 0,
+    "automatic_execution": false
+  }
+  ,"p1_v3_mini_medium_independent_confirmation_oracle_scoring_execution": {
+    "scorer": "scripts/run_p1_v3_mini_medium_independent_confirmation_oracle_scoring.py",
+    "finalizer": "scripts/finalize_p1_v3_mini_medium_independent_confirmation_oracle_scoring_execution.py",
+    "scores": "data/manifests/p1_v3_mini_medium_independent_confirmation_oracle_scores.jsonl",
+    "audit": "data/manifests/p1_v3_mini_medium_independent_confirmation_oracle_scoring_audit.json",
+    "finalization": "data/manifests/p1_v3_mini_medium_independent_confirmation_oracle_scoring_execution_finalization.json",
+    "report": "reports/p1_v3_mini_medium_independent_confirmation_oracle_scoring_execution.md",
+    "status": "PASS_CONFIRMATION_GATES",
+    "answered": 153,
+    "correct": 153,
+    "selective_precision": 1.0,
+    "wilson_one_sided_95_lower": 0.9826239747533906,
+    "coverage": 0.42857142857142855,
+    "api_calls": 0,
+    "existing_p1_holdout_access": false
+  }
+  ,"p1_v3_mini_medium_independent_confirmation_result_review_go_no_go": {
+    "config": "configs/p1_v3_mini_medium_independent_confirmation_result_review_go_no_go.yaml",
+    "builder": "scripts/freeze_p1_v3_mini_medium_independent_confirmation_result_review_go_no_go.py",
+    "decision": "data/manifests/p1_v3_mini_medium_independent_confirmation_result_review_go_no_go.json",
+    "audit": "data/manifests/p1_v3_mini_medium_independent_confirmation_result_review_go_no_go_audit.json",
+    "report": "reports/p1_v3_mini_medium_independent_confirmation_result_review_go_no_go.md",
+    "status": "GO_SUCCESSOR_PROTOCOL_AMENDMENT_ONLY_NOT_EXECUTION",
+    "semantic_component_confirmed": true,
+    "successor_protocol_amendment_authorized": true,
+    "successor_study_live_execution_authorized": false,
+    "successor_identity_plan": {"method_development": 40, "semantic_calibration": 400, "threshold_validation": 400},
+    "new_scenes_materialized": 0,
+    "semantic_api_calls": 0
+  }
+  ,"p1_v3_mini_medium_successor_protocol_amendment": {
+    "config": "configs/p1_v3_mini_medium_successor_amendment.yaml",
+    "builder": "scripts/freeze_p1_v3_mini_medium_successor_protocol_amendment.py",
+    "manifest": "data/manifests/p1_v3_mini_medium_successor_protocol_amendment.json",
+    "audit": "data/manifests/p1_v3_mini_medium_successor_protocol_amendment_audit.json",
+    "report": "reports/p1_v3_mini_medium_successor_protocol_amendment.md",
+    "status": "PASS_OFFLINE_AMENDMENT_FREEZE",
+    "next_action": "P1_V3_MINI_MEDIUM_A1_B_C_OFFLINE_CONFORMANCE_AMENDMENT",
+    "exact_identity_plan": {"method_development": 40, "semantic_calibration": 400, "threshold_validation": 400},
+    "scenes_materialized": 0,
+    "boss_fits": 0,
+    "bootstrap_boss_fits": 0,
+    "semantic_api_calls": 0,
+    "existing_p1_holdout_access": false
+  }
+  ,"p1_v3_successor_sequential_power_cohort_amendment": {
+    "config": "configs/p1_v3_successor_sequential_power_cohort_amendment.yaml",
+    "implementation": "src/fourgraph/sequential_evidence.py",
+    "builder": "scripts/design_p1_v3_successor_sequential_power_amendment.py",
+    "power": "data/manifests/p1_v3_successor_sequential_power_amendment.json",
+    "cohort": "data/manifests/p1_v3_successor_sequential_cohort_amendment.json",
+    "audit": "data/manifests/p1_v3_successor_sequential_power_amendment_audit.json",
+    "report": "reports/p1_v3_successor_sequential_power_cohort_amendment.md",
+    "status": "PASS_WITH_REVISED_MAXIMA",
+    "requested_compact_maxima_passed": false,
+    "recommended_maxima": {"development": 30, "calibration": 440, "validation": 480},
+    "identity_plan_created": false,
+    "scenes_materialized": 0,
+    "bootstrap_boss_fits": 0,
+    "semantic_api_calls": 0,
+    "existing_p1_holdout_access": false
+  }
+  ,"p1_v3_mini_medium_successor_sequential_protocol": {
+    "config": "configs/p1_v3_mini_medium_successor_sequential_protocol.yaml",
+    "builder": "scripts/freeze_p1_v3_mini_medium_successor_sequential_protocol.py",
+    "protocol": "data/manifests/p1_v3_mini_medium_successor_sequential_protocol.json",
+    "audit": "data/manifests/p1_v3_mini_medium_successor_sequential_protocol_audit.json",
+    "report": "reports/p1_v3_mini_medium_successor_sequential_protocol.md",
+    "status": "PASS_OFFLINE_PROTOCOL_REFREEZE",
+    "next_action": "P1_V3_SUCCESSOR_SEQUENTIAL_EXACT_IDENTITY_PLAN_FREEZE",
+    "maxima": {"development": 30, "calibration": 440, "validation": 480},
+    "identity_plan_created": false,
+    "scenes_materialized": 0,
+    "bootstrap_boss_fits": 0,
+    "semantic_api_calls": 0,
+    "existing_p1_holdout_access": false
+  }
+  ,"p1_v3_successor_sequential_exact_identity_plan": {
+    "config": "configs/p1_v3_successor_sequential_exact_identity_plan.yaml",
+    "builder": "scripts/freeze_p1_v3_successor_sequential_exact_identity_plan.py",
+    "identities": "data/manifests/p1_v3_successor_sequential_exact_identities.jsonl",
+    "plan": "data/manifests/p1_v3_successor_sequential_exact_identity_plan.json",
+    "audit": "data/manifests/p1_v3_successor_sequential_exact_identity_plan_audit.json",
+    "report": "reports/p1_v3_successor_sequential_exact_identity_plan.md",
+    "status": "PASS_OFFLINE_EXACT_IDENTITY_FREEZE",
+    "counts": {"development": 30, "calibration": 440, "validation": 480, "total": 950},
+    "scenes_materialized": 0,
+    "bootstrap_boss_fits": 0,
+    "semantic_api_calls": 0,
+    "existing_p1_holdout_access": false
+  }
+  ,"p1_v3_successor_sequential_generator_split_conformance": {
+    "config": "configs/p1_v3_successor_sequential_generator_split_conformance.yaml",
+    "builder": "scripts/build_p1_v3_successor_sequential_generator_split_conformance.py",
+    "synthetic_inventory": "data/manifests/p1_v3_successor_sequential_generator_synthetic.jsonl",
+    "invalid_fixtures": "data/manifests/p1_v3_successor_sequential_generator_invalid.jsonl",
+    "audit": "data/manifests/p1_v3_successor_sequential_generator_split_conformance_audit.json",
+    "report": "reports/p1_v3_successor_sequential_generator_split_conformance.md",
+    "status": "PASS_SYNTHETIC_OFFLINE_CONFORMANCE",
+    "synthetic_scenes": 24,
+    "real_successor_scenes_materialized": 0,
+    "bootstrap_boss_fits": 0,
+    "semantic_api_calls": 0,
+    "existing_p1_holdout_access": false
+  }
+  ,"p1_v3_successor_runtime_cost_budget_preflight": {
+    "config": "configs/p1_v3_successor_runtime_cost_budget_preflight.yaml",
+    "builder": "scripts/build_p1_v3_successor_runtime_cost_budget_preflight.py",
+    "preflight": "data/manifests/p1_v3_successor_runtime_cost_budget_preflight.json",
+    "audit": "data/manifests/p1_v3_successor_runtime_cost_budget_preflight_audit.json",
+    "report": "reports/p1_v3_successor_runtime_cost_budget_preflight.md",
+    "status": "PASS_OFFLINE_PREFLIGHT",
+    "development_calls": 630,
+    "expected_calls": 7969,
+    "worst_case_calls": 14430,
+    "scenes_materialized": 0,
+    "semantic_api_calls": 0,
+    "existing_p1_holdout_access": false
+  },
+  "p1_v3_successor_method_development_preflight": {
+    "config": "configs/p1_v3_successor_method_development_preflight.yaml",
+    "builder": "scripts/freeze_p1_v3_successor_method_development_preflight.py",
+    "identity_manifest": "data/manifests/p1_v3_successor_method_development_preflight.json",
+    "audit": "data/manifests/p1_v3_successor_method_development_preflight_audit.json",
+    "report": "reports/p1_v3_successor_method_development_preflight.md",
+    "status": "PASS_OFFLINE_METHOD_DEVELOPMENT_PREFLIGHT_FREEZE",
+    "development_ids": 30,
+    "expected_semantic_calls": 630,
+    "expected_bootstrap_boss_fits": 6000,
+    "ambiguous_nonedge_development_subset_in_plan": false,
+    "scenes_materialized": 0,
+    "single_boss_fits": 0,
+    "bootstrap_boss_fits": 0,
+    "semantic_api_calls": 0,
+    "calibration_access": false,
+    "validation_access": false,
+    "existing_p1_holdout_access": false
+  }
 }

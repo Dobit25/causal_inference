@@ -1,0 +1,35 @@
+schema_version: fourgraph.p1_v4_validation_look160_oracle_scoring_live_authorization_config.v4
+task: P1_V4_VALIDATION_LOOK160_ORACLE_SCORING_LIVE_AUTHORIZATION_V4
+status: explicit_user_authorization_dispositioned_for_official_v2_scoring
+parents:
+  checkpoint_config: {path: configs/p1_v4_validation_look160_oracle_scoring_authorization_checkpoint.yaml, sha256: 1D702E73625F8D2E12706CA4598A1BA6FA68C008117419F2CFB8E5B857C6054D}
+  checkpoint: {path: data/manifests/p1_v4_validation_look160_oracle_scoring_authorization_checkpoint.json, sha256: 8DEEDA2F1AF00D4A74162EC502AD340E7864107EA3E7E365D12C5F5AFCEDE9EC}
+  checkpoint_audit: {path: data/manifests/p1_v4_validation_look160_oracle_scoring_authorization_checkpoint_audit.json, sha256: 0937422AAF90292F60607DCDE8DEE5C77A2A5D2F3206D39D0A1C3CD39CE24CEC}
+  amendment: {path: data/manifests/p1_v4_validation_look160_post_suppression_validity_amendment.json, sha256: 0DCFAEE81F2955BF3C5A9D19B0BD040A098FDF6116CE1B4F93F0B9DC48368441}
+  scorer: {path: scripts/score_p1_v4_validation_look160_oracle.py, sha256: D88372849C15AEF40541B09C77EB1FBAF66EC30B60C55BCCDF6A4F0CD82B8FDB}
+authorization:
+  explicit_user_authorization: true
+  exact_validation_scenes: 160
+  oracle_scope: exact_scene_ids_from_checkpoint_only
+  authorized_operation: produce_official_v2_validation_look160_metrics_after_registered_fail_closed_validity_alignment
+  authorization_does_not_extend_to: [semantic_api, statistical_rerun, meek_closure, calibration_reselection, validation_look200, holdout, downstream_reasoner]
+execution_scope_addendum: {high_agreement: HIGH}
+execution_outputs_override:
+  metric_dataset: data/manifests/p1_v4_validation_look160_overlay_oracle_metric_dataset_v2.jsonl
+  overlay_outputs: data/manifests/p1_v4_validation_look160_overlay_outputs_v2.jsonl
+  results: data/manifests/p1_v4_validation_look160_overlay_oracle_metric_results_v2.json
+  risk_coverage: data/manifests/p1_v4_validation_look160_overlay_oracle_risk_coverage_v2.json
+  audit: data/manifests/p1_v4_validation_look160_overlay_oracle_metric_audit_v2.json
+  report: reports/p1_v4_validation_look160_overlay_oracle_metric_results_v2.md
+pre_execution_boundary:
+  oracle_access: 0
+  holdout_access: 0
+  semantic_api_calls: 0
+  statistical_reruns: 0
+  metrics_calculated: 0
+  meek_closure: 0
+outputs:
+  authorization: data/manifests/p1_v4_validation_look160_oracle_scoring_live_authorization_v4.json
+  audit: data/manifests/p1_v4_validation_look160_oracle_scoring_live_authorization_v4_audit.json
+  execution_config: configs/p1_v4_validation_look160_oracle_scoring_execution_v4.yaml
+  report: reports/p1_v4_validation_look160_oracle_scoring_live_authorization_v4.md

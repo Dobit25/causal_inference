@@ -91,3 +91,4 @@ def test_runners_dry_run_zero_api() -> None:
         check=True,
     )
     assert "[TIER 2B DRY-RUN OK] scenes=40 samples=1 planned_calls=160 model=anthropic/claude-haiku-5.5 route=Google" in proc2.stdout
+

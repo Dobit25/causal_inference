@@ -1,0 +1,101 @@
+schema_version: fourgraph.p1_v3_runtime_cost_pilot_v3_successor_protocol.v1
+task: P1_V3_RUNTIME_COST_PILOT_V3_SUCCESSOR_PROTOCOL_FREEZE
+status: protocol_frozen_live_execution_forbidden
+
+parent:
+  base_preflight_config: configs/p1_v3_runtime_cost_pilot_v2_preflight.yaml
+  v2_execution_audit: data/manifests/p1_v3_pilot_v2_full_108_execution_audit.json
+  v2_raw_cache: results/raw/p1_v3_runtime_cost_pilot_v2/openai_calls.jsonl
+  lineage_rule: reuse_every_observed_v2_response_without_recall_or_relabeling
+
+dependencies:
+  - {path: configs/p1_v3_runtime_cost_pilot_v2_preflight.yaml, sha256: 6045542C866ACCF7B7714FC7BB2205B1FBFB304520DF1343A792FDF8AD5DC1DD}
+  - {path: data/manifests/p1_v3_pilot_v2_full_108_execution_audit.json, sha256: BCA0FE85D12F2CCE46F7DED9551942F82C23EBD685809AB827D101563A57DFB4}
+  - {path: results/raw/p1_v3_runtime_cost_pilot_v2/openai_calls.jsonl, sha256: 4E86FB9102434AA78C041AE468B541156B160A63BEDB1C65959477DDCBEC65B2}
+  - {path: prompts/p1_semantic_empirical_reliability_v2.md, sha256: A496D5784915A89CC805FECB04FD71382EBC4BA6B7A8E1AE33C481BAC1563A2C}
+  - {path: schemas/semantic_whole_graph_response_v2.schema.json, sha256: BEBC5F0B33D167A9D9FEA7FA82E20BFB97867C1A398EBB99E26E2CECA8F168AD}
+  - {path: scripts/run_p1_v3_runtime_cost_pilot_v3.py, sha256: 9B94D55BC4429E9BE01176E55A691EF4A059E8795BD15F748912E4C506033C88}
+
+frozen_components:
+  model_snapshot: gpt-5.4-nano-2026-03-17
+  prompt: prompts/p1_semantic_empirical_reliability_v2.md
+  response_schema: schemas/semantic_whole_graph_response_v2.schema.json
+  input_manifest: data/manifests/p1_v3_pilot_v2_input_manifest.jsonl
+  logical_inputs: 108
+  story_and_prompt_variants_unchanged: true
+  decoding_and_rate_card_unchanged: true
+
+parent_cache_expected:
+  observed_responses: 20
+  valid_responses: 19
+  invalid_responses: 1
+  unstarted_inputs: 88
+  invalid_call_id: SYNPILOT003:partial:P2:v2
+  invalid_reason: direction_conflicts_with_evidence_quote
+
+response_handling:
+  semantic_contract_failure: mark_response_INVALID_and_continue
+  corrective_retry: false
+  provider_recall_of_invalid_parent_response: false
+  use_invalid_directions: false
+  repair_direction_from_evidence_quote: false
+  unit_of_abstention: whole_graph_response
+
+transport_handling:
+  inherit_v2_transport_only_retry_policy: true
+  semantic_failure_is_never_transport_retryable: true
+  snapshot_drift_or_missing_completion_remains_global_terminal: true
+
+metrics:
+  valid_response_rate:
+    numerator: responses_passing_full_strict_contract
+    denominator: 108_frozen_logical_inputs
+  self_contradiction_rate:
+    numerator: responses_with_direction_evidence_quote_conflict
+    denominator: 108_frozen_logical_inputs
+  invalid_response_rate:
+    numerator: all_completed_responses_failing_strict_contract
+    denominator: 108_frozen_logical_inputs
+  call_coverage:
+    numerator: valid_responses
+    denominator: 108_frozen_logical_inputs
+  pair_coverage:
+    numerator: pair_judgments_from_valid_responses
+    denominator: all_pair_judgment_opportunities_across_108_inputs
+  coverage_lost:
+    report_both: [invalid_response_count, pair_opportunities_excluded_by_invalid_responses]
+  tokens: [input, cached_input, output_including_reasoning, reasoning]
+  cost: [total_including_parent, successor_incremental]
+  reporting_rule: invalid_responses_remain_in_denominators_and_cannot_be_silently_dropped
+
+budget_and_attempts:
+  shared_hard_cap_usd_including_v2: 1.50
+  v2_observed_cost_usd: 0.012256050000000001
+  remaining_internal_cap_usd: 1.48774395
+  maximum_total_provider_attempts_including_v2: 120
+  v2_provider_attempts: 20
+  remaining_attempt_capacity: 100
+  new_unstarted_logical_calls: 88
+
+artifacts:
+  successor_raw_calls: results/raw/p1_v3_runtime_cost_pilot_v3/openai_calls.jsonl
+  protocol_freeze: data/manifests/p1_v3_pilot_v3_successor_protocol_freeze.json
+  protocol_audit: data/manifests/p1_v3_pilot_v3_successor_protocol_audit.json
+  report: reports/p1_v3_pilot_v3_successor_protocol.md
+
+evidence_boundary:
+  api_or_model_calls_in_protocol_freeze: 0
+  successor_execution_started: false
+  boss_or_bootstrap_runs: 0
+  successor_scenes_generated: 0
+  historical_cohorts_accessed: false
+  final_holdout_accessed: false
+
+authorization_after_freeze:
+  next_action: P1_V3_RUNTIME_COST_PILOT_V3_LIVE_AUTHORIZATION_CHECKPOINT
+  protocol_frozen: true
+  live_remaining_88: false
+  api_calls: false
+  boss_or_bootstrap_runs: false
+  successor_cohort_generation: false
+  final_holdout_access: false

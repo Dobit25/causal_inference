@@ -1,0 +1,118 @@
+"""Create the separately authorized live checkpoint for calibration look 120."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+CFG = ROOT / "configs/p1_v3_nano_medium_calibration_look120_production_runner.yaml"
+AUTH = ROOT / "configs/p1_v3_nano_medium_calibration_look120_live_authorization_v2.yaml"
+AUDIT = ROOT / "data/manifests/p1_v3_nano_medium_calibration_look120_live_authorization_v2_audit.json"
+
+
+def sha(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest().upper()
+
+
+def main() -> int:
+    stat = ROOT / "data/manifests/p1_v3_nano_medium_calibration_look120_statistical_execution_audit.json"
+    provider = ROOT / "data/manifests/p1_v3_nano_medium_calibration_look120_provider_preflight.json"
+    env = ROOT / "configs/p1_v3_nano_medium_calibration_provider_environment_lock.yaml"
+    story_audit = ROOT / "data/manifests/p1_v3_nano_medium_calibration_public_story_generation_audit.json"
+    story_manifest = ROOT / "data/manifests/p1_v3_nano_medium_calibration_public_story_manifest.jsonl"
+    semantic_manifest = ROOT / "data/manifests/p1_v3_nano_medium_calibration_public_semantic_input_manifest.json"
+    plan = ROOT / "data/manifests/p1_v3_successor_sequential_exact_identity_plan.json"
+    for path in (stat, provider, env, story_audit, story_manifest, semantic_manifest, plan):
+        if not path.is_file():
+            raise RuntimeError(f"missing dependency: {path}")
+    stat_obj = json.loads(stat.read_text(encoding="utf-8"))
+    provider_obj = json.loads(provider.read_text(encoding="utf-8"))
+    story_obj = json.loads(story_audit.read_text(encoding="utf-8"))
+    plan_obj = json.loads(plan.read_text(encoding="utf-8"))
+    if stat_obj.get("status") != "PASS_STATISTICAL_PARENT_COMPLETE" or stat_obj.get("raw_records") != 24120 or stat_obj.get("normalized_records") != 24120:
+        raise RuntimeError("statistical parent is not complete")
+    if provider_obj.get("status") != "PASS" or provider_obj.get("study_execution") or provider_obj.get("study_scenes_loaded") != 0:
+        raise RuntimeError("provider preflight is not a clean PASS")
+    if story_obj.get("status") != "PASS_CALIBRATION_PUBLIC_STORIES_FROZEN" or story_obj.get("scene_count") != 120 or story_obj.get("story_count") != 360:
+        raise RuntimeError("public story amendment is not complete")
+    role = plan_obj["roles"]["semantic_calibration"]["ordered_scene_ids"][:120]
+    if len(role) != 120 or len(set(role)) != 120:
+        raise RuntimeError("exact 120 identity drift")
+    story_files = list((ROOT / "data/generated/p1_v3_nano_medium_calibration_look120_stories").rglob("*.json"))
+    if len(story_files) != 360:
+        raise RuntimeError("public story file count drift")
+    hashes = {str(path.relative_to(ROOT)).replace("\\", "/"): sha(path) for path in (stat, provider, env, story_audit, story_manifest, semantic_manifest, plan, CFG)}
+    body = """schema_version: fourgraph.p1_v3_nano_medium_calibration_look120_live_authorization_v2
+task: P1_V3_NANO_MEDIUM_CALIBRATION_LOOK120_LIVE_AUTHORIZATION_V2
+status: LIVE_AUTHORIZED_BY_USER
+explicit_user_live_authorization: true
+scope: semantic_calibration_look_120_only
+model: gpt-5.4-nano-2026-03-17
+reasoning_effort: medium
+max_output_tokens: 8192
+provider_endpoint: /v1/responses
+structured_outputs: true
+store: false
+truncation: disabled
+prompt: prompts/p1_semantic_sentence_ids_v1.md
+response_schema: schemas/semantic_sentence_id_response_v1.schema.json
+prompt_variants: [P1, P2, P3, P4, P5, P6]
+certification_story_variants: [full, partial]
+diagnostic_story_variants: [ambiguous, nonedge_pair_subset_on_full_story]
+exact_scene_count: 120
+planned_semantic_calls: 2640
+planned_certification_calls: 1440
+planned_ambiguous_diagnostic_calls: 720
+planned_nonedge_diagnostic_calls: 480
+transport_retry_max: 1
+semantic_validation_retry: false
+concurrency: 1
+token_hard_stop: 3000000
+token_reset_local_time: '07:00:00'
+token_reset_timezone: Asia/Ho_Chi_Minh
+provider_usage_authoritative: true
+missing_usage_action: fail_closed_and_halt
+overshoot_action: fail_closed_and_halt
+automatic_next_look: false
+automatic_validation_or_holdout: false
+oracle_access: false
+validation_access: false
+holdout_access: false
+downstream_reasoner: false
+"""
+    body += "hashes:\n" + "\n".join(f"  {key}: {value}" for key, value in sorted(hashes.items())) + "\n"
+    AUTH.write_text(body, encoding="utf-8", newline="\n")
+    audit = {
+        "schema_version": "fourgraph.p1_v3_nano_medium_calibration_look120_live_authorization_v2_audit.v1",
+        "status": "PASS_LIVE_AUTHORIZED",
+        "explicit_user_live_authorization": True,
+        "exact_scene_count": 120,
+        "story_files": 360,
+        "planned_semantic_calls": 2640,
+        "planned_certification_calls": 1440,
+        "planned_ambiguous_diagnostic_calls": 720,
+        "planned_nonedge_diagnostic_calls": 480,
+        "statistical_parent_records": 24120,
+        "hashes": hashes,
+        "checks": {
+            "statistical_parent_pass": True,
+            "provider_preflight_pass": True,
+            "environment_lock_present": True,
+            "public_story_manifest_pass": True,
+            "exact_120_identity_plan": True,
+            "oracle_access": False,
+            "holdout_access": False,
+            "semantic_calls_before_authorization": 0,
+        },
+        "next_action": "execute_semantic_calibration_look120_then_stop_before_next_look",
+    }
+    AUDIT.parent.mkdir(parents=True, exist_ok=True)
+    AUDIT.write_bytes((json.dumps(audit, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n").encode())
+    print(json.dumps(audit, ensure_ascii=False, indent=2))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

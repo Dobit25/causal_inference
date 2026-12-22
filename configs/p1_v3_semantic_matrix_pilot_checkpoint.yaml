@@ -1,0 +1,99 @@
+schema_version: fourgraph.p1_v3_semantic_matrix_pilot_checkpoint_config.v1
+task: P1_V3_SEMANTIC_MATRIX_PILOT_CHECKPOINT
+status: offline_freeze_authorized
+
+scope:
+  pilot_scene_ids: [CMPILOT000, CMPILOT002, CMPILOT003, CMPILOT004, CMPILOT006, CMPILOT007]
+  exact_input_manifest: data/manifests/p1_v3_sentence_id_union_inputs.jsonl
+  expected_logical_calls_per_cell: 108
+  expected_pair_records_per_cell: 702
+  expected_six_vote_groups_per_cell: 117
+  development_diagnostic_only: true
+  publication_claim_evidence: false
+  no_further_prompt_tuning_on_these_scenes: true
+
+frozen_contract:
+  prompt: prompts/p1_semantic_sentence_ids_v1.md
+  response_schema: schemas/semantic_sentence_id_response_v1.schema.json
+  production_validator: src/fourgraph/semantic_sentence_id_contract.py
+  reference_validator: src/fourgraph/semantic_sentence_id_contract_reference.py
+  max_evidence_sentence_ids_per_pair: 3
+  call_granularity: whole_scene_all_target_edges
+  story_variants: [full, partial, ambiguous]
+  prompt_variants: [P1, P2, P3, P4, P5, P6]
+  invalid_pair_policy: abstain_pair_only
+  agreement:
+    very_high: six_same_direction_no_reverse
+    high: five_same_direction_one_undetermined_no_reverse
+    medium: four_same_direction_two_undetermined_no_reverse
+    uncertain: at_most_three_same_direction_no_reverse
+    conflict: any_votes_in_both_directions
+    automatic_candidate: [VERY_HIGH, HIGH]
+    review_required: [MEDIUM]
+    abstain: [UNCERTAIN, CONFLICT]
+
+matrix:
+  nano_none:
+    model_snapshot: gpt-5.4-nano-2026-03-17
+    reasoning_effort: none
+    max_output_tokens: 2400
+    config: configs/p1_v3_sentence_id_union_diagnostic.yaml
+    raw_cache: results/raw/p1_v3_sentence_id_union_diagnostic/openai_calls.jsonl
+    pair_records: data/manifests/p1_v3_sentence_id_union_pair_records.jsonl
+    groups: data/manifests/p1_v3_sentence_id_union_groups.jsonl
+    audit: data/manifests/p1_v3_sentence_id_union_execution_audit.json
+    report: reports/p1_v3_sentence_id_union_diagnostic.md
+  mini_none:
+    model_snapshot: gpt-5.4-mini-2026-03-17
+    reasoning_effort: none
+    max_output_tokens: 2400
+    config: configs/p1_v3_sentence_id_union_mini_diagnostic.yaml
+    raw_cache: results/raw/p1_v3_sentence_id_union_mini_diagnostic/openai_calls.jsonl
+    pair_records: data/manifests/p1_v3_sentence_id_union_mini_pair_records.jsonl
+    groups: data/manifests/p1_v3_sentence_id_union_mini_groups.jsonl
+    audit: data/manifests/p1_v3_sentence_id_union_mini_execution_audit.json
+    report: reports/p1_v3_sentence_id_union_mini_diagnostic.md
+  nano_medium:
+    model_snapshot: gpt-5.4-nano-2026-03-17
+    reasoning_effort: medium
+    max_output_tokens: 8192
+    config: configs/p1_v3_sentence_id_union_nano_medium_diagnostic.yaml
+    raw_cache: results/raw/p1_v3_sentence_id_union_nano_medium_diagnostic/openai_calls.jsonl
+    pair_records: data/manifests/p1_v3_sentence_id_union_nano_medium_pair_records.jsonl
+    groups: data/manifests/p1_v3_sentence_id_union_nano_medium_groups.jsonl
+    audit: data/manifests/p1_v3_sentence_id_union_nano_medium_execution_audit.json
+    report: reports/p1_v3_sentence_id_union_nano_medium_diagnostic.md
+  mini_medium:
+    model_snapshot: gpt-5.4-mini-2026-03-17
+    reasoning_effort: medium
+    max_output_tokens: 8192
+    config: configs/p1_v3_sentence_id_union_mini_medium_v2_diagnostic.yaml
+    raw_cache: results/raw/p1_v3_sentence_id_union_mini_medium_v2_diagnostic/openai_calls.jsonl
+    pair_records: data/manifests/p1_v3_sentence_id_union_mini_medium_v2_pair_records.jsonl
+    groups: data/manifests/p1_v3_sentence_id_union_mini_medium_v2_groups.jsonl
+    audit: data/manifests/p1_v3_sentence_id_union_mini_medium_v2_execution_audit.json
+    report: reports/p1_v3_sentence_id_union_mini_medium_v2_diagnostic.md
+
+frozen_roles:
+  primary_semantic_candidate: mini_medium
+  cost_sensitive_comparator: nano_medium
+  historical_controls: [nano_none, mini_none]
+  role_selection_basis: preregistered_controlled_two_by_two_diagnostic
+  roles_may_not_be_changed_using_same_six_scenes: true
+
+incidents:
+  - data/manifests/p1_v3_sentence_id_union_mini_medium_v1_execution_incident.json
+  - data/manifests/p1_v3_sentence_id_union_nano_medium_scoring_v1_incident.json
+
+outputs:
+  freeze_manifest: data/manifests/p1_v3_semantic_matrix_pilot_checkpoint.json
+  audit: data/manifests/p1_v3_semantic_matrix_pilot_checkpoint_audit.json
+  report: reports/p1_v3_semantic_matrix_pilot_checkpoint.md
+
+execution_boundary:
+  api_calls: 0
+  new_boss_or_bootstrap_fits: 0
+  cohort_generation: 0
+  holdout_access: false
+  prompt_or_schema_changes: false
+  next_action: P1_V3_MINI_MEDIUM_INDEPENDENT_CONFIRMATION_PROTOCOL_FREEZE

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fourgraph.local/schemas/semantic_whole_graph_response_v2.schema.json",
+  "title": "Stable-pair whole-graph semantic direction response",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "judgments"],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "fourgraph.semantic_whole_graph_response.v2"
+    },
+    "judgments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["pair_id", "direction", "evidence_quote"],
+        "properties": {
+          "pair_id": {"type": "string", "minLength": 1},
+          "direction": {
+            "type": "string",
+            "enum": ["A_TO_B", "B_TO_A", "UNDETERMINED"]
+          },
+          "evidence_quote": {"type": ["string", "null"]}
+        }
+      }
+    }
+  }
+}

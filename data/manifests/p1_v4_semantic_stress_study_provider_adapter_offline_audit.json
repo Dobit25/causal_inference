@@ -1,0 +1,23 @@
+{
+  "exact_provider_bodies_verified": 1440,
+  "gold_read": 0,
+  "live_authorization_created": false,
+  "malformed_completed_response_preserved": true,
+  "mock_attempts": 2,
+  "real_provider_client_created": false,
+  "remaining_gates": [
+    "fresh available project balance and no conflicting concurrent spend",
+    "freeze live entry point with exact authorized slice/window and durable ledger path"
+  ],
+  "resume_cache_hits": 1,
+  "source_hashes": {
+    "data/manifests/p1_v4_semantic_stress_study_budget_freeze_audit.json": "c3c888af9ed3db4fe739858e6efce219702437136e8f2d0a86a221446882c5d9",
+    "data/manifests/p1_v4_semantic_stress_study_dispatch_offline_audit.json": "07c6f5e110ef2e5a032c7fee9347eff4f55287dafc8b342731cf20d6e86c8493",
+    "data/manifests/p1_v4_semantic_stress_study_exact_requests.jsonl": "857ea266099e69cdb17b4694bb1500ab2b06be12c7c95f45175aa44f1a20f320",
+    "scripts/check_p1_v4_semantic_stress_provider_adapter_offline.py": "0943b6dfad3929fe517b5a55d8ab0a9ef3fbbd494282bca8166624b3e1655e24",
+    "src/fourgraph/semantic_stress_provider_adapter.py": "ccc3a9e017b4276e1815478e43314da26c45ee7c340e84c55b0ce0d59f6d3c68"
+  },
+  "status": "PASS_PROVIDER_ADAPTER_OFFLINE_LIVE_LOCKED",
+  "study_calls": 0,
+  "user_consent_for_separate_authorization_received": true
+}

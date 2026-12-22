@@ -42,6 +42,12 @@ RAW_PATH = ROOT / "results/raw/p1_v3_nano_medium_calibration_look120/semantic_ca
 META_PATH = ROOT / "results/runtime/p1_v3_nano_medium_calibration_look120/request_metadata.jsonl"
 LEDGER_PATH = ROOT / "results/runtime/p1_v3_nano_medium_calibration_look120/token_ledger_batch360.jsonl"
 AUDIT_PATH = ROOT / "data/manifests/p1_v3_nano_medium_calibration_look120_semantic_execution_audit.json"
+TRANSPORT_RETRY_AMENDMENT = ROOT / "configs/p1_v3_nano_medium_calibration_transport_retry_amendment.json"
+TRANSPORT_RETRY_AUDIT = ROOT / "data/manifests/p1_v3_nano_medium_calibration_transport_retry_amendment_audit.json"
+TARGETED_TRANSPORT_RETRY_AMENDMENT = ROOT / "configs/p1_v3_nano_medium_calibration_p1v3sc138_transport_retry_amendment.json"
+TARGETED_TRANSPORT_RETRY_AUDIT = ROOT / "data/manifests/p1_v3_nano_medium_calibration_p1v3sc138_transport_retry_amendment_audit.json"
+TARGETED_TRANSPORT_RETRY_AMENDMENT_236 = ROOT / "configs/p1_v3_nano_medium_calibration_p1v3sc236_transport_retry_amendment.json"
+TARGETED_TRANSPORT_RETRY_AUDIT_236 = ROOT / "data/manifests/p1_v3_nano_medium_calibration_p1v3sc236_transport_retry_amendment_audit.json"
 
 
 def sha_bytes(value: bytes) -> str:
@@ -82,6 +88,42 @@ def load_auth() -> dict[str, Any]:
     if audit.get("exact_scene_count") != 120 or audit.get("planned_semantic_calls") != 2640:
         raise RuntimeError("live authorization workload drift")
     return audit
+
+
+def transport_retry_policy() -> dict[str, Any]:
+    if not TRANSPORT_RETRY_AMENDMENT.is_file() or not TRANSPORT_RETRY_AUDIT.is_file():
+        return {"maximum_attempt_index": 1, "eligible_error_types": [], "backoff_seconds": []}
+    policy = json.loads(TRANSPORT_RETRY_AMENDMENT.read_text(encoding="utf-8"))
+    audit = json.loads(TRANSPORT_RETRY_AUDIT.read_text(encoding="utf-8"))
+    if policy.get("status") != "PASS_USER_AUTHORIZED" or audit.get("status") != "PASS_USER_AUTHORIZED":
+        raise RuntimeError("transport retry amendment is not authorized")
+    if policy.get("eligible_error_types") != ["APIConnectionError", "APITimeoutError"] \
+            or policy.get("maximum_attempt_index") != 2 or policy.get("backoff_seconds") != [10, 20]:
+        raise RuntimeError("transport retry amendment drift")
+    return policy
+
+
+def targeted_transport_retry_logical_ids() -> set[str]:
+    specs = [
+        (TARGETED_TRANSPORT_RETRY_AMENDMENT, TARGETED_TRANSPORT_RETRY_AUDIT,
+         "3C1ACAEF0C98730C5BCEB7B0637FBA67FEF6DBB3D3E42AE680F28B7A29A891CB"),
+        (TARGETED_TRANSPORT_RETRY_AMENDMENT_236, TARGETED_TRANSPORT_RETRY_AUDIT_236,
+         "BFFB23B1C4496A32DF089AB73396A35C64C9625E289304315B5CF7D37C0C5C9B"),
+    ]
+    allowed: set[str] = set()
+    for policy_path, audit_path, target in specs:
+        if not policy_path.is_file() and not audit_path.is_file():
+            continue
+        if not policy_path.is_file() or not audit_path.is_file():
+            raise RuntimeError("targeted transport retry amendment is incomplete")
+        policy = json.loads(policy_path.read_text(encoding="utf-8"))
+        audit = json.loads(audit_path.read_text(encoding="utf-8"))
+        if policy.get("status") != "PASS_USER_AUTHORIZED" or audit.get("status") != "PASS_USER_AUTHORIZED" \
+                or policy.get("logical_id") != target or audit.get("target", {}).get("logical_id") != target \
+                or policy.get("authorized_attempt_index") != 3 or audit.get("authorized_attempt_index") != 3:
+            raise RuntimeError("targeted transport retry amendment drift")
+        allowed.add(target)
+    return allowed
 
 
 def identities() -> list[dict[str, Any]]:
@@ -179,11 +221,16 @@ def append(path: Path, row: dict[str, Any]) -> None:
 
 def retryable(exc: Exception) -> bool:
     status = getattr(exc, "status_code", None)
-    return status == 429 or (isinstance(status, int) and status >= 500) or type(exc).__name__ in {"APIConnectionError", "APITimeoutError"}
+    return (status == 429 and "billing_not_active" not in str(exc)) \
+        or (isinstance(status, int) and status >= 500) \
+        or type(exc).__name__ in {"APIConnectionError", "APITimeoutError"}
 
 
-def run() -> dict[str, Any]:
+def run(stop_after_batch: int | None = None, max_new_calls: int | None = None,
+        authorized_extra_retry_logical_id: str | None = None) -> dict[str, Any]:
     auth = load_auth()
+    transport_policy = transport_retry_policy()
+    targeted_transport_retries = targeted_transport_retry_logical_ids()
     jobs = build_jobs()
     schema = json.loads(SCHEMA.read_text(encoding="utf-8"))
     cached = load_jsonl(RAW_PATH)
@@ -226,7 +273,15 @@ def run() -> dict[str, Any]:
             if any(r.get("status") in {"completed_valid", "completed_pair_invalid", "completed_schema_invalid"} for r in existing):
                 continue
             attempt = len(existing)
-            ledger.reserve(batch_id=batch_id, logical_id=item["logical_id"], attempt=attempt, estimated_total_tokens=estimate, metadata={"scene_id": item["scene_id"], "story_variant": item["story_variant"], "prompt_variant": item["prompt_variant"], "batch_id": batch_id})
+            prior_transport_failure = bool(existing) and existing[-1].get("status") == "provider_error" \
+                and existing[-1].get("error_type") in set(transport_policy["eligible_error_types"])
+            max_attempt = int(transport_policy["maximum_attempt_index"]) if prior_transport_failure else 1
+            if item["logical_id"] in ({authorized_extra_retry_logical_id} | targeted_transport_retries):
+                max_attempt = max(max_attempt, 3)
+            if attempt > max_attempt:
+                raise RuntimeError(f"retry ceiling exhausted for {item['logical_id']}")
+            retry_exception = attempt >= 2 and (prior_transport_failure or item["logical_id"] in ({authorized_extra_retry_logical_id} | targeted_transport_retries))
+            ledger.reserve(batch_id=batch_id, logical_id=item["logical_id"], attempt=attempt, estimated_total_tokens=estimate, metadata={"scene_id": item["scene_id"], "story_variant": item["story_variant"], "prompt_variant": item["prompt_variant"], "batch_id": batch_id, "authorized_extra_retry": retry_exception})
             while True:
                 wait = 3.2 - (time.perf_counter() - last_request)
                 if wait > 0:
@@ -268,14 +323,38 @@ def run() -> dict[str, Any]:
                         attempt += 1
                         ledger.reserve(batch_id=batch_id, logical_id=item["logical_id"], attempt=attempt, estimated_total_tokens=estimate, metadata={"retry": True, "reason": "local_metadata_wiring_fix", "batch_id": batch_id})
                         continue
-                    if not retryable(exc) or attempt >= 1:
+                    is_transport_amendment_retry = type(exc).__name__ in set(transport_policy["eligible_error_types"])
+                    extra_transport_retry_available = is_transport_amendment_retry and attempt == 1 \
+                        and int(transport_policy["maximum_attempt_index"]) == 2
+                    if not retryable(exc) or (attempt >= max_attempt and not extra_transport_retry_available):
                         raise
+                    if extra_transport_retry_available:
+                        backoffs = list(transport_policy["backoff_seconds"])
+                        time.sleep(backoffs[0])
                     attempt += 1
                     ledger.reserve(batch_id=batch_id, logical_id=item["logical_id"], attempt=attempt, estimated_total_tokens=estimate, metadata={"retry": True, "batch_id": batch_id})
+            if max_new_calls is not None and new_calls >= max_new_calls:
+                completed = sum(any(r.get("status", "").startswith("completed") for r in cache_by_id.get(j["logical_id"], [])) for j in jobs)
+                audit = {"status": "STOPPED_AFTER_AUTHORIZED_NEW_CALL_LIMIT", "planned": len(jobs),
+                         "completed": completed, "provider_attempts": attempt_count, "new_calls": new_calls,
+                         "errors": errors, "active_batch": batch_id, "authorized_new_call_limit": max_new_calls,
+                         "batch_size": 360, "batch_hard_stop_tokens": 3_000_000,
+                         "batch_snapshot": ledger.snapshot(batch_id), "oracle_access": False,
+                         "holdout_access": False, "statistical_reruns": 0,
+                         "next_action": "stop_before_remaining_half_of_batch_3"}
+                AUDIT_PATH.parent.mkdir(parents=True, exist_ok=True); AUDIT_PATH.write_bytes(canon(audit) + b"\n"); return audit
         summary = ledger.finalize_batch(batch_id=batch_id, planned_calls=len(batch_jobs))
         if summary.get("exceeded"):
             completed = sum(any(r.get("status", "").startswith("completed") for r in cache_by_id.get(j["logical_id"], [])) for j in jobs)
             audit = {"status": "STOPPED_BATCH_TOKEN_LIMIT", "planned": len(jobs), "completed": completed, "provider_attempts": attempt_count, "new_calls": new_calls, "errors": errors, "stopped_after_batch": batch_id, "batch_summary": summary, "oracle_access": False, "holdout_access": False, "statistical_reruns": 0}
+            AUDIT_PATH.parent.mkdir(parents=True, exist_ok=True); AUDIT_PATH.write_bytes(canon(audit) + b"\n"); return audit
+        if stop_after_batch is not None and batch_id >= stop_after_batch:
+            completed = sum(any(r.get("status", "").startswith("completed") for r in cache_by_id.get(j["logical_id"], [])) for j in jobs)
+            audit = {"status": "STOPPED_AFTER_REGISTERED_BATCH", "planned": len(jobs), "completed": completed,
+                     "provider_attempts": attempt_count, "new_calls": new_calls, "errors": errors,
+                     "stopped_after_batch": batch_id, "batch_size": 360, "batch_hard_stop_tokens": 3_000_000,
+                     "oracle_access": False, "holdout_access": False, "statistical_reruns": 0,
+                     "next_action": "resume_remaining_batches_with_separate_authorization"}
             AUDIT_PATH.parent.mkdir(parents=True, exist_ok=True); AUDIT_PATH.write_bytes(canon(audit) + b"\n"); return audit
     completed = sum(any(r.get("status", "").startswith("completed") for r in cache_by_id.get(j["logical_id"], [])) for j in jobs)
     audit = {"status": "PASS_SEMANTIC_LOOK120_COMPLETE" if completed == len(jobs) and errors == 0 else "COMPLETED_WITH_ERRORS", "planned": len(jobs), "completed": completed, "provider_attempts": attempt_count, "new_calls": new_calls, "errors": errors, "batch_count": (len(jobs) + 359) // 360, "batch_size": 360, "batch_hard_stop_tokens": 3_000_000, "oracle_access": False, "holdout_access": False, "statistical_reruns": 0, "next_action": "stop_before_next_look_and_before_oracle_scoring"}
@@ -284,10 +363,15 @@ def run() -> dict[str, Any]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(); parser.add_argument("--execute", action="store_true"); parser.add_argument("--check", action="store_true")
+    parser.add_argument("--stop-after-batch", type=int, default=None)
+    parser.add_argument("--max-new-calls", type=int, default=None)
+    parser.add_argument("--authorized-extra-retry-logical-id", default=None)
     args = parser.parse_args()
     if not args.execute:
         jobs = build_jobs(); print(json.dumps({"status": "PASS_PLAN", "planned": len(jobs), "api_calls": 0}, indent=2)); return 0
-    result = run(); print(json.dumps(result, ensure_ascii=False, indent=2)); return 0
+    result = run(stop_after_batch=args.stop_after_batch, max_new_calls=args.max_new_calls,
+                 authorized_extra_retry_logical_id=args.authorized_extra_retry_logical_id)
+    print(json.dumps(result, ensure_ascii=False, indent=2)); return 0
 
 
 if __name__ == "__main__":

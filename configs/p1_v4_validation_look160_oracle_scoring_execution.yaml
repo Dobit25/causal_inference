@@ -1,0 +1,176 @@
+schema_version: fourgraph.p1_v4_validation_look160_oracle_scoring_execution.v1
+task: P1_V4_VALIDATION_LOOK160_ORACLE_SCORING_EXECUTION
+status: FROZEN_AUTHORIZED
+authorization:
+  path: data/manifests/p1_v4_validation_look160_oracle_scoring_live_authorization.json
+  sha256: BD0467EC76AF325E38D22DC0A802402D781B6A3823ED9D1AED87FDF9C2B84DE3
+  audit_path: data/manifests/p1_v4_validation_look160_oracle_scoring_live_authorization_audit.json
+  audit_sha256: 46282B95A900F36C1494BEC2B3CE02C61247AA96A2889BB7B49258CC5D3774DC
+  required_status: AUTHORIZED_VALIDATION_LOOK160_ORACLE_SCORING
+inputs:
+  checkpoint:
+    path: data/manifests/p1_v4_validation_look160_oracle_scoring_authorization_checkpoint.json
+    sha256: 8DEEDA2F1AF00D4A74162EC502AD340E7864107EA3E7E365D12C5F5AFCEDE9EC
+  frozen_policy:
+    path: data/manifests/p1_v4_post_supplemental_policy_validation_freeze.json
+    sha256: BC4E0D568D436FC2B8D270BCEE3FC68C2D42A8718B94E5ABF4302F1324CD95FC
+  frozen_policy_audit:
+    path: data/manifests/p1_v4_post_supplemental_policy_validation_freeze_audit.json
+    sha256: 302E4131C9C2479E84625548A594CC58DEBD2942C26152F27DB6CBB7AF777CD9
+  exact_identities:
+    path: data/manifests/p1_v4_validation_look160_exact_identities.jsonl
+    sha256: B4CEF4162CCF18893015DEC1803CC6DE65218A13B0B0036B92699A93E30E41C0
+  exact_identity_plan:
+    path: data/manifests/p1_v4_validation_look160_exact_identity_plan.json
+    sha256: DC8E4F7AC46F3DE5CF8BA19002597498E6BAE8A905791E4802DB0ACEB103EC5A
+  materialization:
+    path: data/manifests/p1_v4_validation_look160_materialization.json
+    sha256: 717B1673C68636A9C85F34D7E23CA0EBCD40BB3ABB9BF7B14369E39B470F1568
+  statistical_plan:
+    path: data/manifests/p1_v4_validation_look160_statistical_plan.json
+    sha256: 8C9933BBCBA800401F3CA3767C5A62510F4CACACFF537B3C41206A03517A3512
+  statistical_audit:
+    path: data/manifests/p1_v4_validation_look160_statistical_execution_audit.json
+    sha256: 576FAC58862777D42C37240A7219DBFE6F88AE1F239F29DF6105328EBAD7AB12
+  semantic_plan:
+    path: data/manifests/p1_v4_validation_look160_mini_semantic_plan_v2.json
+    sha256: 10DDDC3899C4C053286FFE1FA17A4A6DDA909B3FA3F600611F1B96E6D01E1534
+  response_freeze:
+    path: data/manifests/p1_v4_validation_look160_response_freeze.json
+    sha256: B0B131142542AF4BF7C567BD753DD698F222D8FD2966A59E88D5CD83D7FEADE5
+  response_freeze_audit:
+    path: data/manifests/p1_v4_validation_look160_response_freeze_rescore_audit.json
+    sha256: A7842BF3B91DEE0781446640BEC72F8CF01A6A4C55F2E2F0BE42672CEA9691DC
+  effective_responses:
+    path: data/manifests/p1_v4_validation_look160_effective_responses.jsonl
+    sha256: 1685CF74E4989E958FB831255C379026743A31DCBC0810F3589B5D33D2909F67
+  pair_records:
+    path: data/manifests/p1_v4_validation_look160_pair_rescore.jsonl
+    sha256: D8A91EFC996F4589FEB4ABB558947E2B91412855DA1B045FDE2604D79DA62325
+  six_vote_groups:
+    path: data/manifests/p1_v4_validation_look160_six_vote_groups.jsonl
+    sha256: ECCD195328E20BECA915DD4BF1293C4DA372A9DB26FFA9A9CE2DC0C6A70E09CB
+  generation_config:
+    path: configs/p1_v4_stage3_method_development_preflight.yaml
+    sha256: 03ABB36A4E2F095CADF47AFE3BAA671A0B4E18BDA6BE0AD9806EF183CCBE8536
+  calibration_formula_source:
+    path: configs/p1_v4_look440_cumulative_oracle_scoring.yaml
+    sha256: 676CE64DFF34AF96D5DB5194A784D8C84BCCEB4C4A0F5E8F7243DC3C417BA579
+implementation_dependencies:
+  scorer_self:
+    path: scripts/score_p1_v4_validation_look160_oracle.py
+    sha256: 98150C71072778642E251EB7F29CE884A5DD3732F69A0943A2892F2B8C4E78D4
+  calibration_reference_scorer:
+    path: scripts/score_p1_v4_independent_calibration_look120_oracle.py
+    sha256: 311A0C67FE6C5CA0894DADB917A02A4A99DB65EE770E84F063D90E3FF21EFB69
+  sequential_evidence:
+    path: src/fourgraph/sequential_evidence.py
+    sha256: A093F9388486E5D3BB25AFF5020D974A907D05B38CA73AFD101326B643895CF0
+  partial_graph:
+    path: src/fourgraph/partial_graph.py
+    sha256: C303359DD2D1B955E895AA34719AE7F80BF2AAE50985F0A383028532A622BB35
+  p1_generation:
+    path: src/fourgraph/p1_generation.py
+    sha256: 0782337D96DBAC330100A062B64C1C0053E85973C662DA5D8A80E00BBB0C5D1C
+  blueprint_builder:
+    path: scripts/materialize_p1_v4_stage3.py
+    sha256: D3DB6B97119E100AE1C82E989BB75CEA779BEAF9336F2F25E570F0BC06C923A6
+scope:
+  cohort_role: independent_threshold_validation
+  registered_look: 160
+  maximum_validation_scenes: 480
+  next_registered_look: 200
+  exact_scenes: 160
+  exact_effective_responses: 2640
+  exact_pair_records: 18252
+  exact_six_vote_groups: 3042
+  exact_parent_graphs: 320
+  parent_conditions:
+  - Constrained-BOSS
+  - Constrained-FGES
+  primary_parent: Constrained-BOSS
+  robustness_parent: Constrained-FGES
+  automatic_agreements:
+  - VERY_HIGH
+  - HIGH
+  review_only:
+  - MEDIUM
+  abstain:
+  - UNCERTAIN
+  - CONFLICT
+  certification_variants:
+  - full
+  - partial
+  diagnostic_variant: ambiguous
+  ambiguous_scenes: 120
+  output_contract: evidence_annotated_overlay_on_immutable_parent_cpdag
+  closure: forbidden
+sequential_gates:
+  independent_unit: scene
+  risk:
+    precision_floor: 0.95
+    error_ceiling: 0.05
+    alpha_per_policy: 0.0125
+    alternatives:
+    - 0.005
+    - 0.01
+    - 0.02
+    - 0.03
+    - 0.04
+    minimum_contributing_scenes: 100
+    implementation: risk_e_value_e_process
+  coverage:
+    floor: 0.2
+    alpha_per_policy: 0.0125
+    alternatives:
+    - 0.25
+    - 0.3
+    - 0.35
+    - 0.43
+    - 0.55
+    - 0.7
+    implementation: coverage_e_value_e_process
+  high_guardrail:
+    precision_floor: 0.9
+    error_ceiling: 0.1
+    alpha: 0.025
+    alternatives:
+    - 0.005
+    - 0.01
+    - 0.02
+    - 0.04
+    - 0.06
+    - 0.08
+    minimum_contributing_scenes: 60
+    implementation: risk_e_value_e_process
+  ambiguous:
+    role: abstention_diagnostic_only
+    error_ceiling: 0.05
+    alpha: 0.025
+    alternatives:
+    - 0.005
+    - 0.01
+    - 0.02
+    - 0.03
+    - 0.04
+    implementation: risk_e_value_e_process
+  graph_validity:
+    required: 1.0
+decision_rule:
+  all_primary_gates_pass: PASS_VALIDATION_CERTIFICATION
+  not_pass_and_not_futile: CONTINUE_TO_REGISTERED_LOOK_200
+  impossible_at_maximum_under_best_case: STOP_FOR_FUTILITY
+  robustness_parent_role: descriptive_robustness_not_primary_certification
+outputs:
+  metric_dataset: data/manifests/p1_v4_validation_look160_overlay_oracle_metric_dataset.jsonl
+  overlay_outputs: data/manifests/p1_v4_validation_look160_overlay_outputs.jsonl
+  results: data/manifests/p1_v4_validation_look160_overlay_oracle_metric_results.json
+  risk_coverage: data/manifests/p1_v4_validation_look160_overlay_oracle_risk_coverage.json
+  audit: data/manifests/p1_v4_validation_look160_overlay_oracle_metric_audit.json
+  report: reports/p1_v4_validation_look160_overlay_oracle_metric_results.md
+boundaries:
+  semantic_api_calls: 0
+  statistical_reruns: 0
+  meek_closure: 0
+  holdout_access: 0
+  calibration_reselection: 0

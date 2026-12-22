@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETE_ENGINEERING_MEASUREMENT",
+  "pilot_scenes": 9,
+  "single_boss_fits": 9,
+  "bootstrap_boss_fits": 270,
+  "semantic_logical_calls": 180,
+  "provider_attempts": 180,
+  "input_tokens": 122927,
+  "cached_input_tokens": 0,
+  "output_tokens": 42920,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.07823540000000002,
+  "scientific_claims_authorized": false,
+  "materialized_840_scenes": 0,
+  "final_holdout_accessed": false
+}

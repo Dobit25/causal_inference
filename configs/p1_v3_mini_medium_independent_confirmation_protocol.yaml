@@ -1,0 +1,231 @@
+schema_version: fourgraph.p1_v3_mini_medium_independent_confirmation_protocol_config.v1
+task: P1_V3_MINI_MEDIUM_INDEPENDENT_CONFIRMATION_PROTOCOL_FREEZE
+status: offline_protocol_freeze_authorized
+
+parent:
+  pilot_checkpoint: data/manifests/p1_v3_semantic_matrix_pilot_checkpoint.json
+  pilot_checkpoint_sha256: D95FA761DB28AAE103B5C0D860B072EC40B99E8586039801C4B2F6EA71FA85A2
+  pilot_scenes_forbidden: [CMPILOT000, CMPILOT002, CMPILOT003, CMPILOT004, CMPILOT006, CMPILOT007]
+  prior_p1_namespaces_forbidden: [P1S, P1V, CMPILOT]
+  prior_scene_ranges_forbidden: [[100000, 100099], [110000, 110019], [983000, 983999]]
+
+identifiers:
+  role: independent_semantic_confirmation
+  count: 20
+  study_id_prefix: P1IC
+  study_index_range: [0, 19]
+  graph_contract_numeric_offset: 130000
+
+randomness:
+  master_seed: 53001
+  derivation: sha256_utf8_master_seed_colon_study_id_colon_component_first_8_bytes_big_endian
+  generator: numpy.random.Generator
+  bit_generator: PCG64DXSM
+  numpy_version: 1.26.4
+  frozen_components:
+    - graph_candidates
+    - edge_weights
+    - observations
+    - query_order
+    - semantic_aliases
+    - semantic_partial_edges
+    - semantic_clause_order
+    - bootstrap_boss
+    - cluster_bootstrap_analysis
+
+graph_generation:
+  family: linear_non_gaussian_acyclic
+  node_count_allocation: {5: 7, 6: 7, 7: 6}
+  edge_count_range_by_nodes:
+    5: [4, 7]
+    6: [5, 8]
+    7: [6, 9]
+  primary_motif_allocation: {chain: 4, fork: 4, collider: 4, mediator: 4, diamond: 4}
+  acceptance:
+    weakly_connected: true
+    assigned_primary_motif_present: true
+    oracle_cpdag_minimum_unresolved_edges: 2
+    assigned_query_stratum_available: true
+  maximum_attempts_per_scene: 10000
+
+scm:
+  edge_weight_absolute_range: [0.5, 2.0]
+  intercept: 0.0
+  exogenous_variance: 1.0
+  noise_family_allocation: {laplace: 7, logistic: 7, student_t_df5: 6}
+  observed_variable_type: continuous
+  latent_nodes: 0
+  observations_per_scene_future: 2000
+  materialize_observations_at_protocol_freeze: false
+
+query_strata:
+  allocation:
+    valid_empty: 5
+    one_minimal_nonempty: 5
+    multiple_minimal: 5
+    no_valid_adjustment_set: 5
+  query_is_not_model_input: true
+  purpose: preserve_scene_diversity_for_later_downstream_analysis
+
+semantic_stories:
+  variants: [full, partial, ambiguous]
+  same_alias_map_and_clause_order_across_variants: true
+  aliases:
+    assignment: seeded_per_scene_permutation_independent_of_graph
+    lexicon: [Amber index, Beryl index, Cobalt index, Dahlia index, Ember index, Fallow index, Grove index]
+  directional_template: "Within this process, changes in {source} directly influence {target}."
+  symmetric_template: "{left} and {right} are directly connected in the process, but this description does not establish which one influences the other."
+  full_directional_fraction: 1.0
+  partial_directional_fraction: 0.5
+  ambiguous_directional_fraction: 0.0
+  exact_public_story_text_frozen: true
+  automated_truth_audit_only: true
+  manual_oracle_review_before_response_freeze: false
+
+statistical_pair_pool:
+  selection_stage: future_oracle_blind_preflight
+  rule: shared_union_single_boss_and_bootstrap_boss_candidate_undirected_edges
+  single_boss_and_bootstrap_are_comparison_branches: true
+  bootstrap_repetitions_future: 200
+  oracle_may_not_select_pairs: true
+  exact_pairs_not_available_until_registered_statistical_parents_are_frozen: true
+  empty_pool_policy: record_zero_pair_scene_without_semantic_call
+
+semantic_contract:
+  prompt: prompts/p1_semantic_sentence_ids_v1.md
+  response_schema: schemas/semantic_sentence_id_response_v1.schema.json
+  production_validator: src/fourgraph/semantic_sentence_id_contract.py
+  reference_validator: src/fourgraph/semantic_sentence_id_contract_reference.py
+  call_granularity: whole_scene_all_shared_union_pairs
+  prompt_variants: [P1, P2, P3, P4, P5, P6]
+  max_evidence_sentence_ids_per_pair: 3
+  invalid_pair_policy: abstain_pair_only
+  agreement:
+    very_high: six_same_direction_no_reverse
+    high: five_same_direction_one_undetermined_no_reverse
+    medium: four_same_direction_two_undetermined_no_reverse
+    uncertain: at_most_three_same_direction_no_reverse
+    conflict: any_votes_in_both_directions
+    invalid_votes: retained_in_six_vote_denominator_as_missing
+    automatic_candidate: [VERY_HIGH, HIGH]
+    review_required: [MEDIUM]
+    abstain: [UNCERTAIN, CONFLICT]
+  prompt_schema_or_validator_tuning_after_freeze: forbidden
+
+models:
+  primary:
+    role: primary_semantic_candidate
+    provider: openai
+    endpoint: /v1/responses
+    snapshot: gpt-5.4-mini-2026-03-17
+    reasoning_effort: medium
+    temperature_parameter: omitted
+    max_output_tokens: 8192
+    service_tier: default
+    store: false
+    structured_outputs: true
+  optional_comparator:
+    role: cost_sensitive_comparator
+    provider: openai
+    endpoint: /v1/responses
+    snapshot: gpt-5.4-nano-2026-03-17
+    reasoning_effort: medium
+    temperature_parameter: omitted
+    max_output_tokens: 8192
+    service_tier: default
+    store: false
+    structured_outputs: true
+  comparator_decision_rule: enable_or_disable_before_any_live_confirmation_call
+  oracle_unseal_rule: if_comparator_enabled_both_models_responses_must_be_frozen_first
+
+confirmation_gates:
+  applies_to: primary_mini_medium_only
+  parse_and_schema_success: 1.00
+  pair_validity_minimum: 0.90
+  automatic_point_precision_minimum: 0.90
+  automatic_precision_one_sided_95_wilson_lower_minimum: 0.90
+  automatic_minimum_answered_groups: 20
+  automatic_minimum_coverage: 0.20
+  ambiguous_automatic_directions_maximum: 0
+  output_truncations_maximum: 0
+  all_gates_must_pass: true
+  no_threshold_selection_on_confirmation_scenes: true
+  secondary_auto_plus_review:
+    point_precision_minimum: 0.90
+    target_coverage: 0.45
+    blocking_gate: false
+  report_by_story_variant: [full, partial, ambiguous]
+
+statistical_analysis:
+  independent_unit: scene
+  edges_and_story_variants_within_scene_are_clustered: true
+  primary_estimands:
+    - automatic_published_direction_precision
+    - automatic_coverage
+    - pair_validity
+    - ambiguous_abstention
+  uncertainty:
+    cluster_bootstrap_resamples: 10000
+    cluster_bootstrap_seed: 53002
+    confidence_level: 0.95
+    resampling_unit: scene
+    ratio_estimands_use_ratio_of_cluster_totals: true
+    one_sided_wilson_is_registered_gate_sensitivity: true
+  optional_model_comparison:
+    paired_on_same_scene_story_pair_prompt: true
+    scene_clustered_paired_bootstrap: true
+    outcomes: [pair_validity, automatic_coverage, precision, input_tokens, output_tokens, reasoning_tokens, latency, cost]
+    does_not_affect_primary_pass_fail: true
+  multiplicity:
+    primary_gates_are_conjunctive_not_separately_tested_claims: true
+    secondary_family_adjustment: benjamini_hochberg
+  missingness:
+    invalid_pair: abstain
+    missing_vote_retained_in_six_vote_denominator: true
+    provider_terminal_failure: failed_call_not_imputed
+
+oracle_embargo:
+  generation_use: deterministic_story_instantiation_and_hash_commitment_only
+  oracle_graphs_persisted_in_versioned_artifacts: false
+  oracle_edges_in_public_story_manifest: false
+  scoring_oracle_access_before_response_freeze: forbidden
+  threshold_selection_before_response_freeze: forbidden
+  human_or_agent_oracle_review_before_response_freeze: forbidden
+  unseal_requires:
+    - exact_semantic_input_manifest_frozen
+    - all_authorized_model_responses_terminal_and_hash_frozen
+    - response_cache_byte_exact_replay
+    - separate_oracle_scoring_authorization_checkpoint
+
+artifacts:
+  scenes: data/manifests/p1_v3_mini_medium_independent_confirmation_scenes.jsonl
+  stories: data/manifests/p1_v3_mini_medium_independent_confirmation_stories.jsonl
+  oracle_seal: data/manifests/p1_v3_mini_medium_independent_confirmation_oracle_seal.json
+  protocol_freeze: data/manifests/p1_v3_mini_medium_independent_confirmation_protocol_freeze.json
+  audit: data/manifests/p1_v3_mini_medium_independent_confirmation_protocol_audit.json
+  report: reports/p1_v3_mini_medium_independent_confirmation_protocol.md
+  canonical_json: sorted_keys_compact_utf8_lf
+
+execution_boundary:
+  api_calls: 0
+  provider_sdk_imports: false
+  observations_materialized: 0
+  single_boss_fits: 0
+  bootstrap_boss_fits: 0
+  semantic_calls: 0
+  oracle_scoring_access: false
+  existing_p1_holdout_access: false
+  live_execution_authorized: false
+  next_action: P1_V3_MINI_MEDIUM_INDEPENDENT_CONFIRMATION_STATISTICAL_PARENT_PREFLIGHT_FREEZE
+
+dependencies:
+  - data/manifests/p1_v3_semantic_matrix_pilot_checkpoint.json
+  - configs/t18_p1_generation.yaml
+  - configs/t19_p1_semantic_stories.yaml
+  - src/fourgraph/p1_generation.py
+  - src/fourgraph/p1_validation_generation.py
+  - src/fourgraph/p1_stories.py
+  - src/fourgraph/semantic_sentence_id_contract.py
+  - src/fourgraph/semantic_sentence_id_contract_reference.py
+  - prompts/p1_semantic_sentence_ids_v1.md
+  - schemas/semantic_sentence_id_response_v1.schema.json

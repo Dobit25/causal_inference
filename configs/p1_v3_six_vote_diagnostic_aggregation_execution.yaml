@@ -1,0 +1,41 @@
+schema_version: fourgraph.p1_v3_six_vote_diagnostic_aggregation_execution_config.v1
+task: P1_V3_SIX_VOTE_DIAGNOSTIC_AGGREGATION_OFFLINE_EXECUTION
+status: authorized_offline_execution
+authorization:
+  manifest: data/manifests/p1_v3_six_vote_diagnostic_aggregation_authorization.json
+  manifest_sha256: F2F3FD092D4BAC392F127AB3273A32FE1B3AFFF9ECA71A97326A9CA2AE379F93
+  audit: data/manifests/p1_v3_six_vote_diagnostic_aggregation_authorization_audit.json
+  audit_sha256: D504A7E822E6063D8C2CF6E074A5F87074C4AEC198FC51BD50825FA3B74746BB
+inputs:
+  pair_records: data/manifests/p1_v3_pair_level_v4_rescore_957.jsonl
+  pair_records_sha256: A3E5E70CC3D230677BB7D46B3F9B21C669DD24B9AC3D9C00901ED655C8449E78
+  rescore_audit: data/manifests/p1_v3_pair_level_v4_rescore_957_audit.json
+  rescore_audit_sha256: 9075C0D6C1E8974CD19836198850D87785F556066FBF2214897079F7E9FB8C39
+aggregators:
+  production: src/fourgraph/semantic_pair_contract_v4.py
+  production_sha256: BF6404943580161492A99FAD44D492212EF5228FD7345B6E7377F160A932E355
+  reference: src/fourgraph/semantic_pair_contract_v4_reference.py
+  reference_sha256: 8CDC41D7189F425C3525D14587D3776020A596893DF44C7D4D0ECC0DDEF0EFD2
+scope:
+  source_pair_records: 957
+  v4_records: 864
+  excluded_legacy_A1_records: 93
+  groups: 144
+  BC_groups: 117
+  NONEDGE_groups: 27
+  prompts_per_group: 6
+  required_production_reference_agreements: 144
+  oracle_scoring: false
+  graph_application: false
+  closure_or_hybrid: false
+  threshold_selection: false
+outputs:
+  groups: data/manifests/p1_v3_six_vote_diagnostic_groups.jsonl
+  audit: data/manifests/p1_v3_six_vote_diagnostic_aggregation_audit.json
+  report: reports/p1_v3_six_vote_diagnostic_aggregation.md
+evidence_boundary:
+  api_calls: 0
+  boss_or_bootstrap_fits: 0
+  cohort_materialization: 0
+  oracle_records_read: 0
+  holdout_access: false

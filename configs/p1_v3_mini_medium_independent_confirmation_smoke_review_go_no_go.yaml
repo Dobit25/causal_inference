@@ -1,0 +1,64 @@
+schema_version: fourgraph.p1_v3_independent_confirmation_smoke_review_go_no_go_config.v1
+task: P1_V3_MINI_MEDIUM_INDEPENDENT_CONFIRMATION_SMOKE_REVIEW_AND_FULL_RUN_GO_NO_GO
+status: offline_go_no_go_checkpoint_requested
+evaluated_at: '2026-09-28T12:28:32.4467682+07:00'
+
+parent:
+  protocol: configs/p1_v3_mini_medium_independent_confirmation_protocol.yaml
+  protocol_sha256: A747AE9E968EFC72D53296EB9C15C5607B42A9B342D8BE37BE8268690A158097
+  smoke_authorization_config: configs/p1_v3_mini_medium_independent_confirmation_smoke_live_authorization.yaml
+  smoke_authorization_config_sha256: 90B99E8BBD07870FA37601CD90BD75691AEC68E2774C108F6B913C25586AD514
+  smoke_authorization: data/manifests/p1_v3_mini_medium_independent_confirmation_smoke_live_authorization.json
+  smoke_authorization_sha256: BE544080D859ECAE34DEC9A893602825EBC4878E7429B70118FE500B80E20F37
+  smoke_execution_scores: data/manifests/p1_v3_mini_medium_independent_confirmation_smoke_execution_scores.jsonl
+  smoke_execution_scores_sha256: 3DBADE1DA53F04C8E8A38DEB435021ECBE1EB35027F4597127063EBA3F1064AC
+  smoke_execution_audit: data/manifests/p1_v3_mini_medium_independent_confirmation_smoke_execution_audit.json
+  smoke_execution_audit_sha256: 6F2A581486244331ACFF417D2CF2617995632BE1C2DD7DC660F208298E6D838A
+  raw_cache: results/raw/p1_v3_mini_medium_independent_confirmation_semantic/openai_calls.jsonl
+  raw_cache_sha256: 55876387BA07A7C290A82E69DF550BF2EA20B595AA649D42550E1589BD7DF70C
+  fresh_attestation: data/manifests/p1_v3_mini_medium_independent_confirmation_fresh_spend_attestation.json
+  fresh_attestation_sha256: F026E7CF6BD91469F67ECCBEDDA224CA040950AF835C42715E473C9E0BB4227A
+
+registered_smoke_gates:
+  exact_terminal_calls: 12
+  maximum_provider_attempts: 16
+  provider_errors_maximum: 0
+  parse_and_schema_success_minimum: 1.00
+  pair_validity_minimum: 0.90
+  production_reference_agreement_minimum: 1.00
+  output_truncations_maximum: 0
+  cost_maximum_usd: 0.10
+  model_snapshot_exact: gpt-5.4-mini-2026-03-17
+  all_gates_must_pass: true
+
+budget:
+  attested_project_spend_usd_before_smoke: 5.87
+  hard_project_limit_usd: 18.00
+  attested_headroom_before_smoke_usd: 12.13
+  attestation_expires_at: '2026-09-29T10:34:48.2711435+07:00'
+  smoke_observed_cost_usd: 0.037656
+  full_360_internal_hard_stop_usd: 2.00
+  frozen_planning_full_360_cost_usd: 1.41822
+  remaining_logical_calls: 348
+  concurrent_external_spend_unobserved: true
+  fresh_attestation_required_at_live_authorization_if_expired: true
+
+scope:
+  decision_only: true
+  remaining_348_live_authorized: false
+  automatic_execution: false
+  nano_comparator_authorized: false
+  oracle_scoring_access: false
+  threshold_selection: false
+  existing_p1_holdout_access: false
+
+outputs:
+  decision: data/manifests/p1_v3_mini_medium_independent_confirmation_smoke_review_go_no_go.json
+  audit: data/manifests/p1_v3_mini_medium_independent_confirmation_smoke_review_go_no_go_audit.json
+  report: reports/p1_v3_mini_medium_independent_confirmation_smoke_review_go_no_go.md
+
+decision:
+  pass_status: GO_READY_NOT_AUTHORIZED
+  fail_status: NO_GO_STOP_BEFORE_FULL_RUN
+  next_action_if_pass: P1_V3_MINI_MEDIUM_INDEPENDENT_CONFIRMATION_FULL_348_LIVE_AUTHORIZATION_CHECKPOINT
+  next_action_if_fail: STOP_AND_REVIEW_SMOKE_FAILURES

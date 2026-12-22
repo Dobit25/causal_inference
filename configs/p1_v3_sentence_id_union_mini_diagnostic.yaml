@@ -1,0 +1,104 @@
+schema_version: fourgraph.p1_v3_sentence_id_union_mini_diagnostic_config.v1
+task: P1_V3_SENTENCE_ID_SHARED_UNION_MINI_ABLATION
+status: explicitly_authorized_smoke_then_full_108
+
+design:
+  comparison_role: controlled_model_capability_ablation
+  parent_nano_task: P1_V3_SENTENCE_ID_SHARED_UNION_DIAGNOSTIC
+  controlled_change_only: model_snapshot_and_registered_rate_card
+  reused_input_manifest_byte_for_byte: true
+  semantic_pair_pool: shared_union_single_and_all_bootstrap_candidate_undirected_edges
+  call_granularity: whole_scene_all_target_edges
+  story_variants: [full, partial, ambiguous]
+  prompt_variants: [P1, P2, P3, P4, P5, P6]
+  pilot_ids: [CMPILOT000, CMPILOT002, CMPILOT003, CMPILOT004, CMPILOT006, CMPILOT007]
+  evidence_sentence_ids_maximum: 3
+  cause_effect_responsibility: model_authored_code_validated_and_normalized
+  invalid_pair_policy: abstain_pair_only
+  nonedge_diagnostic: excluded_from_primary_108_calls
+
+agreement:
+  very_high: six_same_direction_no_reverse
+  high: five_same_direction_no_reverse
+  medium: four_same_direction_no_reverse
+  uncertain: at_most_three_same_direction_no_reverse
+  conflict: any_votes_in_both_directions
+  invalid_votes: retained_in_denominator_and_treated_as_missing
+  automatic_candidate: [VERY_HIGH, HIGH]
+  review_required: [MEDIUM]
+  abstain: [UNCERTAIN, CONFLICT]
+
+diagnostic_targets:
+  pair_validity_absolute_improvement_minimum: 0.10
+  false_no_evidence_relative_reduction_minimum: 0.30
+  mapping_error_relative_reduction_minimum: 0.30
+  automatic_coverage_minimum: 0.20
+  automatic_point_precision_minimum: 0.90
+  ambiguous_automatic_directions_maximum: 0
+  diagnostic_not_final_certification: true
+
+parent:
+  nano_config: configs/p1_v3_sentence_id_union_diagnostic.yaml
+  nano_input_manifest: data/manifests/p1_v3_sentence_id_union_inputs.jsonl
+  nano_pair_records: data/manifests/p1_v3_sentence_id_union_pair_records.jsonl
+  nano_groups: data/manifests/p1_v3_sentence_id_union_groups.jsonl
+  nano_audit: data/manifests/p1_v3_sentence_id_union_execution_audit.json
+  exact_rescore_records: data/manifests/p1_v3_pair_level_v4_rescore_957.jsonl
+  comparison_pilot_audit: data/manifests/p1_v3_comparison_runtime_cost_pilot_execution_audit.json
+  A0_audit: data/manifests/t21_v3d_validation_audit.json
+  raw_scene_root: results/raw/p1_v3_comparison_runtime_cost_pilot/scenes
+
+contract:
+  prompt: prompts/p1_semantic_sentence_ids_v1.md
+  response_schema: schemas/semantic_sentence_id_response_v1.schema.json
+  production_validator: src/fourgraph/semantic_sentence_id_contract.py
+  reference_validator: src/fourgraph/semantic_sentence_id_contract_reference.py
+  engine_runner: scripts/run_p1_v3_sentence_id_union_diagnostic.py
+  mini_runner: scripts/run_p1_v3_sentence_id_union_mini_diagnostic.py
+  mini_scorer: scripts/score_p1_v3_sentence_id_union_mini_diagnostic.py
+
+model:
+  provider: openai
+  credential_env: OPENAI_API_KEY
+  model_snapshot: gpt-5.4-mini-2026-03-17
+  endpoint: /v1/responses
+  reasoning_effort: none
+  temperature: 0
+  service_tier: default
+  store: false
+  structured_outputs: true
+  max_output_tokens: 2400
+  timeout_seconds: 120
+
+execution:
+  sequence: [offline_preflight, smoke_12, conditional_resume_remaining_96, paired_scoring]
+  logical_calls: 108
+  smoke_calls: 12
+  maximum_new_calls_after_smoke: 96
+  provider_attempt_ceiling: 120
+  transport_retries_per_call: 2
+  semantic_retry_or_repair: false
+  minimum_seconds_between_requests: 3.34
+  safe_rpm: 15
+  safe_tpm: 45000
+  hard_cost_cap_usd: 1.50
+  rates_usd_per_million: {input: 0.75, cached_input: 0.075, output: 4.50}
+  exact_user_authorization: true
+  authorization_date: '2026-09-27'
+  smoke_gate:
+    final_schema_success: 1.00
+    first_attempt_schema_success_minimum: 0.95
+    exact_model_snapshot: true
+    completed_calls: 12
+
+outputs:
+  input_manifest: data/manifests/p1_v3_sentence_id_union_inputs.jsonl
+  preflight_audit: data/manifests/p1_v3_sentence_id_union_mini_preflight_audit.json
+  authorization: data/manifests/p1_v3_sentence_id_union_mini_live_authorization.json
+  smoke_audit: data/manifests/p1_v3_sentence_id_union_mini_smoke_audit.json
+  raw_calls: results/raw/p1_v3_sentence_id_union_mini_diagnostic/openai_calls.jsonl
+  pair_records: data/manifests/p1_v3_sentence_id_union_mini_pair_records.jsonl
+  groups: data/manifests/p1_v3_sentence_id_union_mini_groups.jsonl
+  paired_groups: data/manifests/p1_v3_sentence_id_union_nano_mini_paired_groups.jsonl
+  audit: data/manifests/p1_v3_sentence_id_union_mini_execution_audit.json
+  report: reports/p1_v3_sentence_id_union_mini_diagnostic.md

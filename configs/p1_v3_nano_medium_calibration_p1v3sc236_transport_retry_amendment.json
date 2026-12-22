@@ -1,0 +1,17 @@
+{
+  "schema_version": "fourgraph.p1_v3_nano_medium_calibration_targeted_transport_retry_amendment.v1",
+  "task": "P1_V3_NANO_MEDIUM_CALIBRATION_LOOK120_TARGETED_TRANSPORT_RETRY",
+  "status": "PASS_USER_AUTHORIZED",
+  "authorization": "One additional transport retry for P1V3SC236/ambiguous/P1 only.",
+  "logical_id": "BFFB23B1C4496A32DF089AB73396A35C64C9625E289304315B5CF7D37C0C5C9B",
+  "scene_id": "P1V3SC236",
+  "story_variant": "ambiguous",
+  "prompt_variant": "P1",
+  "eligible_error_types": ["APIConnectionError", "APITimeoutError"],
+  "requires_provider_response": false,
+  "requires_provider_usage": false,
+  "authorized_attempt_index": 3,
+  "scientific_contract_changes": false,
+  "oracle_access": false,
+  "holdout_access": false
+}

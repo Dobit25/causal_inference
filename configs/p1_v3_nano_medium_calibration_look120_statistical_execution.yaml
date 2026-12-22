@@ -1,0 +1,46 @@
+schema_version: fourgraph.p1_v3_nano_medium_calibration_look120_statistical_execution.v1
+task: P1_V3_NANO_MEDIUM_CALIBRATION_LOOK120_STATISTICAL_PARENT_EXECUTION
+status: live_statistical_execution_authorized_by_user
+parent_preflight:
+  path: data/manifests/p1_v3_nano_medium_calibration_look120_pre_api_preflight_audit.json
+  sha256: 2A620F2E4AEAE25C4DB0A08939E1F6CD2ED60B7D834CCCCDA1D334A7C5D9176A
+cohort:
+  identity_path: data/manifests/p1_v3_successor_sequential_exact_identities.jsonl
+  role: semantic_calibration
+  sequence_index_lt: 120
+  exact_scene_count: 120
+  scene_root: data/generated/p1_v3_nano_medium_calibration_look120
+statistical_parent:
+  single_boss:
+    algorithm: BOSS
+    fits_per_scene: 1
+    penalty_discount: 1.0
+    truncation_limit: 3
+  bootstrap_boss:
+    algorithm: BOSS
+    repetitions_per_scene: 200
+    sample_size: 2000
+    rows_with_replacement: true
+    standardize_each_resample: true
+  total_fits: 24120
+environment:
+  python_required: 3.10.20
+  tetrad_jar: data/raw/t05/py-tetrad/pytetrad/resources/tetrad-current.jar
+  tetrad_jar_sha256: 5A3BA56ADECE35DA8A209B39DB8B8BF29D4037FB79ED56C4B63F8D3B4C1A7051
+execution:
+  concurrency: 1
+  resume: true
+  retry_count: 0
+  duplicate_policy: fail_closed
+  raw_jsonl: results/raw/p1_v3_nano_medium_calibration_look120_statistical/fits.jsonl
+  normalized_jsonl: results/raw/p1_v3_nano_medium_calibration_look120_statistical/normalized.jsonl
+  error_jsonl: results/raw/p1_v3_nano_medium_calibration_look120_statistical/errors.jsonl
+  audit: data/manifests/p1_v3_nano_medium_calibration_look120_statistical_execution_audit.json
+  oracle_access: false
+  validation_access: false
+  holdout_access: false
+  semantic_api_calls: false
+boundary:
+  downstream_reasoner: false
+  oracle_scoring: false
+  provider_preflight: after_statistical_audit_only

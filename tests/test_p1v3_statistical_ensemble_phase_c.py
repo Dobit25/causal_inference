@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def test_phase_c_is_fail_closed_without_live_tools() -> None:
+def test_phase_c_is_execution_ready_without_live_scientific_execution() -> None:
     env = dict(os.environ)
     env["PYTHONPATH"] = str(ROOT / "src")
     subprocess.run(
@@ -24,5 +24,6 @@ def test_phase_c_is_fail_closed_without_live_tools() -> None:
     audit = json.loads((ROOT / "data/manifests/p1v3_statistical_ensemble_phase_c_verification_audit.json").read_text())
     assert audit["evidence_boundary"]["statistical_fits"] == 0
     assert audit["evidence_boundary"]["semantic_api_calls"] == 0
-    assert audit["phase_d_authorized"] is False
-
+    assert audit["status"] == "PASS_EXECUTION_READY"
+    assert audit["phase_d_authorized"] is True
+    assert audit["phase_e_authorized"] is False

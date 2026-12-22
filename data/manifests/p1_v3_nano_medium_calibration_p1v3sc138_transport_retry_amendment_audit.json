@@ -1,0 +1,19 @@
+{
+  "schema_version": "fourgraph.p1_v3_nano_medium_calibration_targeted_transport_retry_amendment_audit.v1",
+  "task": "P1_V3_NANO_MEDIUM_CALIBRATION_LOOK120_TARGETED_TRANSPORT_RETRY",
+  "status": "PASS_USER_AUTHORIZED",
+  "target": {
+    "logical_id": "3C1ACAEF0C98730C5BCEB7B0637FBA67FEF6DBB3D3E42AE680F28B7A29A891CB",
+    "scene_id": "P1V3SC138",
+    "story_variant": "ambiguous",
+    "prompt_variant": "P5"
+  },
+  "observed_prior_attempts": [0, 1, 2],
+  "observed_error_type": "APIConnectionError",
+  "provider_response_or_usage_observed": false,
+  "authorized_attempt_index": 3,
+  "scope": "exactly_one_logical_call",
+  "scientific_contract_changes": false,
+  "oracle_access": false,
+  "holdout_access": false
+}

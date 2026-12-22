@@ -1,0 +1,40 @@
+schema_version: fourgraph.p1_v4_validation_look160_post_suppression_validity_amendment.v1
+task: P1_V4_VALIDATION_LOOK160_POST_SUPPRESSION_VALIDITY_AMENDMENT
+status: scorer_contract_alignment_amendment
+incident:
+  issue: pre_suppression_conflict_flag_was_used_as_final_graph_validity
+  correct_rule: fail_closed_conflicting_directions_produce_valid_unresolved_output_and_conflicts_are_reported_separately
+  scientific_metrics_v1_preserved_as_incident_evidence: true
+parents:
+  authorization_v3: {path: data/manifests/p1_v4_validation_look160_oracle_scoring_live_authorization_v3.json, sha256: A90592FD46332A0DD1D58380F3C6A7F89A864BD7793C0549643974656ADF46A4}
+  authorization_v3_audit: {path: data/manifests/p1_v4_validation_look160_oracle_scoring_live_authorization_v3_audit.json, sha256: F2C8D58FB2752FAB3609DD768900A30FFBA94F288BE5282E1F2987BA6A283AE4}
+  execution_v3: {path: configs/p1_v4_validation_look160_oracle_scoring_execution_v3.yaml, sha256: F63550212A5531824DB1BC80BD7AFC413107035227B29F02226B71E5A9BA4A14}
+  v1_dataset: {path: data/manifests/p1_v4_validation_look160_overlay_oracle_metric_dataset.jsonl, sha256: 9E9B5412832FD4608F2FE500F7A8538D1150E85C6FA13037658546A4C09F0A57}
+  v1_overlays: {path: data/manifests/p1_v4_validation_look160_overlay_outputs.jsonl, sha256: 59F2A362C90DEC03B2D34626BA0D1C94076647F47AE618232F2C552384145FB3}
+  v1_results: {path: data/manifests/p1_v4_validation_look160_overlay_oracle_metric_results.json, sha256: 1A3487B4124F04BC2AC5490FEB5E6BF951E5CD0F32555B2142D0D77BE88450A3}
+  v1_curves: {path: data/manifests/p1_v4_validation_look160_overlay_oracle_risk_coverage.json, sha256: C6E919428D5B31FC29D1F2DC7AAC932C366F38B23ECDA2A084E9285F296E3E48}
+  v1_audit: {path: data/manifests/p1_v4_validation_look160_overlay_oracle_metric_audit.json, sha256: 4093E3C62F857EA4FBAEFF85BE77AD76E2662450EF04D34D26466402051898B1}
+corrected_implementation:
+  scorer: {path: scripts/score_p1_v4_validation_look160_oracle.py, sha256: D88372849C15AEF40541B09C77EB1FBAF66EC30B60C55BCCDF6A4F0CD82B8FDB}
+  inherited_reference: scripts/score_p1_v4_look160_cumulative_oracle.py
+  validity_rule: valid_after_fail_closed_equals_complete_output_count
+  diagnostic: pre_suppression_conflicts
+scientific_invariants:
+  direction_selection_changed: false
+  precision_denominator_changed: false
+  coverage_denominator_changed: false
+  gates_changed: false
+  threshold_changed: false
+  parent_response_or_oracle_changed: false
+  closure_changed: false
+official_v2_outputs:
+  metric_dataset: data/manifests/p1_v4_validation_look160_overlay_oracle_metric_dataset_v2.jsonl
+  overlay_outputs: data/manifests/p1_v4_validation_look160_overlay_outputs_v2.jsonl
+  results: data/manifests/p1_v4_validation_look160_overlay_oracle_metric_results_v2.json
+  risk_coverage: data/manifests/p1_v4_validation_look160_overlay_oracle_risk_coverage_v2.json
+  audit: data/manifests/p1_v4_validation_look160_overlay_oracle_metric_audit_v2.json
+  report: reports/p1_v4_validation_look160_overlay_oracle_metric_results_v2.md
+outputs:
+  amendment: data/manifests/p1_v4_validation_look160_post_suppression_validity_amendment.json
+  audit: data/manifests/p1_v4_validation_look160_post_suppression_validity_amendment_audit.json
+  report: reports/p1_v4_validation_look160_post_suppression_validity_amendment.md

@@ -1,0 +1,132 @@
+{
+  "api_authorized": false,
+  "api_calls": 0,
+  "checkpoint": "P1_V4_SEMANTIC_STRESS_BASELINES_TIER2_AND_CONTRACT_DEV_FREEZE",
+  "dev_fixtures": 12,
+  "evaluation_gold_read": 0,
+  "evaluation_inputs_read": 0,
+  "fixture_diagnostics_not_benchmark": {
+    "general_rule": {
+      "after_tier2": {
+        "abstention": 0.75,
+        "correct": 3,
+        "coverage": 0.25,
+        "eligible": 12,
+        "gold_supported": 4,
+        "precision": 1.0,
+        "published": 3,
+        "quarantined": 0,
+        "stage": "tier2_outcomes_supplied",
+        "supported_recall": 0.75,
+        "tier1_invalid": 0,
+        "total": 12,
+        "unsupported_direction_rate": 0.0
+      },
+      "before_tier2": {
+        "abstention": 0.75,
+        "correct": 3,
+        "coverage": 0.25,
+        "eligible": 12,
+        "gold_supported": 4,
+        "precision": 1.0,
+        "published": 3,
+        "quarantined": 0,
+        "stage": "tier1_only_not_framework_semantic_certification",
+        "supported_recall": 0.75,
+        "tier1_invalid": 0,
+        "total": 12,
+        "unsupported_direction_rate": 0.0
+      },
+      "gate_reasons": {
+        "ACCEPT_CITED_SUPPORT": 3,
+        "NOT_APPLICABLE": 9
+      }
+    },
+    "historical_template": {
+      "after_tier2": {
+        "abstention": 1.0,
+        "correct": 0,
+        "coverage": 0.0,
+        "eligible": 12,
+        "gold_supported": 4,
+        "precision": null,
+        "published": 0,
+        "quarantined": 0,
+        "stage": "tier2_outcomes_supplied",
+        "supported_recall": 0.0,
+        "tier1_invalid": 0,
+        "total": 12,
+        "unsupported_direction_rate": 0.0
+      },
+      "before_tier2": {
+        "abstention": 1.0,
+        "correct": 0,
+        "coverage": 0.0,
+        "eligible": 12,
+        "gold_supported": 4,
+        "precision": null,
+        "published": 0,
+        "quarantined": 0,
+        "stage": "tier1_only_not_framework_semantic_certification",
+        "supported_recall": 0.0,
+        "tier1_invalid": 0,
+        "total": 12,
+        "unsupported_direction_rate": 0.0
+      },
+      "gate_reasons": {
+        "NOT_APPLICABLE": 12
+      }
+    },
+    "small_nb": {
+      "after_tier2": {
+        "abstention": 1.0,
+        "correct": 0,
+        "coverage": 0.0,
+        "eligible": 12,
+        "gold_supported": 4,
+        "precision": null,
+        "published": 0,
+        "quarantined": 0,
+        "stage": "tier2_outcomes_supplied",
+        "supported_recall": 0.0,
+        "tier1_invalid": 0,
+        "total": 12,
+        "unsupported_direction_rate": 0.0
+      },
+      "before_tier2": {
+        "abstention": 1.0,
+        "correct": 0,
+        "coverage": 0.0,
+        "eligible": 12,
+        "gold_supported": 4,
+        "precision": null,
+        "published": 0,
+        "quarantined": 0,
+        "stage": "tier1_only_not_framework_semantic_certification",
+        "supported_recall": 0.0,
+        "tier1_invalid": 0,
+        "total": 12,
+        "unsupported_direction_rate": 0.0
+      },
+      "gate_reasons": {
+        "NOT_APPLICABLE": 12
+      }
+    }
+  },
+  "max_fixture_prompt_utf8_bytes": 1110,
+  "offline_rendered_prompts": 72,
+  "rendered_prompts_sha256": "8C4908AF471D90202835705E5927F0EB62A105158A778898D5601D1E127321DA",
+  "source_hashes": {
+    "configs/p1_v4_semantic_stress_dev_readiness.yaml": "D6ED038B5839992A4487F50FA36EBFC2B7A97DB81CDF6A59C2D7A3689F5E6688",
+    "configs/p1_v4_semantic_stress_protocol.yaml": "2208A9922B58ACE1848BB44E57A31DD88942A2FAC9FB942C23FD87B0881BD59A",
+    "schemas/p1_v4_semantic_stress_dev_response.schema.json": "B8FD3C2CFD432C7877CC24490B8BC8783D60A85E84221F5D1377661514B58CCB",
+    "scripts/check_p1_v4_semantic_stress_dev_readiness.py": "32536717F5B657E3370174A7D1BD705470AB8A115E5E7168611480D836D5D3C9",
+    "src/fourgraph/p1_stories.py": "73915B96BBD7E690FB95E6C7D8CDAB7B88C815655255FEC54E31597BED6A1F81",
+    "src/fourgraph/semantic_stress_dev_contract.py": "5C6451B4A6C26748898C4D0B0F799C05B080548886360CFDAA4EC585CF65FE0C",
+    "src/fourgraph/semantic_stress_tooling.py": "FEE1AEC7756290BD89D1820A40DD8DAD891FBAB788D7F1AA6B86E22851F94417",
+    "tests/fixtures/p1_v4_semantic_stress_dev_expectations.jsonl": "2BE82D8F4CD13FFC92F1D1075B553DF79762742413DCBE491A7683A9611E7D97",
+    "tests/fixtures/p1_v4_semantic_stress_dev_tasks.jsonl": "C42550BFA93C64B66C5FAB707C3C28F905C1FA903566E6E89E7C09AF351A6929",
+    "tests/test_p1_v4_semantic_stress_dev_readiness.py": "6705B90BE47633E4FA76D3FCC0B22AC74E1B6AB55410194CF8D4B579A261A944"
+  },
+  "status": "PASS_DEV_CONFORMANCE_NOT_LIVE_READINESS"
+}

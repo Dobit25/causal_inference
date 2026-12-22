@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>From Graph Evaluation to Evidence-Selective Causal Analysis</title>
+<style>
+@page { size: A4; margin: 16mm 15mm 15mm 15mm; }
+* { box-sizing: border-box; }
+body { font-family: Arial, Helvetica, sans-serif; color:#172033; line-height:1.34; font-size:10.2pt; margin:0; }
+h1 { font-size:27pt; line-height:1.08; color:#102a43; margin:0 0 9pt; }
+h2 { font-size:17pt; color:#0b5e75; border-bottom:1.5px solid #b6d7df; padding-bottom:4pt; margin:0 0 8pt; }
+h3 { font-size:12.2pt; color:#1f4e5f; margin:9pt 0 3pt; }
+p { margin:4pt 0 7pt; }
+ul { margin:4pt 0 7pt 17pt; padding:0; }
+li { margin:2pt 0; }
+table { border-collapse:collapse; width:100%; margin:6pt 0 9pt; font-size:8.5pt; }
+th { background:#0b5e75; color:white; text-align:left; padding:4pt; }
+td { border:1px solid #c8d4da; padding:3.5pt 4pt; vertical-align:top; }
+tr:nth-child(even) td { background:#f3f8fa; }
+.cover { min-height:245mm; display:flex; flex-direction:column; justify-content:center; }
+.eyebrow { text-transform:uppercase; letter-spacing:1.4pt; color:#d06b32; font-weight:bold; font-size:9pt; }
+.subtitle { font-size:15pt; color:#42616d; max-width:145mm; }
+.meta { margin-top:24pt; border-left:4px solid #d06b32; padding:7pt 12pt; background:#f6f1ec; }
+.abstract { background:#eef7f8; border:1px solid #bddde1; padding:9pt 11pt; margin:7pt 0; }
+.callout { border-left:4px solid #d06b32; background:#fff6ef; padding:7pt 10pt; margin:7pt 0; }
+.good { color:#0b6b50; font-weight:bold; }
+.warn { color:#a74b19; font-weight:bold; }
+.small { font-size:8.5pt; color:#53646d; }
+.page { page-break-before:always; }
+.nowrap { white-space:nowrap; }
+.two { display:grid; grid-template-columns:1fr 1fr; gap:9pt; }
+.metric { background:#f3f8fa; border:1px solid #c8dfe5; padding:6pt 8pt; margin:3pt 0; }
+.metric strong { display:block; font-size:15pt; color:#0b5e75; }
+.footer { margin-top:10pt; padding-top:4pt; border-top:1px solid #ccd8dc; font-size:8pt; color:#68777d; }
+code { font-family: Consolas, monospace; font-size:8.5pt; background:#f0f3f4; padding:1pt 3pt; }
+</style>
+</head>
+<body>
+
+<section class="cover">
+  <div class="eyebrow">Research summary · repository-grounded</div>
+  <h1>From Graph Evaluation to Evidence-Selective Causal Analysis</h1>
+  <p class="subtitle">A controlled study of LLM graphs, statistical causal discovery, hybrid orientation, uncertainty and evidence provenance.</p>
+  <div class="abstract"><b>Purpose.</b> This report consolidates the project’s registered designs, completed experiments, negative results and current successor protocol. It is prepared for external review; numbers are copied from versioned manifests and audit reports in the repository.</div>
+  <div class="meta">
+    <b>Central research question</b><br>
+    Can an AI causal-analysis system combine observational/statistical evidence with semantic evidence while preserving uncertainty instead of presenting an arbitrary complete DAG as fact?
+  </div>
+  <p class="small">Prepared 30 September 2026 · Repository: <code>causal_inference</code> · Scope: P0 CausalDS + P1 synthetic SCM successor</p>
+</section>
+
+<section class="page">
+<h2>1. Executive summary</h2>
+<p>The project began by comparing four graph sources supplied to a causal reasoner: an LLM-built graph, a statistical causal-discovery graph, a hybrid graph, and a grading-only oracle graph. The project then pivoted toward a more consequential question: <b>which parts of a causal conclusion are supported by observations, which by semantic knowledge, and where should the system abstain?</b></p>
+<div class="two">
+  <div class="metric"><strong>0.949</strong>P0 holdout directed F1 for G_LLM</div>
+  <div class="metric"><strong>0.918</strong>P0 holdout directed F1 for G_HYBRID</div>
+  <div class="metric"><strong>0.93</strong>Oracle-answer accuracy for G_ORACLE on P0 primary holdout</div>
+  <div class="metric"><strong>83/97</strong>Best P1 Edge-Selective validation directions; precision 85.57%</div>
+</div>
+<h3>What the completed evidence supports</h3>
+<ul>
+<li>Semantic information can orient unresolved statistical edges substantially better than arbitrary DAG projection on the released P0 development/holdout material.</li>
+<li>Raw CPDAGs can be the more honest representation when direction is not identified: uncertainty-aware correctness can remain high even when official answer accuracy is low.</li>
+<li>A complete graph does not guarantee correct downstream reasoning: the P0 Oracle reasoner still made 7/100 official-answer errors.</li>
+<li>Evidence-aware semantic selection is promising but not yet certified for broad use: the preregistered P1 Edge-Selective gate failed at 83/97 = 85.57% precision.</li>
+<li>Mini-medium passed an independent synthetic confirmation at 153/153 automatic candidates, but this is a controlled synthetic evidence contract, not a final generalization result.</li>
+</ul>
+<div class="callout"><b>Overall status.</b> P0 is complete and scientifically interpretable. P1-v2 was stopped before final holdout after a registered negative result. P1-v3 is protocol engineering and planning; no 950-scene successor cohort has been materialized.</div>
+</section>
+
+<section class="page">
+<h2>2. Research objectives and evolution</h2>
+<h3>Original objective</h3>
+<p>Measure whether different causal graph sources change an LLM’s ability to answer graph-sensitive causal questions. The four conditions were:</p>
+<table><tr><th>Graph</th><th>Role</th><th>Information boundary</th></tr>
+<tr><td><code>G_LLM</code></td><td>Public-story LLM builder</td><td>Graph inferred from story; no oracle metadata</td></tr>
+<tr><td><code>G_SCD_RAW</code></td><td>Statistical CPDAG</td><td>Adjacency/directions supported by observational data</td></tr>
+<tr><td><code>G_SCD_PROJECTED</code></td><td>Sensitivity only</td><td>Deterministic DAG extension of unresolved CPDAG edges</td></tr>
+<tr><td><code>G_HYBRID</code></td><td>Statistical skeleton + semantic orientation</td><td>Semantic directions can be audited separately</td></tr>
+<tr><td><code>G_ORACLE</code></td><td>Grading-only reference</td><td>Never exposed to LLM/SCD/Hybrid builders</td></tr></table>
+<h3>Research pivot</h3>
+<p>The first design revealed that graph ranking alone is not enough. A graph can have a strong skeleton but unresolved directions; a projected DAG can look complete while introducing arbitrary orientations; and a reasoner can fail even with the correct graph. The current framing therefore separates:</p>
+<p style="text-align:center;font-size:14pt;color:#0b5e75"><b>Statistical evidence</b> + <b>semantic evidence</b> → evidence-aware causal analysis</p>
+<ul>
+<li><b>Statistical evidence:</b> adjacency and orientation support from observational data, including bootstrap stability and unresolved edges.</li>
+<li><b>Semantic evidence:</b> story/domain meaning used to propose a direction, with quote provenance, agreement and abstention.</li>
+<li><b>Combined output:</b> a partial graph that records compelled, semantic-selected, closure-propagated and unresolved directions separately.</li>
+</ul>
+<h3>Research questions</h3>
+<ol>
+<li>When does semantic orientation add downstream value beyond a statistical skeleton?</li>
+<li>When is preserving CPDAG uncertainty better than forcing a DAG?</li>
+<li>Can semantic confidence and statistical stability support a risk-controlled selective orientation policy?</li>
+<li>Can the system expose the provenance and limits of each causal edge rather than only output a graph?</li>
+</ol>
+</section>
+
+<section class="page">
+<h2>3. Data, contracts and scientific safeguards</h2>
+<h3>P0: released CausalDS substrate</h3>
+<p>The official artifact was audited before use. It did not provide a complete, resampleable SCM organized as repeated observations from each system. The project therefore used it as a released benchmark/graph substrate, not as proof that one SCM can generate arbitrary new observational samples. P0 used the frozen 33-scene graph cohort: 8 development and 25 holdout; its primary downstream cohort contained 7 development and 20 holdout scenes with five tasks per scene, plus six supplementary exploratory scenes.</p>
+<h3>P1: fresh synthetic SCM substrate</h3>
+<p>P1 generates linear non-Gaussian acyclic SCMs with 5–7 nodes, observational samples (primary N=2,000; sensitivity N=500/10,000), explicit oracle DAG/CPDAG metadata, and three deterministic story variants: full, partial and ambiguous. The development/holdout split was 20/80 for the initial P1 study. Two independent solvers agreed on all 500 generated task targets in T18.</p>
+<h3>Canonical representation</h3>
+<ul><li>Nodes use opaque identifiers <code>X000…</code> for scoring and to prevent semantic-name leakage.</li><li>Graphs use canonical JSON edge lists, deterministic serialization and hashes.</li><li>CPDAG semantics are conservative: if compatible DAGs disagree, the reasoner may return <code>undetermined</code>.</li><li>Oracle edges and gold answers are grading-only and are never supplied to LLM, SCD or Hybrid builders.</li></ul>
+<h3>Registered controls</h3>
+<p>Scene-level clustering, paired comparisons, deterministic seeds, cache identities, response replay, strict validators, separate official and uncertainty-aware scorers, BH correction and fail-closed gates were used to avoid treating correlated edges or provider randomness as independent scientific evidence.</p>
+</section>
+
+<section class="page">
+<h2>4. Build milestones: T00–T10</h2>
+<p>The following milestones establish the provenance and measurement boundary before downstream results are interpreted.</p>
+<table><tr><th>Stage</th><th>Completed contribution</th><th>Scientific control</th></tr>
+<tr><td>T00–T02</td><td>Context, science/technology map, data protocol and experiment plan.</td><td>Separated benchmark QA rows from repeated SCM observations.</td></tr>
+<tr><td>T01</td><td>Official CausalDS artifact audit, manifest and schema mapping.</td><td>Recorded that the released artifact was not a complete resampleable SCM source.</td></tr>
+<tr><td>T02–T04</td><td>Nested cohorts, scene inventory, eligibility, stratification and frozen IDs.</td><td>Graph cohort 33 = primary 27 + supplementary 6; no post-result scene selection.</td></tr>
+<tr><td>T05</td><td>Development-only selection of mixed-data/heterogeneous-mechanism SCD strategy.</td><td>CPDAG is primary; DAG projection is sensitivity only.</td></tr>
+<tr><td>T06</td><td>Canonical graph contract, DAG/CPDAG validators, provenance and hashes.</td><td>All consumers receive one deterministic representation; reasoner view is provenance-blind.</td></tr>
+<tr><td>T07</td><td>Grading-only Oracle loader and leakage tests.</td><td>Oracle edges/gold answers cannot enter LLM, SCD or Hybrid inputs.</td></tr>
+<tr><td>T08</td><td>Public-story-only LLM graph builder.</td><td>Semantic names are restricted to builder/story paths; canonical scoring uses X000 IDs.</td></tr>
+<tr><td>T09</td><td>SCD builder and raw/projected CPDAG artifacts.</td><td>Raw uncertainty is preserved; deterministic projection is explicitly non-primary.</td></tr>
+<tr><td>T10</td><td>H1 Hybrid: raw skeleton/compelled directions plus semantic orientation.</td><td>Every added direction has an audit trail; no Oracle information is used.</td></tr>
+</table>
+<p>These stages are engineering and measurement foundations. They do not, by themselves, establish that a hybrid graph improves real-world causal discovery.</p>
+</section>
+
+<section class="page">
+<h2>5. P0 results: graph quality and downstream reasoning</h2>
+<h3>T11 development graph metrics (8 scenes)</h3>
+<table><tr><th>Condition</th><th>Skeleton F1</th><th>Directed F1</th><th>Key interpretation</th></tr>
+<tr><td>G_LLM</td><td>1.000</td><td>0.975</td><td>Near-oracle on easy released development stories</td></tr>
+<tr><td>G_SCD_RAW</td><td>0.959</td><td>—</td><td>Recall 1.000; unresolved rate 0.900</td></tr>
+<tr><td>G_SCD_PROJECTED</td><td>0.959</td><td>0.225</td><td>Arbitrary extension is a weak orientation baseline</td></tr>
+<tr><td>G_HYBRID</td><td>0.959</td><td>0.918</td><td>Semantic orientation recovered 23/24 evaluable unresolved edges</td></tr>
+<tr><td>G_ORACLE</td><td>1.000</td><td>1.000</td><td>Sanity reference only</td></tr></table>
+<p>On the 24 evaluable unresolved edges, Hybrid got 23 correct and projection got 5. Semantics improved over projection on 18 edges and worsened none. This was descriptive, small-sample evidence; it motivated the uncertainty-preserving P1 design.</p>
+<h3>T12 fixed reasoner development</h3>
+<table><tr><th>Condition</th><th>Oracle-answer accuracy</th><th>Uncertainty-aware correctness</th></tr>
+<tr><td>G_LLM</td><td>20/35 = 57.1%</td><td>57.1%</td></tr>
+<tr><td>G_SCD_RAW</td><td>11/35 = 31.4%</td><td>15/35 = 42.9%</td></tr>
+<tr><td>G_SCD_PROJECTED</td><td>31.4%</td><td>14.3%</td></tr>
+<tr><td>G_HYBRID</td><td>17/35 = 48.6%</td><td>42.9%</td></tr>
+<tr><td>G_ORACLE</td><td>19/35 = 54.3%</td><td>54.3%</td></tr></table>
+<p>The Gemma reasoner was retained as a diagnostic weaker baseline, not a holdout instrument. The key lesson was construct validity: official answer accuracy and correctness relative to the supplied CPDAG are different quantities.</p>
+</section>
+
+<section class="page">
+<h2>6. P0 holdout: controlled evidence after freeze</h2>
+<p>T13 froze 25 graph-holdout scenes, task manifests, graph builders, model snapshots, prompts, schemas, parsers and statistical analysis before T14. T14 opened the holdout once; T15 analyzed sealed outputs without tuning.</p>
+<table><tr><th>Condition</th><th>Skeleton F1</th><th>Directed F1</th><th>Official answer accuracy</th><th>Uncertainty-aware</th></tr>
+<tr><td>G_LLM</td><td>0.982</td><td>0.949</td><td>0.820</td><td>0.910</td></tr>
+<tr><td>G_SCD_RAW</td><td>0.959</td><td>—</td><td>0.080</td><td>0.940</td></tr>
+<tr><td>G_SCD_PROJECTED</td><td>0.959</td><td>0.296</td><td>0.110</td><td>0.980</td></tr>
+<tr><td>G_HYBRID</td><td>0.964</td><td>0.918</td><td>0.710</td><td>0.910</td></tr>
+<tr><td>G_ORACLE</td><td>1.000</td><td>1.000</td><td>0.930</td><td>0.940</td></tr></table>
+<p>Primary downstream results used 20 scenes × 5 tasks. Hybrid had 23/25 complete graph records; two terminal failures remained unavailable rather than imputed. On 23 successful Hybrid graphs, semantic orientation was correct on 52/54 evaluable unresolved edges, compared with 5/54 for deterministic projection.</p>
+<h3>Paired/clustered contrasts</h3>
+<table><tr><th>Contrast</th><th>Effect (left − right)</th><th>95% CI</th><th>BH p</th></tr>
+<tr><td>G_LLM − G_ORACLE, official accuracy</td><td>−0.110</td><td>[−0.230, −0.020]</td><td>0.0275</td></tr>
+<tr><td>G_HYBRID − G_ORACLE, official accuracy</td><td>−0.220</td><td>[−0.390, −0.060]</td><td>0.0046</td></tr>
+<tr><td>G_SCD_RAW − G_ORACLE, official accuracy</td><td>−0.850</td><td>[−0.960, −0.710]</td><td>0.0007</td></tr>
+<tr><td>G_HYBRID − G_ORACLE, uncertainty-aware</td><td>−0.030</td><td>[−0.150, 0.050]</td><td>0.8513</td></tr></table>
+<div class="callout"><b>P0 interpretation.</b> A graph that is “better” under official answer scoring is not automatically more honest about uncertainty. Raw CPDAG performed poorly on the benchmark’s official answer but was often correct to abstain. The project therefore reports both metrics.</div>
+</section>
+
+<section class="page">
+<h2>7. P1: fresh SCMs, H2 and the negative gate</h2>
+<h3>T18–T20: controlled substrate and offline H2</h3>
+<ul><li>100 synthetic SCM scenes; 20 development and 80 holdout; 500 tasks; independent solvers agreed 500/500.</li><li>T19 generated 300 deterministic stories: 100 full, 100 partial, 100 ambiguous. Stories used public semantic aliases, never canonical <code>X000</code> identifiers.</li><li>T20 conformance: 150 valid cases, 30 invalid; production/reference forced solvers agreed 150/150; selective conformance decisions agreed 3,000/3,000.</li></ul>
+<h3>T21 H2 Edge-Selective validation</h3>
+<p>H2 kept the BOSS CPDAG skeleton fixed and attempted to orient only unresolved edges. It used GPT-5.4 Nano semantic probabilities, credible-extension consensus, global consistency and Meek closure. It could abstain rather than force a DAG.</p>
+<table><tr><th>Registered gate</th><th>Observed best candidate</th><th>Decision</th></tr>
+<tr><td>Graph validity 100%</td><td>Passed</td><td></td></tr>
+<tr><td>Orientation precision ≥95%</td><td>83/97 = 85.57%</td><td class="warn">Failed</td></tr>
+<tr><td>Answered edges ≥20</td><td>97</td><td>Passed</td></tr>
+<tr><td>Coverage ≥20%</td><td>45.54%</td><td>Passed</td></tr></table>
+<p>H2 v3-E stopped P1-v2 before final holdout. No threshold was selected and the existing 80-scene holdout stayed sealed. The result is a useful negative finding: the semantic model can provide coverage, but the current BOSS skeleton plus forced/selected orientation does not meet the pre-registered safety precision.</p>
+<h3>Why this matters</h3>
+<p>BOSS is not only uncertain about directions; it can also contain false-positive adjacencies and compelled directions that disagree with the oracle. If H2 orients a false adjacency, it must count as an error. This is why orientation precision is measured over all newly published directions, not only true edges.</p>
+</section>
+
+<section class="page">
+<h2>8. Semantic contract and model evidence</h2>
+<h3>Engineering comparison pilot</h3>
+<p>The nine-scene A0/A1/B/C runtime pilot ran 9 Single-BOSS fits, 270 Bootstrap-BOSS fits and 180 semantic calls. It had 80/180 fully valid responses (44.44%) and 684/957 valid pairs (71.47%), cost USD 0.0782354. This exposed the weakness of whole-response validity: one invalid pair can invalidate an otherwise useful response.</p>
+<h3>Mini-medium independent confirmation</h3>
+<p>A separate 20-scene confirmation used six sentence-ID prompts per scene-level response and Mini-medium with medium reasoning. It is not the P0 A0/A1/B/C result and did not replace the stopped H2 validation; it tests semantic-contract reliability under an independent synthetic cohort.</p>
+<table><tr><th>Measure</th><th>Result</th></tr>
+<tr><td>Responses / provider attempts</td><td>360 / 360, no retry/provider error/truncation</td></tr>
+<tr><td>Pair records</td><td>2,142; valid 2,004 = 93.56%</td></tr>
+<tr><td>Six-vote groups</td><td>357/357 production-reference agreement</td></tr>
+<tr><td>Automatic candidates</td><td>153/357 = 42.86%</td></tr>
+<tr><td>Full story</td><td>99/99 automatic candidates correct</td></tr>
+<tr><td>Partial story</td><td>54/54 automatic candidates correct</td></tr>
+<tr><td>Ambiguous story</td><td>0 directions published</td></tr>
+<tr><td>Wilson one-sided 95% lower bound</td><td>98.26%</td></tr></table>
+<p>This result supports the reliability of the semantic contract in a controlled oracle-consistent setting. It does not establish that Bootstrap-BOSS improves over Single-BOSS, does not prove real-world validity, and does not authorize holdout.</p>
+<h3>Mini-D conformance diagnostic</h3>
+<p>Mini-D (GPT-5.4 Mini, medium reasoning, 10,240 output-token ceiling) parsed 150/150 cases and achieved 105/150 strict accuracy. It failed the registered scientific gate, especially <code>forbidden_controls_list</code> (7/30). Medium reasoning improved engineering headroom but did not solve task semantics by itself.</p>
+</section>
+
+<section class="page">
+<h2>9. Current successor protocol: Evidence-Selective Hybrid</h2>
+<p>After stopping H2-v2, the project froze a successor protocol around GPT-5.4 Nano, whole-graph semantic calls and Bootstrap-BOSS as the primary statistical method. The multi-algorithm SCD ensemble is deferred as a robustness layer.</p>
+<h3>Frozen design</h3>
+<table><tr><th>Component</th><th>Frozen choice</th></tr>
+<tr><td>Statistical parent</td><td>Bootstrap-BOSS, 200 repetitions/scene; six candidates: adjacency 0.60/0.80/0.95 × direction 0.80/0.90</td></tr>
+<tr><td>Semantic model</td><td>GPT-5.4 Nano snapshot <code>gpt-5.4-nano-2026-03-17</code>; whole-graph calls</td></tr>
+<tr><td>Certification</td><td>Full and Partial automatic policies; Very High/High reported separately</td></tr>
+<tr><td>Diagnostics</td><td>Ambiguous 120/phase; non-edge 80/phase; A1 development 30 + validation 120</td></tr>
+<tr><td>Sequential looks</td><td>Calibration 120→440; validation 160→480, increments of 40</td></tr>
+<tr><td>Primary gates</td><td>Precision lower bound 95%, coverage lower bound 20%, graph validity 100%, FWER 5%</td></tr>
+<tr><td>High guardrail</td><td>Precision lower bound ≥90%, minimum 60 contributing scenes; otherwise High becomes review-only</td></tr></table>
+<h3>Power and resource planning</h3>
+<p>The initial compact maxima 30/240/280 were rejected by simulation. Revised maxima 30/440/480 reached target power under registered assumptions. The exact identity plan froze 950 IDs, seeds and batch memberships without materializing scenes. Generator/split conformance on 24 synthetic fixtures passed 24/24 replays, 120/120 task-solver agreements and 36/36 invalid-fixture rejections.</p>
+<p>The runtime/cost preflight is planning-only: development 30 scenes ≈ 630 calls/$2.41; expected sequential path ≈ 7,969 calls/$30.50; worst case ≈ 14,430 calls/$55.23 before a 25% reserve. Fresh spend attestation and phase-scoped authorization are required before any live phase.</p>
+</section>
+
+<section class="page">
+<h2>10. Scientific claims, novelty and limits</h2>
+<h3>Claims currently supported</h3>
+<ul>
+<li>On the released P0 material, semantic orientation can preserve the statistical skeleton and outperform arbitrary DAG projection on direction metrics.</li>
+<li>CPDAG-aware conservative scoring changes the interpretation of performance: abstention can be correct relative to the supplied evidence even when it misses an official DAG answer.</li>
+<li>A reliable causal-analysis system must separate graph validity, statistical adjacency evidence, semantic direction evidence and downstream reasoning; a single “complete graph accuracy” number hides these distinctions.</li>
+<li>The Mini-medium sentence-ID contract is technically reliable on the registered independent synthetic confirmation, with explicit abstention on ambiguous evidence.</li>
+</ul>
+<h3>Claims not supported yet</h3>
+<ul>
+<li>Bootstrap-BOSS improves causal orientation over Single-BOSS on a fresh scientific cohort.</li>
+<li>The Edge-Selective policy achieves ≥95% precision outside the confirmation contract.</li>
+<li>Results generalize to real-world multi-domain causal systems.</li>
+<li>The framework produces valid interventions or identifies causal effects without domain/exogenous assumptions.</li>
+</ul>
+<h3>Potential novelty</h3>
+<p>The project’s strongest novelty is not simply “LLM + SCD.” It is a controlled, auditable decomposition of causal evidence: statistical skeleton, semantic direction, uncertainty/abstention, provenance and downstream value are measured separately. The proposed contribution is an evidence-selective hybrid that publishes a direction only when both statistical stability and semantic reliability support it, while retaining unresolved edges otherwise.</p>
+<h3>Important limitations</h3>
+<p>P0 contains 25 holdout graph scenes and 20 primary downstream scenes; P1 is synthetic and linear non-Gaussian. Edges within a scene are clustered, not independent. Story clarity can cause ceiling effects. LLM probabilities are not automatically calibrated probabilities. Bootstrap-BOSS and ensemble improvements remain prospective. These constraints should appear in any paper abstract and conclusion.</p>
+</section>
+
+<section class="page">
+<h2>11. Reproducibility and next steps</h2>
+<h3>Repository evidence</h3>
+<table><tr><th>Evidence layer</th><th>Representative artifact</th></tr>
+<tr><td>P0 graph metrics</td><td><code>reports/t11_graph_metrics.md</code></td></tr>
+<tr><td>P0 holdout analysis</td><td><code>reports/t15_p0_holdout_analysis.md</code></td></tr>
+<tr><td>P1 generation/story/H2</td><td><code>reports/t18_p1_generation.md</code>, <code>t19_p1_stories.md</code>, <code>t20_h2_conformance.md</code></td></tr>
+<tr><td>P1 negative gate</td><td><code>reports/t21_v3d_validation.md</code>, <code>t21_v3e_terminal_decision.md</code></td></tr>
+<tr><td>Independent semantic confirmation</td><td><code>data/manifests/p1_v3_mini_medium_independent_confirmation_oracle_scoring_audit.json</code></td></tr>
+<tr><td>Successor protocol</td><td><code>reports/p1_v3_successor_runtime_cost_budget_preflight.md</code></td></tr></table>
+<h3>Recommended next sequence</h3>
+<ol>
+<li>Freeze the 30-scene method-development execution configuration and obtain a fresh budget authorization.</li>
+<li>Materialize only the registered development cohort; run generator and Bootstrap-BOSS; audit graph validity and stability.</li>
+<li>Run the semantic stage under the frozen contract; keep calibration, validation and Oracle commitments separate.</li>
+<li>Use sequential stopping/futility exactly at registered looks; never lower gates after observing results.</li>
+<li>Only a candidate passing precision, coverage, validity and diagnostic gates may advance to validation; final holdout remains sealed until a separate T22-style freeze.</li>
+</ol>
+<div class="callout"><b>Bottom line for review.</b> The project has already produced a meaningful P0 result and a transparent P1 negative result. Its scientific value now depends on testing whether evidence-selective statistical stability plus semantic abstention can improve reliability without hiding uncertainty—not on maximizing a single graph-accuracy number.</div>
+<div class="footer">All numerical claims in this summary are traceable to repository manifests/reports. “Planning-only” and “development diagnostic” labels are intentional and should not be removed when submitting for feedback.</div>
+</section>
+
+</body>
+</html>

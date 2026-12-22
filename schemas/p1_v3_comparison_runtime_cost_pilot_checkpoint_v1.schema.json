@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "fourgraph.p1_v3_comparison_runtime_cost_pilot_checkpoint.v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "task",
+    "status",
+    "pilot_panel",
+    "workload",
+    "rate_card",
+    "cost_projection",
+    "balance_gate",
+    "guards",
+    "authorization"
+  ],
+  "properties": {
+    "schema_version": {"const": "fourgraph.p1_v3_comparison_runtime_cost_pilot_checkpoint.v1"},
+    "task": {"const": "P1_V3_COMPARISON_RUNTIME_COST_PILOT_AUTHORIZATION_CHECKPOINT"},
+    "status": {"const": "REGISTERED_EXECUTION_FORBIDDEN"},
+    "pilot_panel": {
+      "type": "object",
+      "required": ["scene_count", "scene_ids", "excluded_from_scientific_cohorts"],
+      "properties": {
+        "scene_count": {"const": 9},
+        "scene_ids": {"type": "array", "minItems": 9, "maxItems": 9, "uniqueItems": true},
+        "excluded_from_scientific_cohorts": {"const": true}
+      }
+    },
+    "workload": {
+      "type": "object",
+      "required": ["single_boss_fits", "bootstrap_measured_fits", "semantic_logical_calls", "provider_attempt_ceiling"],
+      "properties": {
+        "single_boss_fits": {"const": 9},
+        "bootstrap_measured_fits": {"const": 270},
+        "semantic_logical_calls": {"const": 180},
+        "provider_attempt_ceiling": {"const": 200}
+      }
+    },
+    "guards": {
+      "type": "object",
+      "additionalProperties": {"const": false}
+    },
+    "authorization": {
+      "type": "object",
+      "required": ["decision", "pilot_execution_eligible", "separate_execution_order_required"],
+      "properties": {
+        "decision": {"const": "DENY_PENDING_FRESH_BALANCE_AND_LIVE_PREFLIGHT"},
+        "pilot_execution_eligible": {"const": false},
+        "separate_execution_order_required": {"const": true}
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "fourgraph.p1_v3_nano_medium_calibration_transport_retry_amendment.v1",
+  "task": "P1_V3_NANO_MEDIUM_CALIBRATION_TRANSPORT_RETRY_AMENDMENT",
+  "status": "PASS_USER_AUTHORIZED",
+  "scope": "look_120_transport_errors_only",
+  "eligible_error_types": ["APIConnectionError", "APITimeoutError"],
+  "requires_provider_response": false,
+  "requires_provider_usage": false,
+  "maximum_attempt_index": 2,
+  "additional_attempts_beyond_frozen_policy": 1,
+  "backoff_seconds": [10, 20],
+  "excluded": ["billing", "model_error", "schema_error", "validation_error", "provider_response_with_usage"],
+  "scientific_contract_changes": false,
+  "oracle_access": false,
+  "holdout_access": false
+}

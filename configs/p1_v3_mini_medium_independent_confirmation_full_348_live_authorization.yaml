@@ -1,0 +1,102 @@
+schema_version: fourgraph.p1_v3_independent_confirmation_full_348_live_authorization_config.v1
+task: P1_V3_MINI_MEDIUM_INDEPENDENT_CONFIRMATION_FULL_348_LIVE_AUTHORIZATION_CHECKPOINT
+status: offline_full_live_authorization_checkpoint_requested
+authorized_at: '2026-09-28T12:35:27.275264+07:00'
+
+parent:
+  go_no_go: data/manifests/p1_v3_mini_medium_independent_confirmation_smoke_review_go_no_go.json
+  go_no_go_sha256: 0676E563A114FE624F73AB9E21AC23F5D63B44EB6FFEF4D11D16CC1BA73A3BC9
+  go_no_go_audit: data/manifests/p1_v3_mini_medium_independent_confirmation_smoke_review_go_no_go_audit.json
+  go_no_go_audit_sha256: 27463AC9D2DCBF1A60BBA159FB986342A3360FC9F4A3A928EFB9E9DBC6E6E76E
+  input_manifest: data/manifests/p1_v3_mini_medium_independent_confirmation_semantic_inputs.jsonl
+  input_manifest_sha256: 0E28A354B98FA1F884055CECC7E08CB6173D4B406B69DCD871B7968B0E316B02
+  smoke_manifest: data/manifests/p1_v3_mini_medium_independent_confirmation_smoke_manifest.jsonl
+  smoke_manifest_sha256: 7CF0081ED89FA0DCF14EA6959499BC06EB00C7F011DF57AA98E36F127D3C9EB5
+  smoke_raw_cache: results/raw/p1_v3_mini_medium_independent_confirmation_semantic/openai_calls.jsonl
+  smoke_raw_cache_sha256: 55876387BA07A7C290A82E69DF550BF2EA20B595AA649D42550E1589BD7DF70C
+  smoke_execution_audit: data/manifests/p1_v3_mini_medium_independent_confirmation_smoke_execution_audit.json
+  smoke_execution_audit_sha256: 6F2A581486244331ACFF417D2CF2617995632BE1C2DD7DC660F208298E6D838A
+  fresh_attestation: data/manifests/p1_v3_mini_medium_independent_confirmation_fresh_spend_attestation.json
+  fresh_attestation_sha256: F026E7CF6BD91469F67ECCBEDDA224CA040950AF835C42715E473C9E0BB4227A
+
+semantic_contract:
+  prompt: prompts/p1_semantic_sentence_ids_v1.md
+  prompt_sha256: 26D2B4EB42F316F9DFB2CCB38D93A7E506E83FA0A43CBEF371B6B12ECA82A276
+  response_schema: schemas/semantic_sentence_id_response_v1.schema.json
+  response_schema_sha256: 9B448071DCAB8D81CF727B6FE481E98CD73BF810ED5FA16DC7830C24565EC591
+  production_validator: src/fourgraph/semantic_sentence_id_contract.py
+  production_validator_sha256: 6F2B3F84EBD5CBD95FAFFD11E9C78253BC39F0C3BD26BB4E9C52B679602F8BD9
+  reference_validator: src/fourgraph/semantic_sentence_id_contract_reference.py
+  reference_validator_sha256: 59C35B9507DE7A76A98848669C0AF0859F595D03FFC50284A6A6E243728727ED
+
+model:
+  provider: openai
+  endpoint: /v1/responses
+  snapshot: gpt-5.4-mini-2026-03-17
+  reasoning_effort: medium
+  max_output_tokens: 8192
+  temperature_parameter: omitted
+  service_tier: default
+  store: false
+  structured_outputs: true
+
+rate_card:
+  path: configs/p1_v3_mini_medium_official_rate_card.json
+  sha256: 3F7F0FAC02032ABA8CE710232E13093B9C95DB50BD3EF4C6869A55EE9597CD2E
+  rates_usd_per_million_tokens: {uncached_input: 0.75, cached_input: 0.075, output_including_reasoning: 4.5}
+
+execution_scope:
+  total_frozen_inputs: 360
+  completed_smoke_calls_reused: 12
+  exact_remaining_logical_calls: 348
+  new_provider_attempt_ceiling: 464
+  maximum_transport_retries_per_call: 2
+  semantic_or_schema_retry: false
+  safe_limits: {requests_per_minute: 4, tokens_per_minute: 45000}
+  automatic_oracle_scoring_after_run: false
+  automatic_threshold_selection_after_run: false
+  automatic_holdout_access_after_run: false
+
+resume_policy:
+  raw_path: results/raw/p1_v3_mini_medium_independent_confirmation_semantic/openai_calls.jsonl
+  append_only: true
+  existing_smoke_records_must_match_frozen_hash_before_first_new_call: true
+  terminal_call: skip_without_recall
+  duplicate_terminal_call: fail_closed
+  unexpected_call_id: fail_closed
+  attempts_must_be_contiguous_from_zero: true
+  retry_only: [http_429, http_5xx, connection_error, timeout]
+  terminal_provider_failure: retain_and_stop
+  completed_semantic_invalidity: retain_pair_level_abstention_no_retry
+
+budget:
+  attestation_expires_at: '2026-09-29T10:34:48.271143+07:00'
+  attested_spend_before_smoke_usd: 5.87
+  hard_project_limit_usd: 18.00
+  observed_smoke_cost_usd: 0.037656
+  cumulative_internal_cost_stop_usd: 2.00
+  remaining_internal_cap_usd: 1.962344
+  per_next_call_reserve_usd: 0.05
+  conservative_remaining_projection_usd: 1.370946
+  concurrent_external_spend_unobserved: true
+
+outputs:
+  remaining_manifest: data/manifests/p1_v3_mini_medium_independent_confirmation_full_348_manifest.jsonl
+  authorization: data/manifests/p1_v3_mini_medium_independent_confirmation_full_348_live_authorization.json
+  audit: data/manifests/p1_v3_mini_medium_independent_confirmation_full_348_live_authorization_audit.json
+  report: reports/p1_v3_mini_medium_independent_confirmation_full_348_live_authorization.md
+
+evidence_boundary:
+  api_calls_in_checkpoint: 0
+  new_tokens_in_checkpoint: 0
+  new_spend_usd: 0.0
+  full_execution_started: false
+  oracle_scoring_access: false
+  threshold_selection: false
+  nano_comparator_calls: false
+  existing_p1_holdout_access: false
+
+decision:
+  status: ELIGIBLE_WAITING_FOR_FULL_348_EXECUTION_ORDER
+  automatic_execution: false
+  next_action: P1_V3_MINI_MEDIUM_INDEPENDENT_CONFIRMATION_FULL_348_EXECUTION

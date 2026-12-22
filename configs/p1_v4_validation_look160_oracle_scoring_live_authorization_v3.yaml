@@ -1,0 +1,29 @@
+schema_version: fourgraph.p1_v4_validation_look160_oracle_scoring_live_authorization_config.v3
+task: P1_V4_VALIDATION_LOOK160_ORACLE_SCORING_LIVE_AUTHORIZATION_V3
+status: explicit_user_authorization_dispositioned_after_two_implementation_only_fixes
+parents:
+  checkpoint_config: {path: configs/p1_v4_validation_look160_oracle_scoring_authorization_checkpoint.yaml, sha256: 1D702E73625F8D2E12706CA4598A1BA6FA68C008117419F2CFB8E5B857C6054D}
+  checkpoint: {path: data/manifests/p1_v4_validation_look160_oracle_scoring_authorization_checkpoint.json, sha256: 8DEEDA2F1AF00D4A74162EC502AD340E7864107EA3E7E365D12C5F5AFCEDE9EC}
+  checkpoint_audit: {path: data/manifests/p1_v4_validation_look160_oracle_scoring_authorization_checkpoint_audit.json, sha256: 0937422AAF90292F60607DCDE8DEE5C77A2A5D2F3206D39D0A1C3CD39CE24CEC}
+  amendment: {path: data/manifests/p1_v4_validation_look160_oracle_execution_scope_wiring_addendum.json, sha256: 30049D97707FA883775E9BD2EBCAA82A38BD3B87A07A4E5B3B756511842F7056}
+  scorer: {path: scripts/score_p1_v4_validation_look160_oracle.py, sha256: A5473BBD46E1FB5C0229830F1EA34BE01A9CE3BA1219655E0A71F91F893AEF20}
+authorization:
+  explicit_user_authorization: true
+  exact_validation_scenes: 160
+  oracle_scope: exact_scene_ids_from_checkpoint_only
+  authorized_operation: resume_frozen_validation_look160_oracle_scorer_after_scope_wiring_fix
+  authorization_does_not_extend_to: [semantic_api, statistical_rerun, meek_closure, calibration_reselection, validation_look200, holdout, downstream_reasoner]
+execution_scope_addendum:
+  high_agreement: HIGH
+pre_execution_boundary:
+  oracle_access: 0
+  holdout_access: 0
+  semantic_api_calls: 0
+  statistical_reruns: 0
+  metrics_calculated: 0
+  meek_closure: 0
+outputs:
+  authorization: data/manifests/p1_v4_validation_look160_oracle_scoring_live_authorization_v3.json
+  audit: data/manifests/p1_v4_validation_look160_oracle_scoring_live_authorization_v3_audit.json
+  execution_config: configs/p1_v4_validation_look160_oracle_scoring_execution_v3.yaml
+  report: reports/p1_v4_validation_look160_oracle_scoring_live_authorization_v3.md

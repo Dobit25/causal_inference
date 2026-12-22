@@ -157,6 +157,22 @@ Balance-attestation amendment complete: USD 5.52 spend / USD 15.00 limit leaves 
 
 Final pilot GO/NO-GO complete with `GO_READY`. All blocking gates passed and the exact synthetic pilot is execution-eligible, but this checkpoint neither authorizes nor starts the workload. A separate explicit run order is required; attested spend must still be fresh at runtime and the 840-scene study remains forbidden.
 
+P1-v3 A1/B/C offline conformance complete: the orchestration fixes A1 at the historical H2 thresholds, shares the Single-BOSS parent for A1–B, and shares one semantic cache for B–C. Production/reference agreement passed on 30 A1, 30 B and 420 valid C branches; 450 coverage checks and 36 fail-closed mutations passed. The next planned stage is a separately authorized offline successor cohort generator and exact split freeze. Study-scene BOSS/Bootstrap, cohort materialization, semantic API and final holdout remain unauthorized.
+
+P1-v3 successor exact split freeze complete: exact identities and strata are pinned for 40 development, 400 calibration and 400 validation scenes, but these are identity-plan rows rather than generated cohort artifacts. Six component seeds and one story-template-instance ID are unique per future scene; the generator materialization entry point still fails closed. A separate comparison-specific runtime/cost authorization checkpoint is next. Scene generation, BOSS/Bootstrap, semantic API and final holdout remain unauthorized.
+
+P1-v3 comparison-specific runtime/cost pilot checkpoint registered: exact engineering-only IDs and workload ceilings are frozen, but the decision is `DENY_PENDING_FRESH_BALANCE_AND_LIVE_PREFLIGHT`. The next permitted action is an offline comparison runner/live-preflight freeze plus a fresh platform spend/limit attestation. It does not authorize pilot scene materialization, any BOSS/Bootstrap fit, semantic API calls, 840-scene generation or final-holdout access.
+
+Comparison live runner/preflight complete: runner, environment, cache/retry policy, exact ceilings, project allowlist/rate limits and fresh USD 5.68/15.00 attestation are frozen. The preflight is ready only for a separately instructed final GO/NO-GO. Until that artifact exists, `--execute` must fail before side effects and no pilot/scientific workload is authorized.
+
+Comparison-pilot final GO/NO-GO complete with `GO_READY_NOT_AUTHORIZED`. The exact 9-scene/270-fit/180-call engineering pilot is eligible for a separate live-authorization checkpoint, but execution remains false and the runner must still fail closed without that artifact. Hard-limit enforcement remains unattested; no 840-scene materialization or final-holdout access is permitted.
+
+Comparison-pilot live authorization complete with `ELIGIBLE_WAITING_FOR_SEPARATE_EXECUTION_ORDER`. The expiry-aware executor may run only the registered engineering scope after a separate explicit run order; automatic execution is false. Scientific cohort generation, existing holdout access and scientific threshold selection remain unauthorized.
+
+Comparison runtime/cost pilot complete with the exact 9/279/180 workload and no provider retry. Runtime, storage, tokens, cost, response validity and pair validity are frozen in the execution audit. Because this is an engineering pilot and strict pair validity is 684/957, scientific scale-up remains blocked pending a separate review/GO-NO-GO checkpoint.
+
+Pair-level successor protocol freeze complete offline. The successor must implement independent production/reference validators and synthetic conformance against the frozen three-status, five-validator-outcome and complete-only six-vote contract. Current pilot responses cannot select gates or claims; no rescoring or execution is authorized yet.
+
 ## Research integrity checklist
 
 - [x] reasoner never sees causal story or observational table
@@ -167,3 +183,29 @@ Final pilot GO/NO-GO complete with `GO_READY`. All blocking gates passed and the
 - [ ] scene-level inference without pseudo-replication
 - [ ] holdout configuration frozen
 - [ ] all co-equal outcomes reported, including null/adverse results
+
+P1-v3 semantic model/effort pilot checkpoint complete: the exact Nano/Mini × none/medium matrix, prompt/schema/validators, balanced six-vote rules, raw caches, incidents and usage accounting are frozen. Mini-medium is the primary semantic candidate and Nano-medium is the cost-sensitive comparator. The six pilot scenes are closed to further prompt tuning.
+
+P1-v3 Mini-medium independent-confirmation protocol freeze complete offline: exact IDs `P1IC000–P1IC019`, master seed 53001, component seeds and 60 public story texts are pinned. Oracle truth is represented only by commitments in versioned artifacts and may not be used for scoring until all authorized responses are frozen. No observation, BOSS/Bootstrap fit, API call or holdout access occurred. Only an offline statistical-parent/input preflight freeze is authorized next.
+
+P1-v3 Mini-medium independent-confirmation statistical-parent preflight complete: exact observations, 4,020 statistical fits, 300 thresholded candidates, 119 Oracle-blind pair groups, 360 future semantic inputs/model and 12 smoke IDs are hash-frozen. The next permitted action is a separate semantic live-authorization checkpoint; no call or Oracle unseal is implied.
+
+P1-v3 Mini-medium semantic live-authorization checkpoint complete and fail-closed. The exact smoke scope is registered, but live permission is denied until a fresh current project spend/limit attestation is recorded. The runner must reject `--execute-smoke`; full confirmation, comparator, Oracle and holdout remain unauthorized.
+
+Fresh spend amendment and successor smoke authorization complete: USD 5.87 spend / USD 18.00 hard limit leaves USD 12.13 headroom. Exactly 12 frozen Mini-medium smoke calls and at most 16 provider attempts are eligible, but no call has started and a separate execution order is mandatory. The remaining 348 calls, Nano comparator, Oracle scoring and holdout access remain unauthorized.
+
+The separately ordered 12-call Mini-medium smoke is complete and passes all engineering gates: 12 parses, no retry/error/truncation, 62/63 valid pairs, full production/reference agreement and USD 0.037656 accounted cost. One invalid evidence-ID pair is retained as an abstention. A distinct review/GO-NO-GO checkpoint is required before any of the remaining 348 calls.
+
+Post-smoke review is frozen as `GO_READY_NOT_AUTHORIZED`. All registered smoke and budget gates pass; the conservative USD 1.370946 remaining projection is below the USD 1.962344 remaining cumulative cap. No API call or live permission was created. Next is a separate exact-348 live-authorization checkpoint with a still-valid spend attestation, attempt/resume ceiling and cumulative USD 2.00 stop.
+
+The exact-348 live-authorization checkpoint is complete. It hash-pins the remaining call set, a 464 new-attempt ceiling, two transport-only retries per call, append-only resume guards, pair-level abstention without semantic retry, and a cumulative USD 2.00 cost stop. It is eligible but idle: execution requires a separate order before attestation expiry, while Oracle, threshold selection, Nano and holdout remain blocked.
+
+The exact-348 execution is complete and the full 360-response cache is frozen. The run reused 12 smoke calls and added 348 calls with no retry, provider error or truncation. Production/reference validators agree on all 2,142 pair records and all 357 six-vote groups; pair validity is 93.56%, while automatic-candidate coverage is 42.86% overall (83.19% Full, 45.38% Partial, 0% Ambiguous). Accounted cost is USD 1.3779135, below the USD 2.00 stop. These are Oracle-blind response-quality and coverage measurements; accuracy, threshold selection, Nano comparison and holdout access remain blocked pending a separate response-freeze review and Oracle-scoring authorization.
+
+The response-freeze review and Oracle-scoring authorization checkpoint passes all prerequisites and grants a separately ordered deterministic scoring run over exactly 153 frozen automatic candidates. The scorer, 357-group denominator, 20-scene cohort, Oracle seal, commitments, gates and clustered analysis are hash-pinned. The checkpoint itself performs no Oracle regeneration, accuracy calculation, threshold selection, API request or holdout access; registered precision gates remain unevaluated until execution.
+
+The separately ordered Oracle-scoring execution verified all twenty commitments and scored the exact 153 authorized candidates. All 153 match the Oracle direction: selective precision 100%, one-sided 95% Wilson lower bound 98.26%, and coverage 42.86% over 357 frozen edge–story groups. Full and Partial contribute 99 and 54 correct directions respectively; Ambiguous publishes none. Every preregistered gate passes. This is selective precision under synthetic Oracle-consistent stories, not whole-graph accuracy or external generalization. No threshold was selected and the existing holdout remains untouched.
+
+The result-review GO/NO-GO grants only a successor-protocol amendment. Existing A0/A1/B/C artifacts remain useful as historical/offline conformance evidence, but their frozen semantic component is Nano with an older contract; they cannot be silently reinterpreted as Mini-medium results. The exact 840 identity plans remain reusable and unmaterialized. The next checkpoint must replace and hash-freeze the semantic model/contract, preserve the primary B-versus-C isolation, stage execution as 40 development then 400 calibration then 400 validation, and update runtime/cost controls. No successor execution is currently authorized.
+
+The successor amendment is now frozen offline. A0 remains immutable historical context; A1 uses the Mini-medium runtime with the legacy probability contract; B and C share the confirmed Mini-medium sentence-ID six-vote responses so their primary contrast isolates Single-BOSS versus Bootstrap-BOSS. The 95% certified-auto precision lower-bound gate remains unchanged. The exact 40/400/400 identities are reused but unmaterialized, and the only authorized successor action is offline A1/B/C conformance.

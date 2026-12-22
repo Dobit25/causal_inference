@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fourgraph.local/schemas/p1_v3_successor_identity_plan_v1.schema.json",
+  "title": "Unmaterialized P1-v3 successor identity plan",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "role", "ordinal", "study_id", "contract_scene_id",
+    "master_seed", "node_count", "assigned_primary_motif", "noise_family",
+    "query_target_stratum", "story_template_instance_id", "component_seeds",
+    "scene_materialized", "identity_sha256"
+  ],
+  "properties": {
+    "schema_version": {"const": "fourgraph.p1_v3_successor_identity_plan.v1"},
+    "role": {"enum": ["method_development", "semantic_calibration", "threshold_validation"]},
+    "ordinal": {"type": "integer", "minimum": 0},
+    "study_id": {"type": "string", "pattern": "^P1V3[DCT][0-9]{3}$"},
+    "contract_scene_id": {"type": "string", "pattern": "^scene_[0-9]{6}$"},
+    "master_seed": {"type": "integer", "minimum": 0},
+    "node_count": {"enum": [5, 6, 7]},
+    "assigned_primary_motif": {"enum": ["chain", "fork", "collider", "mediator", "diamond"]},
+    "noise_family": {"enum": ["laplace", "logistic", "student_t_df5"]},
+    "query_target_stratum": {"enum": ["valid_empty", "one_minimal_nonempty", "multiple_minimal", "no_valid_adjustment_set"]},
+    "story_template_instance_id": {"type": "string", "minLength": 1},
+    "component_seeds": {"type": "object", "minProperties": 6, "maxProperties": 6},
+    "scene_materialized": {"const": false},
+    "identity_sha256": {"type": "string", "pattern": "^[A-F0-9]{64}$"}
+  }
+}

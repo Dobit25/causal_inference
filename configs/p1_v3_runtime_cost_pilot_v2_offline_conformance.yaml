@@ -1,0 +1,70 @@
+schema_version: fourgraph.p1_v3_runtime_cost_pilot_v2_offline_conformance.v1
+task: P1_V3_RUNTIME_COST_PILOT_V2_STABLE_PAIR_OFFLINE_CONFORMANCE
+status: offline_execution_authorized
+
+parent:
+  pilot_v1_execution_audit: data/manifests/p1_v3_runtime_cost_pilot_execution_audit.json
+  pilot_v1_execution_audit_sha256: 1B9F0DC64C1332958C8EC9DE6BD62C4994743BA9C66443D1034BFE84F764837F
+  pilot_v1_required_status: REDESIGN_REQUIRED
+  authorization_source: explicit_user_instruction_2026_09_23
+
+contract:
+  prompt: prompts/p1_semantic_empirical_reliability_v2.md
+  prompt_sha256: A496D5784915A89CC805FECB04FD71382EBC4BA6B7A8E1AE33C481BAC1563A2C
+  response_schema: schemas/semantic_whole_graph_response_v2.schema.json
+  response_schema_sha256: BEBC5F0B33D167A9D9FEA7FA82E20BFB97867C1A398EBB99E26E2CECA8F168AD
+  production_validator: src/fourgraph/semantic_pair_contract_v2.py
+  production_validator_sha256: A958831747588A13BBDA116F6FC03466A6D0E507CC7BCB7E9F833FB204FA9631
+  reference_validator: src/fourgraph/semantic_pair_contract_v2_reference.py
+  reference_validator_sha256: A0A68EDE00407D0890EC7B3B494F01F1D33C96B3036447DF483FA042429C4157
+  response_fields: [pair_id, direction, evidence_quote]
+  direction_labels: [A_TO_B, B_TO_A, UNDETERMINED]
+  pair_anchor_policy: A_and_B_are_immutable_across_P1_to_P6
+  cause_effect_derivation: deterministic_code_only
+
+suite:
+  seed: 62002
+  valid_cases: 120
+  node_count: {5: 40, 6: 40, 7: 40}
+  story_variants: {full: 40, partial: 40, ambiguous: 40}
+  prompt_variants: [P1, P2, P3, P4, P5, P6]
+  relation_regimes: [A_TO_B, B_TO_A, symmetric_undetermined, absent_undetermined]
+  invalid_cases: 84
+  invalid_fixture_types: 14
+  response_order_permuted: true
+
+gates:
+  production_reference_valid_agreement: 120
+  expected_target_agreement: 120
+  prompt_render_success: 720
+  stable_pair_identity_across_prompts: 720
+  canonical_ids_absent_from_prompts: true
+  valid_cases_accepted: 120
+  invalid_cases_rejected_by_production: 84
+  invalid_cases_rejected_by_reference: 84
+  provider_schema_has_explicit_const_type: true
+  provider_schema_forbids_extra_fields: true
+
+outputs:
+  conformance: data/manifests/p1_v3_pilot_v2_stable_pair_conformance.jsonl
+  invalid: data/manifests/p1_v3_pilot_v2_stable_pair_invalid.jsonl
+  audit: data/manifests/p1_v3_pilot_v2_stable_pair_conformance_audit.json
+  report: reports/p1_v3_pilot_v2_stable_pair_conformance.md
+
+evidence_boundary:
+  synthetic_stories_and_responses_only: true
+  api_or_model_calls: 0
+  pilot_v1_raw_responses_loaded: false
+  boss_or_bootstrap_runs: 0
+  successor_scenes_generated: 0
+  historical_cohorts_accessed: false
+  oracle_loader_used: false
+  final_holdout_accessed: false
+
+authorization_after_pass:
+  next_action: P1_V3_RUNTIME_COST_PILOT_V2_PREFLIGHT_FREEZE
+  live_smoke_or_full_execution: false
+  api_calls: false
+  boss_or_bootstrap_runs: false
+  successor_cohort_generation: false
+  final_holdout_access: false
