@@ -12,3 +12,13 @@ prompts/**/*.txt text eol=lf
 *.md text eol=lf
 *.yml text eol=lf
 .gitignore text eol=lf
+*.lock text eol=lf
+*.txt text eol=lf
+*.sha256 text eol=lf
+*.ps1 text eol=lf
+*.svg text eol=lf
+*.html text eol=lf
+# Preserve exact frozen bytes of OSF manifests and API caches across all OSes
+data/manifests/** -text
+
+
